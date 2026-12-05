@@ -22,7 +22,7 @@ jobs:
           set -e
           npm install --no-save \
             --registry=https://mianyang1999.github.io/dsh-go-ios-registry/ \
-            dsh-go-combined-ios@1.3.5
+            dsh-go-combined-ios@latest
           node -e "const p=require('./node_modules/dsh-go-combined-ios/package.json');console.log('装到:',p.name,p.version)"
 
       - name: 校验关键文件与三处修复
