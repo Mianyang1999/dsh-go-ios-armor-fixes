@@ -65,7 +65,7 @@ for p in patches/*.patch; do git apply "$p"; done
 打完后按方式 B 重新打包（`tools/pack.js`）：
 
 ```sh
-node tools/pack.js <改好的目录> dsh-go-combined-ios-1.3.6.tgz package
+node tools/tarjs.js pack <改好的目录> dsh-go-combined-ios-1.3.6.tgz package
 ```
 
 ---
@@ -121,8 +121,7 @@ patches/                              官方 1.3.3 → 1.3.6 的完整差异，�
   03-selfcheck-认得iOS重打包后的包名.patch
   04-面板待办排除引擎层负责的4条.patch
 tools/
-  pack.js                    目录 → tar.gz（ustar 格式）
-  untar.js                   tar.gz → 目录
+  tarjs.js                  目录 ↔ tar.gz（ustar 格式，一个文件两个方向，纯 Node 无外部命令）
   local-restore/             引擎侧小插件：解包恢复 / 离线安装 / 补丁状态诊断
 .github/workflows/
   verify-registry.yml        每次 push 自动验证：标准 npm 能不能从静态 registry 装上这个包
