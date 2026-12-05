@@ -1,5 +1,16 @@
 # dsh-go-combined-ios · iOS 修复版 1.3.5
 
+[![CI](https://github.com/Mianyang1999/dsh-go-ios-armor-fixes/actions/workflows/verify-registry.yml/badge.svg)](https://github.com/Mianyang1999/dsh-go-ios-armor-fixes/actions/workflows/verify-registry.yml)
+[![registry](https://img.shields.io/badge/registry-1.3.5-blue)](https://mianyang1999.github.io/dsh-go-ios-registry/dsh-go-combined-ios)
+[![license](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
+
+> **一行装上**（静态 npm registry，别人也是这条命令）：
+>
+> ```
+> registry: https://mianyang1999.github.io/dsh-go-ios-registry/
+> target:   dsh-go-combined-ios@1.3.5
+> ```
+
 DSH Go 手机版（iOS 自签）**破甲插件** `dsh-go-combined-ios` 的 iOS 适配修复版。
 
 这个版本解决三个在 iPhone 上真实踩到的问题：
