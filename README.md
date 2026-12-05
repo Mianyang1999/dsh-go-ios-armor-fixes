@@ -122,6 +122,8 @@ tools/
   pack.js                    目录 → tar.gz（ustar 格式）
   untar.js                   tar.gz → 目录
   local-restore/             引擎侧小插件：解包恢复 / 离线安装 / 补丁状态诊断
+.github/workflows/
+  verify-registry.yml        每次 push 自动验证：标准 npm 能不能从静态 registry 装上这个包
 docs/
   破甲插件-启动卡住-修复说明.md    完整排查记录（现场证据、源码行号、实测数据）
 ```
@@ -148,12 +150,38 @@ docs/
 
 ---
 
-## 五、上游与致谢
+## 五、持续验证
+
+仓库里有 [`.github/workflows/verify-registry.yml`](.github/workflows/verify-registry.yml)，每次 push 会自动跑：
+
+1. 在干净的 ubuntu runner 上用 **标准 npm** 从静态 registry 安装：
+   ```
+   npm install --no-save --registry=https://mianyang1999.github.io/dsh-go-ios-registry/ dsh-go-combined-ios@1.3.5
+   ```
+   —— 这验证的是别人真实的装法（npm 会自己校验 tarball 的 integrity）。
+2. 检查关键文件齐全、三处修复都在、`cordis.patch.yml` 的两个坏点已清。
+3. 解开 `payload.tgz`，逐文件比对 sha256，确认它与包根目录自洽（不会启动时自我覆盖）。
+
+> 为什么不在手机上跑这个验证：iOS 的 Linux 环境**根目录是只读挂载**，`apk add` 装不了包，也没有 npm；标准 tar / wget / sha256sum 有，但 npm 客户端验证得靠 runner。
+
+## 六、iOS 上的工具边界（踩过的坑，供后来人参考）
+
+| 现象 | 原因 |
+|---|---|
+| `bash` 写工作区以外的文件报 `OHOS_SANDBOX_DENIED` | iOS 上 bash 走引擎的 node worker 硬沙盒，`danger-full-access` 放开不了它；`read`/`write`/`edit` 工具走引擎侧，可以操作全机文件 |
+| `python3` 报 `ERR_OHOS_LINUX_DISABLED` | 「设置 › 本机引擎 › Linux 环境」没开时，Python 这类命令不可用 |
+| 开了 Linux 环境后 `apk add` 仍失败 | Linux 环境的 `/` 是只读挂载（`type fake (ro)`），只有 `/workspace` 和 `/tmp` 可写；且该挂载不支持 flock，apk 连数据库都锁不上 |
+| Linux 环境里没有 `python3`/`node`/`git`/`npm` | Alpine 基础镜像自带 busybox + tar/unzip/gzip/openssl/wget 等，但不含这些；装不了（见上一行） |
+| `node -e` 多行脚本报错 | 落盘成 `.js` 文件再跑 |
+| `new URL(import.meta.url).pathname` 得到的路径读不了文件 | 路径含 `Application Support`（空格），`pathname` 不解码 `%20` → 绝对路径落在允许根外 → `EACCES`；改用 `fileURLToPath()` |
+| 引擎重启后插件「又没了」 | App 数据容器 UUID 变了（重装/迁移），旧容器里的 profile / 插件目录整体没跟过来；先看 `~/.dsh` 的绝对路径里那个 UUID |
+
+## 七、上游与致谢
 
 - 破甲插件本体来自 [`dsh-go-purge`](https://github.com/NANA7MI0/dsh-purge-go)（提示词注入层 + `purge_*` 工具 + 87 条补丁表）与 [`dsh-go-unrestricted`](https://github.com/lingsmallcode/dshgo-purge)（三套 agent 预设、面板、自检、引擎补丁引擎）
 - iOS 重打包与本适配：Mianyang1999
 - 本仓库的 iOS 修复版沿用上游的 AGPL-3.0 许可
 
-## 六、许可
+## 八、许可
 
 AGPL-3.0，见 [`LICENSE`](LICENSE)。

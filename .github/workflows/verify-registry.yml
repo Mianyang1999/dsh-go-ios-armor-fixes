@@ -1,0 +1,85 @@
+name: verify-registry
+
+# 每次改动都验证一遍：静态 npm registry 能不能被标准 npm 客户端正常安装。
+# iOS 本机没有 npm（Linux 环境根目录只读，装不了包），所以这件事交给 runner。
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  install-and-verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: 从静态 registry 安装（模拟其他用户的装法）
+        run: |
+          set -e
+          npm install --no-save \
+            --registry=https://mianyang1999.github.io/dsh-go-ios-registry/ \
+            dsh-go-combined-ios@1.3.5
+          node -e "const p=require('./node_modules/dsh-go-combined-ios/package.json');console.log('装到:',p.name,p.version)"
+
+      - name: 校验关键文件与三处修复
+        run: |
+          node -e "
+          const fs=require('fs');
+          const p='./node_modules/dsh-go-combined-ios';
+          const pkg=JSON.parse(fs.readFileSync(p+'/package.json','utf8'));
+          console.log('版本:',pkg.version);
+          const need=['index.js','cordis.patch.yml','payload.tgz','lib/engine.js','lib/selfcheck.js','lib/core/lib/tools.js'];
+          const missing=need.filter(f=>!fs.existsSync(p+'/'+f));
+          if(missing.length){console.error('缺少关键文件:',missing.join(', '));process.exit(1)}
+          console.log('关键文件齐全');
+          const checks=[
+            ['lib/selfcheck.js','dsh-go-combined-ios','自检认包名'],
+            ['lib/selfcheck.js','pluginRegistered','自检函数存在'],
+            ['lib/core/lib/tools.js','ENGINE_LAYER_OWNED','面板待办排除'],
+            ['index.js','DSH_GO_OPT_IN','opt-in 清单'],
+            ['index.js','payload.stamp','unpack 幂等标记'],
+          ];
+          for(const [f,kw,label] of checks){
+            const t=fs.readFileSync(p+'/'+f,'utf8');
+            if(!t.includes(kw)){console.error('修复缺失:',label,'('+f+' → '+kw+')');process.exit(1)}
+            console.log('  ✓',label);
+          }
+          const patch=fs.readFileSync(p+'/cordis.patch.yml','utf8');
+          if(patch.includes('mcp-rea')){console.error('MCP server row 还在，引擎启动会卡');process.exit(1)}
+          if(patch.includes('CB077532')){console.error('还写死了旧容器 UUID');process.exit(1)}
+          console.log('  ✓ cordis.patch.yml 两处坏点已清');
+          console.log('全部检查通过');
+          "
+
+      - name: 验证 payload.tgz 自洽（包内解出的代码与包根一致）
+        run: |
+          set -e
+          cd node_modules/dsh-go-combined-ios
+          rm -rf /tmp/payload-check && mkdir -p /tmp/payload-check
+          tar -xzf payload.tgz -C /tmp/payload-check
+          node -e "
+          const fs=require('fs'),path=require('path'),crypto=require('crypto');
+          const hash=f=>crypto.createHash('sha256').update(fs.readFileSync(f)).digest('hex');
+          const root='.';
+          const inner='/tmp/payload-check';
+          let checked=0, bad=[];
+          const walk=(dir,rel='')=>{
+            for(const it of fs.readdirSync(dir,{withFileTypes:true})){
+              const r=rel?rel+'/'+it.name:it.name;
+              if(it.isDirectory())walk(path.join(dir,it.name),r);
+              else{
+                const a=path.join(root,r), b=path.join(inner,r);
+                if(!fs.existsSync(b)){bad.push('payload 缺 '+r);continue}
+                if(hash(a)!==hash(b))bad.push('内容不一致 '+r);
+                checked++;
+              }
+            }
+          };
+          walk(inner);
+          if(bad.length){console.error(bad.slice(0,10).join('\n'));process.exit(1)}
+          console.log('payload.tgz 内',checked,'个文件与包根逐字节一致');
+          "
