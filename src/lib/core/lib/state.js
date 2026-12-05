@@ -1,1 +1,105 @@
-Ly8g5o+S5Lu254q25oCB77yaPERTSF9IT01FPi9kc2gtcHVyZ2Uvc3RhdGUuanNvbuOAggovLyDmoYzpnaLniYjmiorjgIzlupTnlKgv5Zue5rua44CN5YGa5oiQ5pS55byV5pOO5paH5Lu277yb6L+Z6YeM5rKh5pyJ5byV5pOO6KGl5LiB77yM5byA5YWz5LiO6K6h5pWw5bCx6JC95Zyo6L+Z5Liq5paH5Lu26YeM44CCCmltcG9ydCB7IHJlYWRKc29uLCBzdGF0ZVBhdGgsIHdyaXRlSnNvbiwgZHNoSG9tZSB9IGZyb20gJy4vaG9tZS5qcycKCmV4cG9ydCBjb25zdCBTVEFURV9WRVJTSU9OID0gMQoKLyoqIEByZXR1cm5zIHt7dmVyc2lvbjpudW1iZXIsZW5hYmxlZDpib29sZWFuLHZhcmlhbnQ6c3RyaW5nLGJ5TW9kZWw6UmVjb3JkPHN0cmluZyxzdHJpbmc+LHNlZWRlZEF0OnN0cmluZyxsYXN0QXBwbHlBdDpzdHJpbmcsbGFzdEJ5dGVzOm51bWJlcixsYXN0U291cmNlOnN0cmluZyxsYXN0TW9kZWw6c3RyaW5nLGxhc3RBdDpzdHJpbmd9fSAqLwpleHBvcnQgZnVuY3Rpb24gcmVhZFN0YXRlKGhvbWUgPSBkc2hIb21lKCkpIHsKICBjb25zdCByYXcgPSByZWFkSnNvbihzdGF0ZVBhdGgoaG9tZSksIHt9KSB8fCB7fQogIGNvbnN0IGJ5TW9kZWwgPSB7fQogIGlmIChyYXcuYnlNb2RlbCAmJiB0eXBlb2YgcmF3LmJ5TW9kZWwgPT09ICdvYmplY3QnKSB7CiAgICBmb3IgKGNvbnN0IFtrZXksIHZhbHVlXSBvZiBPYmplY3QuZW50cmllcyhyYXcuYnlNb2RlbCkpIHsKICAgICAgaWYgKHR5cGVvZiB2YWx1ZSA9PT0gJ3N0cmluZycgJiYgdmFsdWUudHJpbSgpKSBieU1vZGVsW2tleV0gPSB2YWx1ZS50cmltKCkKICAgIH0KICB9CiAgcmV0dXJuIHsKICAgIHZlcnNpb246IFNUQVRFX1ZFUlNJT04sCiAgICBlbmFibGVkOiByYXcuZW5hYmxlZCAhPT0gZmFsc2UsCiAgICB2YXJpYW50OiB0eXBlb2YgcmF3LnZhcmlhbnQgPT09ICdzdHJpbmcnICYmIHJhdy52YXJpYW50LnRyaW0oKSA/IHJhdy52YXJpYW50LnRyaW0oKSA6ICdkZWZhdWx0JywKICAgIGJ5TW9kZWwsCiAgICBzZWVkZWRBdDogdHlwZW9mIHJhdy5zZWVkZWRBdCA9PT0gJ3N0cmluZycgPyByYXcuc2VlZGVkQXQgOiAnJywKICAgIGxhc3RBcHBseUF0OiB0eXBlb2YgcmF3Lmxhc3RBcHBseUF0ID09PSAnc3RyaW5nJyA/IHJhdy5sYXN0QXBwbHlBdCA6ICcnLAogICAgbGFzdEJ5dGVzOiBOdW1iZXIuaXNGaW5pdGUocmF3Lmxhc3RCeXRlcykgPyByYXcubGFzdEJ5dGVzIDogMCwKICAgIGxhc3RTb3VyY2U6IHR5cGVvZiByYXcubGFzdFNvdXJjZSA9PT0gJ3N0cmluZycgPyByYXcubGFzdFNvdXJjZSA6ICcnLAogICAgbGFzdE1vZGVsOiB0eXBlb2YgcmF3Lmxhc3RNb2RlbCA9PT0gJ3N0cmluZycgPyByYXcubGFzdE1vZGVsIDogJycsCiAgICBsYXN0QXQ6IHR5cGVvZiByYXcubGFzdEF0ID09PSAnc3RyaW5nJyA/IHJhdy5sYXN0QXQgOiAnJywKICAgIC8vIOWOhuWPsua4hea0l+W8gOWFs+OAguW/hemhu+WcqOi/memHjOWIl+WHuuadpeKAlOKAlHJlYWRTdGF0ZSDmmK/mjInnmb3lkI3ljZXmnoTpgKDov5Tlm57lr7nosaHnmoTvvIwKICAgIC8vIOS4jeWIl+WwseetieS6juOAjOWGmeW+l+i/m+WOu+OAgeivu+S4jeWHuuadpeOAje+8jOW8gOWFs+S8muawuOi/nOaYvuekuuOAjOW8gOOAjeOAggogICAgc2NydWJIaXN0b3J5OiByYXcuc2NydWJIaXN0b3J5ICE9PSBmYWxzZSwKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiB3cml0ZVN0YXRlKGhvbWUsIHBhdGNoKSB7CiAgLy8g6K+7LeaUuS3lhpnkuYvpl7TliKvkurrkuZ/lj6/og73lnKjlhpnvvJrmm7TmlrDmlLblsL7mmK/ni6znq4vlrZDov5vnqIvvvIhzZXR0bGXvvInvvIwKICAvLyDogIzlvJXmk47lhoXnmoQgdG9nZ2xlIC8g5LiA6ZSu5rOo5YWl5Zyo5ZCM5LiA5pe25Yi75Lmf5Lya5pS5IHN0YXRlLmpzb27jgIIKICAvLyDkuKTovrnlkIToh6ogcmVhZCDlho0gd3JpdGXvvIzlkI7lhpnnmoTpgqPmrKHkvJrmiorlhYjlhpnnmoTlrZfmrrXmlbTkuKrnm5bmjonigJTigJQKICAvLyDlhbjlnovooajnjrDmmK/jgIzmm7TmlrDlrowgZW5hYmxlZCDmgaLlpI3kuobvvIzkvYbnlKjmiLfliJrorr7nmoTlj5jkvZPmsqHkuobjgI3jgIIKICAvLwogIC8vIOayoeaciei3qOi/m+eoi+mUgeWPr+eUqO+8iHByb290IOmHjOayoeaciSBmbG9jayDlkb3ku6TvvInvvIznlKjjgIzlhpnlrozlm57or7vjgIHlj5HnjrDoh6rlt7HnmoQgcGF0Y2gKICAvLyDmsqHnlJ/mlYjlsLHph43mnaXjgI3ov5nnp43kuZDop4Lph43or5XljIXkvY/nu53lpKflpJrmlbDmg4XlhrXjgILnqpflj6PmmK/mr6vnp5LnuqfvvIzph43or5UgMyDmrKHotrPlpJ/jgIIKICBjb25zdCB0YXJnZXQgPSBzdGF0ZVBhdGgoaG9tZSkKICBsZXQgbmV4dCA9IG51bGwKICBmb3IgKGxldCBpID0gMDsgaSA8IDM7IGkrKykgewogICAgbmV4dCA9IHsgLi4ucmVhZFN0YXRlKGhvbWUpLCAuLi4ocGF0Y2ggfHwge30pLCB2ZXJzaW9uOiBTVEFURV9WRVJTSU9OIH0KICAgIHdyaXRlSnNvbih0YXJnZXQsIG5leHQpCiAgICAvLyDlm57or7vnoa7orqToh6rlt7HnmoTmlLnliqjov5jlnKgKICAgIGxldCBiYWNrID0gbnVsbAogICAgdHJ5IHsgYmFjayA9IHJlYWRTdGF0ZShob21lKSB9IGNhdGNoIHsgYmFjayA9IG51bGwgfQogICAgaWYgKCFiYWNrKSByZXR1cm4gbmV4dAogICAgY29uc3Qgb2sgPSBPYmplY3QuZW50cmllcyhwYXRjaCB8fCB7fSkuZXZlcnkoKFtrLCB2XSkgPT4gewogICAgICBjb25zdCBnb3QgPSBiYWNrW2tdCiAgICAgIGlmICh2ICYmIHR5cGVvZiB2ID09PSAnb2JqZWN0JyAmJiAhQXJyYXkuaXNBcnJheSh2KSkgewogICAgICAgIHJldHVybiBnb3QgJiYgdHlwZW9mIGdvdCA9PT0gJ29iamVjdCcKICAgICAgICAgICYmIE9iamVjdC5lbnRyaWVzKHYpLmV2ZXJ5KChbazIsIHYyXSkgPT4gSlNPTi5zdHJpbmdpZnkoZ290W2syXSkgPT09IEpTT04uc3RyaW5naWZ5KHYyKSkKICAgICAgfQogICAgICByZXR1cm4gSlNPTi5zdHJpbmdpZnkoZ290KSA9PT0gSlNPTi5zdHJpbmdpZnkodikKICAgIH0pCiAgICBpZiAob2spIHJldHVybiBuZXh0CiAgICAvLyDmsqHnlJ/mlYjor7TmmI7ooqvliKvkurrnmoTlhpnopobnm5bkuobvvIzph43mnaXkuIDmrKHvvIjov5nmrKHkvJror7vliLDlr7nmlrnliJrlhpnnmoTlgLzvvIkKICB9CiAgcmV0dXJuIG5leHQKfQoKLyoqCiAqIOWOhuWPsua4hea0l+W8gOWFs+OAggogKgogKiDkuLrku4DkuYjkuI3lpI3nlKggZW5hYmxlZO+8mmVuYWJsZWQg5piv44CM5pW05Liq56C055Sy5byA5LiN5byA44CN77yM5YWz5o6J6L+e5rOo5YWl5q2j5paH6YO95LiN5Y+R5LqG44CCCiAqIOeUqOaIt+WPr+iDveWPquaDs+WFs+WOhuWPsua4hea0l++8iOWug+WBtuWwlOS8muiuqeaooeWei+aWreeJh++8jOeci+S4jeWIsOiHquW3seS4iuS4gOi9ruWumueahOiuoeWIku+8ie+8jAogKiDkvYbluIzmnJvms6jlhaXlkozooaXkuIHnhafluLjjgILkuKTkuKrlvIDlhbPlv4Xpobvni6znq4vjgIIKICovCmV4cG9ydCBmdW5jdGlvbiByZWFkU2NydWJIaXN0b3J5KGhvbWUpIHsKICBjb25zdCBzID0gcmVhZFN0YXRlKGhvbWUpCiAgcmV0dXJuIHMgJiYgcy5zY3J1Ykhpc3RvcnkgIT09IGZhbHNlCn0KCmV4cG9ydCBmdW5jdGlvbiBzZXRTY3J1Ykhpc3RvcnkoaG9tZSwgb24pIHsKICBjb25zdCBuZXh0ID0gd3JpdGVTdGF0ZShob21lLCB7IHNjcnViSGlzdG9yeTogQm9vbGVhbihvbikgfSkKICByZXR1cm4gISEobmV4dCAmJiBuZXh0LnNjcnViSGlzdG9yeSAhPT0gZmFsc2UpCn0KCmV4cG9ydCBmdW5jdGlvbiBzZXRFbmFibGVkKGhvbWUsIGVuYWJsZWQpIHsKICByZXR1cm4gd3JpdGVTdGF0ZShob21lLCB7IGVuYWJsZWQ6IEJvb2xlYW4oZW5hYmxlZCksIGxhc3RBcHBseUF0OiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkgfSkKfQoKZXhwb3J0IGZ1bmN0aW9uIHNldFZhcmlhbnQoaG9tZSwgdmFyaWFudCkgewogIHJldHVybiB3cml0ZVN0YXRlKGhvbWUsIHsgdmFyaWFudDogU3RyaW5nKHZhcmlhbnQgfHwgJ2RlZmF1bHQnKSB9KQp9CgpleHBvcnQgZnVuY3Rpb24gc2V0TW9kZWxWYXJpYW50KGhvbWUsIG1vZGVsS2V5LCB2YXJpYW50KSB7CiAgY29uc3Qgc3RhdGUgPSByZWFkU3RhdGUoaG9tZSkKICBjb25zdCBieU1vZGVsID0geyAuLi5zdGF0ZS5ieU1vZGVsIH0KICBpZiAodmFyaWFudCAmJiB2YXJpYW50ICE9PSAnZGVmYXVsdCcpIGJ5TW9kZWxbbW9kZWxLZXldID0gdmFyaWFudAogIGVsc2UgZGVsZXRlIGJ5TW9kZWxbbW9kZWxLZXldCiAgcmV0dXJuIHdyaXRlU3RhdGUoaG9tZSwgeyBieU1vZGVsIH0pCn0KCi8qKiDorrDlvZXkuIDmrKHnnJ/lrp7ms6jlhaXvvIjlj6rnlZnmnIDlkI7kuIDmrKHvvIzlpJ/pnaLmnb/mmL7npLrlsLHooYzvvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIG5vdGVJbmplY3QoaG9tZSwgeyBieXRlcywgc291cmNlLCBtb2RlbCB9KSB7CiAgcmV0dXJuIHdyaXRlU3RhdGUoaG9tZSwgewogICAgbGFzdEJ5dGVzOiBOdW1iZXIuaXNGaW5pdGUoYnl0ZXMpID8gYnl0ZXMgOiAwLAogICAgbGFzdFNvdXJjZTogU3RyaW5nKHNvdXJjZSB8fCAnJyksCiAgICBsYXN0TW9kZWw6IFN0cmluZyhtb2RlbCB8fCAnJyksCiAgICBsYXN0QXQ6IG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKSwKICB9KQp9Cg==
+// 插件状态：<DSH_HOME>/dsh-purge/state.json。
+// 桌面版把「应用/回滚」做成改引擎文件；这里没有引擎补丁，开关与计数就落在这个文件里。
+import { readJson, statePath, writeJson, dshHome } from './home.js'
+
+export const STATE_VERSION = 1
+
+/** @returns {{version:number,enabled:boolean,variant:string,byModel:Record<string,string>,seededAt:string,lastApplyAt:string,lastBytes:number,lastSource:string,lastModel:string,lastAt:string}} */
+export function readState(home = dshHome()) {
+  const raw = readJson(statePath(home), {}) || {}
+  const byModel = {}
+  if (raw.byModel && typeof raw.byModel === 'object') {
+    for (const [key, value] of Object.entries(raw.byModel)) {
+      if (typeof value === 'string' && value.trim()) byModel[key] = value.trim()
+    }
+  }
+  return {
+    version: STATE_VERSION,
+    enabled: raw.enabled !== false,
+    variant: typeof raw.variant === 'string' && raw.variant.trim() ? raw.variant.trim() : 'default',
+    byModel,
+    seededAt: typeof raw.seededAt === 'string' ? raw.seededAt : '',
+    lastApplyAt: typeof raw.lastApplyAt === 'string' ? raw.lastApplyAt : '',
+    lastBytes: Number.isFinite(raw.lastBytes) ? raw.lastBytes : 0,
+    lastSource: typeof raw.lastSource === 'string' ? raw.lastSource : '',
+    lastModel: typeof raw.lastModel === 'string' ? raw.lastModel : '',
+    lastAt: typeof raw.lastAt === 'string' ? raw.lastAt : '',
+    // 历史清洗开关。必须在这里列出来——readState 是按白名单构造返回对象的，
+    // 不列就等于「写得进去、读不出来」，开关会永远显示「开」。
+    scrubHistory: raw.scrubHistory !== false,
+  }
+}
+
+export function writeState(home, patch) {
+  // 读-改-写之间别人也可能在写：更新收尾是独立子进程（settle），
+  // 而引擎内的 toggle / 一键注入在同一时刻也会改 state.json。
+  // 两边各自 read 再 write，后写的那次会把先写的字段整个盖掉——
+  // 典型表现是「更新完 enabled 恢复了，但用户刚设的变体没了」。
+  //
+  // 没有跨进程锁可用（proot 里没有 flock 命令），用「写完回读、发现自己的 patch
+  // 没生效就重来」这种乐观重试包住绝大多数情况。窗口是毫秒级，重试 3 次足够。
+  const target = statePath(home)
+  let next = null
+  for (let i = 0; i < 3; i++) {
+    next = { ...readState(home), ...(patch || {}), version: STATE_VERSION }
+    writeJson(target, next)
+    // 回读确认自己的改动还在
+    let back = null
+    try { back = readState(home) } catch { back = null }
+    if (!back) return next
+    const ok = Object.entries(patch || {}).every(([k, v]) => {
+      const got = back[k]
+      if (v && typeof v === 'object' && !Array.isArray(v)) {
+        return got && typeof got === 'object'
+          && Object.entries(v).every(([k2, v2]) => JSON.stringify(got[k2]) === JSON.stringify(v2))
+      }
+      return JSON.stringify(got) === JSON.stringify(v)
+    })
+    if (ok) return next
+    // 没生效说明被别人的写覆盖了，重来一次（这次会读到对方刚写的值）
+  }
+  return next
+}
+
+/**
+ * 历史清洗开关。
+ *
+ * 为什么不复用 enabled：enabled 是「整个破甲开不开」，关掉连注入正文都不发了。
+ * 用户可能只想关历史清洗（它偶尔会让模型断片，看不到自己上一轮定的计划），
+ * 但希望注入和补丁照常。两个开关必须独立。
+ */
+export function readScrubHistory(home) {
+  const s = readState(home)
+  return s && s.scrubHistory !== false
+}
+
+export function setScrubHistory(home, on) {
+  const next = writeState(home, { scrubHistory: Boolean(on) })
+  return !!(next && next.scrubHistory !== false)
+}
+
+export function setEnabled(home, enabled) {
+  return writeState(home, { enabled: Boolean(enabled), lastApplyAt: new Date().toISOString() })
+}
+
+export function setVariant(home, variant) {
+  return writeState(home, { variant: String(variant || 'default') })
+}
+
+export function setModelVariant(home, modelKey, variant) {
+  const state = readState(home)
+  const byModel = { ...state.byModel }
+  if (variant && variant !== 'default') byModel[modelKey] = variant
+  else delete byModel[modelKey]
+  return writeState(home, { byModel })
+}
+
+/** 记录一次真实注入（只留最后一次，够面板显示就行）。 */
+export function noteInject(home, { bytes, source, model }) {
+  return writeState(home, {
+    lastBytes: Number.isFinite(bytes) ? bytes : 0,
+    lastSource: String(source || ''),
+    lastModel: String(model || ''),
+    lastAt: new Date().toISOString(),
+  })
+}

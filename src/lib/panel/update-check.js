@@ -1,1 +1,88 @@
-LyoqCiAqIOe6v+S4iueJiOacrOajgOafpe+8iOWPquivu+OAgeWPr+e8k+WtmOOAgeWksei0pemdmem7mO+8ieOAggogKgogKiDpnaLmnb/opoHog73lm57nrZTjgIzmiJHov5nmmK/kuI3mmK/mnIDmlrDnmoTjgI3vvIzkvYbmiYvmnLrnq6/kuI3mj5DkvpvlnKjnur/mm7TmlrDvvIgvZHNoLWdvL3VwZGF0ZSDlj6rlm54KICogdW5zdXBwb3J0ZWTvvInjgILov5nph4znm7TmjqXor7sgR2l0SHViIOeahOacgOaWsCBSZWxlYXNl77yadGFn44CB5Y+R5biD5pe26Ze044CBaW5zdGFsbC5zaCDpmYTku7blpKflsI/jgIIKICogMyDnp5LotoXml7YgKyAxMCDliIbpkp/nvJPlrZjvvIznprvnur/miJbmjqXlj6PkuI3lj6/ovr7ml7bov5Tlm54gb2s6ZmFsc2XvvIzpnaLmnb/nhafluLjmmL7npLrvvIzlj6rmmK/kuI3lkLnniZvjgIIKICogMS43LjY1IOi1t+WPkeW4g+mAmumBk+S7juWvueixoeWtmOWCqOi/geWIsCBHaXRIdWIgUmVsZWFzZe+8jOi/memHjOi3n+edgOaUue+8m+acqumJtOadg+aOpeWPo+aMiSBJUCDpmZAgNjAg5qyhL+Wwj+aXtu+8jAogKiDmnIkgMTAg5YiG6ZKf57yT5a2Y5YWc5bqV44CCCiAqLwpjb25zdCBSRUxFQVNFU19VUkwgPSAnaHR0cHM6Ly9hcGkuZ2l0aHViLmNvbS9yZXBvcy9saW5nc21hbGxjb2RlL2RzaGdvLXB1cmdlL3JlbGVhc2VzL2xhdGVzdCcKY29uc3QgUkVMRUFTRVNfUEFHRSA9ICdodHRwczovL2dpdGh1Yi5jb20vbGluZ3NtYWxsY29kZS9kc2hnby1wdXJnZS9yZWxlYXNlcy9sYXRlc3QnCmNvbnN0IFRUTF9NUyA9IDEwICogNjAgKiAxMDAwCmNvbnN0IFRJTUVPVVRfTVMgPSAzMDAwCgpsZXQgY2FjaGUgPSB7IGF0OiAwLCB2YWx1ZTogbnVsbCB9CgpmdW5jdGlvbiBlbXB0eShlcnJvciA9ICcnKSB7CiAgcmV0dXJuIHsgb2s6IGZhbHNlLCByZW1vdGU6ICcnLCBhdDogJycsIHNoYTI1NjogJycsIHNpemU6IDAsIHVybDogUkVMRUFTRVNfUEFHRSwgZXJyb3IgfQp9CgovKioKICogQHBhcmFtIHt7Zm9yY2U/OiBib29sZWFufX0gW29wdGlvbnNdCiAqIEByZXR1cm5zIHtQcm9taXNlPHtvazpib29sZWFuLCByZW1vdGU6c3RyaW5nLCBhdDpzdHJpbmcsIHNoYTI1NjpzdHJpbmcsIHNpemU6bnVtYmVyLCB1cmw6c3RyaW5nLCBlcnJvcjpzdHJpbmd9Pn0KICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBjaGVja09ubGluZVZlcnNpb24ob3B0aW9ucyA9IHt9KSB7CiAgY29uc3Qgbm93ID0gRGF0ZS5ub3coKQogIGlmIChvcHRpb25zLmZvcmNlICE9PSB0cnVlICYmIGNhY2hlLnZhbHVlICYmIG5vdyAtIGNhY2hlLmF0IDwgVFRMX01TKSByZXR1cm4gY2FjaGUudmFsdWUKICBpZiAodHlwZW9mIGZldGNoICE9PSAnZnVuY3Rpb24nKSB7CiAgICBjb25zdCB2YWx1ZSA9IGVtcHR5KCduby1mZXRjaCcpCiAgICBjYWNoZSA9IHsgYXQ6IG5vdywgdmFsdWUgfQogICAgcmV0dXJuIHZhbHVlCiAgfQogIGxldCB2YWx1ZSA9IGVtcHR5KCkKICB0cnkgewogICAgY29uc3QgY29udHJvbGxlciA9IG5ldyBBYm9ydENvbnRyb2xsZXIoKQogICAgY29uc3QgdGltZXIgPSBzZXRUaW1lb3V0KCgpID0+IGNvbnRyb2xsZXIuYWJvcnQoKSwgVElNRU9VVF9NUykKICAgIGNvbnN0IHJlcyA9IGF3YWl0IGZldGNoKFJFTEVBU0VTX1VSTCwgewogICAgICBzaWduYWw6IGNvbnRyb2xsZXIuc2lnbmFsLAogICAgICBjYWNoZTogJ25vLXN0b3JlJywKICAgICAgaGVhZGVyczogeyBBY2NlcHQ6ICdhcHBsaWNhdGlvbi92bmQuZ2l0aHViK2pzb24nIH0sCiAgICB9KQogICAgY2xlYXJUaW1lb3V0KHRpbWVyKQogICAgaWYgKCFyZXMub2spIHsKICAgICAgdmFsdWUgPSBlbXB0eShgSFRUUCAke3Jlcy5zdGF0dXN9YCkKICAgIH0gZWxzZSB7CiAgICAgIGNvbnN0IGRhdGEgPSBhd2FpdCByZXMuanNvbigpCiAgICAgIGNvbnN0IHRhZyA9IHR5cGVvZiBkYXRhPy50YWdfbmFtZSA9PT0gJ3N0cmluZycgPyBkYXRhLnRhZ19uYW1lLnJlcGxhY2UoL152L2ksICcnKSA6ICcnCiAgICAgIGlmICh0YWcgIT09ICcnKSB7CiAgICAgICAgY29uc3QgYXNzZXQgPSBBcnJheS5pc0FycmF5KGRhdGEuYXNzZXRzKSA/IGRhdGEuYXNzZXRzLmZpbmQoKGEpID0+IGE/Lm5hbWUgPT09ICdpbnN0YWxsLnNoJykgOiB1bmRlZmluZWQKICAgICAgICB2YWx1ZSA9IHsKICAgICAgICAgIG9rOiB0cnVlLAogICAgICAgICAgcmVtb3RlOiB0YWcsCiAgICAgICAgICBhdDogdHlwZW9mIGRhdGEucHVibGlzaGVkX2F0ID09PSAnc3RyaW5nJyA/IGRhdGEucHVibGlzaGVkX2F0IDogJycsCiAgICAgICAgICBzaGEyNTY6ICcnLAogICAgICAgICAgc2l6ZTogTnVtYmVyLmlzRmluaXRlKE51bWJlcihhc3NldD8uc2l6ZSkpID8gTnVtYmVyKGFzc2V0LnNpemUpIDogMCwKICAgICAgICAgIHVybDogdHlwZW9mIGFzc2V0Py5icm93c2VyX2Rvd25sb2FkX3VybCA9PT0gJ3N0cmluZycgPyBhc3NldC5icm93c2VyX2Rvd25sb2FkX3VybCA6IFJFTEVBU0VTX1BBR0UsCiAgICAgICAgICBlcnJvcjogJycsCiAgICAgICAgfQogICAgICB9IGVsc2UgewogICAgICAgIHZhbHVlID0gZW1wdHkoJ2JhZC1qc29uJykKICAgICAgfQogICAgfQogIH0gY2F0Y2ggKGVycm9yKSB7CiAgICB2YWx1ZSA9IGVtcHR5KFN0cmluZyhlcnJvcj8ubWVzc2FnZSA/PyBlcnJvcikuc2xpY2UoMCwgMTIwKSkKICB9CiAgY2FjaGUgPSB7IGF0OiBub3csIHZhbHVlIH0KICByZXR1cm4gdmFsdWUKfQoKLyoqIOeJiOacrOWPt+avlOi+g++8iOWPquaMieaVsOWtl+auteavlO+8jOWkn+eUqOS4lOS4jeW8leS+nei1lu+8ie+8mnJlbW90ZSA+IGxvY2FsIOaXtui/lOWbniAx44CCICovCmV4cG9ydCBmdW5jdGlvbiBjb21wYXJlVmVyc2lvbnMocmVtb3RlLCBsb2NhbCkgewogIGNvbnN0IHBhcnNlID0gKHYpID0+IFN0cmluZyh2ID8/ICcnKS5zcGxpdCgvWy4tXS8pLm1hcCgoeCkgPT4gTnVtYmVyLnBhcnNlSW50KHgsIDEwKSkuZmlsdGVyKCh4KSA9PiBOdW1iZXIuaXNGaW5pdGUoeCkpCiAgY29uc3QgYSA9IHBhcnNlKHJlbW90ZSkKICBjb25zdCBiID0gcGFyc2UobG9jYWwpCiAgY29uc3QgbGVuID0gTWF0aC5tYXgoYS5sZW5ndGgsIGIubGVuZ3RoKQogIGZvciAobGV0IGkgPSAwOyBpIDwgbGVuOyBpICs9IDEpIHsKICAgIGNvbnN0IHggPSBhW2ldID8/IDAKICAgIGNvbnN0IHkgPSBiW2ldID8/IDAKICAgIGlmICh4ID4geSkgcmV0dXJuIDEKICAgIGlmICh4IDwgeSkgcmV0dXJuIC0xCiAgfQogIHJldHVybiAwCn0KCi8qKiDkuIrkuIDmrKHmo4Dmn6Xnu5PmnpzvvIjlj6/og73kuLogbnVsbO+8ieOAgue7meWQjOatpea4suafk+i3r+W+hOeUqO+8muWFiCBhd2FpdCDkuIDmrKHvvIzlho3lkIzmraXor7vjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGNhY2hlZE9ubGluZVZlcnNpb24oKSB7CiAgcmV0dXJuIGNhY2hlLnZhbHVlCn0=
+/**
+ * 线上版本检查（只读、可缓存、失败静默）。
+ *
+ * 面板要能回答「我这是不是最新的」，但手机端不提供在线更新（/dsh-go/update 只回
+ * unsupported）。这里直接读 GitHub 的最新 Release：tag、发布时间、install.sh 附件大小。
+ * 3 秒超时 + 10 分钟缓存，离线或接口不可达时返回 ok:false，面板照常显示，只是不吹牛。
+ * 1.7.65 起发布通道从对象存储迁到 GitHub Release，这里跟着改；未鉴权接口按 IP 限 60 次/小时，
+ * 有 10 分钟缓存兜底。
+ */
+const RELEASES_URL = 'https://api.github.com/repos/lingsmallcode/dshgo-purge/releases/latest'
+const RELEASES_PAGE = 'https://github.com/lingsmallcode/dshgo-purge/releases/latest'
+const TTL_MS = 10 * 60 * 1000
+const TIMEOUT_MS = 3000
+
+let cache = { at: 0, value: null }
+
+function empty(error = '') {
+  return { ok: false, remote: '', at: '', sha256: '', size: 0, url: RELEASES_PAGE, error }
+}
+
+/**
+ * @param {{force?: boolean}} [options]
+ * @returns {Promise<{ok:boolean, remote:string, at:string, sha256:string, size:number, url:string, error:string}>}
+ */
+export async function checkOnlineVersion(options = {}) {
+  const now = Date.now()
+  if (options.force !== true && cache.value && now - cache.at < TTL_MS) return cache.value
+  if (typeof fetch !== 'function') {
+    const value = empty('no-fetch')
+    cache = { at: now, value }
+    return value
+  }
+  let value = empty()
+  try {
+    const controller = new AbortController()
+    const timer = setTimeout(() => controller.abort(), TIMEOUT_MS)
+    const res = await fetch(RELEASES_URL, {
+      signal: controller.signal,
+      cache: 'no-store',
+      headers: { Accept: 'application/vnd.github+json' },
+    })
+    clearTimeout(timer)
+    if (!res.ok) {
+      value = empty(`HTTP ${res.status}`)
+    } else {
+      const data = await res.json()
+      const tag = typeof data?.tag_name === 'string' ? data.tag_name.replace(/^v/i, '') : ''
+      if (tag !== '') {
+        const asset = Array.isArray(data.assets) ? data.assets.find((a) => a?.name === 'install.sh') : undefined
+        value = {
+          ok: true,
+          remote: tag,
+          at: typeof data.published_at === 'string' ? data.published_at : '',
+          sha256: '',
+          size: Number.isFinite(Number(asset?.size)) ? Number(asset.size) : 0,
+          url: typeof asset?.browser_download_url === 'string' ? asset.browser_download_url : RELEASES_PAGE,
+          error: '',
+        }
+      } else {
+        value = empty('bad-json')
+      }
+    }
+  } catch (error) {
+    value = empty(String(error?.message ?? error).slice(0, 120))
+  }
+  cache = { at: now, value }
+  return value
+}
+
+/** 版本号比较（只按数字段比，够用且不引依赖）：remote > local 时返回 1。 */
+export function compareVersions(remote, local) {
+  const parse = (v) => String(v ?? '').split(/[.-]/).map((x) => Number.parseInt(x, 10)).filter((x) => Number.isFinite(x))
+  const a = parse(remote)
+  const b = parse(local)
+  const len = Math.max(a.length, b.length)
+  for (let i = 0; i < len; i += 1) {
+    const x = a[i] ?? 0
+    const y = b[i] ?? 0
+    if (x > y) return 1
+    if (x < y) return -1
+  }
+  return 0
+}
+
+/** 上一次检查结果（可能为 null）。给同步渲染路径用：先 await 一次，再同步读。 */
+export function cachedOnlineVersion() {
+  return cache.value
+}

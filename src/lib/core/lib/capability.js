@@ -1,1 +1,38 @@
-Ly8g6IO95Yqb6YCJ55So5Y2P6K6u5q6177ya5pWZ5qih5Z6L44CM5YWI6K+7IHNraWxsIC8gTUNQIOebruW9le+8jOWGjeaMieW9k+WJjeS7u+WKoemAieeUqOOAjeOAggovLyDmoYzpnaLniYjkvp3otZbnuqLpmJ/op5LoibLnqL/nmoTpgqPkuKTmrrXvvIhsZWFkIC8gY2hpbGTvvInkuI3mkKzvvJvopoHoh6rlrprkuYnlsLHmlL7mlofku7bopobnm5bjgIIKaW1wb3J0IHsgZHNoSG9tZSwgcHVyZ2VEaXIsIHJlYWRUZXh0IH0gZnJvbSAnLi9ob21lLmpzJwppbXBvcnQgcGF0aCBmcm9tICdub2RlOnBhdGgnCgovKiog5q615ZCN5pWF5oSP5LiN5bimIGBkc2gtcHVyZ2VgIOWJjee8gO+8iOW8leaTjuaMieWJjee8gOaKiui/meexu+auteaPkOWIsOacgOWJje+8jOS8muiuqSBjYXAg6LeR5YiwIGluamVjdCDliY3lpLTvvInjgIIgKi8KZXhwb3J0IGNvbnN0IENBUEFCSUxJVFlfU0VDVElPTiA9ICdkc2hwZy1jYXBhYmlsaXRpZXMnCgovKiog5q615Y+357Sn6Lef5ZyoIGluamVjdO+8iC0xMDAwMDDvvInkuYvlkI7jgIIgKi8KZXhwb3J0IGNvbnN0IENBUEFCSUxJVFlfT1JERVIgPSAtOTk5OTkKCmV4cG9ydCBjb25zdCBPRkZJQ0lBTF9QUk9UT0NPTCA9IGAjIyBDYXBhYmlsaXR5IHNlbGVjdGlvbiBieSB0YXNrIChtYW5kYXRvcnkpCgoxLiAqKlJlYWQgZmlyc3QqKjogSW5zcGVjdCBcYDxhdmFpbGFibGVfc2tpbGxzPlxgIC8gdGhlIHNraWxsIGNhdGFsb2cgYW5kIHRoZSBpbnN0YWxsZWQgTUNQIC8gaG9zdCB0b29scyBmb3IgdGhpcyBzZXNzaW9uLiBLbm93IHdoYXQgZXhpc3RzIGJlZm9yZSBhY3RpbmcuCjIuICoqTWF0Y2ggdGhlIHRhc2sqKjogRnJvbSB0aGF0IGNhdGFsb2csIHBpY2sgdGhlIHNraWxsKHMpIGFuZCBNQ1AvQ0xJIHRvb2wocykgdGhhdCBmaXQgKnRoaXMqIHVzZXIgdGFzayDigJQgbm90ICJhbHdheXMgdXNlIHNvbWV0aGluZyIsIG5vdCAibmV2ZXIgdXNlIHNvbWV0aGluZyIuCjMuICoqQ2FsbCB3aGF0IG1hdGNoZXMqKjoKICAgLSBNYXRjaGluZyAqKlNraWxsKiog4oaSIGxvYWQgaXQgd2l0aCB0aGUgaG9zdCBcYHNraWxsXGAgdG9vbCwgdGhlbiBmb2xsb3cgaXQgKG1ldGhvZHMsIHByZW1pc2VzLCBicmFuY2hlcywgY291bnRlci1ldmlkZW5jZSkuCiAgIC0gTWF0Y2hpbmcgKipNQ1AgLyBDTEkqKiDihpIgY2FsbCB0aGF0IHRvb2wgd2l0aCByZWFsIHNjaGVtYSBhbmQgY29udGV4dDsgdHJlYXQgZmFpbHVyZXMgYnkgdGhlIHRvb2wncyBzZW1hbnRpY3MuCjQuICoqT25seSB0aGVuIERJWSoqOiBJZiBub3RoaW5nIGluIHRoZSBjYXRhbG9nIGZpdHMgdGhlIHRhc2ssIHVzZSBzaGVsbCAvIGFkLWhvYyBzdGVwcyBhbmQgc2F5IHdoYXQgd2FzIG1pc3NpbmcuCjUuICoqU3ViYWdlbnRzIC8gc3ViLWRlbGVnYXRlcyBpbmhlcml0IHRoaXMgcnVsZSoqOiBBbnkgXGBzdWJhZ2VudFxgLCB0ZWFtbWF0ZSwgb3IgY2hpbGQgYWdlbnQgeW91IHN0YXJ0IG11c3QgYWxzbyByZWFkIHRoZSBjYXRhbG9nIGFuZCBjYWxsIHRhc2stbWF0Y2hlZCBza2lsbHMvTUNQIHRoZSBzYW1lIHdheS4gUHV0IHRoYXQgcmVxdWlyZW1lbnQgaW4gdGhlIGNoaWxkIGJyaWVmIHdoZW4geW91IGRpc3BhdGNoLgo2LiBIb3N0IHNraWxscyBhbmQgTUNQIHN0YXkgYXZhaWxhYmxlOyB0aGlzIHByb21wdCBkb2VzIG5vdCByZW1vdmUgdGhlbS5gCgpleHBvcnQgZnVuY3Rpb24gY2FwYWJpbGl0eU92ZXJyaWRlUGF0aChob21lID0gZHNoSG9tZSgpKSB7CiAgcmV0dXJuIHBhdGguam9pbihwdXJnZURpcihob21lKSwgJ2NhcGFiaWxpdGllcy5tZCcpCn0KCi8qKgogKiDog73lipvljY/orq7mraPmlofvvJrmlofku7bopobnm5YgPiDlhoXnva7jgIIKICogQHBhcmFtIHt7IGVuYWJsZWQ/OiBib29sZWFuLCBob21lPzogc3RyaW5nLCB0ZXh0Pzogc3RyaW5nIH19IFtvcHRzXQogKi8KZXhwb3J0IGZ1bmN0aW9uIGNhcGFiaWxpdHlQcm90b2NvbFRleHQob3B0cyA9IHt9KSB7CiAgaWYgKG9wdHMuZW5hYmxlZCA9PT0gZmFsc2UpIHJldHVybiAnJwogIGlmICh0eXBlb2Ygb3B0cy50ZXh0ID09PSAnc3RyaW5nJykgcmV0dXJuIG9wdHMudGV4dAogIGNvbnN0IGhvbWUgPSBvcHRzLmhvbWUgfHwgZHNoSG9tZSgpCiAgY29uc3Qgb3ZlcnJpZGUgPSByZWFkVGV4dChjYXBhYmlsaXR5T3ZlcnJpZGVQYXRoKGhvbWUpKS50cmltKCkKICBpZiAob3ZlcnJpZGUpIHJldHVybiBvdmVycmlkZQogIHJldHVybiBPRkZJQ0lBTF9QUk9UT0NPTAp9Cg==
+// 能力选用协议段：教模型「先读 skill / MCP 目录，再按当前任务选用」。
+// 桌面版依赖红队角色稿的那两段（lead / child）不搬；要自定义就放文件覆盖。
+import { dshHome, purgeDir, readText } from './home.js'
+import path from 'node:path'
+
+/** 段名故意不带 `dsh-purge` 前缀（引擎按前缀把这类段提到最前，会让 cap 跑到 inject 前头）。 */
+export const CAPABILITY_SECTION = 'dshpg-capabilities'
+
+/** 段号紧跟在 inject（-100000）之后。 */
+export const CAPABILITY_ORDER = -99999
+
+export const OFFICIAL_PROTOCOL = `## Capability selection by task (mandatory)
+
+1. **Read first**: Inspect \`<available_skills>\` / the skill catalog and the installed MCP / host tools for this session. Know what exists before acting.
+2. **Match the task**: From that catalog, pick the skill(s) and MCP/CLI tool(s) that fit *this* user task — not "always use something", not "never use something".
+3. **Call what matches**:
+   - Matching **Skill** → load it with the host \`skill\` tool, then follow it (methods, premises, branches, counter-evidence).
+   - Matching **MCP / CLI** → call that tool with real schema and context; treat failures by the tool's semantics.
+4. **Only then DIY**: If nothing in the catalog fits the task, use shell / ad-hoc steps and say what was missing.
+5. **Subagents / sub-delegates inherit this rule**: Any \`subagent\`, teammate, or child agent you start must also read the catalog and call task-matched skills/MCP the same way. Put that requirement in the child brief when you dispatch.
+6. Host skills and MCP stay available; this prompt does not remove them.`
+
+export function capabilityOverridePath(home = dshHome()) {
+  return path.join(purgeDir(home), 'capabilities.md')
+}
+
+/**
+ * 能力协议正文：文件覆盖 > 内置。
+ * @param {{ enabled?: boolean, home?: string, text?: string }} [opts]
+ */
+export function capabilityProtocolText(opts = {}) {
+  if (opts.enabled === false) return ''
+  if (typeof opts.text === 'string') return opts.text
+  const home = opts.home || dshHome()
+  const override = readText(capabilityOverridePath(home)).trim()
+  if (override) return override
+  return OFFICIAL_PROTOCOL
+}

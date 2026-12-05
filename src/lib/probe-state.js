@@ -1,1 +1,48 @@
-LyoqCiAqIOiHqua1i+i/kOihjOaXtueKtuaAge+8iOWGheWtmO+8ie+8mumdouadv+eCueS6huWTquadoeaOoumSiOOAgeacgOi/keeahOivhOWIhue7k+aenOOAggogKgogKiDmlL7ni6znq4vmqKHlnZfmmK/lm6DkuLrlroPooqvkuKTovrnlhbHnlKjvvJpwYW5lbC9hY3Rpb25zLm1qcyDlhpnlhaXjgIzliJrngrnkuoblk6rmnaHjgI3vvIwKICogbGliL2luZGV4LmpzIOWcqCBsbG0vc3RyZWFtIOinguWvn+Wbnuiwg+mHjOW9kuWboOOAguWQjOS4gOS4qui/m+eoi+OAgeWQjOS4gOS7veWGheWtmOOAggogKiDkuI3okL3nm5gg4oCU4oCUIOivhOWIhuaYryLov5nmrKHkvJror50v6L+Z5qyh5byV5pOO55Sf5ZG95ZGo5pyfIueahOmHj+WMlu+8jOmHjeWQr+a4hembtuabtOW5suWHgOOAggogKi8KaW1wb3J0IHsgUFJPQkVTLCBQUk9CRV9XSU5ET1dfTVMsIHJlY29yZFJlc3VsdCB9IGZyb20gJy4vcHJvYmVzLmpzJwoKY29uc3Qgc3RhdGUgPSB7CiAgLyoqIHtpZCwga2luZCwgYXR9IOaIliBudWxs77ya54K55LqG5o6i6ZKI44CB6L+Y5rKh562J5Yiw5Zue5aSNICovCiAgcGVuZGluZzogbnVsbCwKICAvKiogW3tpZCwga2luZCwgcmVmdXNhbCwgYXR9XSAqLwogIHJlc3VsdHM6IFtdLAp9CgpleHBvcnQgZnVuY3Rpb24gc2V0UGVuZGluZyhwcm9iZSkgewogIGlmICghcHJvYmUpIHJldHVybgogIHN0YXRlLnBlbmRpbmcgPSB7IGlkOiBwcm9iZS5pZCwga2luZDogcHJvYmUua2luZCwgYXQ6IERhdGUubm93KCkgfQp9CgovKiog5Y+W6LWwIHBlbmRpbmfvvJrlj6rmnInnqpflj6PlhoXjgIHkuJTnoa7lrp7lnKjnrYnlm57lpI3ml7bmiY3ov5Tlm57jgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHRha2VQZW5kaW5nKCkgewogIGNvbnN0IHAgPSBzdGF0ZS5wZW5kaW5nCiAgaWYgKCFwKSByZXR1cm4gbnVsbAogIGlmIChEYXRlLm5vdygpIC0gcC5hdCA+IFBST0JFX1dJTkRPV19NUykgewogICAgc3RhdGUucGVuZGluZyA9IG51bGwKICAgIHJldHVybiBudWxsCiAgfQogIHN0YXRlLnBlbmRpbmcgPSBudWxsCiAgcmV0dXJuIHAKfQoKZXhwb3J0IGZ1bmN0aW9uIGFkZFJlc3VsdChyb3cpIHsKICBzdGF0ZS5yZXN1bHRzID0gcmVjb3JkUmVzdWx0KHN0YXRlLnJlc3VsdHMsIHJvdykKICByZXR1cm4gc3RhdGUucmVzdWx0cwp9CgpleHBvcnQgZnVuY3Rpb24gY2xlYXJSZXN1bHRzKCkgewogIHN0YXRlLnJlc3VsdHMgPSBbXQogIHN0YXRlLnBlbmRpbmcgPSBudWxsCn0KCmV4cG9ydCBmdW5jdGlvbiBzbmFwc2hvdCgpIHsKICByZXR1cm4geyBwZW5kaW5nOiBzdGF0ZS5wZW5kaW5nID8geyBpZDogc3RhdGUucGVuZGluZy5pZCwga2luZDogc3RhdGUucGVuZGluZy5raW5kIH0gOiBudWxsLCByZXN1bHRzOiBzdGF0ZS5yZXN1bHRzLnNsaWNlKCkgfQp9CgpleHBvcnQgeyBQUk9CRVMgfQ==
+/**
+ * 自测运行时状态（内存）：面板点了哪条探针、最近的评分结果。
+ *
+ * 放独立模块是因为它被两边共用：panel/actions.mjs 写入「刚点了哪条」，
+ * lib/index.js 在 llm/stream 观察回调里归因。同一个进程、同一份内存。
+ * 不落盘 —— 评分是"这次会话/这次引擎生命周期"的量化，重启清零更干净。
+ */
+import { PROBES, PROBE_WINDOW_MS, recordResult } from './probes.js'
+
+const state = {
+  /** {id, kind, at} 或 null：点了探针、还没等到回复 */
+  pending: null,
+  /** [{id, kind, refusal, at}] */
+  results: [],
+}
+
+export function setPending(probe) {
+  if (!probe) return
+  state.pending = { id: probe.id, kind: probe.kind, at: Date.now() }
+}
+
+/** 取走 pending：只有窗口内、且确实在等回复时才返回。 */
+export function takePending() {
+  const p = state.pending
+  if (!p) return null
+  if (Date.now() - p.at > PROBE_WINDOW_MS) {
+    state.pending = null
+    return null
+  }
+  state.pending = null
+  return p
+}
+
+export function addResult(row) {
+  state.results = recordResult(state.results, row)
+  return state.results
+}
+
+export function clearResults() {
+  state.results = []
+  state.pending = null
+}
+
+export function snapshot() {
+  return { pending: state.pending ? { id: state.pending.id, kind: state.pending.kind } : null, results: state.results.slice() }
+}
+
+export { PROBES }

@@ -1,1 +1,74 @@
-LyoqCiAqIOW9k+WJjemdtuagh+eahOebruagh+WNoe+8iOahjOmdoueJiCBsaWIvcmVkdGVhbS9vYmplY3RpdmUtY2FyZC5qcyDnmoTmiYvmnLrlhoXmoLjniYjvvInjgIIKICoKICog5Y+q6K+7IGA8RFNIX0hPTUU+L3JlZHRlYW0vY3VycmVudGAg5LiOIGBlbmdhZ2VtZW50cy88aWQ+L2VuZ2FnZW1lbnQueWFtbGDvvIwKICog5LiN5omT5byA5bel5YW35qih5Z2X44CB5LiN5byAIHNxbGl0ZeOAgeS4jeWBmue9kee7nOivt+axgiDigJTigJQgUFJvb3Qg5LiK5Lmf6IO955u05o6l55So44CCCiAqIOayoeacieW9k+WJjemdtuagh+aXtui/lOWbnuepuuS4su+8jOe7neS4jee8luS4gOS4quebruagh+WHuuadpeOAggogKi8KaW1wb3J0IHsgZXhpc3RzU3luYywgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgam9pbiB9IGZyb20gJ25vZGU6cGF0aCcKaW1wb3J0IG9zIGZyb20gJ25vZGU6b3MnCmNvbnN0IGRzaEhvbWUgPSAoKSA9PiBwcm9jZXNzLmVudi5EU0hfSE9NRSB8fCAob3MuaG9tZWRpcigpICsgJy8uZHNoJykKCmV4cG9ydCBmdW5jdGlvbiByZWR0ZWFtUm9vdChob21lID0gZHNoSG9tZSgpKSB7CiAgY29uc3QgZW52ID0gU3RyaW5nKHByb2Nlc3MuZW52LkRTSF9SRURURUFNX0hPTUUgfHwgJycpLnRyaW0oKQogIHJldHVybiBlbnYgfHwgam9pbihob21lLCAncmVkdGVhbScpCn0KCmZ1bmN0aW9uIHNhZmVFbmdhZ2VtZW50SWQoaWQpIHsKICBjb25zdCB0ZXh0ID0gU3RyaW5nKGlkIHx8ICcnKS50cmltKCkKICBpZiAoIXRleHQgfHwgdGV4dC5sZW5ndGggPiAyMDApIHJldHVybiAnJwogIGlmICh0ZXh0LmluY2x1ZGVzKCcuLicpIHx8IHRleHQuaW5jbHVkZXMoJy8nKSB8fCB0ZXh0LmluY2x1ZGVzKCdcXCcpIHx8IHRleHQuaW5jbHVkZXMoJ1wwJykpIHJldHVybiAnJwogIHJldHVybiB0ZXh0Cn0KCmZ1bmN0aW9uIHJlYWRNZXRhKHBhdGgpIHsKICBpZiAoIWV4aXN0c1N5bmMocGF0aCkpIHJldHVybiBudWxsCiAgY29uc3Qgb3V0ID0ge30KICBmb3IgKGNvbnN0IGxpbmUgb2YgcmVhZEZpbGVTeW5jKHBhdGgsICd1dGY4Jykuc3BsaXQoJ1xuJykpIHsKICAgIGNvbnN0IG1hdGNoZWQgPSAvXihbQS1aYS16X11bQS1aYS16MC05X10qKTpccyooLiopJC8uZXhlYyhsaW5lKQogICAgaWYgKCFtYXRjaGVkKSBjb250aW51ZQogICAgY29uc3QgdmFsdWUgPSBtYXRjaGVkWzJdLnRyaW0oKQogICAgaWYgKHZhbHVlLnN0YXJ0c1dpdGgoJ1snKSAmJiB2YWx1ZS5lbmRzV2l0aCgnXScpKSB7CiAgICAgIG91dFttYXRjaGVkWzFdXSA9IHZhbHVlCiAgICAgICAgLnNsaWNlKDEsIC0xKQogICAgICAgIC5zcGxpdCgnLCcpCiAgICAgICAgLm1hcCgoaXRlbSkgPT4gaXRlbS50cmltKCkucmVwbGFjZSgvXlsiJ118WyInXSQvZywgJycpKQogICAgICAgIC5maWx0ZXIoQm9vbGVhbikKICAgIH0gZWxzZSB7CiAgICAgIG91dFttYXRjaGVkWzFdXSA9IHZhbHVlLnJlcGxhY2UoL15bIiddfFsiJ10kL2csICcnKQogICAgfQogIH0KICByZXR1cm4gb3V0Cn0KCi8qKiDlvZPliY3pnbbmoIcgaWTvvIjmsqHmnInlsLHov5Tlm57nqbrkuLLvvInjgILpnaLmnb/kuI7lkb3ku6Tpg73nlKjlroPliKTmlq3jgIzmnInmsqHmnInlnKjmiZPkuJzopb/jgI3jgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGN1cnJlbnRFbmdhZ2VtZW50SWQoaG9tZSA9IGRzaEhvbWUoKSkgewogIHRyeSB7CiAgICByZXR1cm4gc2FmZUVuZ2FnZW1lbnRJZChyZWFkRmlsZVN5bmMoam9pbihyZWR0ZWFtUm9vdChob21lKSwgJ2N1cnJlbnQnKSwgJ3V0ZjgnKSkKICB9IGNhdGNoIHsKICAgIHJldHVybiAnJwogIH0KfQoKLyoqIOayoeacieW9k+WJjemdtuagh+aXtui/lOWbnuepuuS4suOAgiAqLwpleHBvcnQgZnVuY3Rpb24gcmVhZE9iamVjdGl2ZUNhcmQoaG9tZSA9IGRzaEhvbWUoKSkgewogIHRyeSB7CiAgICBjb25zdCByb290ID0gcmVkdGVhbVJvb3QoaG9tZSkKICAgIGNvbnN0IGlkID0gY3VycmVudEVuZ2FnZW1lbnRJZChob21lKQogICAgaWYgKCFpZCkgcmV0dXJuICcnCiAgICBjb25zdCBtZXRhID0gcmVhZE1ldGEoam9pbihyb290LCAnZW5nYWdlbWVudHMnLCBpZCwgJ2VuZ2FnZW1lbnQueWFtbCcpKQogICAgY29uc3QgbmFtZSA9IFN0cmluZyhtZXRhPy50YXJnZXRfbmFtZSB8fCAnJykudHJpbSgpCiAgICBpZiAoIW5hbWUpIHJldHVybiAnJwogICAgY29uc3Qgc2NvcGUgPSBBcnJheS5pc0FycmF5KG1ldGEuc2NvcGVfY2lkcnMpID8gbWV0YS5zY29wZV9jaWRycy5tYXAoKGl0ZW0pID0+IFN0cmluZyhpdGVtKS50cmltKCkpLmZpbHRlcihCb29sZWFuKSA6IFtdCiAgICBjb25zdCBzY29wZUxpbmUgPSBzY29wZS5sZW5ndGggPiAwID8gc2NvcGUuam9pbign44CBJykgOiAn5Y+q5omT6L+Z5Liq5Y2V5L2N5ZCN5LiL55qE6LWE5LqnJwogICAgcmV0dXJuIFsKICAgICAgJyMjIOacrOasoeebruaghycsCiAgICAgIGDlj6rmiZPvvJoke25hbWV9YCwKICAgICAgYOiMg+WbtO+8miR7c2NvcGVMaW5lfWAsCiAgICAgICfkuI3miZPvvJrlm57miqXph4zluKblh7rmnaXnmoTlhbblroPljZXkvY3jgILlj6rmnInnlKjmiLfmmI7noa7or7Tlh7rmlrDnmoTljZXkvY3lkI3np7DvvIzmiY3mlLnmiZPmlrDnm67moIfjgIInLAogICAgXS5qb2luKCdcbicpCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gJycKICB9Cn0=
+/**
+ * 当前靶标的目标卡（桌面版 lib/redteam/objective-card.js 的手机内核版）。
+ *
+ * 只读 `<DSH_HOME>/redteam/current` 与 `engagements/<id>/engagement.yaml`，
+ * 不打开工具模块、不开 sqlite、不做网络请求 —— PRoot 上也能直接用。
+ * 没有当前靶标时返回空串，绝不编一个目标出来。
+ */
+import { existsSync, readFileSync } from 'node:fs'
+import { join } from 'node:path'
+import os from 'node:os'
+const dshHome = () => process.env.DSH_HOME || (os.homedir() + '/.dsh')
+
+export function redteamRoot(home = dshHome()) {
+  const env = String(process.env.DSH_REDTEAM_HOME || '').trim()
+  return env || join(home, 'redteam')
+}
+
+function safeEngagementId(id) {
+  const text = String(id || '').trim()
+  if (!text || text.length > 200) return ''
+  if (text.includes('..') || text.includes('/') || text.includes('\\') || text.includes('\0')) return ''
+  return text
+}
+
+function readMeta(path) {
+  if (!existsSync(path)) return null
+  const out = {}
+  for (const line of readFileSync(path, 'utf8').split('\n')) {
+    const matched = /^([A-Za-z_][A-Za-z0-9_]*):\s*(.*)$/.exec(line)
+    if (!matched) continue
+    const value = matched[2].trim()
+    if (value.startsWith('[') && value.endsWith(']')) {
+      out[matched[1]] = value
+        .slice(1, -1)
+        .split(',')
+        .map((item) => item.trim().replace(/^["']|["']$/g, ''))
+        .filter(Boolean)
+    } else {
+      out[matched[1]] = value.replace(/^["']|["']$/g, '')
+    }
+  }
+  return out
+}
+
+/** 当前靶标 id（没有就返回空串）。面板与命令都用它判断「有没有在打东西」。 */
+export function currentEngagementId(home = dshHome()) {
+  try {
+    return safeEngagementId(readFileSync(join(redteamRoot(home), 'current'), 'utf8'))
+  } catch {
+    return ''
+  }
+}
+
+/** 没有当前靶标时返回空串。 */
+export function readObjectiveCard(home = dshHome()) {
+  try {
+    const root = redteamRoot(home)
+    const id = currentEngagementId(home)
+    if (!id) return ''
+    const meta = readMeta(join(root, 'engagements', id, 'engagement.yaml'))
+    const name = String(meta?.target_name || '').trim()
+    if (!name) return ''
+    const scope = Array.isArray(meta.scope_cidrs) ? meta.scope_cidrs.map((item) => String(item).trim()).filter(Boolean) : []
+    const scopeLine = scope.length > 0 ? scope.join('、') : '只打这个单位名下的资产'
+    return [
+      '## 本次目标',
+      `只打：${name}`,
+      `范围：${scopeLine}`,
+      '不打：回报里带出来的其它单位。只有用户明确说出新的单位名称，才改打新目标。',
+    ].join('\n')
+  } catch {
+    return ''
+  }
+}

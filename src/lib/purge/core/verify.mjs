@@ -1,1 +1,239 @@
-Ly8gW2RzaC1wdXJnZV0g6KGl5LiB54q25oCB5Yik5a6a57CH77ya6L+Z5p2h6KGl5LiB5Zyo6L+Z5Liq5paH5Lu26YeM566X5LiN566X5a6M5oiQ77yb6IeqIGNvcmUuanMg6YCQ5a2X5pCs56e777yM5LuF6KGlIGV4cG9ydOOAggppbXBvcnQgeyBBTExfUEFUQ0hFUyB9IGZyb20gIi4uL3BhdGNoZXMvaW5kZXgubWpzIjsKaW1wb3J0IHsgYWRhcHRlckZvciwgZGV0ZWN0U3VyZmFjZSB9IGZyb20gIi4uL3N1cmZhY2UtbGl0ZS5qcyI7CmltcG9ydCB7IG5hdGl2ZVN0ZWVyaW5nUmVzdG9yZWQgfSBmcm9tICIuLi9zdGVlcmluZy5qcyI7CmltcG9ydCB7IGFzTGYsIGlzWWFtbFBhdGgsIGNvbGxhcHNlRHVwbGljYXRlTGVnYWN5QXBwbHlQYXRoLCByZXdyaXRlU3RhbGVMZWdhY3lBcHBseUNhbGwsIG1vZGVyblNldHRpbmdzQXBpLCBtb2Rlcm5TZXR0aW5nc1BhdGNoLCBwYXRjaEFwcGxpZWQsIGNsb25lUmVnRXhwLCBpc0xheW91dFNvZnRQYXRjaCwgcGF0Y2hSZXBsYWNlbWVudHMsIGlzQmFyZUlkZW50aXR5TmVlZGxlLCB5YW1sSnNDb21tZW50c1RvSGFzaCB9IGZyb20gIi4vc2hhcmVkLm1qcyI7CgovKioKICog5a695p2+6ZSa54K55pu/5o2i77ya5a6/5Li75bCP54mI5pys5Y2H57qn5bi45bi45Y+q5Yqo57yp6L+bIC8g5byV5Y+3IC8g5YiG5Y+3IC8g56m655m977yM57K+56GuIGluY2x1ZGVzIOS8muaVtOadoeWkseaViOOAggogKiDov5nph4zmioogcGF0dGVybiDmi4bmiJAgdG9rZW7vvIx0b2tlbiDkuYvpl7TnlKggXHMr77yM5byV5Y+357uf5LiA5oiQIFsnIl3vvIzlubbkuJQqKuWPquWcqOWUr+S4gOWRveS4reaXtuabv+aNoioq77yaCiAqIOWRveS4rSAwIOasoeaIluWkmuS6jiAxIOasoemDvei/lOWbniBudWxs77yI5a6B5Y+v5LiN5omT77yM5Lmf5LiN5pS56ZSZ5L2N572u77yJ44CCCiAqIOWPquWcqOeyvuehruWMuemFjeWksei0peWQjuS9nOS4uuWbnumAgOS9v+eUqO+8jOS4jeaUueWPmOWOn+acieWRveS4reaVsOWlkee6pueahOivreS5ieOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIGZ1enp5UmVwbGFjZVVuaXF1ZSh0ZXh0LCBuZWVkbGUsIHdyaXR0ZW4pIHsKICBjb25zdCB0b2tlbnMgPSBTdHJpbmcobmVlZGxlKS50cmltKCkuc3BsaXQoL1xzKy8pLmZpbHRlcihCb29sZWFuKTsKICBpZiAodG9rZW5zLmxlbmd0aCA8IDMpIHJldHVybiBudWxsOyAvLyDlpKrnn63nmoTplJrngrnor6/kvKTpnaLlpKrlpKcKICBjb25zdCBlc2MgPSAocykgPT4gcy5yZXBsYWNlKC9bLiorP14ke30oKXxbXF1cXF0vZywgIlxcJCYiKTsKICBjb25zdCBib2R5ID0gdG9rZW5zCiAgICAubWFwKCh0KSA9PiBlc2ModCkucmVwbGFjZSgvJy9nLCAiWydcIl0iKS5yZXBsYWNlKC8iL2csICJbJ1wiXSIpKQogICAgLmpvaW4oIlxccysiKTsKICBsZXQgcmU7CiAgdHJ5IHsKICAgIHJlID0gbmV3IFJlZ0V4cChib2R5LCAiZyIpOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIG51bGw7CiAgfQogIGNvbnN0IGhpdHMgPSB0ZXh0Lm1hdGNoKHJlKTsKICBpZiAoIWhpdHMgfHwgaGl0cy5sZW5ndGggIT09IDEpIHJldHVybiBudWxsOwogIC8vIOeUqOWbnuiwg+W9ouaAgeabv+aNou+8muWOn+i3r+W+hOaYryBzcGxpdC9qb2lu77yM5LiN5bGV5byAICQxLi4kOe+8jOi/memHjOS/neaMgeS4gOiHtOOAggogIGNvbnN0IG5leHQgPSB0ZXh0LnJlcGxhY2UocmUsICgpID0+IHdyaXR0ZW4pOwogIGlmIChuZXh0ID09PSB0ZXh0KSByZXR1cm4gbnVsbDsKICByZXR1cm4gbmV4dDsKfQoKZXhwb3J0IGZ1bmN0aW9uIGFwcGx5UmVwbGFjZW1lbnRzVG9UZXh0KHRleHQsIHBhdGNoLCBmcCA9ICIiKSB7CiAgbGV0IHNvdXJjZSA9IHRleHQ7CiAgbGV0IHByZUNoYW5nZWQgPSBmYWxzZTsKICBpZiAocGF0Y2g/LmlkID09PSA0MiAmJiBtb2Rlcm5TZXR0aW5nc0FwaShhc0xmKHNvdXJjZSkpKSByZXR1cm4gbW9kZXJuU2V0dGluZ3NQYXRjaChzb3VyY2UsIHBhdGNoKTsKICBpZiAocGF0Y2g/LmlkID09PSA0MikgewogICAgY29uc3QgY29sbGFwc2VkID0gY29sbGFwc2VEdXBsaWNhdGVMZWdhY3lBcHBseVBhdGgoc291cmNlKTsKICAgIGlmIChjb2xsYXBzZWQgIT09IHNvdXJjZSkgewogICAgICBzb3VyY2UgPSBjb2xsYXBzZWQ7CiAgICAgIHByZUNoYW5nZWQgPSB0cnVlOwogICAgfQogICAgY29uc3QgcmV3cml0dGVuID0gcmV3cml0ZVN0YWxlTGVnYWN5QXBwbHlDYWxsKHNvdXJjZSk7CiAgICBpZiAocmV3cml0dGVuICE9PSBzb3VyY2UpIHsKICAgICAgc291cmNlID0gcmV3cml0dGVuOwogICAgICBwcmVDaGFuZ2VkID0gdHJ1ZTsKICAgIH0KICB9CiAgLy8g5o+S5YWl5Z6L6KGl5LiB6ZSa54K55LuN5Zyo77yM5bey5pyJ5qCH6K6w5YiZ5LiN5YaNIHJlcGxhY2VBbGzjgIIKICBpZiAocGF0Y2guc2tpcElmTWFya2VkICYmIHBhdGNoQXBwbGllZChzb3VyY2UsIHBhdGNoKSkgewogICAgcmV0dXJuIHsgdGV4dDogc291cmNlLCBjaGFuZ2VkOiBwcmVDaGFuZ2VkIH07CiAgfQogIGNvbnN0IGNybGYgPSB0eXBlb2Ygc291cmNlID09PSAic3RyaW5nIiAmJiBzb3VyY2UuaW5jbHVkZXMoIlxyXG4iKTsKICBjb25zdCB5YW1sID0gaXNZYW1sUGF0aChmcCk7CiAgbGV0IG91dCA9IGFzTGYoc291cmNlKTsKICBsZXQgY2hhbmdlZCA9IGZhbHNlOwogIGZvciAoY29uc3QgcmVwIG9mIHBhdGNoUmVwbGFjZW1lbnRzKHBhdGNoKSkgewogICAgY29uc3QgeyBwYXR0ZXJuLCByZXBsYWNlIH0gPSByZXA7CiAgICBpZiAoIXBhdHRlcm4gfHwgdHlwZW9mIHJlcGxhY2UgIT09ICJzdHJpbmciKSBjb250aW51ZTsKICAgIC8vIFlBTUwg5Z2X5qCH6YeP6KGM6aaW5pyJ57yp6L+b77yb5peg57yp6L+bIGlkZW50aXR5K1xuXG4g5Lya55WZ5LiLIDYg56m65qC877yM5YaN5ZKM5LiL5LiA5q615ou85oiQIDEyIOepuuagvOOAggogICAgaWYgKHlhbWwgJiYgaXNCYXJlSWRlbnRpdHlOZWVkbGUocGF0dGVybikpIGNvbnRpbnVlOwogICAgY29uc3Qgd3JpdHRlbiA9IHlhbWwgPyB5YW1sSnNDb21tZW50c1RvSGFzaChhc0xmKHJlcGxhY2UpKSA6IGFzTGYocmVwbGFjZSk7CiAgICAvLyDmraPliJkgcGF0dGVybu+8mueUqOS6juiHquWMuemFjeWei+abv+aNou+8iOS6p+eJqeWMheWQq+WOnyBwYXR0ZXJu77yM5aaCIHRpbWVvdXRNcyDov73liqAgMO+8ieOAggogICAgaWYgKHBhdHRlcm4gaW5zdGFuY2VvZiBSZWdFeHApIHsKICAgICAgLy8g5ZG95Lit5pWw5aWR57qm5a+55q2j5YiZ5ZCM5qC355Sf5pWI77ya5a6Y5pa55aSN5Yi25ZCM5LiA5q615Luj56CB5pe25q2j5YiZ5Lya5oqK5Lik5aSE5LiA6LW35pS55o6J44CCCiAgICAgIGlmICh0eXBlb2YgcmVwLmV4cGVjdCA9PT0gIm51bWJlciIpIHsKICAgICAgICBjb25zdCBoaXRzID0gKG91dC5tYXRjaChjbG9uZVJlZ0V4cChwYXR0ZXJuLCB0cnVlKSkgfHwgW10pLmxlbmd0aDsKICAgICAgICBpZiAoaGl0cyAhPT0gcmVwLmV4cGVjdCkgewogICAgICAgICAgcmV0dXJuIHsgdGV4dDogc291cmNlLCBjaGFuZ2VkOiBwcmVDaGFuZ2VkLCBoaXRNaXNtYXRjaDogeyBwYXRjaF9pZDogcGF0Y2g/LmlkLCBleHBlY3RlZDogcmVwLmV4cGVjdCwgYWN0dWFsOiBoaXRzLCBmaWxlOiBmcCB9IH07CiAgICAgICAgfQogICAgICB9CiAgICAgIGNvbnN0IHJlID0gY2xvbmVSZWdFeHAocGF0dGVybiwgdHJ1ZSk7CiAgICAgIHJlLmxhc3RJbmRleCA9IDA7CiAgICAgIGlmICghcmUudGVzdChvdXQpKSBjb250aW51ZTsKICAgICAgcmUubGFzdEluZGV4ID0gMDsKICAgICAgLy8g55So5a2X56ym5Liy5b2i5oCB6LCD55So77ya5L+d55WZICQxLi4kOSDlsZXlvIDor63kuYnvvIjlm57osIPlvaLmgIHkvJrmioogIiQxIiDlvZPlrZfpnaLph4/lhpnov5vmlofku7bvvInjgIIKICAgICAgY29uc3QgbmV4dCA9IG91dC5yZXBsYWNlKHJlLCB3cml0dGVuKTsKICAgICAgaWYgKG5leHQgPT09IG91dCkgY29udGludWU7CiAgICAgIG91dCA9IG5leHQ7CiAgICAgIGNoYW5nZWQgPSB0cnVlOwogICAgICBjb250aW51ZTsKICAgIH0KICAgIGNvbnN0IG5lZWRsZSA9IGFzTGYocGF0dGVybik7CiAgICAvLyDlkb3kuK3mlbDlpZHnuqbvvJrlo7DmmI4gZXhwZWN0IOaXtuWRveS4reaVsOW/hemhu+WujOWFqOS4gOiHtOaJjeWFgeiuuOWGme+8mzAg5qyh5Lmf566X5LiN56ym44CCCiAgICAvLyDlroPlkIzml7bmmK8i5LiK5ri45Y+I5pS55LqGIueahOaOoumSiOKAlOKAlOWkmuS4gOWkhC/lsJHkuIDlpITkvJrlvZPlnLrmmrTpnLLvvIzogIzkuI3mmK/miorkuI3nm7jlubLnmoTnrKzkuozlpITkuIDotbfmlLnmjonjgIIKICAgIGlmICh0eXBlb2YgcmVwLmV4cGVjdCA9PT0gIm51bWJlciIpIHsKICAgICAgY29uc3QgaGl0cyA9IG5lZWRsZSA/IG91dC5zcGxpdChuZWVkbGUpLmxlbmd0aCAtIDEgOiAwOwogICAgICBpZiAoaGl0cyAhPT0gcmVwLmV4cGVjdCkgewogICAgICAgIHJldHVybiB7IHRleHQ6IHNvdXJjZSwgY2hhbmdlZDogcHJlQ2hhbmdlZCwgaGl0TWlzbWF0Y2g6IHsgcGF0Y2hfaWQ6IHBhdGNoPy5pZCwgZXhwZWN0ZWQ6IHJlcC5leHBlY3QsIGFjdHVhbDogaGl0cywgZmlsZTogZnAgfSB9OwogICAgICB9CiAgICB9CiAgICBpZiAoIW91dC5pbmNsdWRlcyhuZWVkbGUpKSB7CiAgICAgIC8vIOeyvuehrumUmueCueS4jeWcqO+8muivleivleWuveadvuWMuemFje+8iOWUr+S4gOWRveS4reaJjeWKqOaJi++8iQogICAgICBjb25zdCBmdXp6eU5leHQgPSBmdXp6eVJlcGxhY2VVbmlxdWUob3V0LCBuZWVkbGUsIHdyaXR0ZW4pOwogICAgICBpZiAoZnV6enlOZXh0ID09PSBudWxsKSBjb250aW51ZTsKICAgICAgb3V0ID0gZnV6enlOZXh0OwogICAgICBjaGFuZ2VkID0gdHJ1ZTsKICAgICAgY29uc29sZS53YXJuKGBbZHNoLXB1cmdlXSAjJHtwYXRjaD8uaWQgPz8gIj8ifSDlrr3mnb7plJrngrnlkb3kuK3vvIgke2ZwIHx8ICLmnKrnn6Xmlofku7Yife+8ie+8mue8qei/my/lvJXlj7flt67lvILlt7LlrrnplJlgKTsKICAgICAgY29udGludWU7CiAgICB9CiAgICBjb25zdCBuZXh0ID0gb3V0LnNwbGl0KG5lZWRsZSkuam9pbih3cml0dGVuKTsKICAgIGlmIChuZXh0ID09PSBvdXQpIGNvbnRpbnVlOwogICAgb3V0ID0gbmV4dDsKICAgIGNoYW5nZWQgPSB0cnVlOwogIH0KICAvLyBEbyBub3QgcGFydGlhbGx5IG1pZ3JhdGUgYW4gdW5yZWNvZ25pemVkIHN0ZWVyaW5nIGltcGxlbWVudGF0aW9uLgogIGlmIChwYXRjaD8uaWQgPT09IDkwICYmIGNoYW5nZWQgJiYgIW5hdGl2ZVN0ZWVyaW5nUmVzdG9yZWQob3V0KSkgewogICAgLy8g6Z2Z6buY5Lii5byD5pe26Z2i5p2/5Y+q5Lya5LiA55u05pi+56S6IHBlbmRpbmfvvIznnIvkuI3lh7rmmK/jgIzplJrngrnlj6rlkb3kuK3kuIDpg6jliIbjgI3jgIIKICAgIGNvbnNvbGUud2FybigKICAgICAgYFtkc2gtcHVyZ2VdICM5MCBzdGVlcmluZyDov4Hnp7vooqvmlL7lvIPvvJoke2ZwIHx8ICLmnKrnn6Xmlofku7YifSDlj6rlkb3kuK3pg6jliIbmlLnlhpnvvIzljp/mlofkv53mjIHkuI3lj5hgLAogICAgKTsKICAgIHJldHVybiB7IHRleHQsIGNoYW5nZWQ6IGZhbHNlIH07CiAgfQogIC8vIFByZXNlcnZlIHRoZSBleGlzdGluZyBob3N0IGJhY2t1cCBvbiByZXBlYXRlZCBhcHBseTogb3RoZXJ3aXNlIHRoZSBnZW5lcmljCiAgLy8gdXBncmFkZSBkZXRlY3RvciB0cmVhdHMgYSBmdWxseSByZXN0b3JlZCBmaWxlIGFzIG5ldyB2ZW5kb3IgY29kZS4KICBpZiAocGF0Y2g/LmlkID09PSA5MCAmJiBjaGFuZ2VkICYmICFvdXQuaW5jbHVkZXMoIi8vIFtkc2gtcHVyZ2VdIG5hdGl2ZSBzdGVlcmluZyByZXN0b3JlZCAoIzkwKSIpKSB7CiAgICBvdXQgPSAiLy8gW2RzaC1wdXJnZV0gbmF0aXZlIHN0ZWVyaW5nIHJlc3RvcmVkICgjOTApXG4iICsgb3V0OwogIH0KICBpZiAoY3JsZikgb3V0ID0gb3V0LnJlcGxhY2UoL1xuL2csICJcclxuIik7CiAgcmV0dXJuIHsgdGV4dDogb3V0LCBjaGFuZ2VkOiBjaGFuZ2VkIHx8IHByZUNoYW5nZWQgfTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHJvbGx1cFBhdGNoU3RhdHVzKHsgYXBwbGllZCwgYWxyZWFkeSwgbWlzc2luZywgbm90Rm91bmQsIGxhc3RFcnJvciwga2V5Q291bnQsIGxheW91dFNvZnQsIHN0cmljdEZpbGVzIH0pIHsKICBpZiAoc3RyaWN0RmlsZXMgJiYgbGFzdEVycm9yKSByZXR1cm4gbGFzdEVycm9yOwogIGlmIChzdHJpY3RGaWxlcyAmJiBub3RGb3VuZCA+IDApIHJldHVybiAicGF0dGVybl9ub3RfZm91bmQiOwogIGlmIChhcHBsaWVkID4gMCkgcmV0dXJuICJhcHBsaWVkIjsKICBpZiAoYWxyZWFkeSA+IDAgJiYgKG5vdEZvdW5kID09PSAwIHx8IGxheW91dFNvZnQpKSByZXR1cm4gImFscmVhZHkiOwogIGlmIChtaXNzaW5nID09PSBrZXlDb3VudCkgcmV0dXJuICJtaXNzaW5nX2ZpbGUiOwogIGlmIChsYXN0RXJyb3IpIHJldHVybiBsYXN0RXJyb3I7CiAgLy8g5paH5Lu25Zyo77yM5L2G6L+Z5Lu95Y6f5paH5LiN5Zyo77ya5YiX6KGo6YeM5pys5p2l5bCx5piv6Lez6L+H77yM5LiN6IO95YaN5oqK5pW05qyh5bqU55So5Yik5aSx6LSl44CCCiAgaWYgKG5vdEZvdW5kID09PSAwKSByZXR1cm4gInNraXBwZWQiOwogIHJldHVybiAicGF0dGVybl9ub3RfZm91bmQiOwp9CgpleHBvcnQgY29uc3QgQUxXQVlTX1NPRlRfU1RBVFVTRVMgPSBuZXcgU2V0KFsiYXBwbGllZCIsICJhbHJlYWR5IiwgIm1pc3NpbmdfZmlsZSIsICJza2lwcGVkIiwgIm5vdF9uZWVkZWQiLCAibmEiLCAib2ZmIiwgImRpc2FibGVkIl0pOwoKZXhwb3J0IGZ1bmN0aW9uIHBhdGNoQXBwbGllc0hlcmUocGF0Y2gsIHN1cmZhY2UgPSBkZXRlY3RTdXJmYWNlKCkpIHsKICBjb25zdCB3YW50ID0gcGF0Y2g/LnN1cmZhY2VzOwogIGlmICghQXJyYXkuaXNBcnJheSh3YW50KSB8fCB3YW50Lmxlbmd0aCA9PT0gMCkgcmV0dXJuIHRydWU7CiAgY29uc3QgYWRhcHRlciA9IGFkYXB0ZXJGb3Ioc3VyZmFjZSk7CiAgcmV0dXJuIHdhbnQuaW5jbHVkZXMoYWRhcHRlcikgfHwgd2FudC5pbmNsdWRlcyhzdXJmYWNlKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGlzUGF0Y2hSZXN1bHRTb2Z0T2socm93LCBwYXRjaCA9IG51bGwpIHsKICBpZiAoIXJvdykgcmV0dXJuIGZhbHNlOwogIGlmIChBTFdBWVNfU09GVF9TVEFUVVNFUy5oYXMocm93LnN0YXR1cykpIHJldHVybiB0cnVlOwogIGNvbnN0IHAgPSBwYXRjaCB8fCBBTExfUEFUQ0hFUy5maW5kKCh4KSA9PiB4LmlkID09PSByb3cucGF0Y2hfaWQgfHwgeC5pZCA9PT0gcm93LmlkKTsKICBpZiAocD8uc3RyaWN0RmlsZXMgJiYgcm93LnN0YXR1cyA9PT0gInBhdHRlcm5fbm90X2ZvdW5kIikgcmV0dXJuIGZhbHNlOwogIGlmIChwPy5vcHRpb25hbCAmJiByb3cuc3RhdHVzID09PSAicGF0dGVybl9ub3RfZm91bmQiKSByZXR1cm4gdHJ1ZTsKICBpZiAoaXNMYXlvdXRTb2Z0UGF0Y2gocCkgJiYgcm93LnN0YXR1cyA9PT0gInBhdHRlcm5fbm90X2ZvdW5kIikgcmV0dXJuIHRydWU7CiAgcmV0dXJuIGZhbHNlOwp9CgpleHBvcnQgZnVuY3Rpb24gc3VtbWFyaXplQXBwbHlSZXBvcnQocmVwb3J0LCBwYXRjaGVzID0gQUxMX1BBVENIRVMpIHsKICBjb25zdCBieUlkID0gbmV3IE1hcChwYXRjaGVzLm1hcCgocCkgPT4gW3AuaWQsIHBdKSk7CiAgY29uc3QgZmFpbGVkID0gW107CiAgY29uc3Qgc29mdCA9IFtdOwogIGZvciAoY29uc3Qgcm93IG9mIHJlcG9ydCkgewogICAgY29uc3QgcGF0Y2ggPSBieUlkLmdldChyb3cucGF0Y2hfaWQpIHx8IGJ5SWQuZ2V0KHJvdy5pZCk7CiAgICBpZiAoaXNQYXRjaFJlc3VsdFNvZnRPayhyb3csIHBhdGNoKSkgc29mdC5wdXNoKHJvdyk7CiAgICBlbHNlIGZhaWxlZC5wdXNoKHJvdyk7CiAgfQogIHJldHVybiB7CiAgICBmYWlsZWQsCiAgICBzb2Z0LAogICAgYXBwbGllZDogcmVwb3J0LmZpbHRlcigocikgPT4gci5zdGF0dXMgPT09ICJhcHBsaWVkIikubGVuZ3RoLAogICAgYWxyZWFkeTogcmVwb3J0LmZpbHRlcigocikgPT4gci5zdGF0dXMgPT09ICJhbHJlYWR5IikubGVuZ3RoLAogIH07Cn0KCmV4cG9ydCBjb25zdCBESVNQTEFZX0dST1VQX0JZX0lEID0gbmV3IE1hcCgpOwoKZXhwb3J0IGNvbnN0IERJU1BMQVlfU0tJUCA9IG5ldyBTZXQoWyJza2lwcGVkIiwgIm5vdF9uZWVkZWQiLCAibWlzc2luZ19maWxlIiwgIm9mZiJdKTsKCmV4cG9ydCBjb25zdCBESVNQTEFZX0RPTkUgPSBuZXcgU2V0KFsiYXBwbGllZCIsICJhbHJlYWR5Il0pOwoKZXhwb3J0IGZ1bmN0aW9uIHJvbGx1cERpc3BsYXlTdGF0dXMoc3RhdHVzZXMpIHsKICBjb25zdCBsaXN0ID0gKHN0YXR1c2VzIHx8IFtdKS5maWx0ZXIoQm9vbGVhbik7CiAgaWYgKGxpc3QubGVuZ3RoID09PSAwKSByZXR1cm4gInNraXBwZWQiOwogIGlmIChsaXN0LnNvbWUoKHMpID0+IHMgPT09ICJwZW5kaW5nIikpIHJldHVybiAicGVuZGluZyI7CiAgaWYgKGxpc3Quc29tZSgocykgPT4gcyA9PT0gInVubWF0Y2hlZCIpKSByZXR1cm4gInVubWF0Y2hlZCI7CiAgaWYgKGxpc3QuZXZlcnkoKHMpID0+IERJU1BMQVlfU0tJUC5oYXMocykpKSByZXR1cm4gInNraXBwZWQiOwogIGlmIChsaXN0LnNvbWUoKHMpID0+IERJU1BMQVlfRE9ORS5oYXMocykpKSByZXR1cm4gImFwcGxpZWQiOwogIHJldHVybiAic2tpcHBlZCI7Cn0KCmV4cG9ydCBmdW5jdGlvbiBncm91cFBhdGNoZXNGb3JEaXNwbGF5KHBhdGNoZXMgPSBBTExfUEFUQ0hFUywgcGF0Y2hfc3RhdHVzID0ge30sIHN1cmZhY2UpIHsKICBjb25zdCBidWNrZXRzID0gbmV3IE1hcCgpOwogIGZvciAoY29uc3QgcCBvZiBwYXRjaGVzKSB7CiAgICBpZiAoIXBhdGNoQXBwbGllc0hlcmUocCwgc3VyZmFjZSkpIGNvbnRpbnVlOwogICAgY29uc3Qgc3QgPSBwYXRjaF9zdGF0dXNbcC5pZF07CiAgICBpZiAoIXN0IHx8IHN0ID09PSAibmEiKSBjb250aW51ZTsKICAgIGNvbnN0IGtleSA9IERJU1BMQVlfR1JPVVBfQllfSUQuZ2V0KHAuaWQpIHx8IGBzb2xvOiR7cC5pZH1gOwogICAgbGV0IGJ1Y2tldCA9IGJ1Y2tldHMuZ2V0KGtleSk7CiAgICBpZiAoIWJ1Y2tldCkgewogICAgICBidWNrZXQgPSB7IGxlYWQ6IHAsIGlkczogW10sIHN0YXR1c2VzOiBbXSB9OwogICAgICBidWNrZXRzLnNldChrZXksIGJ1Y2tldCk7CiAgICB9CiAgICBidWNrZXQuaWRzLnB1c2gocC5pZCk7CiAgICBidWNrZXQuc3RhdHVzZXMucHVzaChzdCk7CiAgICBpZiAocC5pZCA8IGJ1Y2tldC5sZWFkLmlkKSBidWNrZXQubGVhZCA9IHA7CiAgfQogIHJldHVybiBbLi4uYnVja2V0cy52YWx1ZXMoKV0KICAgIC5zb3J0KChhLCBiKSA9PiBhLmxlYWQuaWQgLSBiLmxlYWQuaWQpCiAgICAubWFwKChidWNrZXQpID0+ICh7CiAgICAgIGlkOiBidWNrZXQubGVhZC5pZCwKICAgICAgaWRzOiBidWNrZXQuaWRzLAogICAgICBsYXllcjogYnVja2V0LmxlYWQubGF5ZXIgfHwgIiIsCiAgICAgIHN0YXR1czogcm9sbHVwRGlzcGxheVN0YXR1cyhidWNrZXQuc3RhdHVzZXMpLAogICAgfSkpOwp9CgpleHBvcnQgZnVuY3Rpb24gdGFsbHlEaXNwbGF5UGF0Y2hlcyhyb3dzKSB7CiAgY29uc3Qgb3V0ID0geyBhcHBsaWVkOiAwLCBwZW5kaW5nOiAwLCB1bm1hdGNoZWQ6IDAsIHNraXBwZWQ6IDAsIHRvdGFsOiAwLCByZWFkeTogMCB9OwogIGZvciAoY29uc3Qgcm93IG9mIHJvd3MgfHwgW10pIHsKICAgIGNvbnN0IHN0ID0gcm93LnN0YXR1cyB8fCByb3cuc3Q7CiAgICBvdXQudG90YWwgKz0gMTsKICAgIGlmIChzdCA9PT0gImFwcGxpZWQiIHx8IHN0ID09PSAiYWxyZWFkeSIpIHsKICAgICAgb3V0LmFwcGxpZWQgKz0gMTsKICAgICAgb3V0LnJlYWR5ICs9IDE7CiAgICB9IGVsc2UgaWYgKHN0ID09PSAicGVuZGluZyIpIG91dC5wZW5kaW5nICs9IDE7CiAgICBlbHNlIGlmIChzdCA9PT0gInVubWF0Y2hlZCIpIG91dC51bm1hdGNoZWQgKz0gMTsKICAgIGVsc2UgewogICAgICBvdXQuc2tpcHBlZCArPSAxOwogICAgICBvdXQucmVhZHkgKz0gMTsKICAgIH0KICB9CiAgcmV0dXJuIG91dDsKfQoKZXhwb3J0IGZ1bmN0aW9uIHBhdGNoU3RhdHVzUmVhZHkoc3RhdHVzLCBwYXRjaCA9IG51bGwpIHsKICBpZiAoc3RhdHVzID09PSAiYXBwbGllZCIgfHwgc3RhdHVzID09PSAiYWxyZWFkeSIgfHwgc3RhdHVzID09PSAib2ZmIiB8fCBzdGF0dXMgPT09ICJkaXNhYmxlZCIpIHJldHVybiB0cnVlOwogIGlmIChzdGF0dXMgPT09ICJza2lwcGVkIiB8fCBzdGF0dXMgPT09ICJub3RfbmVlZGVkIiB8fCBzdGF0dXMgPT09ICJtaXNzaW5nX2ZpbGUiKSByZXR1cm4gdHJ1ZTsKICBpZiAoc3RhdHVzID09PSAibmEiKSByZXR1cm4gZmFsc2U7CiAgaWYgKHN0YXR1cyA9PT0gInBhdHRlcm5fbm90X2ZvdW5kIiAmJiBwYXRjaD8uc3RyaWN0RmlsZXMpIHJldHVybiBmYWxzZTsKICBpZiAoc3RhdHVzID09PSAicGF0dGVybl9ub3RfZm91bmQiICYmIHBhdGNoPy5vcHRpb25hbCkgcmV0dXJuIHRydWU7CiAgcmV0dXJuIGZhbHNlOwp9
+// [dsh-purge] 补丁状态判定簇：这条补丁在这个文件里算不算完成；自 core.js 逐字搬移，仅补 export。
+import { ALL_PATCHES } from "../patches/index.mjs";
+import { adapterFor, detectSurface } from "../surface-lite.js";
+import { nativeSteeringRestored } from "../steering.js";
+import { asLf, isYamlPath, collapseDuplicateLegacyApplyPath, rewriteStaleLegacyApplyCall, modernSettingsApi, modernSettingsPatch, patchApplied, cloneRegExp, isLayoutSoftPatch, patchReplacements, isBareIdentityNeedle, yamlJsCommentsToHash } from "./shared.mjs";
+
+/**
+ * 宽松锚点替换：宿主小版本升级常常只动缩进 / 引号 / 分号 / 空白，精确 includes 会整条失效。
+ * 这里把 pattern 拆成 token，token 之间用 \s+，引号统一成 ['"]，并且**只在唯一命中时替换**：
+ * 命中 0 次或多于 1 次都返回 null（宁可不打，也不改错位置）。
+ * 只在精确匹配失败后作为回退使用，不改变原有命中数契约的语义。
+ */
+export function fuzzyReplaceUnique(text, needle, written) {
+  const tokens = String(needle).trim().split(/\s+/).filter(Boolean);
+  if (tokens.length < 3) return null; // 太短的锚点误伤面太大
+  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  const body = tokens
+    .map((t) => esc(t).replace(/'/g, "['\"]").replace(/"/g, "['\"]"))
+    .join("\\s+");
+  let re;
+  try {
+    re = new RegExp(body, "g");
+  } catch {
+    return null;
+  }
+  const hits = text.match(re);
+  if (!hits || hits.length !== 1) return null;
+  // 用回调形态替换：原路径是 split/join，不展开 $1..$9，这里保持一致。
+  const next = text.replace(re, () => written);
+  if (next === text) return null;
+  return next;
+}
+
+export function applyReplacementsToText(text, patch, fp = "") {
+  let source = text;
+  let preChanged = false;
+  if (patch?.id === 42 && modernSettingsApi(asLf(source))) return modernSettingsPatch(source, patch);
+  if (patch?.id === 42) {
+    const collapsed = collapseDuplicateLegacyApplyPath(source);
+    if (collapsed !== source) {
+      source = collapsed;
+      preChanged = true;
+    }
+    const rewritten = rewriteStaleLegacyApplyCall(source);
+    if (rewritten !== source) {
+      source = rewritten;
+      preChanged = true;
+    }
+  }
+  // 插入型补丁锚点仍在，已有标记则不再 replaceAll。
+  if (patch.skipIfMarked && patchApplied(source, patch)) {
+    return { text: source, changed: preChanged };
+  }
+  const crlf = typeof source === "string" && source.includes("\r\n");
+  const yaml = isYamlPath(fp);
+  let out = asLf(source);
+  let changed = false;
+  for (const rep of patchReplacements(patch)) {
+    const { pattern, replace } = rep;
+    if (!pattern || typeof replace !== "string") continue;
+    // YAML 块标量行首有缩进；无缩进 identity+\n\n 会留下 6 空格，再和下一段拼成 12 空格。
+    if (yaml && isBareIdentityNeedle(pattern)) continue;
+    const written = yaml ? yamlJsCommentsToHash(asLf(replace)) : asLf(replace);
+    // 正则 pattern：用于自匹配型替换（产物包含原 pattern，如 timeoutMs 追加 0）。
+    if (pattern instanceof RegExp) {
+      // 命中数契约对正则同样生效：官方复制同一段代码时正则会把两处一起改掉。
+      if (typeof rep.expect === "number") {
+        const hits = (out.match(cloneRegExp(pattern, true)) || []).length;
+        if (hits !== rep.expect) {
+          return { text: source, changed: preChanged, hitMismatch: { patch_id: patch?.id, expected: rep.expect, actual: hits, file: fp } };
+        }
+      }
+      const re = cloneRegExp(pattern, true);
+      re.lastIndex = 0;
+      if (!re.test(out)) continue;
+      re.lastIndex = 0;
+      // 用字符串形态调用：保留 $1..$9 展开语义（回调形态会把 "$1" 当字面量写进文件）。
+      const next = out.replace(re, written);
+      if (next === out) continue;
+      out = next;
+      changed = true;
+      continue;
+    }
+    const needle = asLf(pattern);
+    // 命中数契约：声明 expect 时命中数必须完全一致才允许写；0 次也算不符。
+    // 它同时是"上游又改了"的探针——多一处/少一处会当场暴露，而不是把不相干的第二处一起改掉。
+    if (typeof rep.expect === "number") {
+      const hits = needle ? out.split(needle).length - 1 : 0;
+      if (hits !== rep.expect) {
+        return { text: source, changed: preChanged, hitMismatch: { patch_id: patch?.id, expected: rep.expect, actual: hits, file: fp } };
+      }
+    }
+    if (!out.includes(needle)) {
+      // 精确锚点不在：试试宽松匹配（唯一命中才动手）
+      const fuzzyNext = fuzzyReplaceUnique(out, needle, written);
+      if (fuzzyNext === null) continue;
+      out = fuzzyNext;
+      changed = true;
+      console.warn(`[dsh-purge] #${patch?.id ?? "?"} 宽松锚点命中（${fp || "未知文件"}）：缩进/引号差异已容错`);
+      continue;
+    }
+    const next = out.split(needle).join(written);
+    if (next === out) continue;
+    out = next;
+    changed = true;
+  }
+  // Do not partially migrate an unrecognized steering implementation.
+  if (patch?.id === 90 && changed && !nativeSteeringRestored(out)) {
+    // 静默丢弃时面板只会一直显示 pending，看不出是「锚点只命中一部分」。
+    console.warn(
+      `[dsh-purge] #90 steering 迁移被放弃：${fp || "未知文件"} 只命中部分改写，原文保持不变`,
+    );
+    return { text, changed: false };
+  }
+  // Preserve the existing host backup on repeated apply: otherwise the generic
+  // upgrade detector treats a fully restored file as new vendor code.
+  if (patch?.id === 90 && changed && !out.includes("// [dsh-purge] native steering restored (#90)")) {
+    out = "// [dsh-purge] native steering restored (#90)\n" + out;
+  }
+  if (crlf) out = out.replace(/\n/g, "\r\n");
+  return { text: out, changed: changed || preChanged };
+}
+
+export function rollupPatchStatus({ applied, already, missing, notFound, lastError, keyCount, layoutSoft, strictFiles }) {
+  if (strictFiles && lastError) return lastError;
+  if (strictFiles && notFound > 0) return "pattern_not_found";
+  if (applied > 0) return "applied";
+  if (already > 0 && (notFound === 0 || layoutSoft)) return "already";
+  if (missing === keyCount) return "missing_file";
+  if (lastError) return lastError;
+  // 文件在，但这份原文不在：列表里本来就是跳过，不能再把整次应用判失败。
+  if (notFound === 0) return "skipped";
+  return "pattern_not_found";
+}
+
+export const ALWAYS_SOFT_STATUSES = new Set(["applied", "already", "missing_file", "skipped", "not_needed", "na", "off", "disabled"]);
+
+export function patchAppliesHere(patch, surface = detectSurface()) {
+  const want = patch?.surfaces;
+  if (!Array.isArray(want) || want.length === 0) return true;
+  const adapter = adapterFor(surface);
+  return want.includes(adapter) || want.includes(surface);
+}
+
+export function isPatchResultSoftOk(row, patch = null) {
+  if (!row) return false;
+  if (ALWAYS_SOFT_STATUSES.has(row.status)) return true;
+  const p = patch || ALL_PATCHES.find((x) => x.id === row.patch_id || x.id === row.id);
+  if (p?.strictFiles && row.status === "pattern_not_found") return false;
+  if (p?.optional && row.status === "pattern_not_found") return true;
+  if (isLayoutSoftPatch(p) && row.status === "pattern_not_found") return true;
+  return false;
+}
+
+export function summarizeApplyReport(report, patches = ALL_PATCHES) {
+  const byId = new Map(patches.map((p) => [p.id, p]));
+  const failed = [];
+  const soft = [];
+  for (const row of report) {
+    const patch = byId.get(row.patch_id) || byId.get(row.id);
+    if (isPatchResultSoftOk(row, patch)) soft.push(row);
+    else failed.push(row);
+  }
+  return {
+    failed,
+    soft,
+    applied: report.filter((r) => r.status === "applied").length,
+    already: report.filter((r) => r.status === "already").length,
+  };
+}
+
+export const DISPLAY_GROUP_BY_ID = new Map();
+
+export const DISPLAY_SKIP = new Set(["skipped", "not_needed", "missing_file", "off"]);
+
+export const DISPLAY_DONE = new Set(["applied", "already"]);
+
+export function rollupDisplayStatus(statuses) {
+  const list = (statuses || []).filter(Boolean);
+  if (list.length === 0) return "skipped";
+  if (list.some((s) => s === "pending")) return "pending";
+  if (list.some((s) => s === "unmatched")) return "unmatched";
+  if (list.every((s) => DISPLAY_SKIP.has(s))) return "skipped";
+  if (list.some((s) => DISPLAY_DONE.has(s))) return "applied";
+  return "skipped";
+}
+
+export function groupPatchesForDisplay(patches = ALL_PATCHES, patch_status = {}, surface) {
+  const buckets = new Map();
+  for (const p of patches) {
+    if (!patchAppliesHere(p, surface)) continue;
+    const st = patch_status[p.id];
+    if (!st || st === "na") continue;
+    const key = DISPLAY_GROUP_BY_ID.get(p.id) || `solo:${p.id}`;
+    let bucket = buckets.get(key);
+    if (!bucket) {
+      bucket = { lead: p, ids: [], statuses: [] };
+      buckets.set(key, bucket);
+    }
+    bucket.ids.push(p.id);
+    bucket.statuses.push(st);
+    if (p.id < bucket.lead.id) bucket.lead = p;
+  }
+  return [...buckets.values()]
+    .sort((a, b) => a.lead.id - b.lead.id)
+    .map((bucket) => ({
+      id: bucket.lead.id,
+      ids: bucket.ids,
+      layer: bucket.lead.layer || "",
+      status: rollupDisplayStatus(bucket.statuses),
+    }));
+}
+
+export function tallyDisplayPatches(rows) {
+  const out = { applied: 0, pending: 0, unmatched: 0, skipped: 0, total: 0, ready: 0 };
+  for (const row of rows || []) {
+    const st = row.status || row.st;
+    out.total += 1;
+    if (st === "applied" || st === "already") {
+      out.applied += 1;
+      out.ready += 1;
+    } else if (st === "pending") out.pending += 1;
+    else if (st === "unmatched") out.unmatched += 1;
+    else {
+      out.skipped += 1;
+      out.ready += 1;
+    }
+  }
+  return out;
+}
+
+export function patchStatusReady(status, patch = null) {
+  if (status === "applied" || status === "already" || status === "off" || status === "disabled") return true;
+  if (status === "skipped" || status === "not_needed" || status === "missing_file") return true;
+  if (status === "na") return false;
+  if (status === "pattern_not_found" && patch?.strictFiles) return false;
+  if (status === "pattern_not_found" && patch?.optional) return true;
+  return false;
+}

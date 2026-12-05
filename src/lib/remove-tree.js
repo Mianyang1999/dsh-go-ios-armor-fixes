@@ -1,1 +1,66 @@
-Ly8gRGVsZXRlIG9ubHkgZGlyZWN0b3J5IGVudHJpZXMsIG5ldmVyIHRoZSBjb250ZW50cyBvZiBzeW1saW5rcyAvIFdpbmRvd3MganVuY3Rpb25zLgovLyBBIG1pc3NpbmcgZW50cnkgaXMgaWRlbXBvdGVudDsgZXZlcnkgb3RoZXIgZXJyb3IgaXMgb2JzZXJ2YWJsZSBieSB0aGUgY2FsbGVyLgppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcyc7CmltcG9ydCBwYXRoIGZyb20gJ25vZGU6cGF0aCc7CgovLyBLZWVwIHRoaXMgZnVuY3Rpb24gc2VsZi1jb250YWluZWQ6IHJhdyBib290c3RyYXAgYW5kIGRldGFjaGVkIHVuaW5zdGFsbCBoZWxwZXJzCi8vIGVtYmVkIHRoaXMgZXhhY3QgYm9keSBiZWNhdXNlIHRoZXkgbXVzdCBzdXJ2aXZlIHJlbW92YWwgb2YgdGhlIGluc3RhbGxlZCBwYWNrYWdlLgpleHBvcnQgZnVuY3Rpb24gcmVtb3ZlVHJlZU5vRm9sbG93U3luYyh0YXJnZXQsIG9wdGlvbnMgPSB7fSkgewogIGNvbnN0IGlvID0gb3B0aW9ucy5mcyB8fCBmczsKICBjb25zdCByb290ID0gcGF0aC5yZXNvbHZlKHRhcmdldCk7CiAgaWYgKHJvb3QgPT09IHBhdGgucGFyc2Uocm9vdCkucm9vdCkgdGhyb3cgRXJyb3IoJ1JlZnVzaW5nIHRvIHJlbW92ZSBhIGZpbGVzeXN0ZW0gcm9vdCcpOwogIGNvbnN0IG1heFJldHJpZXMgPSBvcHRpb25zLm1heFJldHJpZXMgPz8gMDsKICBjb25zdCByZXRyeURlbGF5ID0gb3B0aW9ucy5yZXRyeURlbGF5ID8/IDEwMDsKICBjb25zdCByZXRyeWFibGUgPSBuZXcgU2V0KFsnRUJVU1knLCAnRU1GSUxFJywgJ0VORklMRScsICdFTk9URU1QVFknLCAnRVBFUk0nXSk7CiAgY29uc3Qgd2FsayA9IGZpbGUgPT4gewogICAgbGV0IHN0YXQ7CiAgICB0cnkgeyBzdGF0ID0gaW8ubHN0YXRTeW5jKGZpbGUpOyB9IGNhdGNoIChlcnJvcikgewogICAgICBpZiAoZXJyb3IuY29kZSA9PT0gJ0VOT0VOVCcpIHJldHVybjsKICAgICAgdGhyb3cgZXJyb3I7CiAgICB9CiAgICAvLyBsc3RhdCBtdXN0IGNvbWUgYmVmb3JlIGlzRGlyZWN0b3J5OiBuZXZlciBzdGF0IC8gcmVhbHBhdGggYSBkZWxldGlvbiB0YXJnZXQuCiAgICB0cnkgewogICAgICBpZiAoc3RhdC5pc1N5bWJvbGljTGluaygpKSB7IGlvLnVubGlua1N5bmMoZmlsZSk7IHJldHVybjsgfQogICAgICBpZiAoc3RhdC5pc0RpcmVjdG9yeSgpKSB7CiAgICAgICAgZm9yIChjb25zdCBuYW1lIG9mIGlvLnJlYWRkaXJTeW5jKGZpbGUpKSB3YWxrKHBhdGguam9pbihmaWxlLCBuYW1lKSk7CiAgICAgICAgaW8ucm1kaXJTeW5jKGZpbGUpOyAvLyBOb24tcmVjdXJzaXZlOiBubyBuYXRpdmUgcmVjdXJzaXZlIHJtIGZhbGxiYWNrLgogICAgICB9IGVsc2UgaW8udW5saW5rU3luYyhmaWxlKTsKICAgIH0gY2F0Y2ggKGVycm9yKSB7IGlmIChlcnJvci5jb2RlICE9PSAnRU5PRU5UJykgdGhyb3cgZXJyb3I7IH0KICB9OwogIGZvciAobGV0IGF0dGVtcHQgPSAwOyA7IGF0dGVtcHQrKykgewogICAgdHJ5IHsgd2Fsayhyb290KTsgcmV0dXJuOyB9IGNhdGNoIChlcnJvcikgewogICAgICBpZiAoZXJyb3IuY29kZSA9PT0gJ0VOT0VOVCcpIHJldHVybjsKICAgICAgaWYgKGF0dGVtcHQgPj0gbWF4UmV0cmllcyB8fCAhcmV0cnlhYmxlLmhhcyhlcnJvci5jb2RlKSkgdGhyb3cgZXJyb3I7CiAgICAgIC8vIEVhY2ggcmV0cnkgcmUtbHN0YXRzIGV2ZXJ5IHJlbWFpbmluZyBlbnRyeSwgaW5jbHVkaW5nIHRoZSByb290LgogICAgICBBdG9taWNzLndhaXQobmV3IEludDMyQXJyYXkobmV3IFNoYXJlZEFycmF5QnVmZmVyKDQpKSwgMCwgMCwgcmV0cnlEZWxheSAqIChhdHRlbXB0ICsgMSkpOwogICAgfQogIH0KfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHJlbW92ZVRyZWVOb0ZvbGxvdyh0YXJnZXQsIG9wdGlvbnMgPSB7fSkgewogIGNvbnN0IGlvID0gKG9wdGlvbnMuZnMgfHwgZnMpLnByb21pc2VzOwogIGNvbnN0IHJvb3QgPSBwYXRoLnJlc29sdmUodGFyZ2V0KTsKICBpZiAocm9vdCA9PT0gcGF0aC5wYXJzZShyb290KS5yb290KSB0aHJvdyBFcnJvcignUmVmdXNpbmcgdG8gcmVtb3ZlIGEgZmlsZXN5c3RlbSByb290Jyk7CiAgY29uc3QgcmV0cnlhYmxlID0gbmV3IFNldChbJ0VCVVNZJywgJ0VNRklMRScsICdFTkZJTEUnLCAnRU5PVEVNUFRZJywgJ0VQRVJNJ10pOwogIGNvbnN0IHdhbGsgPSBhc3luYyBmaWxlID0+IHsKICAgIGxldCBzdGF0OwogICAgdHJ5IHsgc3RhdCA9IGF3YWl0IGlvLmxzdGF0KGZpbGUpOyB9IGNhdGNoIChlcnJvcikgewogICAgICBpZiAoZXJyb3IuY29kZSA9PT0gJ0VOT0VOVCcpIHJldHVybjsKICAgICAgdGhyb3cgZXJyb3I7CiAgICB9CiAgICB0cnkgewogICAgICBpZiAoc3RhdC5pc1N5bWJvbGljTGluaygpKSB7IGF3YWl0IGlvLnVubGluayhmaWxlKTsgcmV0dXJuOyB9CiAgICAgIGlmIChzdGF0LmlzRGlyZWN0b3J5KCkpIHsKICAgICAgICBmb3IgKGNvbnN0IG5hbWUgb2YgYXdhaXQgaW8ucmVhZGRpcihmaWxlKSkgYXdhaXQgd2FsayhwYXRoLmpvaW4oZmlsZSwgbmFtZSkpOwogICAgICAgIGF3YWl0IGlvLnJtZGlyKGZpbGUpOwogICAgICB9IGVsc2UgYXdhaXQgaW8udW5saW5rKGZpbGUpOwogICAgfSBjYXRjaCAoZXJyb3IpIHsgaWYgKGVycm9yLmNvZGUgIT09ICdFTk9FTlQnKSB0aHJvdyBlcnJvcjsgfQogIH07CiAgZm9yIChsZXQgYXR0ZW1wdCA9IDA7IDsgYXR0ZW1wdCsrKSB7CiAgICB0cnkgeyBhd2FpdCB3YWxrKHJvb3QpOyByZXR1cm47IH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIGlmIChlcnJvci5jb2RlID09PSAnRU5PRU5UJykgcmV0dXJuOwogICAgICBpZiAoYXR0ZW1wdCA+PSAob3B0aW9ucy5tYXhSZXRyaWVzID8/IDApIHx8ICFyZXRyeWFibGUuaGFzKGVycm9yLmNvZGUpKSB0aHJvdyBlcnJvcjsKICAgICAgYXdhaXQgbmV3IFByb21pc2UocmVzb2x2ZSA9PiBzZXRUaW1lb3V0KHJlc29sdmUsIChvcHRpb25zLnJldHJ5RGVsYXkgPz8gMTAwKSAqIChhdHRlbXB0ICsgMSkpKTsKICAgIH0KICB9Cn0=
+// Delete only directory entries, never the contents of symlinks / Windows junctions.
+// A missing entry is idempotent; every other error is observable by the caller.
+import fs from 'node:fs';
+import path from 'node:path';
+
+// Keep this function self-contained: raw bootstrap and detached uninstall helpers
+// embed this exact body because they must survive removal of the installed package.
+export function removeTreeNoFollowSync(target, options = {}) {
+  const io = options.fs || fs;
+  const root = path.resolve(target);
+  if (root === path.parse(root).root) throw Error('Refusing to remove a filesystem root');
+  const maxRetries = options.maxRetries ?? 0;
+  const retryDelay = options.retryDelay ?? 100;
+  const retryable = new Set(['EBUSY', 'EMFILE', 'ENFILE', 'ENOTEMPTY', 'EPERM']);
+  const walk = file => {
+    let stat;
+    try { stat = io.lstatSync(file); } catch (error) {
+      if (error.code === 'ENOENT') return;
+      throw error;
+    }
+    // lstat must come before isDirectory: never stat / realpath a deletion target.
+    try {
+      if (stat.isSymbolicLink()) { io.unlinkSync(file); return; }
+      if (stat.isDirectory()) {
+        for (const name of io.readdirSync(file)) walk(path.join(file, name));
+        io.rmdirSync(file); // Non-recursive: no native recursive rm fallback.
+      } else io.unlinkSync(file);
+    } catch (error) { if (error.code !== 'ENOENT') throw error; }
+  };
+  for (let attempt = 0; ; attempt++) {
+    try { walk(root); return; } catch (error) {
+      if (error.code === 'ENOENT') return;
+      if (attempt >= maxRetries || !retryable.has(error.code)) throw error;
+      // Each retry re-lstats every remaining entry, including the root.
+      Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, retryDelay * (attempt + 1));
+    }
+  }
+}
+
+export async function removeTreeNoFollow(target, options = {}) {
+  const io = (options.fs || fs).promises;
+  const root = path.resolve(target);
+  if (root === path.parse(root).root) throw Error('Refusing to remove a filesystem root');
+  const retryable = new Set(['EBUSY', 'EMFILE', 'ENFILE', 'ENOTEMPTY', 'EPERM']);
+  const walk = async file => {
+    let stat;
+    try { stat = await io.lstat(file); } catch (error) {
+      if (error.code === 'ENOENT') return;
+      throw error;
+    }
+    try {
+      if (stat.isSymbolicLink()) { await io.unlink(file); return; }
+      if (stat.isDirectory()) {
+        for (const name of await io.readdir(file)) await walk(path.join(file, name));
+        await io.rmdir(file);
+      } else await io.unlink(file);
+    } catch (error) { if (error.code !== 'ENOENT') throw error; }
+  };
+  for (let attempt = 0; ; attempt++) {
+    try { await walk(root); return; } catch (error) {
+      if (error.code === 'ENOENT') return;
+      if (attempt >= (options.maxRetries ?? 0) || !retryable.has(error.code)) throw error;
+      await new Promise(resolve => setTimeout(resolve, (options.retryDelay ?? 100) * (attempt + 1)));
+    }
+  }
+}

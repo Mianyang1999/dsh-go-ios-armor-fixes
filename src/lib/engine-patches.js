@@ -1,1 +1,11 @@
-Ly8g5YW85a655bGC44CCMS4xLjAg5pe26L+Z6YeM5pS+55qE5piv6Ieq5aSH55qEIDcg5p2h6Ze46Zeo6KGl5LiB77yIIzkgIzEwICMxMyAjMTQgIzE1ICMxNiAjMTfvvInjgIIKLy8KLy8gMS4yLjAg6LW36KGl5LiB6KGo5pW05L2TIHZlbmRvciDoh6ogZHNoLXB1cmdl77yIbGliL3B1cmdlL3BhdGNoZXMvKi5tanPvvInvvIzlhbEgODgg5p2h77yMCi8vIOmUmueCuS/mm7/mjaIvbWFya2VyIOS4jiBkc2gtcHVyZ2Ug6YCQ5a2X5LiA6Ie044CC6L+Z5Liq5paH5Lu25Y+q5YGa6L2s5Y+R77yM5LiN5YaN5oyB5pyJ5Lu75L2V6KGl5LiB5YaF5a6577yMCi8vIOS7peWFjeS/ruS4gOWkhOa8j+S4gOWkhOOAggpleHBvcnQgeyBBTExfUEFUQ0hFUywgQUxMX1BBVENIRVMgYXMgRU5HSU5FX1BBVENIRVMgfSBmcm9tICcuL3B1cmdlL3BhdGNoZXMvaW5kZXgubWpzJwoKaW1wb3J0IHsgQUxMX1BBVENIRVMgfSBmcm9tICcuL3B1cmdlL3BhdGNoZXMvaW5kZXgubWpzJwoKZXhwb3J0IGNvbnN0IEVOR0lORV9QQVRDSF9OQU1FUyA9IEFMTF9QQVRDSEVTLm1hcCgocCkgPT4gcC5uYW1lKQpleHBvcnQgY29uc3QgRU5HSU5FX1BBVENIX1RPVEFMID0gQUxMX1BBVENIRVMubGVuZ3Ro
+// 兼容层。1.1.0 时这里放的是自备的 7 条闸门补丁（#9 #10 #13 #14 #15 #16 #17）。
+//
+// 1.2.0 起补丁表整体 vendor 自 dsh-purge（lib/purge/patches/*.mjs），共 88 条，
+// 锚点/替换/marker 与 dsh-purge 逐字一致。这个文件只做转发，不再持有任何补丁内容，
+// 以免修一处漏一处。
+export { ALL_PATCHES, ALL_PATCHES as ENGINE_PATCHES } from './purge/patches/index.mjs'
+
+import { ALL_PATCHES } from './purge/patches/index.mjs'
+
+export const ENGINE_PATCH_NAMES = ALL_PATCHES.map((p) => p.name)
+export const ENGINE_PATCH_TOTAL = ALL_PATCHES.length

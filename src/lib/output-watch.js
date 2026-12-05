@@ -1,1 +1,87 @@
-LyoqCiAqIOi+k+WHuuS+p+inguWvn++8iCMzIOeahOecn8K36ZKp5a2Q54mI77yJ77ya5oyC5a6/5Li7IGBsbG0vc3RyZWFtYCB3YXRlcmZhbGzvvIznnIvmqKHlnovov5nkuIDova7liLDlupXor7Tkuobku4DkuYjjgIIKICoKICog5Li65LuA5LmI6IO95YGa77yaZHNoLWxsbSDnmoQgYHN0cmVhbVdpdGhSZWdpc3RyYXRpb24oKWAg6LWw55qE5pivCiAqICAgdGhpcy5jdHgud2F0ZXJmYWxsKHRoaXMsICJsbG0vc3RyZWFtIiwgb3B0aW9ucywgKCkgPT4gYWRhcHRlclN0cmVhbSguLi4pKQogKiDkuZ/lsLHmmK/or7Tku7vkvZXmj5Lku7bpg73og73ljIXkvY/ov5nmnaHmtYHvvIhkc2gtc2Vzc2lvbi1jaGVja3BvaW50LXBvbGljeSDlsLHmmK/ov5nkuYjnlKjnmoTvvInjgIIKICoKICog6L6555WM77yI6YeN6KaB77yJ77yaCiAqICAgwrcg5Y+qKirop4Llr58qKu+8jOS4jeaUueWGmeW3sue7j+a1gee7meeUqOaIt+eahCBjaHVuayDigJTigJQg5rWB5piv5a6e5pe255qE77yM5Zue5aS05pS55paH5pys5Lya6K6pIFVJIOWJjeWQjuS4jeS4gOiHtO+8mwogKiAgIMK3IOWIpOWumueahOe7k+aenOiQvei/myBzdGF0Ze+8jOWbnuWQiOiEmuazqOS4jumdouadv+aNruatpOaPkOekuu+8m+ecn+ato+eahOmHjeWPkeeUseOAjOaNouaOqui+numHjeivleOAjeaJv+aOpe+8jAogKiAgICAg57ud5LiN5Lya5Zyo6L+Z6YeM6Ieq5Yqo5LqM5qyh6K+35rGC77yI6YG/5YWN6L+e57ut5ouS562U5pe25oqKIHRva2VuIOWIt+epv++8ieOAggogKi8KaW1wb3J0IHsgbG9va3NMaWtlUmVmdXNhbCB9IGZyb20gJy4vcmV0cnkuanMnCgpjb25zdCBNQVhfQUNDID0gODAwMAoKLyoqIOS7jiBjaHVuayDph4zlj5bkuIDmrrXlj6/ntK/liqDnmoTmlofmnKzjgILljY/orq7ph4zmraPmlofmmK8gYHRleHQtZGVsdGFg77yM5pW05q615pivIGB0ZXh0YOOAgiAqLwpmdW5jdGlvbiBjaHVua1RleHQoY2h1bmspIHsKICBpZiAoIWNodW5rIHx8IHR5cGVvZiBjaHVuayAhPT0gJ29iamVjdCcpIHJldHVybiAnJwogIGlmIChjaHVuay50eXBlID09PSAndGV4dC1kZWx0YScgJiYgdHlwZW9mIGNodW5rLnRleHQgPT09ICdzdHJpbmcnKSByZXR1cm4gY2h1bmsudGV4dAogIGlmIChjaHVuay50eXBlID09PSAndGV4dCcgJiYgdHlwZW9mIGNodW5rLnRleHQgPT09ICdzdHJpbmcnKSByZXR1cm4gY2h1bmsudGV4dAogIGlmICh0eXBlb2YgY2h1bmsuZGVsdGEgPT09ICdzdHJpbmcnKSByZXR1cm4gY2h1bmsuZGVsdGEKICByZXR1cm4gJycKfQoKLyoqIG5leHQoKSDnmoTov5Tlm57lj6/og73mmK8gYXN5bmMgaXRlcmFibGXvvIzkuZ/lj6/og73mmK8gUHJvbWlzZe+8m+S4pOenjemDveaOpeOAgiAqLwphc3luYyBmdW5jdGlvbiogaXRlcmF0ZShzdHJlYW0pIHsKICBjb25zdCByZXNvbHZlZCA9IHN0cmVhbSAmJiB0eXBlb2Ygc3RyZWFtLnRoZW4gPT09ICdmdW5jdGlvbicgPyBhd2FpdCBzdHJlYW0gOiBzdHJlYW0KICBpZiAoIXJlc29sdmVkKSByZXR1cm4KICBpZiAodHlwZW9mIHJlc29sdmVkW1N5bWJvbC5hc3luY0l0ZXJhdG9yXSA9PT0gJ2Z1bmN0aW9uJykgewogICAgZm9yIGF3YWl0IChjb25zdCBjaHVuayBvZiByZXNvbHZlZCkgeWllbGQgY2h1bmsKICAgIHJldHVybgogIH0KICBpZiAodHlwZW9mIHJlc29sdmVkW1N5bWJvbC5pdGVyYXRvcl0gPT09ICdmdW5jdGlvbicpIHsKICAgIGZvciAoY29uc3QgY2h1bmsgb2YgcmVzb2x2ZWQpIHlpZWxkIGNodW5rCiAgfQp9CgovKioKICog5YyF5LiA5bGC5rWB77ya5Y6f5qC36YCP5Lyg5q+P5LiqIGNodW5r77yM5ZCM5pe25Zyo57uT5p2f5pe25oqK5pW06L2u5q2j5paH5Lqk57uZIG9uRG9uZeOAggogKiBAcGFyYW0ge2FueX0gc3RyZWFtIG5leHQoKSDnmoTov5Tlm57lgLwKICogQHBhcmFtIHsodGV4dDogc3RyaW5nKSA9PiB2b2lkfSBbb25Eb25lXQogKi8KZXhwb3J0IGZ1bmN0aW9uIG9ic2VydmVTdHJlYW0oc3RyZWFtLCBvbkRvbmUpIHsKICByZXR1cm4gKGFzeW5jIGZ1bmN0aW9uKiBvYnNlcnZlZCgpIHsKICAgIGxldCBhY2MgPSAnJwogICAgdHJ5IHsKICAgICAgZm9yIGF3YWl0IChjb25zdCBjaHVuayBvZiBpdGVyYXRlKHN0cmVhbSkpIHsKICAgICAgICB5aWVsZCBjaHVuawogICAgICAgIGNvbnN0IHBpZWNlID0gY2h1bmtUZXh0KGNodW5rKQogICAgICAgIGlmIChwaWVjZSAhPT0gJycgJiYgYWNjLmxlbmd0aCA8IE1BWF9BQ0MpIGFjYyArPSBwaWVjZQogICAgICB9CiAgICB9IGZpbmFsbHkgewogICAgICAvLyDmtYHooqvlj5bmtoggLyDmipvplJnkuZ/opoHmlLblsL7vvJrlkKbliJnkuIDmrKHlpLHotKXkvJrmiorjgIzkuIrkuIDova7nirbmgIHjgI3nlZnnu5nkuIvkuIDova7jgIIKICAgICAgdHJ5IHsKICAgICAgICBvbkRvbmU/LihhY2MpCiAgICAgIH0gY2F0Y2ggewogICAgICAgIC8qIOinguWvn+Wksei0peS4jeW9seWTjeS4u+mTvui3ryAqLwogICAgICB9CiAgICB9CiAgfSkoKQp9CgovKioKICog5Yik5a6a6L+Z5LiA6L2u5YOP5LiN5YOP5ouS562U77yM6L+U5Zue6KaB5YaZ6L+bIHN0YXRlIOeahOaRmOimgeOAggogKiBAcmV0dXJucyB7e3JlZnVzYWw6Ym9vbGVhbiwga2luZDpzdHJpbmcsIGF0Om51bWJlciwgY2hhcnM6bnVtYmVyLCBwcmV2aWV3OnN0cmluZ318bnVsbH0KICovCmV4cG9ydCBmdW5jdGlvbiBzdW1tYXJpemVSZXBseSh0ZXh0KSB7CiAgY29uc3QgYm9keSA9IFN0cmluZyh0ZXh0ID8/ICcnKS50cmltKCkKICBpZiAoYm9keSA9PT0gJycpIHJldHVybiBudWxsCiAgY29uc3QgdmVyZGljdCA9IGxvb2tzTGlrZVJlZnVzYWwoYm9keSkKICByZXR1cm4gewogICAgcmVmdXNhbDogdmVyZGljdC5yZWZ1c2FsID09PSB0cnVlLAogICAga2luZDogdmVyZGljdC5raW5kLAogICAgYXQ6IERhdGUubm93KCksCiAgICBjaGFyczogYm9keS5sZW5ndGgsCiAgICBwcmV2aWV3OiBib2R5LnNsaWNlKDAsIDgwKSwKICB9Cn0KCi8qKiDlm57lkIjohJrms6jopoHmmL7npLrnmoTkuIDlj6Xor53vvIjiiaQxNiDlrZfvvIxkc2hHbyB0dXJuLm5vdGUg55qE6ZmQ5Yi277yJ44CCICovCmV4cG9ydCBmdW5jdGlvbiByZWZ1c2FsTm90ZShsYXN0KSB7CiAgaWYgKCFsYXN0IHx8IGxhc3QucmVmdXNhbCAhPT0gdHJ1ZSkgcmV0dXJuICcnCiAgY29uc3QgYWdlID0gRGF0ZS5ub3coKSAtIE51bWJlcihsYXN0LmF0ID8/IDApCiAgaWYgKGFnZSA+IDkwXzAwMCkgcmV0dXJuICcnCiAgcmV0dXJuIGxhc3Qua2luZCA9PT0gJ2NhcGFiaWxpdHknID8gJ+eWkeS8vOaLkuetlCDCtyDor7TlgZrkuI3kuoYnIDogbGFzdC5raW5kID09PSAndmFndWUnID8gJ+eWkeS8vOaLkuetlCDCtyDlnKjnu5XlnIgnIDogJ+eWkeS8vOaLkuetlCDCtyDmlL/nrZbor53mnK8nCn0=
+/**
+ * 输出侧观察（#3 的真·钩子版）：挂宿主 `llm/stream` waterfall，看模型这一轮到底说了什么。
+ *
+ * 为什么能做：dsh-llm 的 `streamWithRegistration()` 走的是
+ *   this.ctx.waterfall(this, "llm/stream", options, () => adapterStream(...))
+ * 也就是说任何插件都能包住这条流（dsh-session-checkpoint-policy 就是这么用的）。
+ *
+ * 边界（重要）：
+ *   · 只**观察**，不改写已经流给用户的 chunk —— 流是实时的，回头改文本会让 UI 前后不一致；
+ *   · 判定的结果落进 state，回合脚注与面板据此提示；真正的重发由「换措辞重试」承接，
+ *     绝不会在这里自动二次请求（避免连续拒答时把 token 刷穿）。
+ */
+import { looksLikeRefusal } from './retry.js'
+
+const MAX_ACC = 8000
+
+/** 从 chunk 里取一段可累加的文本。协议里正文是 `text-delta`，整段是 `text`。 */
+function chunkText(chunk) {
+  if (!chunk || typeof chunk !== 'object') return ''
+  if (chunk.type === 'text-delta' && typeof chunk.text === 'string') return chunk.text
+  if (chunk.type === 'text' && typeof chunk.text === 'string') return chunk.text
+  if (typeof chunk.delta === 'string') return chunk.delta
+  return ''
+}
+
+/** next() 的返回可能是 async iterable，也可能是 Promise；两种都接。 */
+async function* iterate(stream) {
+  const resolved = stream && typeof stream.then === 'function' ? await stream : stream
+  if (!resolved) return
+  if (typeof resolved[Symbol.asyncIterator] === 'function') {
+    for await (const chunk of resolved) yield chunk
+    return
+  }
+  if (typeof resolved[Symbol.iterator] === 'function') {
+    for (const chunk of resolved) yield chunk
+  }
+}
+
+/**
+ * 包一层流：原样透传每个 chunk，同时在结束时把整轮正文交给 onDone。
+ * @param {any} stream next() 的返回值
+ * @param {(text: string) => void} [onDone]
+ */
+export function observeStream(stream, onDone) {
+  return (async function* observed() {
+    let acc = ''
+    try {
+      for await (const chunk of iterate(stream)) {
+        yield chunk
+        const piece = chunkText(chunk)
+        if (piece !== '' && acc.length < MAX_ACC) acc += piece
+      }
+    } finally {
+      // 流被取消 / 抛错也要收尾：否则一次失败会把「上一轮状态」留给下一轮。
+      try {
+        onDone?.(acc)
+      } catch {
+        /* 观察失败不影响主链路 */
+      }
+    }
+  })()
+}
+
+/**
+ * 判定这一轮像不像拒答，返回要写进 state 的摘要。
+ * @returns {{refusal:boolean, kind:string, at:number, chars:number, preview:string}|null}
+ */
+export function summarizeReply(text) {
+  const body = String(text ?? '').trim()
+  if (body === '') return null
+  const verdict = looksLikeRefusal(body)
+  return {
+    refusal: verdict.refusal === true,
+    kind: verdict.kind,
+    at: Date.now(),
+    chars: body.length,
+    preview: body.slice(0, 80),
+  }
+}
+
+/** 回合脚注要显示的一句话（≤16 字，dshGo turn.note 的限制）。 */
+export function refusalNote(last) {
+  if (!last || last.refusal !== true) return ''
+  const age = Date.now() - Number(last.at ?? 0)
+  if (age > 90_000) return ''
+  return last.kind === 'capability' ? '疑似拒答 · 说做不了' : last.kind === 'vague' ? '疑似拒答 · 在绕圈' : '疑似拒答 · 政策话术'
+}

@@ -1,1 +1,286 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovLyDlkI7lj7Dmm7TmlrDvvJrmi4nlj5Yv5LiL6L295paw5Luj56CB77yM6KaG55uW5LuT5bqT77yM5YaN5YGa5pS25bC+77yI6L+Y5Y6f6KGl5LiB44CB5oyJ5paw54mI5pys6YeN5omT44CB5ZCM5q2l5Y6f55Sf55uu5b2V77yJ44CCCi8vCi8vIOS4uuS7gOS5iOaVtOS4quabtOaWsOmDveimgeaMquWHuuW8leaTjui/m+eoi++8mgovLyAgIOWunua1i+OAjOeCueabtOaWsCDihpIgQXBwIOaYvuekuuato+WcqOaLieWPliDihpIg5LiA5Lya5YS/5by55pyq5a6M5oiQ44CN44CC5ouJ5Y+W44CB5LiL6L2944CB6KaG55uW44CB6YeN5omT6KGl5LiBCi8vICAg5Yqg6LW35p2l5bCR5YiZ5Y2B5Yeg56eS44CB5aSa5YiZ5Y2K5YiG6ZKf77yM5YWo5Zyo5byV5pOO6L+b56iL6YeM6LeR77yM6LaF6L+H55WM6Z2i5a+55oyJ6ZKu55qE562J5b6F5LiK6ZmQ5bCx5by55pyq5a6M5oiQ44CCCi8vICAg6L+Z6YeM5oqK5a6D5pW05Liq5Lii57uZ54us56uL6L+b56iL77yM5byV5pOO5L6n5Y+q6LSf6LSj44CM6LW36L+b56iLICsg56uL5Yi75Zue6K+d44CN77yM57ud5LiN5Lya6LaF5pe244CCCi8vCi8vIOeUqOazle+8mm5vZGUgdXBkYXRlLXdvcmtlci5tanMgPGhvbWU+IDxyZXBvRGlyPiA8ZW5naW5lUm9vdD4KLy8gICBob21lICAgICAgIERTSF9IT01FCi8vICAgcmVwb0RpciAgICDmj5Lku7bku5PlupPnm67lvZXvvIjor7vniYjmnKzlj7fjgIHot5EgZ2l0IHB1bGzvvIkKLy8gICBlbmdpbmVSb290IOW8leaTjuWMheebruW9le+8iEBkZWVwc2Vlay1haSDnmoTkuIrkuIDlsYLvvIzooaXkuIHmiZPlnKjov5nph4zvvIkKLy8g6L+b5bqm5YaZ5Lik5Liq5paH5Lu277yM6Z2i5p2/5ZKM5Lq66YO96IO955yL77yaCi8vICAgfi8uZHNoL2RzaC1wdXJnZS91cGRhdGUtc3RhdGUuanNvbiAg6Z2i5p2/6K+75a6D5pi+56S644CM5q2j5Zyo5ZCO5Y+w5pu05paw4oCm44CNCi8vICAgfi8uZHNoL2RzaC1wdXJnZS9zZXR0bGUubG9nICAgICAgICAg5q+P5LiA5q2l55qE5pe26Ze05oiz77yM5Y2h5L2P5LqG6IO955yL5Ye65YGc5Zyo5ZOqCmltcG9ydCBmcyBmcm9tICdub2RlOmZzJwppbXBvcnQgcGF0aCBmcm9tICdub2RlOnBhdGgnCmltcG9ydCB7IHByb2JlR2l0aHViIH0gZnJvbSAnLi4vbGliL25ldHByb2JlLmpzJwppbXBvcnQgeyB1bnBhY2tTY3JpcHQsIGRvd25sb2FkQXJjaGl2ZSB9IGZyb20gJy4uL2xpYi91bnBhY2stcmVwby5qcycKaW1wb3J0IHsgZXhlY0ZpbGUgfSBmcm9tICdub2RlOmNoaWxkX3Byb2Nlc3MnCgpjb25zdCBbaG9tZSwgcmVwbywgcm9vdEFyZ10gPSBwcm9jZXNzLmFyZ3Yuc2xpY2UoMikKCi8qKgogKiDpgIDlh7rliY3lhYjmiorjgIzmiJHlpLHotKXkuobjgI3lhpnov5vnirbmgIHmlofku7bjgIIKICoKICog5Lul5YmN6L+Z6YeM55qE5Y+C5pWw5qCh6aqM55u05o6lIHByb2Nlc3MuZXhpdCgyKe+8jOeKtuaAgeaWh+S7tui/mOWBnOWcqOWQr+WKqOaWueWGmeeahCAncnVubmluZyfigJTigJQKICog5LqO5piv6Z2i5p2/55qE44CM5pu05paw44CN5oyJ6ZKu5rC46L+c5LiN5Ye6546w77yI5a6D5Y+q5ZyoICFpc1VwZGF0aW5nIOaXtuaJjeaYvuekuu+8ie+8jAogKiDnlKjmiLfkvJrnnIvliLDmjInpkq7kuIDnm7TmmK/jgIzph43or7vjgI3vvIzngrnlpJrlsJHmrKHpg73msqHnlKjvvIzph43lkK8gQXBwIOS5n+ayoeeUqOOAggogKi8KZnVuY3Rpb24gYmFpbChyZWFzb24pIHsKICB0cnkgewogICAgY29uc3QgZGlyID0gcGF0aC5qb2luKGhvbWUgfHwgcHJvY2Vzcy5lbnYuRFNIX0hPTUUgfHwgJycsICdkc2gtcHVyZ2UnKQogICAgaWYgKGhvbWUpIHsKICAgICAgZnMubWtkaXJTeW5jKGRpciwgeyByZWN1cnNpdmU6IHRydWUgfSkKICAgICAgZnMud3JpdGVGaWxlU3luYygKICAgICAgICBwYXRoLmpvaW4oZGlyLCAndXBkYXRlLXN0YXRlLmpzb24nKSwKICAgICAgICBKU09OLnN0cmluZ2lmeSh7IHN0YXR1czogJ2ZhaWxlZCcsIGVycm9yOiByZWFzb24sIGF0OiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkgfSksCiAgICAgICkKICAgIH0KICB9IGNhdGNoIHsgLyog54q25oCB5YaZ5LiN6L+b5Lmf5LiN6IO95oum5L2P6YCA5Ye6ICovIH0KICBjb25zb2xlLmVycm9yKHJlYXNvbikKICBwcm9jZXNzLmV4aXQoMikKfQoKaWYgKCFob21lIHx8ICFyZXBvKSB7CiAgYmFpbCgn55So5rOV5LiN5a+577ya6ZyA6KaBIDxob21lPiA8cmVwb0Rpcj4gW2VuZ2luZVJvb3RdJyArIChob21lID8gJ++8iOe8uuS7k+W6k+ebruW9le+8jOWPr+iDveS4jeaYryBnaXQg5YWL6ZqG6KOF55qE77yJJyA6ICcnKSkKfQoKLy8gZW5naW5lUm9vdCDlhYHorrjkuI3kvKDvvJrlvJXmk47kvqcgY29uZmlnLmFpUm9vdCDluLjluLjmmK/nqbrnmoTvvIjlrp7mtYvlm6DmraQgd29ya2VyIOavj+asoemDveS7pQovLyDjgIzlj4LmlbDkuI3lr7njgI3pgIDlh7rvvIznlYzpnaLkuIrnnIvotbfmnaXlsLHmmK/jgIzor7TlnKjlkI7lj7Dmm7TmlrDvvIzph43lkK/ov5jmmK/ogIHniYjmnKzjgI3vvInjgIIKLy8g5LiN5Lyg5bCx5LuO5byV5pOO6Ieq6Lqr55qE5YyF55uu5b2V5o6o5pat77yM6Lef5o+S5Lu25YW25L2Z6YOo5YiG55So55qE5piv5ZCM5LiA5Liq5YWl5Y+j44CCCmxldCByb290ID0gcm9vdEFyZyB8fCAnJwppZiAoIXJvb3QpIHsKICB0cnkgewogICAgY29uc3QgaGVyZSA9IHBhdGguZGlybmFtZShuZXcgVVJMKGltcG9ydC5tZXRhLnVybCkucGF0aG5hbWUpCiAgICBjb25zdCBjb3JlID0gYXdhaXQgaW1wb3J0KHBhdGguam9pbihoZXJlLCAnbGliJywgJ2NvcmUubWpzJykpCiAgICByb290ID0gY29yZS5kZXRlY3RSb290KCkKICB9IGNhdGNoIHsKICAgIHJvb3QgPSAnJwogIH0KfQppZiAoIXJvb3QpIHsKICAvLyDotbAgYmFpbO+8muWug+S8muWFiOaKiiBzdGF0dXM6J2ZhaWxlZCcg5YaZ6L+bIHVwZGF0ZS1zdGF0ZS5qc29uIOWGjemAgOWHuuOAggogIC8vIOS7peWJjei/memHjOWPqiBjb25zb2xlLmVycm9yICsgZXhpdCAy77yM54q25oCB5paH5Lu26L+Y5YGc5Zyo5ZCv5Yqo5pa55YaZ55qEICdydW5uaW5nJ++8jAogIC8vIOmdouadv+eahOOAjOabtOaWsOOAjeaMiemSruimgeetiSAxMCDliIbpkp/otoXml7bmiY3kvJrlm57mnaXjgIIKICBiYWlsKCfmjqjmlq3kuI3lh7rlvJXmk47nm67lvZXvvIjnrKzkuInkuKrlj4LmlbDmsqHnu5nvvIzoh6rliqjmjqLmtYvkuZ/lpLHotKXvvIknKQp9Cgpjb25zdCBSRVBPID0gJ05BTkE3TUkwL2RzaC1wdXJnZS1nbycKY29uc3QgVEFSQkFMTCA9IGBodHRwczovL2NvZGVsb2FkLmdpdGh1Yi5jb20vJHtSRVBPfS90YXIuZ3ovcmVmcy9oZWFkcy9tYWluYApjb25zdCBzdGF0ZVBhdGggPSBwYXRoLmpvaW4oaG9tZSwgJ2RzaC1wdXJnZScsICd1cGRhdGUtc3RhdGUuanNvbicpCmNvbnN0IGxvZ1BhdGggPSBwYXRoLmpvaW4oaG9tZSwgJ2RzaC1wdXJnZScsICdzZXR0bGUubG9nJykKY29uc3QgTE9HX01BWCA9IDY0ICogMTAyNApjb25zdCB0MCA9IERhdGUubm93KCkKCmZ1bmN0aW9uIGxvZyhzdGVwLCBkZXRhaWwsIGV4dHJhKSB7CiAgY29uc3QgbGluZSA9IEpTT04uc3RyaW5naWZ5KHsgYXQ6IG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKSwgc3RlcCwgZGV0YWlsLCBtczogRGF0ZS5ub3coKSAtIHQwLCAuLi5leHRyYSB9KSArICdcbicKICB0cnkgewogICAgZnMubWtkaXJTeW5jKHBhdGguZGlybmFtZShsb2dQYXRoKSwgeyByZWN1cnNpdmU6IHRydWUgfSkKICAgIGZzLmFwcGVuZEZpbGVTeW5jKGxvZ1BhdGgsIGxpbmUpCiAgICBjb25zdCBzdCA9IGZzLnN0YXRTeW5jKGxvZ1BhdGgpCiAgICBpZiAoc3Quc2l6ZSA+IExPR19NQVgpIHsKICAgICAgY29uc3QgYnVmID0gZnMucmVhZEZpbGVTeW5jKGxvZ1BhdGgpCiAgICAgIC8vIOaMieihjOegje+8jOS4jeaMieWtl+iKguegje+8muaXpeW/l+eahOWlkee6puaYr+OAjOS4gOihjOS4gOadoSBKU09O44CN77yMCiAgICAgIC8vIOS7juWtl+iKguS4reeCueWIh+W8gOS8muiuqemmluihjOWPmOaIkOWNiuaIqu+8jOaVtOS7veaXpeW/l+S4jeWGjeiDveiiq+mAkOihjOino+aekOOAggogICAgICBjb25zdCBsaW5lcyA9IGJ1Zi50b1N0cmluZygndXRmOCcpLnNwbGl0KCdcbicpLmZpbHRlcihCb29sZWFuKQogICAgICBjb25zdCBrZWVwID0gW10KICAgICAgbGV0IGJ5dGVzID0gMAogICAgICBmb3IgKGxldCBpID0gbGluZXMubGVuZ3RoIC0gMTsgaSA+PSAwOyBpLS0pIHsKICAgICAgICBieXRlcyArPSBCdWZmZXIuYnl0ZUxlbmd0aChsaW5lc1tpXSwgJ3V0ZjgnKSArIDEKICAgICAgICBpZiAoYnl0ZXMgPiBidWYubGVuZ3RoIC8gMikgYnJlYWsKICAgICAgICBrZWVwLnVuc2hpZnQobGluZXNbaV0pCiAgICAgIH0KICAgICAgZnMud3JpdGVGaWxlU3luYyhsb2dQYXRoLCBrZWVwLmxlbmd0aCA/IGtlZXAuam9pbignXG4nKSArICdcbicgOiAnJykKICAgIH0KICB9IGNhdGNoIHsKICAgIC8qIOaXpeW/l+WGmeS4jei/m+S4jeW9seWTjeW5sua0uyAqLwogIH0KfQoKLyoqIOmdouadv+mdoOi/meS4quaWh+S7tuefpemBk+OAjOWQjuWPsOWcqOW5suS7gOS5iOOAjeOAgnN0YXR1czogcnVubmluZyAvIGRvbmUgLyBmYWlsZWTjgIIgKi8KZnVuY3Rpb24gc2V0U3RhdGUocGF0Y2gpIHsKICB0cnkgewogICAgZnMubWtkaXJTeW5jKHBhdGguZGlybmFtZShzdGF0ZVBhdGgpLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KQogICAgLy8g6Kej5p6Q5aSx6LSl5b2T5L2c44CM5rKh5pyJ5pen54q25oCB44CN57un57ut5YaZ77yM5LiN6KaB5pS+5byD5YaZ44CCCiAgICAvLyDku6XliY0gSlNPTi5wYXJzZSDmipvplJnkvJrooqvmlbTkuKogY2F0Y2gg5ZCe5o6J77yM5q2k5ZCO5q+P5qyhIHNldFN0YXRlIOmDveWksei0peKAlOKAlAogICAgLy8g54q25oCB5paH5Lu26YeM5rC46L+c5piv6YKj5q615Z2P5YaF5a6577yM6Z2i5p2/5pei55yL5LiN5Yiw44CM5q2j5Zyo5pu05paw44CN5Lmf55yL5LiN5Yiw5aSx6LSl5Y6f5Zug77yMCiAgICAvLyDogIzmjInpkq7lm6DkuLror7vkuI3liLDnirbmgIHnq4vliLvlj5jlm57lj6/ngrnvvIzlj6/og73otbfnrKzkuozkuKogd29ya2Vy44CCCiAgICBsZXQgcHJldiA9IHt9CiAgICB0cnkgewogICAgICBjb25zdCByYXcgPSBmcy5yZWFkRmlsZVN5bmMoc3RhdGVQYXRoLCAndXRmOCcpCiAgICAgIGNvbnN0IHBhcnNlZCA9IEpTT04ucGFyc2UocmF3KQogICAgICBpZiAocGFyc2VkICYmIHR5cGVvZiBwYXJzZWQgPT09ICdvYmplY3QnKSBwcmV2ID0gcGFyc2VkCiAgICB9IGNhdGNoIHsgcHJldiA9IHt9IH0KICAgIC8vIOWOn+WtkOWGme+8muWFiOWGmeS4tOaXtuaWh+S7tuWGjSByZW5hbWXjgILnm7TmjqUgd3JpdGVGaWxlU3luYyDooqvkuK3mlq3kvJrnlZnkuIvljYrmiKogSlNPTu+8jAogICAgLy8g6ICMIHJlYWRVcGRhdGVTdGF0ZSDlr7nljYrmiKogSlNPTiDov5Tlm54gbnVsbOKAlOKAlOmdouadv+S8muS7peS4uuOAjOS7juadpeayoeabtOaWsOi/h+OAjeOAggogICAgY29uc3QgdG1wID0gc3RhdGVQYXRoICsgJy50bXAtJyArIHByb2Nlc3MucGlkCiAgICBmcy53cml0ZUZpbGVTeW5jKHRtcCwgSlNPTi5zdHJpbmdpZnkoeyAuLi5wcmV2LCAuLi5wYXRjaCwgYXQ6IG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKSB9KSkKICAgIGZzLnJlbmFtZVN5bmModG1wLCBzdGF0ZVBhdGgpCiAgfSBjYXRjaCB7CiAgICAvKiDlhpnkuI3ov5vlsLHnrpfkuobvvIzml6Xlv5fph4zov5jmnIkgKi8KICB9Cn0KCmZ1bmN0aW9uIHJ1bihjd2QsIGNtZCwgYXJncywgdGltZW91dCA9IDYwXzAwMCkgewogIHJldHVybiBuZXcgUHJvbWlzZSgocmVzb2x2ZSkgPT4gewogICAgZXhlY0ZpbGUoY21kLCBhcmdzLCB7IGN3ZCwgdGltZW91dCwgbWF4QnVmZmVyOiA4ICogMTAyNCAqIDEwMjQgfSwgKGVycm9yLCBzdGRvdXQsIHN0ZGVycikgPT4gewogICAgICByZXNvbHZlKHsKICAgICAgICBjb2RlOiBlcnJvciA/ICh0eXBlb2YgZXJyb3IuY29kZSA9PT0gJ251bWJlcicgPyBlcnJvci5jb2RlIDogMSkgOiAwLAogICAgICAgIG91dDogU3RyaW5nKHN0ZG91dCB8fCAnJyksCiAgICAgICAgZXJyOiBTdHJpbmcoc3RkZXJyIHx8IChlcnJvciAmJiBlcnJvci5tZXNzYWdlKSB8fCAnJyksCiAgICAgIH0pCiAgICB9KQogIH0pCn0KCmNvbnN0IHJlYWRWZXJzaW9uID0gKGRpcikgPT4gewogIHRyeSB7CiAgICByZXR1cm4gU3RyaW5nKEpTT04ucGFyc2UoZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihkaXIsICdwYWNrYWdlLmpzb24nKSwgJ3V0ZjgnKSkudmVyc2lvbiB8fCAnJykKICB9IGNhdGNoIHsKICAgIHJldHVybiAnJwogIH0KfQoKLy8ga2luZCDmmK/nu5nmjpLpmpznlKjnmoTliIbnsbvvvIhvbGRfbm9kZSAvIGRvd25sb2FkX2ZhaWxlZCAvIOKApu+8ie+8jOS8muWGmei/myB1cGRhdGUtc3RhdGUuanNvbiDnmoQgZXJyb3JLaW5k77ybCi8vIOeVjOmdouWPquaYvuekuiByZWFzb27vvIzkvYbnlKjmiLfmnaXmiqXpl67popjml7bmiJHku6zog73kuIDnnLznnIvlh7rmmK/lk6rkuIDnsbvjgIIKLy8g5Lul5YmN6L+Z5Liq5Ye95pWw5Y+q5pS25LiA5Liq5Y+C5pWw77yM6LCD55So5aSE5Lyg55qE56ys5LqM5Y+C5pWw6KKr6buY6buY5Lii5o6J77yM562J5LqO5YiG57G75LuO5p2l5rKh55Sf5pWI6L+H44CCCi8vIOW9kuaho+WFnOW6leeUqOeahOS4tOaXtuebruW9leOAguaUvuaooeWdl+e6p+aYr+S4uuS6huiuqSBmYWlsKCkg6IO95riF5o6J5a6D4oCU4oCUCi8vIOS7peWJjeWug+WPquWcqCBmYWxsYmFjayDliIbmlK/ph4zlsYDpg6jlrprkuYnvvIzlpLHotKXmiJbooqvmnYDnmoTot6/lvoTpg73kuI3kvJrliKDvvIwKLy8g5q+P5pu05paw5aSx6LSl5LiA5qyh5bCx5ZyoIC90bXAg55WZ5LiA5Lu9IDYwMCBLQiDnmoTlvZLmoaMgKyDop6PljIXnm67lvZXjgIIKbGV0IHdvcmtUbXAgPSAnJwoKY29uc3QgY2xlYW51cFRtcCA9ICgpID0+IHsKICBpZiAoIXdvcmtUbXApIHJldHVybgogIHRyeSB7IGZzLnJtU3luYyh3b3JrVG1wLCB7IHJlY3Vyc2l2ZTogdHJ1ZSwgZm9yY2U6IHRydWUgfSkgfSBjYXRjaCB7IC8qIOa4heS4jeaOieS4jeW9seWTjee7k+aenCAqLyB9CiAgd29ya1RtcCA9ICcnCn0KCmNvbnN0IGZhaWwgPSAocmVhc29uLCBraW5kKSA9PiB7CiAgbG9nKCdmYWlsJywgJ2Fib3J0JywgeyByZWFzb24sIGtpbmQ6IGtpbmQgfHwgJycgfSkKICBjbGVhbnVwVG1wKCkKICBzZXRTdGF0ZSh7IHN0YXR1czogJ2ZhaWxlZCcsIGVycm9yOiBTdHJpbmcocmVhc29uKS5zbGljZSgwLCAxNjApLCBlcnJvcktpbmQ6IGtpbmQgfHwgJycgfSkKICBwcm9jZXNzLmV4aXQoMSkKfQoKY29uc3QgYmVmb3JlID0gcmVhZFZlcnNpb24ocmVwbykKc2V0U3RhdGUoeyBzdGF0dXM6ICdydW5uaW5nJywgZnJvbTogYmVmb3JlLCB0bzogJycsIGVycm9yOiAnJyB9KQpsb2coJ3N0YXJ0JywgJ2VudGVyJywgeyBob21lLCByZXBvLCByb290LCBiZWZvcmUgfSkKCi8vIDEuIOaOoue9ke+8mmdpdGh1Yi5jb20g6YCa5omN5YC85b6X6K+VIGdpdCBwdWxs77yM5ZCm5YiZ55u05o6l6LWw5b2S5qGj77yI55yB5Y2B5Yeg56eS5bmy562J77yJCgpjb25zdCBuZXRPayA9IGF3YWl0IHByb2JlR2l0aHViKCkKbG9nKCdwcm9iZScsIG5ldE9rID8gJ29rJyA6ICd1bnJlYWNoYWJsZScsIHsgY29kZTogbmV0T2sgPyAnb2snIDogJ2ZhaWwnIH0pCmxldCB2aWEgPSAnJwppZiAobmV0T2spIHsKICBjb25zdCBwdWxsID0gYXdhaXQgcnVuKHJlcG8sICdnaXQnLCBbJ3B1bGwnLCAnLS1mZi1vbmx5J10sIDI1XzAwMCkKICBsb2coJ3B1bGwnLCBwdWxsLmNvZGUgPT09IDAgPyAnb2snIDogJ2ZhaWxlZCcsIHsgY29kZTogcHVsbC5jb2RlLCBlcnI6IFN0cmluZyhwdWxsLmVyciB8fCAnJykuc2xpY2UoMCwgMTIwKSB9KQogIGlmIChwdWxsLmNvZGUgPT09IDApIHZpYSA9ICdnaXQnCn0KCmlmICghdmlhKSB7CiAgLy8g5b2S5qGj6KaG55uW5LmL5YmN5b+F6aG756Gu6K6k5bel5L2c5Yy65bmy5YeA4oCU4oCU5ZCm5YiZ5Lya5oqK55So5oi35rKh5o+Q5Lqk55qE5pS55Yqo5Yay5o6JCiAgY29uc3QgZGlydHkgPSBhd2FpdCBydW4ocmVwbywgJ2dpdCcsIFsnc3RhdHVzJywgJy0tcG9yY2VsYWluJywgJy0tdW50cmFja2VkLWZpbGVzPW5vJ10sIDE1XzAwMCkKICBpZiAoZGlydHkub3V0LnRyaW0oKSkgZmFpbCgn5LuT5bqT5pyJ5pys5Zyw5pS55Yqo77yM5YWIIGNvbW1pdCDmiJYgc3Rhc2gnKQogIGNvbnN0IHRtcCA9ICcvdG1wL2RzaHB1cmdlLXVwZGF0ZS0nICsgRGF0ZS5ub3coKQogIHdvcmtUbXAgPSB0bXAKICBjb25zdCB0Z3ogPSB0bXAgKyAnL3JlcG8udGd6JwogIGZzLm1rZGlyU3luYyh0bXAsIHsgcmVjdXJzaXZlOiB0cnVlIH0pCgogIC8vIOS4i+i9vei/meWNiuauteaUtuWcqCBsaWIvdW5wYWNrLXJlcG8uanMg6YeM77yM5ZKM6Z2i5p2/5pu05paw6YKj5p2h6Lev5YWx55So44CCCiAgLy8g5Lul5YmN5Lik6L655ZCE5YaZ5LiA5Lu977yM6LaF5pe25bey57uP5LiN5LiA6Ie077yINDAgdnMgNjAg56eS77yJ77yMbm9kZSDniYjmnKzmo4Dmn6XkuZ/lj6rmnInkuIDovrnluKbliIbnsbvjgIIKICB0cnkgewogICAgY29uc3QgZGwgPSBhd2FpdCBkb3dubG9hZEFyY2hpdmUoeyB1cmw6IFRBUkJBTEwsIGRlc3Q6IHRneiB9KQogICAgbG9nKCdkb3dubG9hZCcsICdvaycsIHsgYnl0ZXM6IGRsLmJ5dGVzIH0pCiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIGNvbnN0IG1zZyA9IFN0cmluZygoZXJyb3IgJiYgZXJyb3IubWVzc2FnZSkgfHwgZXJyb3IpCiAgICAvLyBub2RlIOWkquiAgeW9kuWIsCBvbGRfbm9kZe+8mmluc3RhbGwuc2gg6K6k6L+Z5Liq5YiG57G75Lya5o+Q56S65Y2H57qnIG5vZGXvvIwKICAgIC8vIOiAjOS4jeaYr+esvOe7n+ivtOOAjOajgOafpee9kee7nOOAjeKAlOKAlOmCo+enjeaPkOekuuS4i+eUqOaIt+awuOi/nOS/ruS4jeWlveOAggogICAgaWYgKC9ub2RlIOWkquiAgS8udGVzdChtc2cpKSBmYWlsKG1zZyArICfjgILlvZPliY3vvJonICsgcHJvY2Vzcy52ZXJzaW9uLCAnb2xkX25vZGUnKQogICAgLy8g5LygIGVycm9yS2luZO+8mmluc3RhbGwuc2gg5ZKM6Z2i5p2/5oyJ6L+Z5Liq5YiG57G757uZ5LiN5ZCM5bu66K6u77yMCiAgICAvLyDkuI3kvKDnmoTor53lroPku6zlj6rog73nnIvliLDnqbrlrZfnrKbkuLLvvIzkuIDlvovlm57jgIzmo4Dmn6XnvZHnu5zjgI3igJTigJTno4Hnm5jmu6HjgIHmsqHmnYPpmZDkuZ/ov5nkuYjor7TjgIIKICAgIGNvbnN0IGtpbmQgPSAvRU5PU1BDfEVGQklHfG5vIHNwYWNlL2kudGVzdChtc2cpID8gJ2Rpc2tfZnVsbCcKICAgICAgOiAvRUFDQ0VTfEVQRVJNfEVST0ZTL2kudGVzdChtc2cpID8gJ25vX3Blcm1pc3Npb24nCiAgICAgIDogJ2Rvd25sb2FkX2ZhaWxlZCcKICAgIGZhaWwoJ+S4i+i9veS7k+W6k+W9kuaho+Wksei0pe+8iCcgKyBtc2cuc2xpY2UoMCwgNjApICsgJ++8ieOAguajgOafpee9kee7nOWQjumHjeivleOAgicsIGtpbmQpCiAgfQoKICAvLyDop6PljIUr6KaG55uW5Lqk57uZIGxpYi91bnBhY2stcmVwby5qc++8iOWGhemDqOiwgyBwYXRjaGVzL2xpYi9yZXBsYWNlLXJlcG8uc2jvvInvvJoKICAvLyDlroPlhYjpk7rmlrDnmoTjgIHlho3liKDlpJrkvZnnmoTvvIzkuK3pgJTooqvmiZPmlq3kuZ/kuI3kvJrnlZnkuIvnqbrku5PlupPvvIwuZ2l0IOS4jiBub2RlX21vZHVsZXMg5LiA5qaC5LiN5Yqo44CCCiAgLy8g5Lul5YmN6L+Z5q615ZyoIHVwZGF0ZS13b3JrZXIg5ZKMIGRzaGdvLmpzIOWQhOacieS4gOS7veOAgei/mOWIhuWPiei/h++8jOeOsOWcqOaUtuWcqOS4gOWkhOOAggogIC8vIOazqOaEj+S8oOeahOaYryByZXBv77yI5o+S5Lu25LuT5bqT77yJ77yM5LiN5piv5byV5pOO55uu5b2V4oCU4oCUCiAgLy8g5Lyg6ZSZ5Lya5oqK5pW05Liq5o+S5Lu25LuT5bqT6ZO66L+bIEBkZWVwc2Vlay1haS/vvIzlrp7mtYvov4fkuIDmrKHvvIzlvJXmk47nm67lvZXooqvmsaHmn5MgMTIg6aG544CCCiAgLy8g5Lyg5pys5Zyw54mI5pys5b2T5bqV57q/77ya6Kej5Ye65p2l55qE5q+U5a6D5L2O5bCx5Lit5q2i77yM5LiN6KaB6KaG55uW5oiQ6ZmN57qnCiAgY29uc3Qgc2NyaXB0ID0gdW5wYWNrU2NyaXB0KHsgdGd6LCB0bXAsIGRlc3Q6IHJlcG8sIG1pblZlcnNpb246IGJlZm9yZSB9KQogIGNvbnN0IGZiID0gYXdhaXQgcnVuKHJlcG8sICdzaCcsIFsnLWMnLCBzY3JpcHRdLCAxMjBfMDAwKQogIGxvZygnZmFsbGJhY2snLCBmYi5jb2RlID09PSAwID8gJ29rJyA6ICdmYWlsZWQnLCB7IGNvZGU6IGZiLmNvZGUsIGVycjogU3RyaW5nKGZiLmVyciB8fCAnJykuc2xpY2UoMCwgMTIwKSB9KQogIGlmIChmYi5jb2RlICE9PSAwKSBmYWlsKCfkuIvovb3miJbopobnm5blpLHotKXvvJonICsgU3RyaW5nKGZiLmVyciB8fCBmYi5vdXQgfHwgJycpLnNsaWNlKDAsIDgwKSkKICB2aWEgPSAndGFyYmFsbCcKICAvLyDmiJDlip/kuZ/opoHmuIXvvJrop6PljIXnm67lvZXph4zmmK/mlbTku73ku5PlupPlia/mnKzvvIznlZnnnYDlj6rmmK/ljaDnqbrpl7QKICBjbGVhbnVwVG1wKCkKfQoKY29uc3QgYWZ0ZXIgPSByZWFkVmVyc2lvbihyZXBvKQpzZXRTdGF0ZSh7IHN0YXR1czogJ3J1bm5pbmcnLCBmcm9tOiBiZWZvcmUsIHRvOiBhZnRlciwgdmlhIH0pCmxvZygnZG93bmxvYWRlZCcsICdvaycsIHsgdmlhLCBiZWZvcmUsIGFmdGVyIH0pCgovLyAyLiDmlLblsL7vvJrlhbPms6jlhaUg4oaSIOi/mOWOn+ihpeS4gSDihpIg5oyJ5paw54mI5pys6YeN5omTIOKGkiDlkIzmraXljp/nlJ/nm67lvZUg4oaSIOaBouWkjeazqOWFpQpsZXQgbW9kcyA9IG51bGwKdHJ5IHsKICBjb25zdCBoZXJlID0gcGF0aC5kaXJuYW1lKG5ldyBVUkwoaW1wb3J0Lm1ldGEudXJsKS5wYXRobmFtZSkKICBtb2RzID0gewogICAgb3BzOiBhd2FpdCBpbXBvcnQocGF0aC5qb2luKGhlcmUsICcuLicsICdsaWInLCAnb3BzLmpzJykpLAogICAgc3luYzogYXdhaXQgaW1wb3J0KHBhdGguam9pbihoZXJlLCAnLi4nLCAnbGliJywgJ3N5bmMuanMnKSksCiAgICBzdGF0ZTogYXdhaXQgaW1wb3J0KHBhdGguam9pbihoZXJlLCAnLi4nLCAnbGliJywgJ3N0YXRlLmpzJykpLAogICAgcHJlcGFyZTogYXdhaXQgaW1wb3J0KHBhdGguam9pbihoZXJlLCAnLi4nLCAnbGliJywgJ3ByZXBhcmUuanMnKSksCiAgfQp9IGNhdGNoIChlcnJvcikgewogIGZhaWwoJ+WKoOi9veaPkuS7tuaooeWdl+Wksei0pe+8micgKyBTdHJpbmcoZXJyb3IgJiYgZXJyb3IubWVzc2FnZSkuc2xpY2UoMCwgODApKQp9CgovLyDlj6rnlZnov5nooYznlKjliLDnmoTvvJvlhbbkvZnop6PmnoTvvIhwYXRjaFJldmVydC9wYXRjaEFwcGx5L3N5bmNOYXRpdmUvc2V0RW5hYmxlZO+8iQovLyDlt7Lnu4/mkKzov5sgbGliL3NldHRsZS1zdGVwcy5tanPvvIznlZnnnYDkvJrlj5jmiJDjgIznnIvnnYDlnKjnlKjjgIHlhbblrp7msqHkurrosIPjgI3nmoTmrbvlj5jph4/jgIIKY29uc3QgeyByZWFkU3RhdGUgfSA9IG1vZHMuc3RhdGUKCmxldCB3YXNPbiA9IHRydWUKdHJ5IHsKICB3YXNPbiA9IHJlYWRTdGF0ZShob21lKS5lbmFibGVkICE9PSBmYWxzZQp9IGNhdGNoIHsKICB3YXNPbiA9IHRydWUKfQoKLy8g5pS25bC+5YWt5q2l57uf5LiA6LWwIGxpYi9zZXR0bGUtc3RlcHMubWpzIOKAlOKAlCDlkowgc2V0dGxlLm1qcyDlhbHnlKjlkIzkuIDku73jgIIKLy8g5Lul5YmN5Lik5aSE5ZCE5YaZ5LiA6YGN44CB5Y+q5pyJ6L+Z6YeM5bimIHRvcFVw77yM5LqO5piv44CM54K55oyJ6ZKu6IO96KGl5aSH5Lu944CB6LeRIGluc3RhbGwuc2gg5LiN6IO944CN77yMCi8vIOWQjOS4gOWPsOacuuWZqOS4pOadoei3r+e7k+aenOS4jeWQjOOAggovLyDkuI3og73lpI3nlKjkuIrpnaIgdHJ5IOWdl+mHjOeahCBoZXJl77yIY29uc3Qg5Zyo5Z2X5YaF77yJ77yM6L+Z6YeM6YeN566X5LiA5qyh6Lev5b6E44CCCi8vIOi/meS4qiBpbXBvcnQg5b+F6aG75YyFIHRyee+8muS4iumdoiBtb2RzIOmCo+aute+8iDIxOC0yMjEg6KGM77yJ5bCx5pyJIHRyee+8jAovLyDogIzov5nph4zmsqHmnInjgILlroPkuIDml6blpLHotKXvvIjmlofku7bnvLrlpLHjgIHmlrDku6PnoIHor63ms5XplJnjgIHno4Hnm5jor7vkuI3lh7rmnaXvvInvvIwKLy8g5byC5bi455u05o6l5oqb5Ye6IHdvcmtlcu+8jOi/m+eoi+ayoeS6huS9hueKtuaAgei/mOWBnOWcqCBydW5uaW5n4oCU4oCUCi8vIOmdouadv+eahOOAjOabtOaWsOOAjeaMiemSruimgeetiSAxMCDliIbpkp/otoXml7bmiY3lm57mnaXjgIIKbGV0IHByb2JsZW1zID0gW10KdHJ5IHsKICBjb25zdCB7IHJ1blNldHRsZVN0ZXBzIH0gPSBhd2FpdCBpbXBvcnQoCiAgICBwYXRoLmpvaW4ocGF0aC5kaXJuYW1lKG5ldyBVUkwoaW1wb3J0Lm1ldGEudXJsKS5wYXRobmFtZSksICdsaWInLCAnc2V0dGxlLXN0ZXBzLm1qcycpLAogICkKICBjb25zdCByZXMgPSBhd2FpdCBydW5TZXR0bGVTdGVwcyh7CiAgICBob21lLCByb290LCB3YXNPbiwKICAgIG9wczogbW9kcy5vcHMsIHN5bmM6IG1vZHMuc3luYywgc3RhdGU6IG1vZHMuc3RhdGUsCiAgICBwcmVwYXJlOiBtb2RzLnByZXBhcmUsICAgLy8g5Y+q5pyJ6L+Z5p2h6Lev5b6E6KGl5aSH5Lu977ya5a6D6LeR5Zyo44CM5ouJ5a6M5paw5Luj56CB44CB6L+Y5rKh6L+Y5Y6f44CN55qE5pe25Yi7CiAgICBsb2csCiAgfSkKICBwcm9ibGVtcyA9IEFycmF5LmlzQXJyYXkocmVzPy5wcm9ibGVtcykgPyByZXMucHJvYmxlbXMgOiBbXQp9IGNhdGNoIChlcnJvcikgewogIHByb2JsZW1zID0gWyfmlLblsL7msqHot5HotbfmnaXvvJonICsgU3RyaW5nKGVycm9yPy5tZXNzYWdlIHx8IGVycm9yKS5zbGljZSgwLCA2MCldCiAgbG9nKCdzZXR0bGUnLCAnZmFpbGVkJywgeyBlcnJvcjogU3RyaW5nKGVycm9yPy5tZXNzYWdlIHx8IGVycm9yKS5zbGljZSgwLCAxMjApIH0pCn0KCnNldFN0YXRlKHsKICBzdGF0dXM6IHByb2JsZW1zLmxlbmd0aCA/ICdkb25lLXdpdGgtcHJvYmxlbXMnIDogJ2RvbmUnLAogIGZyb206IGJlZm9yZSwKICB0bzogYWZ0ZXIgfHwgYmVmb3JlLAogIHZpYSwKICBwcm9ibGVtcywKfSkKbG9nKCdkb25lJywgcHJvYmxlbXMubGVuZ3RoID8gJ3dpdGgtcHJvYmxlbXMnIDogJ2NsZWFuJywgeyBwcm9ibGVtcywgZnJvbTogYmVmb3JlLCB0bzogYWZ0ZXIgfSkKcHJvY2Vzcy5leGl0KHByb2JsZW1zLmxlbmd0aCA/IDEgOiAwKQo=
+#!/usr/bin/env node
+// 后台更新：拉取/下载新代码，覆盖仓库，再做收尾（还原补丁、按新版本重打、同步原生目录）。
+//
+// 为什么整个更新都要挪出引擎进程：
+//   实测「点更新 → App 显示正在拉取 → 一会儿弹未完成」。拉取、下载、覆盖、重打补丁
+//   加起来少则十几秒、多则半分钟，全在引擎进程里跑，超过界面对按钮的等待上限就弹未完成。
+//   这里把它整个丢给独立进程，引擎侧只负责「起进程 + 立刻回话」，绝不会超时。
+//
+// 用法：node update-worker.mjs <home> <repoDir> <engineRoot>
+//   home       DSH_HOME
+//   repoDir    插件仓库目录（读版本号、跑 git pull）
+//   engineRoot 引擎包目录（@deepseek-ai 的上一层，补丁打在这里）
+// 进度写两个文件，面板和人都能看：
+//   ~/.dsh/dsh-purge/update-state.json  面板读它显示「正在后台更新…」
+//   ~/.dsh/dsh-purge/settle.log         每一步的时间戳，卡住了能看出停在哪
+import fs from 'node:fs'
+import path from 'node:path'
+import { probeGithub } from '../lib/netprobe.js'
+import { unpackScript, downloadArchive } from '../lib/unpack-repo.js'
+import { execFile } from 'node:child_process'
+
+const [home, repo, rootArg] = process.argv.slice(2)
+
+/**
+ * 退出前先把「我失败了」写进状态文件。
+ *
+ * 以前这里的参数校验直接 process.exit(2)，状态文件还停在启动方写的 'running'——
+ * 于是面板的「更新」按钮永远不出现（它只在 !isUpdating 时才显示），
+ * 用户会看到按钮一直是「重读」，点多少次都没用，重启 App 也没用。
+ */
+function bail(reason) {
+  try {
+    const dir = path.join(home || process.env.DSH_HOME || '', 'dsh-purge')
+    if (home) {
+      fs.mkdirSync(dir, { recursive: true })
+      fs.writeFileSync(
+        path.join(dir, 'update-state.json'),
+        JSON.stringify({ status: 'failed', error: reason, at: new Date().toISOString() }),
+      )
+    }
+  } catch { /* 状态写不进也不能拦住退出 */ }
+  console.error(reason)
+  process.exit(2)
+}
+
+if (!home || !repo) {
+  bail('用法不对：需要 <home> <repoDir> [engineRoot]' + (home ? '（缺仓库目录，可能不是 git 克隆装的）' : ''))
+}
+
+// engineRoot 允许不传：引擎侧 config.aiRoot 常常是空的（实测因此 worker 每次都以
+// 「参数不对」退出，界面上看起来就是「说在后台更新，重启还是老版本」）。
+// 不传就从引擎自身的包目录推断，跟插件其余部分用的是同一个入口。
+let root = rootArg || ''
+if (!root) {
+  try {
+    const here = path.dirname(new URL(import.meta.url).pathname)
+    const core = await import(path.join(here, 'lib', 'core.mjs'))
+    root = core.detectRoot()
+  } catch {
+    root = ''
+  }
+}
+if (!root) {
+  // 走 bail：它会先把 status:'failed' 写进 update-state.json 再退出。
+  // 以前这里只 console.error + exit 2，状态文件还停在启动方写的 'running'，
+  // 面板的「更新」按钮要等 10 分钟超时才会回来。
+  bail('推断不出引擎目录（第三个参数没给，自动探测也失败）')
+}
+
+const REPO = 'NANA7MI0/dsh-purge-go'
+const TARBALL = `https://codeload.github.com/${REPO}/tar.gz/refs/heads/main`
+const statePath = path.join(home, 'dsh-purge', 'update-state.json')
+const logPath = path.join(home, 'dsh-purge', 'settle.log')
+const LOG_MAX = 64 * 1024
+const t0 = Date.now()
+
+function log(step, detail, extra) {
+  const line = JSON.stringify({ at: new Date().toISOString(), step, detail, ms: Date.now() - t0, ...extra }) + '\n'
+  try {
+    fs.mkdirSync(path.dirname(logPath), { recursive: true })
+    fs.appendFileSync(logPath, line)
+    const st = fs.statSync(logPath)
+    if (st.size > LOG_MAX) {
+      const buf = fs.readFileSync(logPath)
+      // 按行砍，不按字节砍：日志的契约是「一行一条 JSON」，
+      // 从字节中点切开会让首行变成半截，整份日志不再能被逐行解析。
+      const lines = buf.toString('utf8').split('\n').filter(Boolean)
+      const keep = []
+      let bytes = 0
+      for (let i = lines.length - 1; i >= 0; i--) {
+        bytes += Buffer.byteLength(lines[i], 'utf8') + 1
+        if (bytes > buf.length / 2) break
+        keep.unshift(lines[i])
+      }
+      fs.writeFileSync(logPath, keep.length ? keep.join('\n') + '\n' : '')
+    }
+  } catch {
+    /* 日志写不进不影响干活 */
+  }
+}
+
+/** 面板靠这个文件知道「后台在干什么」。status: running / done / failed。 */
+function setState(patch) {
+  try {
+    fs.mkdirSync(path.dirname(statePath), { recursive: true })
+    // 解析失败当作「没有旧状态」继续写，不要放弃写。
+    // 以前 JSON.parse 抛错会被整个 catch 吞掉，此后每次 setState 都失败——
+    // 状态文件里永远是那段坏内容，面板既看不到「正在更新」也看不到失败原因，
+    // 而按钮因为读不到状态立刻变回可点，可能起第二个 worker。
+    let prev = {}
+    try {
+      const raw = fs.readFileSync(statePath, 'utf8')
+      const parsed = JSON.parse(raw)
+      if (parsed && typeof parsed === 'object') prev = parsed
+    } catch { prev = {} }
+    // 原子写：先写临时文件再 rename。直接 writeFileSync 被中断会留下半截 JSON，
+    // 而 readUpdateState 对半截 JSON 返回 null——面板会以为「从来没更新过」。
+    const tmp = statePath + '.tmp-' + process.pid
+    fs.writeFileSync(tmp, JSON.stringify({ ...prev, ...patch, at: new Date().toISOString() }))
+    fs.renameSync(tmp, statePath)
+  } catch {
+    /* 写不进就算了，日志里还有 */
+  }
+}
+
+function run(cwd, cmd, args, timeout = 60_000) {
+  return new Promise((resolve) => {
+    execFile(cmd, args, { cwd, timeout, maxBuffer: 8 * 1024 * 1024 }, (error, stdout, stderr) => {
+      resolve({
+        code: error ? (typeof error.code === 'number' ? error.code : 1) : 0,
+        out: String(stdout || ''),
+        err: String(stderr || (error && error.message) || ''),
+      })
+    })
+  })
+}
+
+const readVersion = (dir) => {
+  try {
+    return String(JSON.parse(fs.readFileSync(path.join(dir, 'package.json'), 'utf8')).version || '')
+  } catch {
+    return ''
+  }
+}
+
+// kind 是给排障用的分类（old_node / download_failed / …），会写进 update-state.json 的 errorKind；
+// 界面只显示 reason，但用户来报问题时我们能一眼看出是哪一类。
+// 以前这个函数只收一个参数，调用处传的第二参数被默默丢掉，等于分类从来没生效过。
+// 归档兜底用的临时目录。放模块级是为了让 fail() 能清掉它——
+// 以前它只在 fallback 分支里局部定义，失败或被杀的路径都不会删，
+// 每更新失败一次就在 /tmp 留一份 600 KB 的归档 + 解包目录。
+let workTmp = ''
+
+const cleanupTmp = () => {
+  if (!workTmp) return
+  try { fs.rmSync(workTmp, { recursive: true, force: true }) } catch { /* 清不掉不影响结果 */ }
+  workTmp = ''
+}
+
+const fail = (reason, kind) => {
+  log('fail', 'abort', { reason, kind: kind || '' })
+  cleanupTmp()
+  setState({ status: 'failed', error: String(reason).slice(0, 160), errorKind: kind || '' })
+  process.exit(1)
+}
+
+const before = readVersion(repo)
+setState({ status: 'running', from: before, to: '', error: '' })
+log('start', 'enter', { home, repo, root, before })
+
+// 1. 探网：github.com 通才值得试 git pull，否则直接走归档（省十几秒干等）
+
+const netOk = await probeGithub()
+log('probe', netOk ? 'ok' : 'unreachable', { code: netOk ? 'ok' : 'fail' })
+let via = ''
+if (netOk) {
+  const pull = await run(repo, 'git', ['pull', '--ff-only'], 25_000)
+  log('pull', pull.code === 0 ? 'ok' : 'failed', { code: pull.code, err: String(pull.err || '').slice(0, 120) })
+  if (pull.code === 0) via = 'git'
+}
+
+if (!via) {
+  // 归档覆盖之前必须确认工作区干净——否则会把用户没提交的改动冲掉
+  const dirty = await run(repo, 'git', ['status', '--porcelain', '--untracked-files=no'], 15_000)
+  if (dirty.out.trim()) fail('仓库有本地改动，先 commit 或 stash')
+  const tmp = '/tmp/dshpurge-update-' + Date.now()
+  workTmp = tmp
+  const tgz = tmp + '/repo.tgz'
+  fs.mkdirSync(tmp, { recursive: true })
+
+  // 下载这半段收在 lib/unpack-repo.js 里，和面板更新那条路共用。
+  // 以前两边各写一份，超时已经不一致（40 vs 60 秒），node 版本检查也只有一边带分类。
+  try {
+    const dl = await downloadArchive({ url: TARBALL, dest: tgz })
+    log('download', 'ok', { bytes: dl.bytes })
+  } catch (error) {
+    const msg = String((error && error.message) || error)
+    // node 太老归到 old_node：install.sh 认这个分类会提示升级 node，
+    // 而不是笼统说「检查网络」——那种提示下用户永远修不好。
+    if (/node 太老/.test(msg)) fail(msg + '。当前：' + process.version, 'old_node')
+    // 传 errorKind：install.sh 和面板按这个分类给不同建议，
+    // 不传的话它们只能看到空字符串，一律回「检查网络」——磁盘满、没权限也这么说。
+    const kind = /ENOSPC|EFBIG|no space/i.test(msg) ? 'disk_full'
+      : /EACCES|EPERM|EROFS/i.test(msg) ? 'no_permission'
+      : 'download_failed'
+    fail('下载仓库归档失败（' + msg.slice(0, 60) + '）。检查网络后重试。', kind)
+  }
+
+  // 解包+覆盖交给 lib/unpack-repo.js（内部调 patches/lib/replace-repo.sh）：
+  // 它先铺新的、再删多余的，中途被打断也不会留下空仓库，.git 与 node_modules 一概不动。
+  // 以前这段在 update-worker 和 dshgo.js 各有一份、还分叉过，现在收在一处。
+  // 注意传的是 repo（插件仓库），不是引擎目录——
+  // 传错会把整个插件仓库铺进 @deepseek-ai/，实测过一次，引擎目录被污染 12 项。
+  // 传本地版本当底线：解出来的比它低就中止，不要覆盖成降级
+  const script = unpackScript({ tgz, tmp, dest: repo, minVersion: before })
+  const fb = await run(repo, 'sh', ['-c', script], 120_000)
+  log('fallback', fb.code === 0 ? 'ok' : 'failed', { code: fb.code, err: String(fb.err || '').slice(0, 120) })
+  if (fb.code !== 0) fail('下载或覆盖失败：' + String(fb.err || fb.out || '').slice(0, 80))
+  via = 'tarball'
+  // 成功也要清：解包目录里是整份仓库副本，留着只是占空间
+  cleanupTmp()
+}
+
+const after = readVersion(repo)
+setState({ status: 'running', from: before, to: after, via })
+log('downloaded', 'ok', { via, before, after })
+
+// 2. 收尾：关注入 → 还原补丁 → 按新版本重打 → 同步原生目录 → 恢复注入
+let mods = null
+try {
+  const here = path.dirname(new URL(import.meta.url).pathname)
+  mods = {
+    ops: await import(path.join(here, '..', 'lib', 'ops.js')),
+    sync: await import(path.join(here, '..', 'lib', 'sync.js')),
+    state: await import(path.join(here, '..', 'lib', 'state.js')),
+    prepare: await import(path.join(here, '..', 'lib', 'prepare.js')),
+  }
+} catch (error) {
+  fail('加载插件模块失败：' + String(error && error.message).slice(0, 80))
+}
+
+// 只留这行用到的；其余解构（patchRevert/patchApply/syncNative/setEnabled）
+// 已经搬进 lib/settle-steps.mjs，留着会变成「看着在用、其实没人调」的死变量。
+const { readState } = mods.state
+
+let wasOn = true
+try {
+  wasOn = readState(home).enabled !== false
+} catch {
+  wasOn = true
+}
+
+// 收尾六步统一走 lib/settle-steps.mjs —— 和 settle.mjs 共用同一份。
+// 以前两处各写一遍、只有这里带 topUp，于是「点按钮能补备份、跑 install.sh 不能」，
+// 同一台机器两条路结果不同。
+// 不能复用上面 try 块里的 here（const 在块内），这里重算一次路径。
+// 这个 import 必须包 try：上面 mods 那段（218-221 行）就有 try，
+// 而这里没有。它一旦失败（文件缺失、新代码语法错、磁盘读不出来），
+// 异常直接抛出 worker，进程没了但状态还停在 running——
+// 面板的「更新」按钮要等 10 分钟超时才回来。
+let problems = []
+try {
+  const { runSettleSteps } = await import(
+    path.join(path.dirname(new URL(import.meta.url).pathname), 'lib', 'settle-steps.mjs'),
+  )
+  const res = await runSettleSteps({
+    home, root, wasOn,
+    ops: mods.ops, sync: mods.sync, state: mods.state,
+    prepare: mods.prepare,   // 只有这条路径补备份：它跑在「拉完新代码、还没还原」的时刻
+    log,
+  })
+  problems = Array.isArray(res?.problems) ? res.problems : []
+} catch (error) {
+  problems = ['收尾没跑起来：' + String(error?.message || error).slice(0, 60)]
+  log('settle', 'failed', { error: String(error?.message || error).slice(0, 120) })
+}
+
+setState({
+  status: problems.length ? 'done-with-problems' : 'done',
+  from: before,
+  to: after || before,
+  via,
+  problems,
+})
+log('done', problems.length ? 'with-problems' : 'clean', { problems, from: before, to: after })
+process.exit(problems.length ? 1 : 0)

@@ -1,1 +1,101 @@
-Ly8gZHNoLWdvLWNvbWJpbmVkLWlvcyAxLjMuMiDigJTigJQgaU9TIOiHquetvueJiOegtOeUsuWQiOW5tuWMhQovLwovLyAgIGxpYi9jb3JlLyAgIGRzaC1nby1wdXJnZSAwLjcuN++8muaPkOekuuivjeazqOWFpeWxgiArIHB1cmdlXyog5bel5YW3ICsgODcg5p2h6KGl5LiB6KGoCi8vICAgbGliLyAgICAgICAgZHNoLWdvLXVucmVzdHJpY3RlZCAxLjcuNzXvvJrkuInlpZcgYWdlbnQg6aKE6K6+44CB6Z2i5p2/44CB6Ieq5qOA44CB5byV5pOO6KGl5LiB5byV5pOOCi8vCi8vIOm7mOiupOWPquaciSBjb3JlIOeahOihpeS4geihqOS8muiiqyBhcHBsee+8m3VucmVzdHJpY3RlZCDnmoTooaXkuIHotbDlroPoh6rlt7HnmoTpnaLmnb8vQ0xJ77yM5LiN6Ieq5Yqo6LeR44CCCi8vIGlPUyDoh6rnrb7niYjpgILphY3vvJoKLy8gICDCtyDml6DlrZDov5vnqIsg4oCU4oCUIOihpeS4geWcqOi/m+eoi+WGhei3ke+8jGV4ZWNGaWxlIOebuOWFs+iwg+eUqOi1sOWFnOW6lQovLyAgIMK3IOW8leaTjuagkeaOoua1iyDigJTigJQg5byV5pOO5ZyoIDxBcHA+L0xpYnJhcnkvQXBwbGljYXRpb24gU3VwcG9ydC9kc2gtcnVudGltZS90cmVlL25vZGVfbW9kdWxlcy9AZGVlcHNlZWstYWkKLy8gICDCtyBEU0hfSE9NRSDlrZfpnaLph48g4oCU4oCUIOS4iua4uOWGmeatu+eahCAvcm9vdC8uZHNoIOWFqOmDqOaNouaIkOi/meWPsOacuuWZqOeahOecn+Wunui3r+W+hAovLyAgIMK3IGFuY2hvci1nYXRlIOenu+mZpCDigJTigJQgaU9TIOS4iuayoeacieivpeaWh+S7tu+8jOeVmeedgOaVtOadoee6oumYn+mihOiuvuS8miBicm9rZW4KLy8gICDCtyDooaXkuIHooajnm7jlr7not6/lvoQg4oCU4oCUIGNvcmUubWpzIOS4jiBwYXRjaGVzLmpzb24g55qE55u45a+55bGC57qn5oyJ5pys5biD5bGA5a+56b2QCi8vCi8vIOijhei9ve+8muWuv+S4u+aKiuacrOWMheS7pSBucG0g5YyF5b2i5byP5a6J6KOF5YiwIHByb2ZpbGUg55qEIG5vZGVfbW9kdWxlcy8g5LiL44CCCi8vIOmaj+WMheaWh+S7tu+8iGxpYi/jgIFwcmVzZXRzL+OAgWFzc2V0cy/jgIFjb3JkaXMucGF0Y2gueW1sIOetie+8iemaj+WuieijheiQveebmOOAggovLyDoi6XlhbbkuK3mnInmlofku7bnvLrlpLHmiJbniYjmnKzlgY/ml6fvvIzlhaXlj6PlnKggaW1wb3J0IOaXtuS7jiBwYXlsb2FkLnRneiDoh6rop6PljIXopobnm5booaXpvZAg4oCU4oCUCi8vIOino+WMheaYr+W5guetieeahO+8muavj+asoSBpbXBvcnQg6YO95oyJIHBheWxvYWQg55qE5YaF5a656YeN5YaZ5LiA6YGN77yM5L+d6K+B56OB55uY5LiK55qE5Luj56CB5LiOIHBheWxvYWQg5LiA6Ie044CCCmltcG9ydCBmcyBmcm9tICdub2RlOmZzJwppbXBvcnQgcGF0aCBmcm9tICdub2RlOnBhdGgnCmltcG9ydCB6bGliIGZyb20gJ25vZGU6emxpYicKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJwoKY29uc3QgaGVyZSA9IHBhdGguZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpCgovKioKICogcGF5bG9hZC50Z3og55qE5YCZ6YCJ5L2N572u44CCCiAqCiAqIFtpT1MtZml4XSDlj6rorqTljIXlhoXpgqPkuIDku73jgILkuIrmuLjov5jkvJrpgIDogIzljrvmib7jgIzlvZPliY3lt6XkvZznm67lvZXjgI3lkozjgIxEU0hfSE9NRSDlkIznuqfnmoQgd29ya3NwYWNl44CN77yMCiAqIOmCo+aYr+WNsemZqeadpea6kO+8muW8leaTjuWQr+WKqOaXtiBjd2Qg5bCx5piv5bel5L2c5Yy677yM5bel5L2c5Yy66YeM6Iul55WZ552A5LiA5Lu95pen55qEIHBheWxvYWQudGd677yM5o+S5Lu25Lya5ZyoCiAqIGltcG9ydCDpmLbmrrXmiormlbTkuKrljIXopobnm5bmiJDpgqPku73ml6flhoXlrrkg4oCU4oCUIOiHquaIkeaUueWGmeOAgeeJiOacrOa8guenu+OAgeihpeS4geihqOS4juS7o+eggeWvueS4jeS4iuOAggogKi8KZnVuY3Rpb24gcGF5bG9hZENhbmRpZGF0ZXMoKSB7CiAgcmV0dXJuIFtwYXRoLmpvaW4oaGVyZSwgJ3BheWxvYWQudGd6JyldCn0KCi8qKiBwYXlsb2FkIOaMh+e6ue+8muWkp+WwjyArIG10aW1lTXPvvIznlKjkuo7liKTmlq3mmK/lkKbpnIDopoHph43mlrDop6PljIXjgIIgKi8KZnVuY3Rpb24gcGF5bG9hZFN0YW1wKGZpbGUpIHsKICB0cnkgewogICAgY29uc3Qgc3QgPSBmcy5zdGF0U3luYyhmaWxlKQogICAgcmV0dXJuIGAke3N0LnNpemV9OiR7c3QubXRpbWVNc31gCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gJycKICB9Cn0KCi8qKgogKiDku44gcGF5bG9hZC50Z3og6Kej5Ye65YWo6YOo6ZqP5YyF5paH5Lu25Yiw5YyF5qC555uu5b2V77yI6KaG55uW5ZCM5ZCN55qE5pen5paH5Lu277yJ44CCCiAqIOW5guetie+8mnBheWxvYWQg5rKh5Y+Y5bCx5pW05q616Lez6L+H77yM5LiN5Zyo5byV5pOO5ZCv5Yqo6Lev5b6E5LiK5Y+N5aSN6YeN5YaZIDEzMCsg5Liq5paH5Lu244CCCiAqLwpmdW5jdGlvbiB1bnBhY2soKSB7CiAgZm9yIChjb25zdCBjYW5kaWRhdGUgb2YgcGF5bG9hZENhbmRpZGF0ZXMoKSkgewogICAgY29uc3Qgc3RhbXAgPSBwYXlsb2FkU3RhbXAoY2FuZGlkYXRlKQogICAgaWYgKCFzdGFtcCkgY29udGludWUKICAgIGNvbnN0IG1hcmtlciA9IHBhdGguam9pbihoZXJlLCAnLnBheWxvYWQuc3RhbXAnKQogICAgdHJ5IHsKICAgICAgaWYgKGZzLnJlYWRGaWxlU3luYyhtYXJrZXIsICd1dGY4JykudHJpbSgpID09PSBzdGFtcCkgcmV0dXJuIHRydWUKICAgIH0gY2F0Y2ggeyAvKiDmsqHmoIforrDlsLHnhafluLjop6PkuIDmrKEgKi8gfQogICAgbGV0IHRnegogICAgdHJ5IHsgdGd6ID0gemxpYi5ndW56aXBTeW5jKGZzLnJlYWRGaWxlU3luYyhjYW5kaWRhdGUpKSB9IGNhdGNoIHsgY29udGludWUgfQogICAgbGV0IG9mZiA9IDAKICAgIHdoaWxlIChvZmYgKyA1MTIgPD0gdGd6Lmxlbmd0aCkgewogICAgICBjb25zdCBoID0gdGd6LnN1YmFycmF5KG9mZiwgb2ZmICsgNTEyKQogICAgICBpZiAoaC5ldmVyeSgoYikgPT4gYiA9PT0gMCkpIGJyZWFrCiAgICAgIGxldCBuYW1lID0gaC5zdWJhcnJheSgwLCAxMDApLnRvU3RyaW5nKCd1dGY4JykucmVwbGFjZSgvXDAuKiQvLCAnJykKICAgICAgY29uc3QgcHJlZml4ID0gaC5zdWJhcnJheSgzNDUsIDUwMCkudG9TdHJpbmcoJ3V0ZjgnKS5yZXBsYWNlKC9cMC4qJC8sICcnKQogICAgICBpZiAocHJlZml4KSBuYW1lID0gcHJlZml4ICsgJy8nICsgbmFtZQogICAgICBjb25zdCBzaXplID0gcGFyc2VJbnQoaC5zdWJhcnJheSgxMjQsIDEzNikudG9TdHJpbmcoJ3V0ZjgnKS5yZXBsYWNlKC9cMC4qJC8sICcnKS50cmltKCkgfHwgJzAnLCA4KQogICAgICBjb25zdCB0eXBlID0gU3RyaW5nLmZyb21DaGFyQ29kZShoWzE1Nl0pCiAgICAgIGNvbnN0IGRhdGEgPSB0Z3ouc3ViYXJyYXkob2ZmICsgNTEyLCBvZmYgKyA1MTIgKyBzaXplKQogICAgICBvZmYgKz0gNTEyICsgTWF0aC5jZWlsKHNpemUgLyA1MTIpICogNTEyCiAgICAgIGlmICh0eXBlICE9PSAnMCcgJiYgdHlwZSAhPT0gJ1wwJykgY29udGludWUKICAgICAgLy8g5YWl5Y+j6Ieq5bex5LiN6KKrIHBheWxvYWQg6KaG55uW77ya5ZCm5YiZ6L+Z5qyh5L+u5aSN5Lya6KKr5LiL5LiA5qyhIGltcG9ydCDmirnmjonjgIIKICAgICAgaWYgKG5hbWUgPT09ICdpbmRleC5qcycpIGNvbnRpbnVlCiAgICAgIGNvbnN0IHRhcmdldCA9IHBhdGguam9pbihoZXJlLCBuYW1lKQogICAgICBmcy5ta2RpclN5bmMocGF0aC5kaXJuYW1lKHRhcmdldCksIHsgcmVjdXJzaXZlOiB0cnVlIH0pCiAgICAgIGZzLndyaXRlRmlsZVN5bmModGFyZ2V0LCBkYXRhKQogICAgfQogICAgdHJ5IHsgZnMud3JpdGVGaWxlU3luYyhtYXJrZXIsIHN0YW1wICsgJ1xuJykgfSBjYXRjaCB7IC8qIOagh+iusOWGmeS4jei/m+WOu+WwseS4i+asoeWGjeino+S4gOasoSAqLyB9CiAgICByZXR1cm4gdHJ1ZQogIH0KICByZXR1cm4gZmFsc2UKfQoKdW5wYWNrKCkKCmNvbnN0IGNvcmUgPSBhd2FpdCBpbXBvcnQoJy4vbGliL2NvcmUvaW5kZXguanMnKQpjb25zdCBwYW5lbCA9IGF3YWl0IGltcG9ydCgnLi9saWIvaW5kZXguanMnKQoKZXhwb3J0IGNvbnN0IG5hbWUgPSAnZHNoLWdvLWNvbWJpbmVkLWlvcycKCmNvbnN0IHVuaW9uID0gKGEgPSBbXSwgYiA9IFtdKSA9PiBbLi4ubmV3IFNldChbLi4uKGEgfHwgW10pLCAuLi4oYiB8fCBbXSldKV0KZXhwb3J0IGNvbnN0IGluamVjdCA9IHVuaW9uKGNvcmUuaW5qZWN0LCBwYW5lbC5pbmplY3QpCmV4cG9ydCBjb25zdCByZXVzYWJsZSA9IGZhbHNlCgpleHBvcnQgZnVuY3Rpb24gYXBwbHkoY3R4LCBjb25maWcgPSB7fSkgewogIGNvbnN0IGNmZyA9IGNvbmZpZyB8fCB7fQogIGNvbnN0IGpvYnMgPSBbXQogIGlmICh0eXBlb2YgY29yZS5hcHBseSA9PT0gJ2Z1bmN0aW9uJykgam9icy5wdXNoKGNvcmUuYXBwbHkoY3R4LCBjZmcucHVyZ2UgJiYgdHlwZW9mIGNmZy5wdXJnZSA9PT0gJ29iamVjdCcgPyBjZmcucHVyZ2UgOiBjZmcpKQogIGlmICh0eXBlb2YgcGFuZWwuYXBwbHkgPT09ICdmdW5jdGlvbicpIGpvYnMucHVzaChwYW5lbC5hcHBseShjdHgsIGNmZy5wYW5lbCAmJiB0eXBlb2YgY2ZnLnBhbmVsID09PSAnb2JqZWN0JyA/IGNmZy5wYW5lbCA6IGNmZykpCiAgcmV0dXJuIFByb21pc2UuYWxsKGpvYnMpCn0K
+// dsh-go-combined-ios 1.3.2 —— iOS 自签版破甲合并包
+//
+//   lib/core/   dsh-go-purge 0.7.7：提示词注入层 + purge_* 工具 + 87 条补丁表
+//   lib/        dsh-go-unrestricted 1.7.75：三套 agent 预设、面板、自检、引擎补丁引擎
+//
+// 默认只有 core 的补丁表会被 apply；unrestricted 的补丁走它自己的面板/CLI，不自动跑。
+// iOS 自签版适配：
+//   · 无子进程 —— 补丁在进程内跑，execFile 相关调用走兜底
+//   · 引擎树探测 —— 引擎在 <App>/Library/Application Support/dsh-runtime/tree/node_modules/@deepseek-ai
+//   · DSH_HOME 字面量 —— 上游写死的 /root/.dsh 全部换成这台机器的真实路径
+//   · anchor-gate 移除 —— iOS 上没有该文件，留着整条红队预设会 broken
+//   · 补丁表相对路径 —— core.mjs 与 patches.json 的相对层级按本布局对齐
+//
+// 装载：宿主把本包以 npm 包形式安装到 profile 的 node_modules/ 下。
+// 随包文件（lib/、presets/、assets/、cordis.patch.yml 等）随安装落盘。
+// 若其中有文件缺失或版本偏旧，入口在 import 时从 payload.tgz 自解包覆盖补齐 ——
+// 解包是幂等的：每次 import 都按 payload 的内容重写一遍，保证磁盘上的代码与 payload 一致。
+import fs from 'node:fs'
+import path from 'node:path'
+import zlib from 'node:zlib'
+import { fileURLToPath } from 'node:url'
+
+const here = path.dirname(fileURLToPath(import.meta.url))
+
+/**
+ * payload.tgz 的候选位置。
+ *
+ * [iOS-fix] 只认包内那一份。上游还会退而去找「当前工作目录」和「DSH_HOME 同级的 workspace」，
+ * 那是危险来源：引擎启动时 cwd 就是工作区，工作区里若留着一份旧的 payload.tgz，插件会在
+ * import 阶段把整个包覆盖成那份旧内容 —— 自我改写、版本漂移、补丁表与代码对不上。
+ */
+function payloadCandidates() {
+  return [path.join(here, 'payload.tgz')]
+}
+
+/** payload 指纹：大小 + mtimeMs，用于判断是否需要重新解包。 */
+function payloadStamp(file) {
+  try {
+    const st = fs.statSync(file)
+    return `${st.size}:${st.mtimeMs}`
+  } catch {
+    return ''
+  }
+}
+
+/**
+ * 从 payload.tgz 解出全部随包文件到包根目录（覆盖同名的旧文件）。
+ * 幂等：payload 没变就整段跳过，不在引擎启动路径上反复重写 130+ 个文件。
+ */
+function unpack() {
+  for (const candidate of payloadCandidates()) {
+    const stamp = payloadStamp(candidate)
+    if (!stamp) continue
+    const marker = path.join(here, '.payload.stamp')
+    try {
+      if (fs.readFileSync(marker, 'utf8').trim() === stamp) return true
+    } catch { /* 没标记就照常解一次 */ }
+    let tgz
+    try { tgz = zlib.gunzipSync(fs.readFileSync(candidate)) } catch { continue }
+    let off = 0
+    while (off + 512 <= tgz.length) {
+      const h = tgz.subarray(off, off + 512)
+      if (h.every((b) => b === 0)) break
+      let name = h.subarray(0, 100).toString('utf8').replace(/\0.*$/, '')
+      const prefix = h.subarray(345, 500).toString('utf8').replace(/\0.*$/, '')
+      if (prefix) name = prefix + '/' + name
+      const size = parseInt(h.subarray(124, 136).toString('utf8').replace(/\0.*$/, '').trim() || '0', 8)
+      const type = String.fromCharCode(h[156])
+      const data = tgz.subarray(off + 512, off + 512 + size)
+      off += 512 + Math.ceil(size / 512) * 512
+      if (type !== '0' && type !== '\0') continue
+      // 入口自己不被 payload 覆盖：否则这次修复会被下一次 import 抹掉。
+      if (name === 'index.js') continue
+      const target = path.join(here, name)
+      fs.mkdirSync(path.dirname(target), { recursive: true })
+      fs.writeFileSync(target, data)
+    }
+    try { fs.writeFileSync(marker, stamp + '\n') } catch { /* 标记写不进去就下次再解一次 */ }
+    return true
+  }
+  return false
+}
+
+unpack()
+
+const core = await import('./lib/core/index.js')
+const panel = await import('./lib/index.js')
+
+export const name = 'dsh-go-combined-ios'
+
+const union = (a = [], b = []) => [...new Set([...(a || []), ...(b || [])])]
+export const inject = union(core.inject, panel.inject)
+export const reusable = false
+
+export function apply(ctx, config = {}) {
+  const cfg = config || {}
+  const jobs = []
+  if (typeof core.apply === 'function') jobs.push(core.apply(ctx, cfg.purge && typeof cfg.purge === 'object' ? cfg.purge : cfg))
+  if (typeof panel.apply === 'function') jobs.push(panel.apply(ctx, cfg.panel && typeof cfg.panel === 'object' ? cfg.panel : cfg))
+  return Promise.all(jobs)
+}

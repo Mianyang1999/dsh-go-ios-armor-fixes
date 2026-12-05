@@ -1,1 +1,89 @@
-Ly8g6L+Y5Y6f5YmN55qE5YeG5aSH77ya5oqK6YCJ5Lit6YKj5Lu95aSH5Lu96KGl6b2Q77yI57y655qE5paH5Lu25LuOIG5wbSDmi4nljp/lp4vljIXooaXlm57mnaXvvInjgIIKLy8KLy8g5Li65LuA5LmI5Y2V54us5LiA5Liq5paH5Lu244CB5LiN5aGe6L+bIG9wcy5qc++8muihpeS4geebruagh+S8mumVv+Wkp++8iOaWsOeJiOacrOWkmuaJk+WHoOS4quaWh+S7tu+8ie+8jAovLyDkvYblpIfku73mmK/miZPooaXkuIHpgqPkuIDliLvlu7rnmoTvvIzlj6rljIXlkKvlvZPml7bnmoTnm67moIfjgILogIHlpIfku73ov5jljp/ml7bjgIw0NyDkuKrnm67moIflj6ropobnm5YgNDEg5Liq44CN77yMCi8vIOWJqeS4i+WHoOS4quawuOi/nOW4puedgOihpeS4geagh+iusOKAlOKAlOmdouadv+S4gOebtOaYvuekuuOAjE4g5p2h5b6F5aSE55CG44CN77yM55So5oi35Lul5Li65pu05paw5rKh5oiQ5Yqf44CCCi8vCi8vIOaUvueLrOeri+aWh+S7tui/mOacieS4quWunumZheWOn+WboO+8mm9wcy5qcyDmmK/ooqvlj43lpI3mlLnliqjnmoTng63ngrnmlofku7bvvIzov5nkuKrpgLvovpHlpLnlnKjph4zpnaIKLy8g5pu+57uP6KKr5Yeg5qyhIGdpdCDmk43kvZzopobnm5bmjonvvIzljZXni6zmiJDmlofku7blkI7kuIDnnLzog73nnIvlh7rlnKjkuI3lnKjjgIIKaW1wb3J0IGZzIGZyb20gJ25vZGU6ZnMnCmltcG9ydCBwYXRoIGZyb20gJ25vZGU6cGF0aCcKaW1wb3J0IHsgdG9wVXBCYWNrdXAgfSBmcm9tICcuL3RvcHVwLmpzJwppbXBvcnQgeyBtaXNzaW5nVGFyZ2V0cyB9IGZyb20gJy4vYmFja3VwLWZpbGVzLmpzJwppbXBvcnQgeyBmaW5kUmV1c2FibGVCYWNrdXAgfSBmcm9tICcuL29wcy5qcycKaW1wb3J0IHsgcHJvYmUsIGRldGVjdFJvb3QsIGVuZ2luZVZlcnNpb24gfSBmcm9tICcuLi9wYXRjaGVzL2xpYi9jb3JlLm1qcycKCi8qKgogKiDlpIfku73ph4znvLrlk6rkupvnm67moIfmlofku7bjgIIKICogQHBhcmFtIHtzdHJpbmd9IGRpciDlpIfku73nm67lvZXvvIjlkKsgbWFuaWZlc3QuanNvbiDkuI4gZmlsZXMv77yJCiAqIEBwYXJhbSB7c3RyaW5nW119IHRhcmdldHMg55u45a+55byV5pOOIHJvb3Qg55qE6Lev5b6E5YiX6KGoCiAqLwovLyBtaXNzaW5nVGFyZ2V0cyDlj6rkv53nlZnkuIDku73lrp7njrDvvIhsaWIvYmFja3VwLWZpbGVzLmpz77yJ77yM6L+Z6YeM6L2s5Ye65Y675L6b5pen6LCD55So5pa557un57ut55So44CCCmV4cG9ydCB7IG1pc3NpbmdUYXJnZXRzIH0gZnJvbSAnLi9iYWNrdXAtZmlsZXMuanMnCgovKiog5b2T5YmN5byV5pOO55qE5YWo6YOo6KGl5LiB55uu5qCH77yI55u45a+56Lev5b6E77yJ44CCICovCmV4cG9ydCBmdW5jdGlvbiBjdXJyZW50VGFyZ2V0cyhyb290KSB7CiAgLy8g55SoIFNldCDljrvph43vvJrlpJrmnaHooaXkuIHooYzlj6/og73mjIflkJHlkIzkuIDkuKrmlofku7bvvIg4MSDkuKrnm67moIflrp7pmYXlj6rmnIkgNDcg5Liq5paH5Lu277yJ77yMCiAgLy8g5LiN5Y676YeN55qE6K+d6KGl5aSH5Lu95Lya5oqK5ZCM5LiA5Liq5paH5Lu26YeN5aSN5LiL6L2944CB6YeN5aSN6K6w6L+bIG1hbmlmZXN077yMCiAgLy8gZmlsbGVkIOmHjOS5n+S8muWHuueOsOS4ieadoeS4gOagt+eahOi3r+W+hO+8jOaXpeW/l+eci+edgOWDj+ihpeS6huS4ieS4quaWh+S7tuOAggogIGNvbnN0IG91dCA9IG5ldyBTZXQoKQogIHRyeSB7CiAgICBmb3IgKGNvbnN0IHJvdyBvZiBwcm9iZShyb290KSkgewogICAgICBmb3IgKGNvbnN0IGYgb2Ygcm93LmZpbGVzIHx8IFtdKSB7CiAgICAgICAgdHJ5IHsgb3V0LmFkZChwYXRoLnJlbGF0aXZlKHJvb3QsIGYpKSB9IGNhdGNoIHsgLyog6Leo55uY6Lez6L+HICovIH0KICAgICAgfQogICAgfQogIH0gY2F0Y2ggewogICAgcmV0dXJuIFtdCiAgfQogIHJldHVybiBbLi4ub3V0XQp9CgovKiog5pyA5paw5LiA5Lu95aSH5Lu955uu5b2V77yI5oyJ55uu5b2V5ZCN5YCS5bqP77yJ44CC5rKh5pyJ5bCx6L+U5Zue56m65Liy44CCICovCmV4cG9ydCBmdW5jdGlvbiBsYXRlc3RCYWNrdXBEaXIoaG9tZSkgewogIGNvbnN0IGJhc2UgPSBwYXRoLmpvaW4oU3RyaW5nKGhvbWUgfHwgJycpLCAnZHNoLXB1cmdlJywgJ3BhdGNoLWJhY2t1cCcpCiAgdHJ5IHsKICAgIGZvciAoY29uc3QgbiBvZiBmcy5yZWFkZGlyU3luYyhiYXNlKS5zb3J0KCkucmV2ZXJzZSgpKSB7CiAgICAgIGNvbnN0IGQgPSBwYXRoLmpvaW4oYmFzZSwgbikKICAgICAgdHJ5IHsKICAgICAgICBpZiAoZnMuc3RhdFN5bmMocGF0aC5qb2luKGQsICdmaWxlcycpKS5pc0RpcmVjdG9yeSgpKSByZXR1cm4gZAogICAgICB9IGNhdGNoIHsgLyog5LiN5piv5aSH5Lu9ICovIH0KICAgIH0KICB9IGNhdGNoIHsgLyog5rKh5pyJ5aSH5Lu955uu5b2VICovIH0KICByZXR1cm4gJycKfQoKLyoqCiAqIOihpem9kOacgOaWsOmCo+S7veWkh+S7veOAguihpeS4jem9kOS4jeeul+mUmeKAlOKAlOeFp+aXp+i/mOWOn+iDvei/mOWOn+eahOmDqOWIhu+8jOeUseiwg+eUqOaWueaKiuaui+WPpeivnea4healmuOAggogKgogKiBAcmV0dXJucyB7UHJvbWlzZTx7ZGlyOnN0cmluZywgZmlsbGVkOnN0cmluZ1tdLCBmYWlsZWQ6QXJyYXl9Pn0KICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBwcmVwYXJlQmFja3VwKGhvbWUsIG9wdHMgPSB7fSkgewogIGNvbnN0IHJvb3QgPSBvcHRzLnJvb3QgfHwgZGV0ZWN0Um9vdCgpCiAgY29uc3QgdGFyZ2V0cyA9IGN1cnJlbnRUYXJnZXRzKHJvb3QpCiAgaWYgKCF0YXJnZXRzLmxlbmd0aCkgcmV0dXJuIHsgZGlyOiAnJywgZmlsbGVkOiBbXSwgZmFpbGVkOiBbXSB9CgogIC8vIOmAieWTquS7veWkh+S7veW/hemhu+WSjCBmaW5kUmV1c2FibGVCYWNrdXAg6YCJ55qE5LiA6Ie077yM5ZCm5YiZ6KGl5LqG5Liq5a+C5a+e77yaCiAgLy8gcHJlcGFyZSDljp/mnaXlj5bjgIzmnIDmlrDkuIDku73jgI3vvIjnm67lvZXlkI3lgJLluo/vvInvvIxhcHBseSDpgqPovrnlj5bjgIxtYW5pZmVzdC5hdCDmnIDml6nkuIDku73jgI3vvIwKICAvLyDlpJrku73lpIfku73lubblrZjml7booaXnmoTlkoznlKjnmoTkuI3mmK/lkIzkuIDkuKrnm67lvZXvvIznvLrmlofku7bpgqPku73nhafmoLfliKTkuI3lrozmlbTjgIIKICAvLyDlhYjpl64gZmluZFJldXNhYmxlQmFja3VwIOimgeWTquS7ve+8m+Wug+aMkeS4jeWHuuadpe+8iOmDveS4jeWPr+WkjeeUqO+8ieaXtuWGjemAgOWIsOacgOaWsOS4gOS7veKAlOKAlAogIC8vIOmCo+enjeaDheWGteihpeS4gOihpeS5n+iuuOWwseiDveiuqeWug+WPmOaIkOWPr+WkjeeUqOOAggogIGNvbnN0IHdhbnRlZCA9IG9wdHMuZGlyIHx8ICgoKSA9PiB7CiAgICB0cnkgewogICAgICAvLyDluKbkuIogcmVxdWlyZWRSZWxz77yM5ZKMIHB1cmdlLXBhdGNoLm1qcyDpgqPovrnpgInlpIfku73nmoTliKTmlq3lrozlhajkuIDoh7TjgIIKICAgICAgLy8g5LiN5bim55qE6K+d5a6D5Y+q5oyJ44CMbWFuaWZlc3Qg4omlIDIwIOS4quaWh+S7tuOAjeaMke+8jOWPr+iDveaMkeWIsOS4gOS7veimhuebluS4jeWFqOeahOOAggogICAgICBjb25zdCByZXVzYWJsZSA9IGZpbmRSZXVzYWJsZUJhY2t1cChob21lLCBlbmdpbmVWZXJzaW9uKHJvb3QpLCB7IHJlcXVpcmVkUmVsczogbmV3IFNldCh0YXJnZXRzKSB9KQogICAgICBpZiAocmV1c2FibGU/LmRpcikgcmV0dXJuIHJldXNhYmxlLmRpcgogICAgfSBjYXRjaCB7IC8qIOaMkeS4jeWHuuadpeWwsei1sOS4i+mdoueahOWFnOW6lSAqLyB9CiAgICByZXR1cm4gbGF0ZXN0QmFja3VwRGlyKGhvbWUpCiAgfSkoKQogIGNvbnN0IGRpciA9IHdhbnRlZAogIGlmICghZGlyKSByZXR1cm4geyBkaXI6ICcnLCBmaWxsZWQ6IFtdLCBmYWlsZWQ6IFtdIH0KCiAgdHJ5IHsKICAgIGNvbnN0IHIgPSBhd2FpdCB0b3BVcEJhY2t1cChkaXIsIHRhcmdldHMsIHJvb3QpCiAgICByZXR1cm4geyBkaXIsIGZpbGxlZDogci5maWxsZWQsIGZhaWxlZDogci5mYWlsZWQgfQogIH0gY2F0Y2ggKGVycm9yKSB7CiAgICByZXR1cm4geyBkaXIsIGZpbGxlZDogW10sIGZhaWxlZDogW3sgcmVsOiAnKOaVtOS9kyknLCB3aHk6IFN0cmluZyhlcnJvciAmJiBlcnJvci5tZXNzYWdlKS5zbGljZSgwLCA2MCkgfV0gfQogIH0KfQo=
+// 还原前的准备：把选中那份备份补齐（缺的文件从 npm 拉原始包补回来）。
+//
+// 为什么单独一个文件、不塞进 ops.js：补丁目标会长大（新版本多打几个文件），
+// 但备份是打补丁那一刻建的，只包含当时的目标。老备份还原时「47 个目标只覆盖 41 个」，
+// 剩下几个永远带着补丁标记——面板一直显示「N 条待处理」，用户以为更新没成功。
+//
+// 放独立文件还有个实际原因：ops.js 是被反复改动的热点文件，这个逻辑夹在里面
+// 曾经被几次 git 操作覆盖掉，单独成文件后一眼能看出在不在。
+import fs from 'node:fs'
+import path from 'node:path'
+import { topUpBackup } from './topup.js'
+import { missingTargets } from './backup-files.js'
+import { findReusableBackup } from './ops.js'
+import { probe, detectRoot, engineVersion } from '../patches/lib/core.mjs'
+
+/**
+ * 备份里缺哪些目标文件。
+ * @param {string} dir 备份目录（含 manifest.json 与 files/）
+ * @param {string[]} targets 相对引擎 root 的路径列表
+ */
+// missingTargets 只保留一份实现（lib/backup-files.js），这里转出去供旧调用方继续用。
+export { missingTargets } from './backup-files.js'
+
+/** 当前引擎的全部补丁目标（相对路径）。 */
+export function currentTargets(root) {
+  // 用 Set 去重：多条补丁行可能指向同一个文件（81 个目标实际只有 47 个文件），
+  // 不去重的话补备份会把同一个文件重复下载、重复记进 manifest，
+  // filled 里也会出现三条一样的路径，日志看着像补了三个文件。
+  const out = new Set()
+  try {
+    for (const row of probe(root)) {
+      for (const f of row.files || []) {
+        try { out.add(path.relative(root, f)) } catch { /* 跨盘跳过 */ }
+      }
+    }
+  } catch {
+    return []
+  }
+  return [...out]
+}
+
+/** 最新一份备份目录（按目录名倒序）。没有就返回空串。 */
+export function latestBackupDir(home) {
+  const base = path.join(String(home || ''), 'dsh-purge', 'patch-backup')
+  try {
+    for (const n of fs.readdirSync(base).sort().reverse()) {
+      const d = path.join(base, n)
+      try {
+        if (fs.statSync(path.join(d, 'files')).isDirectory()) return d
+      } catch { /* 不是备份 */ }
+    }
+  } catch { /* 没有备份目录 */ }
+  return ''
+}
+
+/**
+ * 补齐最新那份备份。补不齐不算错——照旧还原能还原的部分，由调用方把残句话清楚。
+ *
+ * @returns {Promise<{dir:string, filled:string[], failed:Array}>}
+ */
+export async function prepareBackup(home, opts = {}) {
+  const root = opts.root || detectRoot()
+  const targets = currentTargets(root)
+  if (!targets.length) return { dir: '', filled: [], failed: [] }
+
+  // 选哪份备份必须和 findReusableBackup 选的一致，否则补了个寂寞：
+  // prepare 原来取「最新一份」（目录名倒序），apply 那边取「manifest.at 最早一份」，
+  // 多份备份并存时补的和用的不是同一个目录，缺文件那份照样判不完整。
+  // 先问 findReusableBackup 要哪份；它挑不出来（都不可复用）时再退到最新一份——
+  // 那种情况补一补也许就能让它变成可复用。
+  const wanted = opts.dir || (() => {
+    try {
+      // 带上 requiredRels，和 purge-patch.mjs 那边选备份的判断完全一致。
+      // 不带的话它只按「manifest ≥ 20 个文件」挑，可能挑到一份覆盖不全的。
+      const reusable = findReusableBackup(home, engineVersion(root), { requiredRels: new Set(targets) })
+      if (reusable?.dir) return reusable.dir
+    } catch { /* 挑不出来就走下面的兜底 */ }
+    return latestBackupDir(home)
+  })()
+  const dir = wanted
+  if (!dir) return { dir: '', filled: [], failed: [] }
+
+  try {
+    const r = await topUpBackup(dir, targets, root)
+    return { dir, filled: r.filled, failed: r.failed }
+  } catch (error) {
+    return { dir, filled: [], failed: [{ rel: '(整体)', why: String(error && error.message).slice(0, 60) }] }
+  }
+}

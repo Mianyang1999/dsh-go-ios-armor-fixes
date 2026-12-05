@@ -1,1 +1,452 @@
-Ly8gZHNoLXB1cmdlIOeahCBhcHBseVBhdGNoZXMgLyByZXZlcnRBbGwg6K+t5LmJ56e75qSN77yI5Y6fIGxpYi9jb3JlLmpzOjM0NDQg5LiOIDI3NDXvvInjgIIKLy8g5beu5Yir5Y+q5Zyo6JC95Zyw5pa55byP77yaZHNoLWdvIOebtOaOpeWvueaZrumAmiBub2RlX21vZHVsZXMg55uu5b2V5Y6f5a2Q5YaZ5YWl77yM5rKh5pyJIGFzYXIg5L6n5o+Q5Y+W44CBCi8vIOayoeaciSBwcm9maWxlIOW/q+eFp+OAgeayoeaciSBhdWRpdCDml6Xlv5fpk77jgILliKTlrprjgIHlkb3kuK3mlbDlpZHnuqbjgIFZQU1MIOa4hea0l+OAgeWkh+S7veWQjue8gOWFqOmDqOS4gOiHtO+8jAovLyDmiYDku6XlkIzkuIDkuKrlrr/kuLvkuIogZHNoLXB1cmdlIOS4jiBkc2gtZ28g5Y+v5Lul5LqS55u46K6k6LSm77yI6YO955yLIFtkc2gtcHVyZ2VdIG1hcmtlciDkuI4gLmRzaHB1cmdlLmJha++8ieOAggppbXBvcnQgeyBhY3F1aXJlTWFpbnRlbmFuY2VMb2NrIH0gZnJvbSAnLi4vbWFpbnRlbmFuY2UtbG9jay5qcyc7CmltcG9ydCB7IHJ1blBhcmFsbGVsIH0gZnJvbSAnLi4vcGFyYWxsZWwuanMnOwppbXBvcnQgeyBsb2dBdWRpdCB9IGZyb20gJy4uL2F1ZGl0LmpzJzsKaW1wb3J0IGZzIGZyb20gIm5vZGU6ZnMiOwppbXBvcnQgeyBBTExfUEFUQ0hFUyB9IGZyb20gIi4vcGF0Y2hlcy9pbmRleC5tanMiOwppbXBvcnQgeyBhcHBseVJlcGxhY2VtZW50c1RvVGV4dCwgcm9sbHVwUGF0Y2hTdGF0dXMsIHBhdGNoQXBwbGllc0hlcmUgfSBmcm9tICIuL2NvcmUvdmVyaWZ5Lm1qcyI7CmltcG9ydCB7CiAgYXNMZiwKICBmaWxlS2V5c09mLAogIHBhdGhzT2YsCiAgcGF0Y2hIYXNSZW1haW5pbmdXb3JrLAogIGlzTGF5b3V0U29mdFBhdGNoLAogIGlzWWFtbFBhdGgsCiAgcGF0Y2hBcHBsaWVkLAp9IGZyb20gIi4vY29yZS9zaGFyZWQubWpzIjsKaW1wb3J0IHsgYXRvbWljV3JpdGVGaWxlLCBhdG9taWNDb3B5RmlsZSB9IGZyb20gIi4vYXRvbWljLWZpbGVzLmpzIjsKaW1wb3J0IHsgc2FuaXRpemVZYW1sUGVyc29uYVNjYWxhcnMgfSBmcm9tICIuL3lhbWwtY2xlYW4ubWpzIjsKaW1wb3J0IHsgdGFyZ2V0RmlsZXMsIHJlc29sdmVEc2hIb21lIH0gZnJvbSAiLi90YXJnZXRzLm1qcyI7CmltcG9ydCB7IGRldGVjdFN1cmZhY2UgfSBmcm9tICIuL3N1cmZhY2UtbGl0ZS5qcyI7CgpleHBvcnQgY29uc3QgQkFLX1NVRkZJWCA9ICIuZHNocHVyZ2UuYmFrIjsKY29uc3QgU1RBVEVfUEFUQ0hfSURTID0gWzE3LCA2MSwgOTNdOwoKLyoqCiAqIOWPr+mAiemhueihpeS4ge+8iGRzaC1wdXJnZSDnmoQgb3B0LWluIOihqO+8ie+8miMxOCDph43lpI3osIPnlKjlrojljavjgIEjMTkg5bel5YW357uT5p6c5L+u5Ymq44CCCiAqIOi/meS4pOadoeWFs+aOieeahOaYr+OAjOS4iuS4i+aWh+S/neaKpOOAjeiAjOS4jeaYr+adg+mZkOmXuOmXqO+8jGRzaC1wdXJnZSDpu5jorqTkuI3miZPvvIwKICog5b+F6aG755Sx55So5oi354K55ZCN5byA5ZCv77yIRFNIX0dPX09QVF9JTj0xOCwxOSDmiJYgb3B0aW9ucy5vcHRJbklkc++8ieOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIGlzT3B0SW5QYXRjaChwYXRjaCkgewogIHJldHVybiBwYXRjaD8ub3B0SW4gPT09IHRydWUgfHwgcGF0Y2g/LmRpc2FibGVkQnlEZWZhdWx0ID09PSB0cnVlOwp9CgpmdW5jdGlvbiBvcHRJbklkcyhvcHRpb25zKSB7CiAgaWYgKEFycmF5LmlzQXJyYXkob3B0aW9ucy5vcHRJbklkcykpIHJldHVybiBuZXcgU2V0KG9wdGlvbnMub3B0SW5JZHMubWFwKE51bWJlcikpOwogIGNvbnN0IHJhdyA9IG9wdGlvbnMub3B0SW5JZHMgPz8gcHJvY2Vzcy5lbnYuRFNIX0dPX09QVF9JTiA/PyAiIjsKICByZXR1cm4gbmV3IFNldCgKICAgIFN0cmluZyhyYXcpCiAgICAgIC5zcGxpdCgvWyw7XHNdKy8pCiAgICAgIC5maWx0ZXIoQm9vbGVhbikKICAgICAgLm1hcChOdW1iZXIpCiAgICAgIC5maWx0ZXIoKG4pID0+IE51bWJlci5pc0Zpbml0ZShuKSksCiAgKTsKfQoKZnVuY3Rpb24gcGF0Y2hFbmFibGVkKHBhdGNoLCBvcHRJbikgewogIGlmICghaXNPcHRJblBhdGNoKHBhdGNoKSkgcmV0dXJuIHRydWU7CiAgcmV0dXJuIG9wdEluLmhhcyhOdW1iZXIocGF0Y2guaWQpKTsKfQoKZnVuY3Rpb24gaXNGaWxlKGZwKSB7CiAgdHJ5IHsKICAgIHJldHVybiBmcy5zdGF0U3luYyhmcCkuaXNGaWxlKCk7CiAgfSBjYXRjaCB7CiAgICByZXR1cm4gZmFsc2U7CiAgfQp9CgpleHBvcnQgZnVuY3Rpb24gaXNXYXRjaGVkQ2xpZW50QnVuZGxlKGZwKSB7CiAgY29uc3Qgbm9ybSA9IFN0cmluZyhmcCB8fCAiIikucmVwbGFjZSgvXFwvZywgIi8iKTsKICByZXR1cm4gL1wvbm9kZV9tb2R1bGVzXC9AW14vXStcL1teL10rXC9saWJcL2NsaWVudFwuanMkLy50ZXN0KG5vcm0pOwp9CgpleHBvcnQgZnVuY3Rpb24gaXNVc2VyUHJvZmlsZVBhdGNoRmlsZShmcCkgewogIGNvbnN0IG4gPSBTdHJpbmcoZnAgfHwgIiIpLnJlcGxhY2UoL1xcL2csICIvIikudG9Mb3dlckNhc2UoKTsKICByZXR1cm4gL1wvcHJvZmlsZXNcL1teL10rXC9jb3JkaXNcLnBhdGNoXC55bWwkL2kudGVzdChuKTsKfQoKZnVuY3Rpb24gZmlsZVBhdGNoU2V0dGxlZCh0ZXh0LCBwYXRjaCwgZnAgPSAiIikgewogIGlmIChwYXRjaEFwcGxpZWQodGV4dCwgcGF0Y2gpKSByZXR1cm4gdHJ1ZTsKICBpZiAoaXNMYXlvdXRTb2Z0UGF0Y2gocGF0Y2gpKSByZXR1cm4gIXBhdGNoSGFzUmVtYWluaW5nV29yayh0ZXh0LCBwYXRjaCwgZnApOwogIHJldHVybiBmYWxzZTsKfQoKYXN5bmMgZnVuY3Rpb24gbG9hZFRleHQoZnApIHsKICByZXR1cm4gZnMucHJvbWlzZXMucmVhZEZpbGUoZnAsICJ1dGY4Iik7Cn0KCmFzeW5jIGZ1bmN0aW9uIHNhdmVUZXh0KGZwLCB0ZXh0KSB7CiAgY29uc3QgbmV4dCA9IEJ1ZmZlci5mcm9tKHRleHQsICJ1dGY4Iik7CiAgdHJ5IHsKICAgIGNvbnN0IGN1cnJlbnQgPSBhd2FpdCBmcy5wcm9taXNlcy5yZWFkRmlsZShmcCk7CiAgICBpZiAoY3VycmVudC5lcXVhbHMobmV4dCkpIHJldHVybiBmYWxzZTsKICB9IGNhdGNoIChlKSB7CiAgICBpZiAoIWUgfHwgZS5jb2RlICE9PSAiRU5PRU5UIikgdGhyb3cgZTsKICB9CiAgYXdhaXQgYXRvbWljV3JpdGVGaWxlKGZwLCBuZXh0KTsKICByZXR1cm4gdHJ1ZTsKfQoKLyoqIOmmluasoeaUueWKqOWJjeeVmeS4gOS7veWOn+agt+Wkh+S7ve+8iHd4IOeLrOWNoOWIm+W7uu+8muW3suacieWkh+S7veWwseS4jeimhueblu+8jOWSjCBkc2gtcHVyZ2Ug5LiA6Ie077yJ44CCICovCmFzeW5jIGZ1bmN0aW9uIGJhY2t1cE9uY2UoZnApIHsKICBpZiAoaXNVc2VyUHJvZmlsZVBhdGNoRmlsZShmcCkpIHJldHVybiBmYWxzZTsKICBjb25zdCBiYWsgPSBmcCArIEJBS19TVUZGSVg7CiAgbGV0IGZkOwogIHRyeSB7CiAgICBmZCA9IGZzLm9wZW5TeW5jKGJhaywgInd4Iik7CiAgfSBjYXRjaCAoZSkgewogICAgaWYgKGUgJiYgZS5jb2RlID09PSAiRUVYSVNUIikgcmV0dXJuIGZhbHNlOwogICAgdGhyb3cgZTsKICB9CiAgdHJ5IHsKICAgIGZzLmNsb3NlU3luYyhmZCk7CiAgfSBjYXRjaCB7CiAgICAvKiBpZ25vcmUgKi8KICB9CiAgdHJ5IHsKICAgIGF3YWl0IGF0b21pY0NvcHlGaWxlKGZwLCBiYWspOwogICAgcmV0dXJuIHRydWU7CiAgfSBjYXRjaCAoZSkgewogICAgdHJ5IHsKICAgICAgZnMudW5saW5rU3luYyhiYWspOwogICAgfSBjYXRjaCB7CiAgICAgIC8qIGlnbm9yZSAqLwogICAgfQogICAgdGhyb3cgZTsKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiBmbGF0dGVuUmVwb3J0KHJlcG9ydCkgewogIGNvbnN0IG91dCA9IHsgYXBwbGllZDogMCwgYWxyZWFkeTogMCwgZmFpbGVkOiBbXSwgZGlzYWJsZWQ6IDAsIG5hOiAwLCBtaXNzaW5nOiAwLCBub3ROZWVkZWQ6IDAsIHRvdGFsOiByZXBvcnQubGVuZ3RoIH07CiAgZm9yIChjb25zdCByb3cgb2YgcmVwb3J0KSB7CiAgICBpZiAocm93LnN0YXR1cyA9PT0gImFwcGxpZWQiKSBvdXQuYXBwbGllZCArPSAxOwogICAgZWxzZSBpZiAocm93LnN0YXR1cyA9PT0gImFscmVhZHkiKSBvdXQuYWxyZWFkeSArPSAxOwogICAgZWxzZSBpZiAocm93LnN0YXR1cyA9PT0gIm1pc3NpbmdfZmlsZSIpIG91dC5taXNzaW5nICs9IDE7CiAgICBlbHNlIGlmIChyb3cuc3RhdHVzID09PSAibm90X25lZWRlZCIpIG91dC5ub3ROZWVkZWQgKz0gMTsKICAgIGVsc2UgaWYgKHJvdy5zdGF0dXMgPT09ICJuYSIpIG91dC5uYSArPSAxOwogICAgZWxzZSBpZiAocm93LnN0YXR1cyA9PT0gImRpc2FibGVkIiB8fCByb3cuc3RhdHVzID09PSAib2ZmIikgb3V0LmRpc2FibGVkICs9IDE7CiAgICBlbHNlIG91dC5mYWlsZWQucHVzaChyb3cpOwogIH0KICByZXR1cm4gb3V0Owp9CgovKiog5LuO5oql5ZGK6KGM566X5Ye644CM5bqU5omT5YiG5q+N44CN77ya5Y+q5Zyo5a6/5Li7L+mdoi/liY3nva7mnaHku7bpg73miJDnq4vnmoTooaXkuIHph4zmlbDjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGFwcGxpY2FibGVDb3VudChyb3dzLCBwYXRjaGVzID0gQUxMX1BBVENIRVMpIHsKICBjb25zdCBieUlkID0gbmV3IE1hcChwYXRjaGVzLm1hcCgocCkgPT4gW3AuaWQsIHBdKSk7CiAgcmV0dXJuIChyb3dzIHx8IFtdKS5maWx0ZXIoKHIpID0+IGlzUGF0Y2hBcHBsaWNhYmxlKGJ5SWQuZ2V0KHIucGF0Y2hfaWQpLCByLnN0YXR1cykpLmxlbmd0aDsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIGFwcGx5UGF0Y2hlcyhhaUJhc2UsIG9wdGlvbnMgPSB7fSkgewogIC8vIOe7tOaKpOmUge+8mumYsuatouS4pOS4qui/m+eoi++8iOWmgiBBcHAg5LiO5omL5YqoIENMSeOAgeaIluS4pOS4quS8muivne+8ieWQjOaXtuaUueWQjOS4gOajteagkeOAggogIC8vIOS7jiBkc2gtcHVyZ2UtY29tbXVuaXR5IDEuNy4yMCDnmoQgbWFpbnRlbmFuY2UtbG9jay5qcyDnp7vmpI3ogIzmnaXjgIIKICBsZXQgX2xvY2sgPSBudWxsOwogIGlmIChvcHRpb25zLmxvY2sgIT09IGZhbHNlKSB7CiAgICB0cnkgewogICAgICBfbG9jayA9IGFjcXVpcmVNYWludGVuYW5jZUxvY2soYWlCYXNlKTsKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIGlmIChlcnJvcj8uY29kZSA9PT0gJ01BSU5URU5BTkNFX0JVU1knKSByZXR1cm4geyBvazogZmFsc2UsIHJlYXNvbjogJ2J1c3knLCBtZXNzYWdlOiBlcnJvci5tZXNzYWdlLCByZXBvcnRzOiBbXSB9OwogICAgICB0aHJvdyBlcnJvcjsKICAgIH0KICB9CiAgdHJ5IHsKICAgIHJldHVybiBhd2FpdCBfYXBwbHlQYXRjaGVzSW5uZXIoYWlCYXNlLCBvcHRpb25zKTsKICB9IGZpbmFsbHkgewogICAgdHJ5IHsgX2xvY2s/LnJlbGVhc2U/LigpOyB9IGNhdGNoIHt9CiAgfQp9Cgphc3luYyBmdW5jdGlvbiBfYXBwbHlQYXRjaGVzSW5uZXIoYWlCYXNlLCBvcHRpb25zID0ge30pIHsKICBjb25zdCBwYXRjaGVzID0gb3B0aW9ucy5wYXRjaGVzID8/IEFMTF9QQVRDSEVTOwogIGNvbnN0IGRzaEhvbWUgPSBvcHRpb25zLmRzaEhvbWUgPz8gcmVzb2x2ZURzaEhvbWUoKTsKICBjb25zdCBzdXJmYWNlID0gb3B0aW9ucy5zdXJmYWNlID8/IGRldGVjdFN1cmZhY2UoKTsKICBjb25zdCBwcmVzZXJ2ZUNsaWVudEJ1bmRsZXMgPSBvcHRpb25zLnByZXNlcnZlQ2xpZW50QnVuZGxlcyA9PT0gdHJ1ZTsKICBjb25zdCBmaWxlcyA9IHRhcmdldEZpbGVzKGFpQmFzZSwgZHNoSG9tZSk7CiAgY29uc3QgcmVwb3J0ID0gW107CiAgY29uc3Qgb3B0SW4gPSBvcHRJbklkcyhvcHRpb25zKTsKCiAgLy8g5ZCM5LiA5paH5Lu26KKr5aSa5Liq6KGl5LiB5pS55pe25b+F6aG75Liy6KGM77yb5LiN5ZCM5paH5Lu25LmL6Ze05Y+v5Lul5bm26KGM44CCCiAgLy8g6ZSB5oyJ5paH5Lu26Lev5b6E5o6S6Zif77yM5L+d6K+B44CM6K+7LeaUuS3lhpnjgI3mlbTmrrXni6zljaDjgIIKICBjb25zdCBmaWxlTG9ja3MgPSBuZXcgTWFwKCk7CiAgYXN5bmMgZnVuY3Rpb24gd2l0aEZpbGVMb2NrKGtleSwgZm4pIHsKICAgIGNvbnN0IHByZXYgPSBmaWxlTG9ja3MuZ2V0KGtleSkgPz8gUHJvbWlzZS5yZXNvbHZlKCk7CiAgICBsZXQgcmVsZWFzZTsKICAgIGNvbnN0IGdhdGUgPSBuZXcgUHJvbWlzZSgocikgPT4geyByZWxlYXNlID0gcjsgfSk7CiAgICBmaWxlTG9ja3Muc2V0KGtleSwgcHJldi50aGVuKCgpID0+IGdhdGUpKTsKICAgIGF3YWl0IHByZXY7CiAgICB0cnkgeyByZXR1cm4gYXdhaXQgZm4oKTsgfSBmaW5hbGx5IHsgcmVsZWFzZSgpOyB9CiAgfQoKICBjb25zdCBjb25jdXJyZW5jeSA9IE1hdGgubWF4KDEsIE1hdGgubWluKG9wdGlvbnMuY29uY3VycmVuY3kgPz8gNCwgMTYpKTsKICBjb25zdCB0YXNrcyA9IHBhdGNoZXMubWFwKChwYXRjaCkgPT4gYXN5bmMgKCkgPT4gewogICAgaWYgKCFwYXRjaEFwcGxpZXNIZXJlKHBhdGNoLCBzdXJmYWNlKSkgewogICAgICByZXBvcnQucHVzaCh7IHBhdGNoX2lkOiBwYXRjaC5pZCwgbmFtZTogcGF0Y2gubmFtZSwgc3RhdHVzOiAibmEiIH0pOwogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAoIXBhdGNoRW5hYmxlZChwYXRjaCwgb3B0SW4pKSB7CiAgICAgIHJlcG9ydC5wdXNoKHsgcGF0Y2hfaWQ6IHBhdGNoLmlkLCBuYW1lOiBwYXRjaC5uYW1lLCBzdGF0dXM6ICJvZmYiIH0pOwogICAgICByZXR1cm47CiAgICB9CiAgICBpZiAob3B0aW9ucy5vbmx5SWRzICYmICFvcHRpb25zLm9ubHlJZHMuaW5jbHVkZXMocGF0Y2guaWQpKSByZXR1cm47CiAgICBsZXQgYXBwbGllZCA9IDA7CiAgICBsZXQgYWxyZWFkeSA9IDA7CiAgICBsZXQgbWlzc2luZyA9IDA7CiAgICBsZXQgbm90Rm91bmQgPSAwOwogICAgbGV0IGxhc3RFcnJvciA9ICIiOwogICAgY29uc3Qga2V5cyA9IGZpbGVLZXlzT2YocGF0Y2gpOwogICAgY29uc3Qga2V5Q291bnQgPSBrZXlzLmxlbmd0aDsKCiAgICBmb3IgKGNvbnN0IGtleSBvZiBrZXlzKSB7CiAgICAgIGNvbnN0IHBhdGhzID0gcGF0aHNPZihmaWxlcywga2V5KTsKICAgICAgaWYgKHBhdGhzLmxlbmd0aCA9PT0gMCkgewogICAgICAgIG1pc3NpbmcgKz0gMTsKICAgICAgICBjb250aW51ZTsKICAgICAgfQogICAgICBmb3IgKGNvbnN0IGZwIG9mIHBhdGhzKSB7CiAgICAgICAgYXdhaXQgd2l0aEZpbGVMb2NrKGZwLCBhc3luYyAoKSA9PiB7CiAgICAgICAgbGV0IHRleHQ7CiAgICAgICAgdHJ5IHsKICAgICAgICAgIHRleHQgPSBhd2FpdCBsb2FkVGV4dChmcCk7CiAgICAgICAgfSBjYXRjaCAoZSkgewogICAgICAgICAgbGFzdEVycm9yID0gYHJlYWRfZXJyb3I6JHtlLm1lc3NhZ2V9YDsKICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgaWYgKHByZXNlcnZlQ2xpZW50QnVuZGxlcyAmJiBpc1dhdGNoZWRDbGllbnRCdW5kbGUoZnApKSB7CiAgICAgICAgICBpZiAoZmlsZVBhdGNoU2V0dGxlZCh0ZXh0LCBwYXRjaCwgZnApKSBhbHJlYWR5ICs9IDE7CiAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGNvbnN0IHJlc3VsdCA9IGFwcGx5UmVwbGFjZW1lbnRzVG9UZXh0KHRleHQsIHBhdGNoLCBmcCk7CiAgICAgICAgaWYgKHJlc3VsdC5oaXRNaXNtYXRjaCkgewogICAgICAgICAgY29uc3QgbSA9IHJlc3VsdC5oaXRNaXNtYXRjaDsKICAgICAgICAgIG5vdEZvdW5kICs9IDE7CiAgICAgICAgICBsYXN0RXJyb3IgPSBgaGl0X21pc21hdGNoOiR7bS5leHBlY3RlZH0hPSR7bS5hY3R1YWx9YDsKICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgbGV0IG5leHQgPSByZXN1bHQudGV4dDsKICAgICAgICBpZiAobmV4dCAhPT0gdGV4dCAmJiBpc1lhbWxQYXRoKGZwKSkgbmV4dCA9IHNhbml0aXplWWFtbFBlcnNvbmFTY2FsYXJzKG5leHQpOwogICAgICAgIGNvbnN0IGNoYW5nZWQgPSBuZXh0ICE9PSB0ZXh0OwoKICAgICAgICBpZiAoY2hhbmdlZCAmJiBTVEFURV9QQVRDSF9JRFMuaW5jbHVkZXMocGF0Y2guaWQpICYmICFmaWxlUGF0Y2hTZXR0bGVkKG5leHQsIHBhdGNoLCBmcCkpIHsKICAgICAgICAgIG5vdEZvdW5kICs9IDE7CiAgICAgICAgICBsYXN0RXJyb3IgPSBwYXRjaC5pZCA9PT0gMTcgPyAiaW5jb21wbGV0ZV9vYnNlcnZhdGlvbl9wb2xpY3kiIDogImluY29tcGxldGVfc2FuZGJveF9wb2xpY3kiOwogICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBpZiAoY2hhbmdlZCkgewogICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgYXdhaXQgYmFja3VwT25jZShmcCk7CiAgICAgICAgICAgIGNvbnN0IHdyb3RlID0gYXdhaXQgc2F2ZVRleHQoZnAsIG5leHQpOwogICAgICAgICAgICBpZiAod3JvdGUpIGFwcGxpZWQgKz0gMTsKICAgICAgICAgICAgZWxzZSBhbHJlYWR5ICs9IDE7CiAgICAgICAgICB9IGNhdGNoIChlKSB7CiAgICAgICAgICAgIGxhc3RFcnJvciA9IGB3cml0ZV9lcnJvcjoke2UubWVzc2FnZX1gOwogICAgICAgICAgfQogICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBpZiAoZmlsZVBhdGNoU2V0dGxlZCh0ZXh0LCBwYXRjaCwgZnApKSB7CiAgICAgICAgICBhbHJlYWR5ICs9IDE7CiAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGlmIChTVEFURV9QQVRDSF9JRFMuaW5jbHVkZXMocGF0Y2guaWQpIHx8IHBhdGNoSGFzUmVtYWluaW5nV29yayh0ZXh0LCBwYXRjaCwgZnApIHx8IHBhdGNoLnN0cmljdEZpbGVzKSB7CiAgICAgICAgICBub3RGb3VuZCArPSAxOwogICAgICAgIH0KICAgICAgICB9KTsKICAgICAgfQogICAgfQoKICAgIGNvbnN0IHJhd1N0YXR1cyA9IHJvbGx1cFBhdGNoU3RhdHVzKHsKICAgICAgYXBwbGllZCwKICAgICAgYWxyZWFkeSwKICAgICAgbWlzc2luZywKICAgICAgbm90Rm91bmQsCiAgICAgIGxhc3RFcnJvciwKICAgICAga2V5Q291bnQsCiAgICAgIGxheW91dFNvZnQ6IGlzTGF5b3V0U29mdFBhdGNoKHBhdGNoKSwKICAgICAgc3RyaWN0RmlsZXM6ICEhcGF0Y2guc3RyaWN0RmlsZXMsCiAgICB9KTsKICAgIC8vIOaSpOmUgOWeiy/liaXnprvlnovooaXkuIHvvJrnm67moIfmlofku7blnKjjgIHopoHliKDnmoTlhoXlrrnml6nlsLHkuI3lnKjvvIxyb2xsdXAg5Y+q57uZ5Ye6IHNraXBwZWTjgIIKICAgIC8vIOi/meaYr+OAjOaXoOmcgOWkhOeQhuOAjeiAjOS4jeaYr+OAjOacquWRveS4reOAje+8jOWNleeLrOaIkCBub3RfbmVlZGVk77yM5YWN5b6X5q+P5qyhIGFwcGx5IOmDveaKpeOAjDMg5pyq5ZG95Lit44CN44CCCiAgICBjb25zdCBzdGF0dXMgPSByYXdTdGF0dXMgPT09ICJza2lwcGVkIiAmJiAocGF0Y2guc2lsZW50V2hlbk1pc3NpbmcgfHwgcGF0Y2guc2V0dGxlV2hlbkFic2VudCkgPyAibm90X25lZWRlZCIgOiByYXdTdGF0dXM7CiAgICByZXBvcnQucHVzaCh7CiAgICAgIHBhdGNoX2lkOiBwYXRjaC5pZCwKICAgICAgbmFtZTogcGF0Y2gubmFtZSwKICAgICAgbGF5ZXI6IHBhdGNoLmxheWVyLAogICAgICBzdGF0dXMsCiAgICAgIG9wdGlvbmFsTWlzc2luZzogc3RhdHVzID09PSAibWlzc2luZ19maWxlIiAmJiAhIXBhdGNoLm9wdGlvbmFsLAogICAgICBhcHBsaWVkLAogICAgICBhbHJlYWR5LAogICAgICBtaXNzaW5nLAogICAgICBrZXlzOiBrZXlzLmZpbHRlcigoaykgPT4gKHBhdGhzT2YoZmlsZXMsIGspIHx8IFtdKS5sZW5ndGggPiAwKSwKICAgICAgZXJyb3I6IGxhc3RFcnJvciB8fCB1bmRlZmluZWQsCiAgICB9KTsKICB9KTsKCiAgYXdhaXQgcnVuUGFyYWxsZWwodGFza3MsIHsgY29uY3VycmVuY3ksIGRlYWRsaW5lOiBvcHRpb25zLmRlYWRsaW5lID8/IG51bGwsIGxhYmVsOiAnYXBwbHknIH0pOwoKICByZXBvcnQuc29ydCgoYSwgYikgPT4gKGEucGF0Y2hfaWQgPz8gMCkgLSAoYi5wYXRjaF9pZCA/PyAwKSk7CiAgY29uc3Qgc3VtbWFyeSA9IGZsYXR0ZW5SZXBvcnQocmVwb3J0KTsKICAvLyDlrqHorqHnlZnnl5XvvJrosIHlnKjku4DkuYjml7blgJnlr7nlk6rmo7XmoJHlgZrkuobku4DkuYjvvIjlpLHotKXkuI3lvbHlk40gYXBwbHkg5pys6Lqr77yJCiAgdHJ5IHsKICAgIGxvZ0F1ZGl0KHsKICAgICAgYWN0aW9uOiAnYXBwbHknLCBhaUJhc2UsCiAgICAgIGFwcGxpZWQ6IHN1bW1hcnkuYXBwbGllZCwgYWxyZWFkeTogc3VtbWFyeS5hbHJlYWR5LAogICAgICBmYWlsZWQ6IChzdW1tYXJ5LmZhaWxlZCB8fCBbXSkubGVuZ3RoLCBuYTogc3VtbWFyeS5uYSwKICAgICAgY29uY3VycmVuY3k6IGNvbmN1cnJlbmN5LAogICAgfSk7CiAgfSBjYXRjaCB7IC8qIOWuoeiuoeWksei0peS4jemYu+aWrSAqLyB9CiAgcmV0dXJuIHsgYWlCYXNlLCBmaWxlczogT2JqZWN0LmtleXMoZmlsZXMpLCByZXBvcnQsIHN1bW1hcnkgfTsKfQoKLyoqIOmAkOaWh+S7tuS7jiAuZHNocHVyZ2UuYmFrIOi/mOWOn++8m+ayoeacieWkh+S7veeahOaWh+S7tuS4gOW+i+S4jeWKqO+8iCM0Me+8ieOAgiAqLwpleHBvcnQgZnVuY3Rpb24gcmV2ZXJ0UGF0Y2hlcyhhaUJhc2UsIG9wdGlvbnMgPSB7fSkgewogIGNvbnN0IGRzaEhvbWUgPSBvcHRpb25zLmRzaEhvbWUgPz8gcmVzb2x2ZURzaEhvbWUoKTsKICBjb25zdCBmaWxlcyA9IHRhcmdldEZpbGVzKGFpQmFzZSwgZHNoSG9tZSk7CiAgY29uc3QgcmV2ZXJ0ZWQgPSBbXTsKICBjb25zdCBza2lwcGVkID0gW107CiAgY29uc3QgZXJyb3JzID0gW107CiAgY29uc3Qgc2VlbiA9IG5ldyBTZXQoKTsKICBmb3IgKGNvbnN0IGZwIG9mIE9iamVjdC52YWx1ZXMoZmlsZXMpLmZsYXQoKSkgewogICAgaWYgKHNlZW4uaGFzKGZwKSB8fCBpc1VzZXJQcm9maWxlUGF0Y2hGaWxlKGZwKSkgY29udGludWU7CiAgICBzZWVuLmFkZChmcCk7CiAgICBjb25zdCBiYWsgPSBmcCArIEJBS19TVUZGSVg7CiAgICBpZiAoIWlzRmlsZShiYWspKSB7CiAgICAgIGlmIChpc0ZpbGUoZnApKSBza2lwcGVkLnB1c2goZnApOwogICAgICBjb250aW51ZTsKICAgIH0KICAgIHRyeSB7CiAgICAgIGNvbnN0IGN1cnJlbnQgPSBmcy5yZWFkRmlsZVN5bmMoZnApOwogICAgICBjb25zdCBiYWNrdXAgPSBmcy5yZWFkRmlsZVN5bmMoYmFrKTsKICAgICAgaWYgKGN1cnJlbnQuZXF1YWxzKGJhY2t1cCkpIHsKICAgICAgICBmcy51bmxpbmtTeW5jKGJhayk7CiAgICAgICAgc2tpcHBlZC5wdXNoKGZwKTsKICAgICAgICBjb250aW51ZTsKICAgICAgfQogICAgICBmcy5jb3B5RmlsZVN5bmMoYmFrLCBmcCk7CiAgICAgIGZzLnVubGlua1N5bmMoYmFrKTsKICAgICAgcmV2ZXJ0ZWQucHVzaChmcCk7CiAgICB9IGNhdGNoIChlKSB7CiAgICAgIGVycm9ycy5wdXNoKFtmcCwgU3RyaW5nKGUpXSk7CiAgICB9CiAgfQogIHJldHVybiB7IHJldmVydGVkLCBza2lwcGVkLCBlcnJvcnMgfTsKfQoKLyoqIOWPquivu+eKtuaAge+8muS4jeWGmeebmO+8jOeUqOS6jumdouadv+S4jiBDTEkgc3RhdHVz44CCICovCi8qKiDnirbmgIEg4oaSIOi/meadoeihpeS4geWcqOi/meWPsOWuv+S4u+S4iuaYr+WQpueul+i/m+OAjOW6lOaJk+WIhuavjeOAjeOAgiAqLwpleHBvcnQgZnVuY3Rpb24gaXNQYXRjaEFwcGxpY2FibGUocGF0Y2gsIHN0YXR1cykgewogIGlmICghc3RhdHVzKSByZXR1cm4gZmFsc2U7CiAgaWYgKFsibmEiLCAib2ZmIiwgImRpc2FibGVkIiwgIm5vdF9uZWVkZWQiLCAic2tpcHBlZCJdLmluY2x1ZGVzKHN0YXR1cykpIHJldHVybiBmYWxzZTsKICBpZiAoc3RhdHVzID09PSAibWlzc2luZ19maWxlIikgcmV0dXJuICFwYXRjaD8ub3B0aW9uYWw7CiAgcmV0dXJuIHRydWU7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBpbnNwZWN0UGF0Y2hlcyhhaUJhc2UsIG9wdGlvbnMgPSB7fSkgewogIGNvbnN0IHBhdGNoZXMgPSBvcHRpb25zLnBhdGNoZXMgPz8gQUxMX1BBVENIRVM7CiAgY29uc3QgZHNoSG9tZSA9IG9wdGlvbnMuZHNoSG9tZSA/PyByZXNvbHZlRHNoSG9tZSgpOwogIGNvbnN0IHN1cmZhY2UgPSBvcHRpb25zLnN1cmZhY2UgPz8gZGV0ZWN0U3VyZmFjZSgpOwogIGNvbnN0IGZpbGVzID0gdGFyZ2V0RmlsZXMoYWlCYXNlLCBkc2hIb21lKTsKICBjb25zdCByb3dzID0gW107CiAgY29uc3Qgb3B0SW4gPSBvcHRJbklkcyhvcHRpb25zKTsKICBjb25zdCBkb25lID0gbmV3IE1hcCgpOyAvLyBwYXRjaF9pZCDihpIgc3RhdHVz77yM5L6bIGNoYWluZWRBZnRlciDliKTmlq3liY3nva7mmK/lkKbnnJ/nmoTokL3lnLAKICBmb3IgKGNvbnN0IHBhdGNoIG9mIHBhdGNoZXMpIHsKICAgIC8vIOmdouS4jeWMuemFjeS5n+imgeeVmeS4gOihjO+8muebtOaOpSBjb250aW51ZSDkvJrorqnkuIrlsYLnirbmgIHooajnvLrov5nkuKogaWTvvIwKICAgIC8vIOiHquajgOmCo+i+ueWwseaKiuWug+W9k+aIkOOAjOacquefpeOAje+8jOS4gOS4que6r+eyueS4jemAgueUqOS6juacrOmdoueahOihpeS4geiDveaKiuaVtOWxguaLieaIkCB1bmtub3du44CCCiAgICBpZiAoIXBhdGNoQXBwbGllc0hlcmUocGF0Y2gsIHN1cmZhY2UpKSB7CiAgICAgIHJvd3MucHVzaCh7IHBhdGNoX2lkOiBwYXRjaC5pZCwgbmFtZTogcGF0Y2gubmFtZSwgbGF5ZXI6IHBhdGNoLmxheWVyLCBzdGF0dXM6ICJuYSIsIGFwcGxpZWQ6IDAsIHBlbmRpbmc6IDAsIG1pc3Npbmc6IDAsIGRyaWZ0ZWQ6IDAgfSk7CiAgICAgIGNvbnRpbnVlOwogICAgfQogICAgaWYgKCFwYXRjaEVuYWJsZWQocGF0Y2gsIG9wdEluKSkgewogICAgICByb3dzLnB1c2goeyBwYXRjaF9pZDogcGF0Y2guaWQsIG5hbWU6IHBhdGNoLm5hbWUsIGxheWVyOiBwYXRjaC5sYXllciwgc3RhdHVzOiAib2ZmIiwgYXBwbGllZDogMCwgcGVuZGluZzogMCwgbWlzc2luZzogMCwgZHJpZnRlZDogMCB9KTsKICAgICAgY29udGludWU7CiAgICB9CiAgICAvLyDnuqfogZTooaXkuIHvvJrplJrngrnmmK/liY3nva7ooaXkuIHmiZPlrozkuYvlkI7miY3lrZjlnKjnmoTkuqfnianjgILliY3nva7msqHokL3lnLDml7blroPjgIzml6Dlr7nosaHjgI3vvIwKICAgIC8vIOS4jeaYr+mUmueCuea8guenu++8iOWuv+S4u+aNoueJiOacrOWQjuacgOWuueaYk+iiq+ivr+aKpeaIkOaWreeCue+8ieOAggogICAgaWYgKHBhdGNoLmNoYWluZWRBZnRlcikgewogICAgICBjb25zdCBkZXAgPSBkb25lLmdldChwYXRjaC5jaGFpbmVkQWZ0ZXIpOwogICAgICBpZiAoIVsiYXBwbGllZCIsICJhbHJlYWR5Il0uaW5jbHVkZXMoZGVwKSkgewogICAgICAgIHJvd3MucHVzaCh7CiAgICAgICAgICBwYXRjaF9pZDogcGF0Y2guaWQsIG5hbWU6IHBhdGNoLm5hbWUsIGxheWVyOiBwYXRjaC5sYXllciwKICAgICAgICAgIHN0YXR1czogIm5vdF9uZWVkZWQiLCBhcHBsaWNhYmxlOiBmYWxzZSwgY2hhaW5lZEFmdGVyOiBwYXRjaC5jaGFpbmVkQWZ0ZXIsIGRlcFN0YXR1czogZGVwIHx8ICJ1bmtub3duIiwKICAgICAgICAgIGFwcGxpZWQ6IDAsIHBlbmRpbmc6IDAsIG1pc3Npbmc6IDAsIGRyaWZ0ZWQ6IDAsCiAgICAgICAgfSk7CiAgICAgICAgZG9uZS5zZXQocGF0Y2guaWQsICJub3RfbmVlZGVkIik7CiAgICAgICAgY29udGludWU7CiAgICAgIH0KICAgIH0KICAgIGxldCBhcHBsaWVkID0gMDsKICAgIGxldCBwZW5kaW5nID0gMDsKICAgIGxldCBtaXNzaW5nID0gMDsKICAgIGxldCBkcmlmdGVkID0gMDsKICAgIGxldCBzZXR0bGVkID0gMDsKICAgIGZvciAoY29uc3Qga2V5IG9mIGZpbGVLZXlzT2YocGF0Y2gpKSB7CiAgICAgIGNvbnN0IHBhdGhzID0gcGF0aHNPZihmaWxlcywga2V5KTsKICAgICAgaWYgKHBhdGhzLmxlbmd0aCA9PT0gMCkgewogICAgICAgIG1pc3NpbmcgKz0gMTsKICAgICAgICBjb250aW51ZTsKICAgICAgfQogICAgICBmb3IgKGNvbnN0IGZwIG9mIHBhdGhzKSB7CiAgICAgICAgbGV0IHRleHQ7CiAgICAgICAgdHJ5IHsKICAgICAgICAgIHRleHQgPSBhd2FpdCBsb2FkVGV4dChmcCk7CiAgICAgICAgfSBjYXRjaCB7CiAgICAgICAgICBjb250aW51ZTsKICAgICAgICB9CiAgICAgICAgaWYgKGZpbGVQYXRjaFNldHRsZWQodGV4dCwgcGF0Y2gsIGZwKSkgYXBwbGllZCArPSAxOwogICAgICAgIGVsc2UgaWYgKHBhdGNoSGFzUmVtYWluaW5nV29yayh0ZXh0LCBwYXRjaCwgZnApKSBwZW5kaW5nICs9IDE7CiAgICAgICAgLy8g5pKk6ZSA5Z6LIC8g5Yml56a75Z6L6KGl5LiB77yIc2lsZW50V2hlbk1pc3NpbmfjgIFzZXR0bGVXaGVuQWJzZW5077yJ77ya55uu5qCH5paH5Lu25Zyo77yM5L2GCiAgICAgICAgLy8g5a6D6KaB5Yig5o6J5oiW5pS55YaZ55qE5Lic6KW/5a6/5Li76YeM5pys5p2l5bCx5rKh5pyJIOKAlOKAlCDnm67nmoTlt7Lnu4/ovr7miJDvvIzlsZ7jgIzml6DpnIDlpITnkIbjgI3vvIwKICAgICAgICAvLyDkuI3mmK/plJrngrnmvILnp7vjgILku6XliY3orrDmiJAgc2tpcHBlZO+8jOS8muiiqyBkc2gtcHVyZ2Ug55qE5pen6K+N6KGo5b2T5oiQ44CM6Lez6L+H5LqG5L2G5rKh5YGa5a6M44CN77yMCiAgICAgICAgLy8g5Zyo6Ieq5qOA5YiG5q+N6YeM6ZW/5pyf5oyC552A77yb546w5Zyo5Y2V54us57uZIG5vdF9uZWVkZWTjgIIKICAgICAgICBlbHNlIGlmIChwYXRjaC5zaWxlbnRXaGVuTWlzc2luZyB8fCBwYXRjaC5zZXR0bGVXaGVuQWJzZW50KSBzZXR0bGVkICs9IDE7CiAgICAgICAgZWxzZSBkcmlmdGVkICs9IDE7CiAgICAgIH0KICAgIH0KICAgIGNvbnN0IHN0YXR1cyA9IGFwcGxpZWQgPiAwICYmIHBlbmRpbmcgPT09IDAgPyAiYXBwbGllZCIKICAgICAgOiBwZW5kaW5nID4gMCA/ICJwZW5kaW5nIgogICAgICAgIDogZHJpZnRlZCA+IDAgPyAiZHJpZnRlZCIKICAgICAgICAgIDogc2V0dGxlZCA+IDAgPyAibm90X25lZWRlZCIKICAgICAgICAgICAgOiAibWlzc2luZ19maWxlIjsKICAgIC8vIGFwcGxpY2FibGXvvJrov5nlj7Dlrr/kuLsv6L+Z5Liq6Z2i5LiK55yf6K+l5omT44CB5LiU55yf6IO95omT55qE6KGl5LiB44CC5oC76KGoIDg4IOadoemHjOacieS4gOaJueaYrwogICAgLy8g44CM5a6/5Li75rKh6KOF6YKj5Liq5o+S5Lu244CN44CM5qGM6Z2i6Z2i5LiT55So44CN44CMb3B0LWluIOWFs+edgOOAjeOAjOimgeWIoOeahOWGheWuueacrOadpeWwseS4jeWcqOOAje+8jAogICAgLy8g5ou/IDg4IOW9k+WIhuavjeetieS6juaKiuS4jeWtmOWcqOeahOWvueixoeeul+aIkOa8j+WBmiDigJTigJQg5YiG5q+N5Y+q5pWwIGFwcGxpY2FibGXjgIIKICAgIGRvbmUuc2V0KHBhdGNoLmlkLCBzdGF0dXMpOwogICAgcm93cy5wdXNoKHsKICAgICAgcGF0Y2hfaWQ6IHBhdGNoLmlkLAogICAgICBuYW1lOiBwYXRjaC5uYW1lLAogICAgICBsYXllcjogcGF0Y2gubGF5ZXIsCiAgICAgIHN0YXR1cywKICAgICAgYXBwbGljYWJsZTogaXNQYXRjaEFwcGxpY2FibGUocGF0Y2gsIHN0YXR1cyksCiAgICAgIG9wdGlvbmFsTWlzc2luZzogc3RhdHVzID09PSAibWlzc2luZ19maWxlIiAmJiAhIXBhdGNoPy5vcHRpb25hbCwKICAgICAgYXBwbGllZCwKICAgICAgcGVuZGluZywKICAgICAgbWlzc2luZywKICAgICAgZHJpZnRlZCwKICAgIH0pOwogIH0KICByZXR1cm4gewogICAgYWlCYXNlLAogICAgZmlsZXM6IE9iamVjdC5rZXlzKGZpbGVzKSwKICAgIHJvd3MsCiAgICBjb3VudHM6IHsKICAgICAgYXBwbGllZDogcm93cy5maWx0ZXIoKHIpID0+IHIuc3RhdHVzID09PSAiYXBwbGllZCIpLmxlbmd0aCwKICAgICAgcGVuZGluZzogcm93cy5maWx0ZXIoKHIpID0+IHIuc3RhdHVzID09PSAicGVuZGluZyIpLmxlbmd0aCwKICAgICAgZHJpZnRlZDogcm93cy5maWx0ZXIoKHIpID0+IHIuc3RhdHVzID09PSAiZHJpZnRlZCIpLmxlbmd0aCwKICAgICAgLy8g57y65paH5Lu25YiG5Lik57G777ya5pys5py66K+l5pyJ55qE77yI5b+F6ZyA55uu5qCH57y65aSxID0g55yf5pat54K577yJ5ZKM5pys5p2l5bCx5rKh5pyJ55qE77yI5Y+v6YCJ55uu5qCH77yJ44CCCiAgICAgIC8vIOWvueWkluWPquaKpeWJjeiAhe+8jOWQjuiAheS4jiBub3RfbmVlZGVkIC8gbmEg5LiA5qC35bGe44CM6L+Z5Y+w5py65Zmo5LiK5rKh5pyJ5a+56LGh44CN77yM5LiN5YaN6L+b5rGH5oC76KGM44CCCiAgICAgIG1pc3NpbmdSZXF1aXJlZDogcm93cy5maWx0ZXIoKHIpID0+IHIuc3RhdHVzID09PSAibWlzc2luZ19maWxlIiAmJiByLmFwcGxpY2FibGUgIT09IGZhbHNlICYmICFyLm9wdGlvbmFsTWlzc2luZykubGVuZ3RoLAogICAgICBtaXNzaW5nT3B0aW9uYWw6IHJvd3MuZmlsdGVyKChyKSA9PiByLnN0YXR1cyA9PT0gIm1pc3NpbmdfZmlsZSIgJiYgci5vcHRpb25hbE1pc3NpbmcpLmxlbmd0aCwKICAgICAgbWlzc2luZzogcm93cy5maWx0ZXIoKHIpID0+IHIuc3RhdHVzID09PSAibWlzc2luZ19maWxlIikubGVuZ3RoLAogICAgICBub3ROZWVkZWQ6IHJvd3MuZmlsdGVyKChyKSA9PiByLnN0YXR1cyA9PT0gIm5vdF9uZWVkZWQiKS5sZW5ndGgsCiAgICAgIG9mZjogcm93cy5maWx0ZXIoKHIpID0+IHIuc3RhdHVzID09PSAib2ZmIikubGVuZ3RoLAogICAgICAvLyDlupTmiZPliIbmr43vvIg9IGFwcGxpZWQgKyBwZW5kaW5nICsgZHJpZnRlZCArIOmdniBvcHRpb25hbCDnmoTnvLrmlofku7bvvIkKICAgICAgYXBwbGljYWJsZTogcm93cy5maWx0ZXIoKHIpID0+IHIuYXBwbGljYWJsZSkubGVuZ3RoLAogICAgICAvLyDlhajooajmnaHmlbDvvJrlrr/kuLsv6Z2iL+WJjee9ruadoeS7tuaKiuWug+aOkumZpOaOieeahO+8jOWNleeLrOiusOi0pgogICAgICB0b3RhbEFsbDogcm93cy5sZW5ndGgsCiAgICAgIHRvdGFsOiByb3dzLmxlbmd0aCwKICAgIH0sCiAgfTsKfQoKZXhwb3J0IHsgQUxMX1BBVENIRVMsIHRhcmdldEZpbGVzLCBhc0xmIH07
+// dsh-purge 的 applyPatches / revertAll 语义移植（原 lib/core.js:3444 与 2745）。
+// 差别只在落地方式：dsh-go 直接对普通 node_modules 目录原子写入，没有 asar 侧提取、
+// 没有 profile 快照、没有 audit 日志链。判定、命中数契约、YAML 清洗、备份后缀全部一致，
+// 所以同一个宿主上 dsh-purge 与 dsh-go 可以互相认账（都看 [dsh-purge] marker 与 .dshpurge.bak）。
+import { acquireMaintenanceLock } from '../maintenance-lock.js';
+import { runParallel } from '../parallel.js';
+import { logAudit } from '../audit.js';
+import fs from "node:fs";
+import { ALL_PATCHES } from "./patches/index.mjs";
+import { applyReplacementsToText, rollupPatchStatus, patchAppliesHere } from "./core/verify.mjs";
+import {
+  asLf,
+  fileKeysOf,
+  pathsOf,
+  patchHasRemainingWork,
+  isLayoutSoftPatch,
+  isYamlPath,
+  patchApplied,
+} from "./core/shared.mjs";
+import { atomicWriteFile, atomicCopyFile } from "./atomic-files.js";
+import { sanitizeYamlPersonaScalars } from "./yaml-clean.mjs";
+import { targetFiles, resolveDshHome } from "./targets.mjs";
+import { detectSurface } from "./surface-lite.js";
+
+export const BAK_SUFFIX = ".dshpurge.bak";
+const STATE_PATCH_IDS = [17, 61, 93];
+
+/**
+ * 可选项补丁（dsh-purge 的 opt-in 表）：#18 重复调用守卫、#19 工具结果修剪。
+ * 这两条关掉的是「上下文保护」而不是权限闸门，dsh-purge 默认不打，
+ * 必须由用户点名开启（DSH_GO_OPT_IN=18,19 或 options.optInIds）。
+ */
+export function isOptInPatch(patch) {
+  return patch?.optIn === true || patch?.disabledByDefault === true;
+}
+
+function optInIds(options) {
+  if (Array.isArray(options.optInIds)) return new Set(options.optInIds.map(Number));
+  const raw = options.optInIds ?? process.env.DSH_GO_OPT_IN ?? "";
+  return new Set(
+    String(raw)
+      .split(/[,;\s]+/)
+      .filter(Boolean)
+      .map(Number)
+      .filter((n) => Number.isFinite(n)),
+  );
+}
+
+function patchEnabled(patch, optIn) {
+  if (!isOptInPatch(patch)) return true;
+  return optIn.has(Number(patch.id));
+}
+
+function isFile(fp) {
+  try {
+    return fs.statSync(fp).isFile();
+  } catch {
+    return false;
+  }
+}
+
+export function isWatchedClientBundle(fp) {
+  const norm = String(fp || "").replace(/\\/g, "/");
+  return /\/node_modules\/@[^/]+\/[^/]+\/lib\/client\.js$/.test(norm);
+}
+
+export function isUserProfilePatchFile(fp) {
+  const n = String(fp || "").replace(/\\/g, "/").toLowerCase();
+  return /\/profiles\/[^/]+\/cordis\.patch\.yml$/i.test(n);
+}
+
+function filePatchSettled(text, patch, fp = "") {
+  if (patchApplied(text, patch)) return true;
+  if (isLayoutSoftPatch(patch)) return !patchHasRemainingWork(text, patch, fp);
+  return false;
+}
+
+async function loadText(fp) {
+  return fs.promises.readFile(fp, "utf8");
+}
+
+async function saveText(fp, text) {
+  const next = Buffer.from(text, "utf8");
+  try {
+    const current = await fs.promises.readFile(fp);
+    if (current.equals(next)) return false;
+  } catch (e) {
+    if (!e || e.code !== "ENOENT") throw e;
+  }
+  await atomicWriteFile(fp, next);
+  return true;
+}
+
+/** 首次改动前留一份原样备份（wx 独占创建：已有备份就不覆盖，和 dsh-purge 一致）。 */
+async function backupOnce(fp) {
+  if (isUserProfilePatchFile(fp)) return false;
+  const bak = fp + BAK_SUFFIX;
+  let fd;
+  try {
+    fd = fs.openSync(bak, "wx");
+  } catch (e) {
+    if (e && e.code === "EEXIST") return false;
+    throw e;
+  }
+  try {
+    fs.closeSync(fd);
+  } catch {
+    /* ignore */
+  }
+  try {
+    await atomicCopyFile(fp, bak);
+    return true;
+  } catch (e) {
+    try {
+      fs.unlinkSync(bak);
+    } catch {
+      /* ignore */
+    }
+    throw e;
+  }
+}
+
+export function flattenReport(report) {
+  const out = { applied: 0, already: 0, failed: [], disabled: 0, na: 0, missing: 0, notNeeded: 0, total: report.length };
+  for (const row of report) {
+    if (row.status === "applied") out.applied += 1;
+    else if (row.status === "already") out.already += 1;
+    else if (row.status === "missing_file") out.missing += 1;
+    else if (row.status === "not_needed") out.notNeeded += 1;
+    else if (row.status === "na") out.na += 1;
+    else if (row.status === "disabled" || row.status === "off") out.disabled += 1;
+    else out.failed.push(row);
+  }
+  return out;
+}
+
+/** 从报告行算出「应打分母」：只在宿主/面/前置条件都成立的补丁里数。 */
+export function applicableCount(rows, patches = ALL_PATCHES) {
+  const byId = new Map(patches.map((p) => [p.id, p]));
+  return (rows || []).filter((r) => isPatchApplicable(byId.get(r.patch_id), r.status)).length;
+}
+
+export async function applyPatches(aiBase, options = {}) {
+  // 维护锁：防止两个进程（如 App 与手动 CLI、或两个会话）同时改同一棵树。
+  // 从 dsh-purge-community 1.7.20 的 maintenance-lock.js 移植而来。
+  let _lock = null;
+  if (options.lock !== false) {
+    try {
+      _lock = acquireMaintenanceLock(aiBase);
+    } catch (error) {
+      if (error?.code === 'MAINTENANCE_BUSY') return { ok: false, reason: 'busy', message: error.message, reports: [] };
+      throw error;
+    }
+  }
+  try {
+    return await _applyPatchesInner(aiBase, options);
+  } finally {
+    try { _lock?.release?.(); } catch {}
+  }
+}
+
+async function _applyPatchesInner(aiBase, options = {}) {
+  const patches = options.patches ?? ALL_PATCHES;
+  const dshHome = options.dshHome ?? resolveDshHome();
+  const surface = options.surface ?? detectSurface();
+  const preserveClientBundles = options.preserveClientBundles === true;
+  const files = targetFiles(aiBase, dshHome);
+  const report = [];
+  const optIn = optInIds(options);
+
+  // 同一文件被多个补丁改时必须串行；不同文件之间可以并行。
+  // 锁按文件路径排队，保证「读-改-写」整段独占。
+  const fileLocks = new Map();
+  async function withFileLock(key, fn) {
+    const prev = fileLocks.get(key) ?? Promise.resolve();
+    let release;
+    const gate = new Promise((r) => { release = r; });
+    fileLocks.set(key, prev.then(() => gate));
+    await prev;
+    try { return await fn(); } finally { release(); }
+  }
+
+  const concurrency = Math.max(1, Math.min(options.concurrency ?? 4, 16));
+  const tasks = patches.map((patch) => async () => {
+    if (!patchAppliesHere(patch, surface)) {
+      report.push({ patch_id: patch.id, name: patch.name, status: "na" });
+      return;
+    }
+    if (!patchEnabled(patch, optIn)) {
+      report.push({ patch_id: patch.id, name: patch.name, status: "off" });
+      return;
+    }
+    if (options.onlyIds && !options.onlyIds.includes(patch.id)) return;
+    let applied = 0;
+    let already = 0;
+    let missing = 0;
+    let notFound = 0;
+    let lastError = "";
+    const keys = fileKeysOf(patch);
+    const keyCount = keys.length;
+
+    for (const key of keys) {
+      const paths = pathsOf(files, key);
+      if (paths.length === 0) {
+        missing += 1;
+        continue;
+      }
+      for (const fp of paths) {
+        await withFileLock(fp, async () => {
+        let text;
+        try {
+          text = await loadText(fp);
+        } catch (e) {
+          lastError = `read_error:${e.message}`;
+          return;
+        }
+        if (preserveClientBundles && isWatchedClientBundle(fp)) {
+          if (filePatchSettled(text, patch, fp)) already += 1;
+          return;
+        }
+        const result = applyReplacementsToText(text, patch, fp);
+        if (result.hitMismatch) {
+          const m = result.hitMismatch;
+          notFound += 1;
+          lastError = `hit_mismatch:${m.expected}!=${m.actual}`;
+          return;
+        }
+        let next = result.text;
+        if (next !== text && isYamlPath(fp)) next = sanitizeYamlPersonaScalars(next);
+        const changed = next !== text;
+
+        if (changed && STATE_PATCH_IDS.includes(patch.id) && !filePatchSettled(next, patch, fp)) {
+          notFound += 1;
+          lastError = patch.id === 17 ? "incomplete_observation_policy" : "incomplete_sandbox_policy";
+          return;
+        }
+        if (changed) {
+          try {
+            await backupOnce(fp);
+            const wrote = await saveText(fp, next);
+            if (wrote) applied += 1;
+            else already += 1;
+          } catch (e) {
+            lastError = `write_error:${e.message}`;
+          }
+          return;
+        }
+        if (filePatchSettled(text, patch, fp)) {
+          already += 1;
+          return;
+        }
+        if (STATE_PATCH_IDS.includes(patch.id) || patchHasRemainingWork(text, patch, fp) || patch.strictFiles) {
+          notFound += 1;
+        }
+        });
+      }
+    }
+
+    const rawStatus = rollupPatchStatus({
+      applied,
+      already,
+      missing,
+      notFound,
+      lastError,
+      keyCount,
+      layoutSoft: isLayoutSoftPatch(patch),
+      strictFiles: !!patch.strictFiles,
+    });
+    // 撤销型/剥离型补丁：目标文件在、要删的内容早就不在，rollup 只给出 skipped。
+    // 这是「无需处理」而不是「未命中」，单独成 not_needed，免得每次 apply 都报「3 未命中」。
+    const status = rawStatus === "skipped" && (patch.silentWhenMissing || patch.settleWhenAbsent) ? "not_needed" : rawStatus;
+    report.push({
+      patch_id: patch.id,
+      name: patch.name,
+      layer: patch.layer,
+      status,
+      optionalMissing: status === "missing_file" && !!patch.optional,
+      applied,
+      already,
+      missing,
+      keys: keys.filter((k) => (pathsOf(files, k) || []).length > 0),
+      error: lastError || undefined,
+    });
+  });
+
+  await runParallel(tasks, { concurrency, deadline: options.deadline ?? null, label: 'apply' });
+
+  report.sort((a, b) => (a.patch_id ?? 0) - (b.patch_id ?? 0));
+  const summary = flattenReport(report);
+  // 审计留痕：谁在什么时候对哪棵树做了什么（失败不影响 apply 本身）
+  try {
+    logAudit({
+      action: 'apply', aiBase,
+      applied: summary.applied, already: summary.already,
+      failed: (summary.failed || []).length, na: summary.na,
+      concurrency: concurrency,
+    });
+  } catch { /* 审计失败不阻断 */ }
+  return { aiBase, files: Object.keys(files), report, summary };
+}
+
+/** 逐文件从 .dshpurge.bak 还原；没有备份的文件一律不动（#41）。 */
+export function revertPatches(aiBase, options = {}) {
+  const dshHome = options.dshHome ?? resolveDshHome();
+  const files = targetFiles(aiBase, dshHome);
+  const reverted = [];
+  const skipped = [];
+  const errors = [];
+  const seen = new Set();
+  for (const fp of Object.values(files).flat()) {
+    if (seen.has(fp) || isUserProfilePatchFile(fp)) continue;
+    seen.add(fp);
+    const bak = fp + BAK_SUFFIX;
+    if (!isFile(bak)) {
+      if (isFile(fp)) skipped.push(fp);
+      continue;
+    }
+    try {
+      const current = fs.readFileSync(fp);
+      const backup = fs.readFileSync(bak);
+      if (current.equals(backup)) {
+        fs.unlinkSync(bak);
+        skipped.push(fp);
+        continue;
+      }
+      fs.copyFileSync(bak, fp);
+      fs.unlinkSync(bak);
+      reverted.push(fp);
+    } catch (e) {
+      errors.push([fp, String(e)]);
+    }
+  }
+  return { reverted, skipped, errors };
+}
+
+/** 只读状态：不写盘，用于面板与 CLI status。 */
+/** 状态 → 这条补丁在这台宿主上是否算进「应打分母」。 */
+export function isPatchApplicable(patch, status) {
+  if (!status) return false;
+  if (["na", "off", "disabled", "not_needed", "skipped"].includes(status)) return false;
+  if (status === "missing_file") return !patch?.optional;
+  return true;
+}
+
+export async function inspectPatches(aiBase, options = {}) {
+  const patches = options.patches ?? ALL_PATCHES;
+  const dshHome = options.dshHome ?? resolveDshHome();
+  const surface = options.surface ?? detectSurface();
+  const files = targetFiles(aiBase, dshHome);
+  const rows = [];
+  const optIn = optInIds(options);
+  const done = new Map(); // patch_id → status，供 chainedAfter 判断前置是否真的落地
+  for (const patch of patches) {
+    // 面不匹配也要留一行：直接 continue 会让上层状态表缺这个 id，
+    // 自检那边就把它当成「未知」，一个纯粹不适用于本面的补丁能把整层拉成 unknown。
+    if (!patchAppliesHere(patch, surface)) {
+      rows.push({ patch_id: patch.id, name: patch.name, layer: patch.layer, status: "na", applied: 0, pending: 0, missing: 0, drifted: 0 });
+      continue;
+    }
+    if (!patchEnabled(patch, optIn)) {
+      rows.push({ patch_id: patch.id, name: patch.name, layer: patch.layer, status: "off", applied: 0, pending: 0, missing: 0, drifted: 0 });
+      continue;
+    }
+    // 级联补丁：锚点是前置补丁打完之后才存在的产物。前置没落地时它「无对象」，
+    // 不是锚点漂移（宿主换版本后最容易被误报成断点）。
+    if (patch.chainedAfter) {
+      const dep = done.get(patch.chainedAfter);
+      if (!["applied", "already"].includes(dep)) {
+        rows.push({
+          patch_id: patch.id, name: patch.name, layer: patch.layer,
+          status: "not_needed", applicable: false, chainedAfter: patch.chainedAfter, depStatus: dep || "unknown",
+          applied: 0, pending: 0, missing: 0, drifted: 0,
+        });
+        done.set(patch.id, "not_needed");
+        continue;
+      }
+    }
+    let applied = 0;
+    let pending = 0;
+    let missing = 0;
+    let drifted = 0;
+    let settled = 0;
+    for (const key of fileKeysOf(patch)) {
+      const paths = pathsOf(files, key);
+      if (paths.length === 0) {
+        missing += 1;
+        continue;
+      }
+      for (const fp of paths) {
+        let text;
+        try {
+          text = await loadText(fp);
+        } catch {
+          continue;
+        }
+        if (filePatchSettled(text, patch, fp)) applied += 1;
+        else if (patchHasRemainingWork(text, patch, fp)) pending += 1;
+        // 撤销型 / 剥离型补丁（silentWhenMissing、settleWhenAbsent）：目标文件在，但
+        // 它要删掉或改写的东西宿主里本来就没有 —— 目的已经达成，属「无需处理」，
+        // 不是锚点漂移。以前记成 skipped，会被 dsh-purge 的旧词表当成「跳过了但没做完」，
+        // 在自检分母里长期挂着；现在单独给 not_needed。
+        else if (patch.silentWhenMissing || patch.settleWhenAbsent) settled += 1;
+        else drifted += 1;
+      }
+    }
+    const status = applied > 0 && pending === 0 ? "applied"
+      : pending > 0 ? "pending"
+        : drifted > 0 ? "drifted"
+          : settled > 0 ? "not_needed"
+            : "missing_file";
+    // applicable：这台宿主/这个面上真该打、且真能打的补丁。总表 88 条里有一批是
+    // 「宿主没装那个插件」「桌面面专用」「opt-in 关着」「要删的内容本来就不在」，
+    // 拿 88 当分母等于把不存在的对象算成漏做 —— 分母只数 applicable。
+    done.set(patch.id, status);
+    rows.push({
+      patch_id: patch.id,
+      name: patch.name,
+      layer: patch.layer,
+      status,
+      applicable: isPatchApplicable(patch, status),
+      optionalMissing: status === "missing_file" && !!patch?.optional,
+      applied,
+      pending,
+      missing,
+      drifted,
+    });
+  }
+  return {
+    aiBase,
+    files: Object.keys(files),
+    rows,
+    counts: {
+      applied: rows.filter((r) => r.status === "applied").length,
+      pending: rows.filter((r) => r.status === "pending").length,
+      drifted: rows.filter((r) => r.status === "drifted").length,
+      // 缺文件分两类：本机该有的（必需目标缺失 = 真断点）和本来就没有的（可选目标）。
+      // 对外只报前者，后者与 not_needed / na 一样属「这台机器上没有对象」，不再进汇总行。
+      missingRequired: rows.filter((r) => r.status === "missing_file" && r.applicable !== false && !r.optionalMissing).length,
+      missingOptional: rows.filter((r) => r.status === "missing_file" && r.optionalMissing).length,
+      missing: rows.filter((r) => r.status === "missing_file").length,
+      notNeeded: rows.filter((r) => r.status === "not_needed").length,
+      off: rows.filter((r) => r.status === "off").length,
+      // 应打分母（= applied + pending + drifted + 非 optional 的缺文件）
+      applicable: rows.filter((r) => r.applicable).length,
+      // 全表条数：宿主/面/前置条件把它排除掉的，单独记账
+      totalAll: rows.length,
+      total: rows.length,
+    },
+  };
+}
+
+export { ALL_PATCHES, targetFiles, asLf };

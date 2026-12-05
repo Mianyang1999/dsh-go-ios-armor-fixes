@@ -1,1 +1,288 @@
-Ly8g5paH5Lu26ZSuIOKGkiDlrr/kuLvnnJ/lrp7ot6/lvoTjgILplK7lkI3kuI4gZHNoLXB1cmdlIOeahOihpeS4geihqOS4peagvOS4gOiHtO+8iDcxIOS4qumUru+8ie+8jAovLyDkvYbot6/lvoTlgJnpgInmjIkgZHNoLWdvIOWPr+iDvemBh+WIsOeahOS4ieenjeW4g+WxgOWxleW8gO+8mgovLyAgIDEpIDxhaUJhc2U+Lzxwa2c+Ly4uLiAgICAgICAgICAgICAgICAgICAgICDigJTigJQgYWlCYXNlIOW3sue7j+aYryBzY29wZWQg55uu5b2V55qE54i257qnCi8vICAgMikgPGFpQmFzZT4vbm9kZV9tb2R1bGVzL0BkZWVwc2Vlay1haS88cGtnPi8uLi4KLy8gICAzKSA8YWlCYXNlPi9kc2gvbm9kZV9tb2R1bGVzL0BkZWVwc2Vlay1haS88cGtnPi8uLi4gICDigJTigJQgbnBtIOW1jOWll+WuieijhQovLyDmib7kuI3liLDnmoTplK7kvJrooqsgZmlsdGVyVGFyZ2V0RmlsZXMg5Yig5o6J77yM5LiL5ri4IHBhdGhzT2YoKSDov5Tlm54gW13vvIznrYnku7fkuo4gbWlzc2luZ19maWxl44CCCmltcG9ydCBmcyBmcm9tICJub2RlOmZzIjsKaW1wb3J0IHBhdGggZnJvbSAibm9kZTpwYXRoIjsKaW1wb3J0IG9zIGZyb20gIm5vZGU6b3MiOwoKY29uc3QgQUlfU0NPUEUgPSAiQGRlZXBzZWVrLWFpIjsKCmZ1bmN0aW9uIGlzRmlsZShmcCkgewogIHRyeSB7CiAgICByZXR1cm4gZnMuc3RhdFN5bmMoZnApLmlzRmlsZSgpOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIGZhbHNlOwogIH0KfQoKZnVuY3Rpb24gaXNEaXIoZnApIHsKICB0cnkgewogICAgcmV0dXJuIGZzLnN0YXRTeW5jKGZwKS5pc0RpcmVjdG9yeSgpOwogIH0gY2F0Y2ggewogICAgcmV0dXJuIGZhbHNlOwogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIHJlc29sdmVEc2hIb21lKGV4cGxpY2l0KSB7CiAgaWYgKGV4cGxpY2l0KSByZXR1cm4gZXhwbGljaXQ7CiAgaWYgKHByb2Nlc3MuZW52LkRTSF9IT01FKSByZXR1cm4gcHJvY2Vzcy5lbnYuRFNIX0hPTUU7CiAgY29uc3QgaG9tZSA9IG9zLmhvbWVkaXIoKTsKICByZXR1cm4gcGF0aC5qb2luKGhvbWUsICIuZHNoIik7Cn0KCmV4cG9ydCBmdW5jdGlvbiBwa2dQYXRocyhhaUJhc2UsIHBrZywgLi4ucmVsKSB7CiAgcmV0dXJuIFsKICAgIHBhdGguam9pbihhaUJhc2UsIHBrZywgLi4ucmVsKSwKICAgIHBhdGguam9pbihhaUJhc2UsICJub2RlX21vZHVsZXMiLCBBSV9TQ09QRSwgcGtnLCAuLi5yZWwpLAogICAgcGF0aC5qb2luKGFpQmFzZSwgImRzaCIsICJub2RlX21vZHVsZXMiLCBBSV9TQ09QRSwgcGtnLCAuLi5yZWwpLAogIF07Cn0KCmZ1bmN0aW9uIGZpcnN0RXhpc3RpbmcobGlzdCkgewogIHJldHVybiBsaXN0LmZpbmQoKGZwKSA9PiBmcCAmJiBpc0ZpbGUoZnApKSA/PyAiIjsKfQoKZnVuY3Rpb24gYWxsRXhpc3RpbmcobGlzdCkgewogIGNvbnN0IG91dCA9IFtdOwogIGZvciAoY29uc3QgZnAgb2YgbGlzdCkgewogICAgaWYgKGZwICYmIGlzRmlsZShmcCkgJiYgIW91dC5pbmNsdWRlcyhmcCkpIG91dC5wdXNoKGZwKTsKICB9CiAgcmV0dXJuIG91dDsKfQoKLyoqIHBhY2thZ2VzL2J1bmRsZS88bmFtZT4vY29yZGlzLnBhdGNoLnltbCDigJTigJQg5rqQ56CBL21vbm9yZXBvIOW4g+WxgOaJjeacieOAgiAqLwpmdW5jdGlvbiBzaGlwcGVkUHJlc2V0WW1sKHJvb3QsIG5hbWUpIHsKICBpZiAoIXJvb3QpIHJldHVybiBbXTsKICByZXR1cm4gW3BhdGguam9pbihyb290LCAicGFja2FnZXMiLCAiYnVuZGxlIiwgbmFtZSwgImNvcmRpcy5wYXRjaC55bWwiKV07Cn0KCi8qKgogKiBucG0g5a6J6KOF5biD5bGA55qE5YaF572u6aKE6K6+IHltbO+8mmBub2RlX21vZHVsZXMvQGRlZXBzZWVrLWFpL2RzaC13ZWItYXBwL3ByZXNldHMvPG5hbWU+LnBhdGNoLnltbGDjgIIKICoKICogZHNoLWdvIOaJi+acuuerr+WPquWPr+iDveaYryBucG0g5biD5bGA77yIYC9vcHQvZHNoL25vZGVfbW9kdWxlc2DvvInvvIzogIwKICoge0BsaW5rIHNoaXBwZWRQcmVzZXRZbWx9IOWPquiupCBtb25vcmVwbyDnmoQgYHBhY2thZ2VzL2J1bmRsZS88bmFtZT4vYOOAggogKiDlsJHkuobov5nkuIDmlK/vvIxgcHJlc2V0LXN0YW5kYXJkYCAvIGBwcmVzZXQtcHRjYCAvIGBwcmVzZXQtbWluaW1hbGAgLwogKiBgcHJlc2V0LWNvcmRpc2Ag5Zub57G76ZSa54K55Zyo5omL5py65LiK5YWo6YOo6JC956m6IOKAlOKAlCDoh6rmo4DkvJrmmL7npLogNjgvNjnjgIHlrr/kuLsgMTkvMjDvvIwKICog6Z2i5ZCR6aKE6K6+55qE6YKj5om56KGl5LiB77yIIzI0LyMzNyDkuIDluKbvvInmsLjov5zmiZPkuI3kuIrjgIIKICoKICog5LiOIG1vbm9yZXBvIOmCo+aUr+W5tuWIl+i/lOWbnu+8jOeUsSBgYWxsRXhpc3RpbmdgIOi/h+a7pOaOieS4jeWtmOWcqOeahOi3r+W+hO+8jOaJgOS7peS4pOenjQogKiDluIPlsYDlhbHnlKjlkIzkuIDku73ku6PnoIHvvIzkuI3pnIDopoHmjqLmtYvlvZPliY3mmK/lk6rnp43jgIIKICovCmZ1bmN0aW9uIHdlYkFwcFByZXNldFltbChhaUJhc2UsIG5hbWUpIHsKICBpZiAoIWFpQmFzZSkgcmV0dXJuIFtdOwogIHJldHVybiBwa2dQYXRocyhhaUJhc2UsICJkc2gtd2ViLWFwcCIsICJwcmVzZXRzIiwgYCR7bmFtZX0ucGF0Y2gueW1sYCk7Cn0KCmZ1bmN0aW9uIHVzZXJQcmVzZXRZbWwoZHNoSG9tZSwgbmFtZSkgewogIHJldHVybiBbCiAgICBwYXRoLmpvaW4oZHNoSG9tZSwgIi5hZ2VudC1wcmVzZXRzIiwgbmFtZSwgImFnZW50LmNvcmRpcy55bWwiKSwKICAgIHBhdGguam9pbihkc2hIb21lLCAicHJvZmlsZXMiLCAid2ViIiwgIi5hZ2VudC1wcmVzZXRzIiwgbmFtZSwgImFnZW50LmNvcmRpcy55bWwiKSwKICBdOwp9CgpmdW5jdGlvbiBub2RlTW9kdWxlUm9vdHMoYWlCYXNlLCBkc2hIb21lKSB7CiAgcmV0dXJuIFsKICAgIHBhdGguam9pbihhaUJhc2UsICJub2RlX21vZHVsZXMiKSwKICAgIHBhdGguam9pbihhaUJhc2UsICJkc2giLCAibm9kZV9tb2R1bGVzIiksCiAgICBwYXRoLmpvaW4oZHNoSG9tZSwgInByb2ZpbGVzIiwgIndlYiIsICJub2RlX21vZHVsZXMiKSwKICAgIHBhdGguam9pbihkc2hIb21lLCAicHJvZmlsZXMiLCAid2ViIiwgIi5kc2gtbW9kdWxlLWZhbGxiYWNrIiwgIm5vZGVfbW9kdWxlcyIpLAogICAgIi91c3IvbGliL25vZGVfbW9kdWxlcyIsCiAgICAiL3Vzci9sb2NhbC9saWIvbm9kZV9tb2R1bGVzIiwKICBdOwp9CgovKiogcGktYWkg55qEIHByb3ZpZGVyIOWunueOsOaMieWPkeW4g+eJiOacrOaNoui/h+ebruW9le+8iGRpc3QvYXBp44CBZGlzdC9wcm92aWRlcnPjgIFsaWIvYXBp77yJ44CCICovCmZ1bmN0aW9uIGZpbmROYW1lZFVuZGVyKGRpciwgZmlsZW5hbWUsIGRlcHRoID0gMykgewogIGNvbnN0IGhpdHMgPSBbXTsKICBjb25zdCB3YWxrID0gKGN1ciwgbGV2ZWwpID0+IHsKICAgIGlmIChsZXZlbCA+IGRlcHRoKSByZXR1cm47CiAgICBsZXQgZW50cmllcyA9IFtdOwogICAgdHJ5IHsKICAgICAgZW50cmllcyA9IGZzLnJlYWRkaXJTeW5jKGN1ciwgeyB3aXRoRmlsZVR5cGVzOiB0cnVlIH0pOwogICAgfSBjYXRjaCB7CiAgICAgIHJldHVybjsKICAgIH0KICAgIGZvciAoY29uc3QgZW50IG9mIGVudHJpZXMpIHsKICAgICAgY29uc3QgZnAgPSBwYXRoLmpvaW4oY3VyLCBlbnQubmFtZSk7CiAgICAgIGlmIChlbnQuaXNGaWxlKCkgJiYgZW50Lm5hbWUgPT09IGZpbGVuYW1lKSBoaXRzLnB1c2goZnApOwogICAgICBlbHNlIGlmIChlbnQuaXNEaXJlY3RvcnkoKSAmJiBlbnQubmFtZSAhPT0gIm5vZGVfbW9kdWxlcyIpIHdhbGsoZnAsIGxldmVsICsgMSk7CiAgICB9CiAgfTsKICB3YWxrKGRpciwgMCk7CiAgcmV0dXJuIGhpdHM7Cn0KCmZ1bmN0aW9uIHBpQWlBcGlGaWxlcyhhaUJhc2UsIGRzaEhvbWUsIGZpbGVuYW1lKSB7CiAgY29uc3QgZml4ZWQgPSBbXTsKICBmb3IgKGNvbnN0IHJvb3Qgb2Ygbm9kZU1vZHVsZVJvb3RzKGFpQmFzZSwgZHNoSG9tZSkpIHsKICAgIGZvciAoY29uc3QgcmVsIG9mIFsKICAgICAgWyJAZWFyZW5kaWwtd29ya3MiLCAicGktYWkiLCAiZGlzdCIsICJhcGkiLCBmaWxlbmFtZV0sCiAgICAgIFsiQGVhcmVuZGlsLXdvcmtzIiwgInBpLWFpIiwgImRpc3QiLCAicHJvdmlkZXJzIiwgZmlsZW5hbWVdLAogICAgICBbIkBlYXJlbmRpbC13b3JrcyIsICJwaS1haSIsICJsaWIiLCAiYXBpIiwgZmlsZW5hbWVdLAogICAgICBbInBpLWFpIiwgImRpc3QiLCAiYXBpIiwgZmlsZW5hbWVdLAogICAgXSkgewogICAgICBmaXhlZC5wdXNoKHBhdGguam9pbihyb290LCAuLi5yZWwpKTsKICAgIH0KICB9CiAgY29uc3QgZXh0cmEgPSBbXTsKICBmb3IgKGNvbnN0IHJvb3Qgb2Ygbm9kZU1vZHVsZVJvb3RzKGFpQmFzZSwgZHNoSG9tZSkpIHsKICAgIGNvbnN0IHBrZ0RpciA9IHBhdGguam9pbihyb290LCAiQGVhcmVuZGlsLXdvcmtzIiwgInBpLWFpIik7CiAgICBpZiAoaXNEaXIocGtnRGlyKSkgZXh0cmEucHVzaCguLi5maW5kTmFtZWRVbmRlcihwa2dEaXIsIGZpbGVuYW1lKSk7CiAgfQogIHJldHVybiBbLi4ubmV3IFNldChbLi4uZml4ZWQsIC4uLmV4dHJhXSldOwp9CgpmdW5jdGlvbiBsaXN0TGlhbmdzaGVuQm9vdHN0cmFwRmlsZXMoZHNoSG9tZSkgewogIGNvbnN0IHJvb3RzID0gWwogICAgcGF0aC5qb2luKGRzaEhvbWUsICIuYWdlbnQtcHJlc2V0cyIsICJsaWFuZ3NoZW4iKSwKICAgIHBhdGguam9pbihkc2hIb21lLCAicHJvZmlsZXMiLCAid2ViIiwgIi5hZ2VudC1wcmVzZXRzIiwgImxpYW5nc2hlbiIpLAogIF07CiAgY29uc3Qgb3V0ID0gW107CiAgZm9yIChjb25zdCByb290IG9mIHJvb3RzKSB7CiAgICBpZiAoIWlzRGlyKHJvb3QpKSBjb250aW51ZTsKICAgIG91dC5wdXNoKC4uLmZpbmROYW1lZFVuZGVyKHJvb3QsICJib290c3RyYXAuanMiLCAzKSk7CiAgICBvdXQucHVzaCguLi5maW5kTmFtZWRVbmRlcihyb290LCAidG9vbC1ib290c3RyYXAuanMiLCAzKSk7CiAgICAvLyAwLjQueCDnmoTmooHnpZ7mioogcGhhc2UtMSDnu4Too4XpgLvovpHmlL7lnKggbWluaW1hbC1wcm9tcHQubWpz77yIIzI4IOeahOmUmueCueWcqOi/memHjO+8ieOAggogICAgb3V0LnB1c2goLi4uZmluZE5hbWVkVW5kZXIocm9vdCwgIm1pbmltYWwtcHJvbXB0Lm1qcyIsIDMpKTsKICB9CiAgcmV0dXJuIG91dDsKfQoKZnVuY3Rpb24gcGFja2FnZVJvb3RGcm9tQWlCYXNlKGFpQmFzZSkgewogIHRyeSB7CiAgICBjb25zdCBiYXNlID0gZnMucmVhbHBhdGhTeW5jKHBhdGguam9pbihhaUJhc2UsICJkc2gtYmFzZSIpKTsKICAgIHJldHVybiBwYXRoLnJlc29sdmUoYmFzZSwgIi4uLy4uLy4uIik7CiAgfSBjYXRjaCB7CiAgICByZXR1cm4gbnVsbDsKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiBmaWx0ZXJUYXJnZXRGaWxlcyhmaWxlcykgewogIGNvbnN0IG91dCA9IHt9OwogIGZvciAoY29uc3QgW2tleSwgdmFsXSBvZiBPYmplY3QuZW50cmllcyhmaWxlcykpIHsKICAgIGlmIChBcnJheS5pc0FycmF5KHZhbCkpIG91dFtrZXldID0gdmFsLmZpbHRlcigoZnApID0+IGZwICYmIGlzRmlsZShmcCkpOwogICAgZWxzZSBvdXRba2V5XSA9IHZhbDsKICB9CiAgZm9yIChjb25zdCBrZXkgb2YgT2JqZWN0LmtleXMob3V0KSkgewogICAgY29uc3QgdmFsID0gb3V0W2tleV07CiAgICBpZiAodmFsID09PSAiIiB8fCAoQXJyYXkuaXNBcnJheSh2YWwpICYmIHZhbC5sZW5ndGggPT09IDApKSBkZWxldGUgb3V0W2tleV07CiAgfQogIHJldHVybiBvdXQ7Cn0KCmV4cG9ydCBmdW5jdGlvbiBuZXN0ZWRPbmx5KGFpQmFzZSwgcGtnLCAuLi5yZWwpIHsKICBjb25zdCBuZXN0ZWQgPSBwYXRoLmpvaW4oYWlCYXNlLCAiZHNoIiwgIm5vZGVfbW9kdWxlcyIsIEFJX1NDT1BFLCBwa2csIC4uLnJlbCk7CiAgcmV0dXJuIGlzRmlsZShuZXN0ZWQpID8gW25lc3RlZF0gOiBbXTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHRhcmdldEZpbGVzKGFpQmFzZSwgZHNoSG9tZSA9IHJlc29sdmVEc2hIb21lKCkpIHsKICBpZiAoIWFpQmFzZSkgcmV0dXJuIHt9OwogIGNvbnN0IHJvb3QgPSBwYWNrYWdlUm9vdEZyb21BaUJhc2UoYWlCYXNlKTsKICBjb25zdCBwID0gKHBrZywgLi4ucmVsKSA9PiBwa2dQYXRocyhhaUJhc2UsIHBrZywgLi4ucmVsKTsKICBjb25zdCBvbmUgPSAocGtnLCAuLi5yZWwpID0+IGZpcnN0RXhpc3RpbmcocChwa2csIC4uLnJlbCkpOwogIGNvbnN0IG1hbnkgPSAocGtnLCAuLi5yZWwpID0+IGFsbEV4aXN0aW5nKHAocGtnLCAuLi5yZWwpKTsKCiAgY29uc3QgZmlsZXMgPSB7CiAgICAiYWdlbnQtaW5zdHJ1Y3Rpb25zIjogb25lKCJkc2gtYWdlbnQtaW5zdHJ1Y3Rpb25zIiwgImxpYiIsICJpbmRleC5qcyIpLAogICAgImFnZW50LWxvb3AiOiBtYW55KCJkc2gtYWdlbnQtbG9vcCIsICJsaWIiLCAiaW5kZXguanMiKSwKICAgICJhZ2VudC1wcmVzZXQiOiBmaXJzdEV4aXN0aW5nKFsKICAgICAgLi4udXNlclByZXNldFltbChkc2hIb21lLCAidW5yZXN0cmljdGVkIiksCiAgICAgIC4uLnNoaXBwZWRQcmVzZXRZbWwocm9vdCwgInN0YW5kYXJkIiksCiAgICBdKSwKICAgICJhcGktc2Vzc2lvbi1jb250cm9sbGVyIjogb25lKCJkc2gtYXBpLXNlc3Npb24tY29udHJvbGxlciIsICJsaWIiLCAiaW5kZXguanMiKSwKICAgICJhcHAtYm9vdCI6IG1hbnkoImRzaC1hcHAtYm9vdCIsICJsaWIiLCAiaW5kZXguanMiKSwKICAgICJhdXRvLXJldmlldyI6IG1hbnkoImRzaC1leHBlcmltZW50YWwtYXV0by1yZXZpZXciLCAibGliIiwgImluZGV4LmpzIiksCiAgICBiYXNlOiBvbmUoImRzaC1iYXNlIiwgImNvcmRpcy5wYXRjaC55bWwiKSwKICAgICJjbGllbnQtY29ubmVjdGlvbiI6IG9uZSgiZHNoLWNsaWVudC1jb25uZWN0aW9uIiwgImxpYiIsICJpbmRleC5qcyIpLAogICAgImNvbXBhY3Rpb24tdG9vbC1yZXN1bHQtcHJ1bmVyIjogb25lKCJkc2gtY29tcGFjdGlvbi10b29sLXJlc3VsdC1wcnVuZXIiLCAibGliIiwgImluZGV4LmpzIiksCiAgICAiY29udmVyc2F0aW9uLWNsaWVudCI6IG1hbnkoImRzaC1jbGllbnQtdWktY29udmVyc2F0aW9uIiwgImxpYiIsICJjbGllbnQuanMiKSwKICAgICJkZWxpdmVyYWJsZS1maWxlLXJlZmVyZW5jZXMiOiBtYW55KCJkc2gtZGVsaXZlcmFibGUtZmlsZS1yZWZlcmVuY2VzIiwgImxpYiIsICJpbmRleC5qcyIpLAogICAgLy8g5qGM6Z2iIEVsZWN0cm9uIOWjs++8iG1haW4gZW50cnkgLyBwcmVsb2Fk77yJ77yaZHNoLWdvIOaJi+acuuerr+ayoeaciei/meS4gOWxguOAggogICAgImRlc2t0b3Atc2hlbGwiOiAiIiwKICAgICJkc2gtdG9vbHMtcGlwZWxpbmUiOiBtYW55KCJkc2gtdG9vbHMiLCAibGliIiwgInBpcGVsaW5lLmpzIiksCiAgICAiZHNoLXRvb2xzLXBpcGVsaW5lLXR5cGVzIjogbWFueSgiZHNoLXRvb2xzIiwgImxpYiIsICJ0eXBlcyIsICJwaXBlbGluZS5qcyIpLAogICAgZXNjYWxhdGlvbjogYWxsRXhpc3RpbmcoWwogICAgICAuLi5wKCJkc2gtc2FuZGJveCIsICJsaWIiLCAiaW5kZXguanMiKSwKICAgICAgLi4ucCgiZHNoLXNhbmRib3giLCAibGliIiwgInR5cGVzIiwgImVzY2FsYXRpb24uanMiKSwKICAgIF0pLAogICAgLy8gIzM1IOeahCBzd2l0Y2ggKG91dGNvbWUpIOWPquWcqOaXp+W4g+WxgOeahCB0eXBlcy9lc2NhbGF0aW9uLmpzIOmHjOWHuueOsOi/hwogICAgLy8g77yIMC4yLjIg6LW3IGVzY2FsYXRpb24g5Yaz562W5bm25ZueIHVzZXItYXBwcm92YWzvvIxzYW5kYm94IOWPqui0n+i0o+aMiSBvdXRjb21lIOaKm+mUme+8ieOAggogICAgLy8g5Y2V54us57uZ5LiA5Liq6ZSu77yM6K6p6L+Z5p2h6KGl5LiB5Zyo5paw5a6/5Li75LiK6JC95oiQ44CM5peg5q2k5paH5Lu2IOKGkiBza2lwcGVkIOKGkiDkuI3pgILnlKjjgI3vvIwKICAgIC8vIOiAjOS4jeaYr+WRveS4rSBsaWIvaW5kZXguanMg5YaN5Y675q+U5LiA5Liq5pep5bCx5rKh5pyJ55qE6ZSa54K544CB5oql5oiQ6ZSa54K55ryC56e744CCCiAgICAiZXNjYWxhdGlvbi10eXBlcyI6IGFsbEV4aXN0aW5nKHAoImRzaC1zYW5kYm94IiwgImxpYiIsICJ0eXBlcyIsICJlc2NhbGF0aW9uLmpzIikpLAogICAgImV4cGVyaW1lbnRhbC1pbnNwZWN0b3IiOiBvbmUoImRzaC1leHBlcmltZW50YWwtaW5zcGVjdG9yIiwgImxpYiIsICJpbmRleC5qcyIpLAogICAgImV4cGVyaW1lbnRhbC1pbnNwZWN0b3ItY2xpZW50Ijogb25lKCJkc2gtZXhwZXJpbWVudGFsLWluc3BlY3RvciIsICJsaWIiLCAiY2xpZW50LmpzIiksCiAgICAiZnMtb2JzZXJ2YXRpb24tcG9saWN5Ijogb25lKCJkc2gtZnMtb2JzZXJ2YXRpb24tcG9saWN5IiwgImxpYiIsICJpbmRleC5qcyIpLAogICAgImZzLXNhbmRib3giOiBvbmUoImRzaC1mcy1zYW5kYm94IiwgImxpYiIsICJpbmRleC5qcyIpLAogICAgImhhcm5lc3MtZGV2LWNvbnRleHQiOiBhbGxFeGlzdGluZyhbCiAgICAgIC4uLnAoImRzaC1oYXJuZXNzLWRldi1jb250ZXh0IiwgImxpYiIsICJpbmRleC5qcyIpLAogICAgICBwYXRoLmpvaW4oYWlCYXNlLCAiZHNoIiwgIm5vZGVfbW9kdWxlcyIsIEFJX1NDT1BFLCAiZHNoLWhhcm5lc3MtZGV2LWNvbnRleHQiLCAibGliIiwgImluZGV4LmpzIiksCiAgICBdKSwKICAgIGhlYWRsZXNzOiBvbmUoImRzaC1oZWFkbGVzcyIsICJjb3JkaXMucGF0Y2gueW1sIiksCiAgICAiaG9va3MtY2xhdWRlLWNvZGUiOiBvbmUoImRzaC1ob29rcy1jbGF1ZGUtY29kZSIsICJsaWIiLCAiaW5kZXguanMiKSwKICAgICJob29rcy1jbGF1ZGUtY29kZS1uZXN0ZWQiOiBuZXN0ZWRPbmx5KGFpQmFzZSwgImRzaC1ob29rcy1jbGF1ZGUtY29kZSIsICJsaWIiLCAiaW5kZXguanMiKSwKICAgICJob29rcy1jb2RleCI6IG9uZSgiZHNoLWhvb2tzLWNvZGV4IiwgImxpYiIsICJpbmRleC5qcyIpLAogICAgImhvb2tzLWNvZGV4LW5lc3RlZCI6IG5lc3RlZE9ubHkoYWlCYXNlLCAiZHNoLWhvb2tzLWNvZGV4IiwgImxpYiIsICJpbmRleC5qcyIpLAogICAgImxpYW5nc2hlbi10b29sLWJvb3RzdHJhcCI6IGxpc3RMaWFuZ3NoZW5Cb290c3RyYXBGaWxlcyhkc2hIb21lKSwKICAgICJsbG0tZGVlcHNlZWsiOiBhbGxFeGlzdGluZyhwKCJkc2gtbGxtLWRlZXBzZWVrIiwgImxpYiIsICJpbmRleC5qcyIpKSwKICAgICJwZXJtaXNzaW9uLXByZXNldHMiOiBhbGxFeGlzdGluZyhwKCJkc2gtcGVybWlzc2lvbi1wcmVzZXRzIiwgImxpYiIsICJpbmRleC5qcyIpKSwKICAgICJwZXJtaXNzaW9uLXByZXNldHMtdHlwZXMiOiBhbGxFeGlzdGluZyhwKCJkc2gtcGVybWlzc2lvbi1wcmVzZXRzIiwgImxpYiIsICJ0eXBlcyIsICJpbmRleC5qcyIpKSwKICAgIHBlcnNvbmE6IGFsbEV4aXN0aW5nKHAoImRzaC1wZXJzb25hIiwgImxpYiIsICJpbmRleC5qcyIpKSwKICAgICJwaS1haS1jb21wbGV0aW9ucyI6IHBpQWlBcGlGaWxlcyhhaUJhc2UsIGRzaEhvbWUsICJvcGVuYWktY29tcGxldGlvbnMuanMiKSwKICAgICJwaS1haS1yZXNwb25zZXMtc2hhcmVkIjogcGlBaUFwaUZpbGVzKGFpQmFzZSwgZHNoSG9tZSwgIm9wZW5haS1yZXNwb25zZXMtc2hhcmVkLmpzIiksCiAgICAicGktYWktYW50aHJvcGljLW1lc3NhZ2VzIjogcGlBaUFwaUZpbGVzKGFpQmFzZSwgZHNoSG9tZSwgImFudGhyb3BpYy1tZXNzYWdlcy5qcyIpLAogICAgInByZXNldC1hY3AtYXBwIjogb25lKCJkc2gtYWNwLWFwcCIsICJjb3JkaXMucGF0Y2gueW1sIiksCiAgICAicHJlc2V0LWNvcmRpcyI6IGFsbEV4aXN0aW5nKFsuLi5zaGlwcGVkUHJlc2V0WW1sKHJvb3QsICJjb3JkaXMiKSwgLi4ud2ViQXBwUHJlc2V0WW1sKGFpQmFzZSwgImNvcmRpcyIpXSksCiAgICAicHJlc2V0LWxpYW5nc2hlbiI6IGFsbEV4aXN0aW5nKFtwYXRoLmpvaW4oZHNoSG9tZSwgIi5hZ2VudC1wcmVzZXRzIiwgImxpYW5nc2hlbiIsICJhZ2VudC5jb3JkaXMueW1sIildKSwKICAgICJwcmVzZXQtbGlhbmdzaGVuLXBrZyI6IGFsbEV4aXN0aW5nKAogICAgICBbcGF0aC5qb2luKGRzaEhvbWUsICJwcm9maWxlcyIsICJ3ZWIiLCAiLmFnZW50LXByZXNldHMiLCAibGlhbmdzaGVuIiwgImFnZW50LmNvcmRpcy55bWwiKV0sCiAgICApLAogICAgInByZXNldC1taW5pbWFsIjogYWxsRXhpc3RpbmcoWy4uLnNoaXBwZWRQcmVzZXRZbWwocm9vdCwgIm1pbmltYWwiKSwgLi4ud2ViQXBwUHJlc2V0WW1sKGFpQmFzZSwgIm1pbmltYWwiKV0pLAogICAgInByZXNldC1wdGMiOiBhbGxFeGlzdGluZyhbLi4uc2hpcHBlZFByZXNldFltbChyb290LCAicHRjIiksIC4uLndlYkFwcFByZXNldFltbChhaUJhc2UsICJwdGMiKV0pLAogICAgLy8g57qi6Zif5qih5byP77yI56ys5LiJ5Liq5Y+v6YCJ5qih5byP77yJ77ya6JC95Zyw5Ymv5pys77yM5ZKMIHByZXNldC11bnJlc3RyaWN0ZWQg5bm25YiX44CCCiAgICAicHJlc2V0LXJlZHRlYW0iOiBmaXJzdEV4aXN0aW5nKHVzZXJQcmVzZXRZbWwoZHNoSG9tZSwgInJlZHRlYW0iKSksCiAgICAicHJlc2V0LXNkay1hcHAiOiBvbmUoImRzaC1zZGstYXBwIiwgImNvcmRpcy5wYXRjaC55bWwiKSwKICAgICJwcmVzZXQtc2RrLW1pbmltYWwiOiBvbmUoImRzaC1zZGstbWluaW1hbCIsICJjb3JkaXMucGF0Y2gueW1sIiksCiAgICAicHJlc2V0LXN0YW5kYXJkIjogYWxsRXhpc3RpbmcoWy4uLnNoaXBwZWRQcmVzZXRZbWwocm9vdCwgInN0YW5kYXJkIiksIC4uLndlYkFwcFByZXNldFltbChhaUJhc2UsICJzdGFuZGFyZCIpXSksCiAgICAicHJlc2V0LXVucmVzdHJpY3RlZCI6IGZpcnN0RXhpc3RpbmcodXNlclByZXNldFltbChkc2hIb21lLCAidW5yZXN0cmljdGVkIikpLAogICAgInB0Yy10b29sIjogYWxsRXhpc3RpbmcoWwogICAgICAuLi5wKCJkc2gtdG9vbC1leGVjdXRvci1wdGMiLCAibGliIiwgImluZGV4LmpzIiksCiAgICAgIC4uLnAoImRzaC10b29sLWV4ZWN1dG9yLXB0YyIsICJsaWIiLCAidHlwZXMiLCAicHRjLmpzIiksCiAgICBdKSwKICAgICJyZXBlYXQtdG9vbC1yZW1pbmRlciI6IG9uZSgiZHNoLXJlcGVhdC10b29sLXJlbWluZGVyIiwgImxpYiIsICJpbmRleC5qcyIpLAogICAgInNhbmRib3gtbG9jYWwiOiBvbmUoImRzaC1zYW5kYm94LWxvY2FsIiwgImxpYiIsICJpbmRleC5qcyIpLAogICAgInNhbmRib3gtcG9saWN5IjogYWxsRXhpc3RpbmcocCgiZHNoLXNhbmRib3gtcG9saWN5IiwgImxpYiIsICJpbmRleC5qcyIpKSwKICAgIHNlc3Npb246IGFsbEV4aXN0aW5nKHAoImRzaC1zZXNzaW9uIiwgImxpYiIsICJpbmRleC5qcyIpKSwKICAgICJzZXNzaW9uLWZvcm1hdC12MCI6IGFsbEV4aXN0aW5nKHAoImRzaC1zZXNzaW9uLWZvcm1hdC12MC10by12MSIsICJsaWIiLCAiaW5kZXguanMiKSksCiAgICAic2Vzc2lvbi1sb2ctZGVlcHNlZWsiOiBhbGxFeGlzdGluZyhwKCJkc2gtc2Vzc2lvbi1sb2ctZGVlcHNlZWsiLCAibGliIiwgImluZGV4LmpzIikpLAogICAgInNlc3Npb24tbG9nLWRlZXBzZWVrLXR5cGVzIjogYWxsRXhpc3RpbmcocCgiZHNoLXNlc3Npb24tbG9nLWRlZXBzZWVrIiwgImxpYiIsICJ0eXBlcyIsICJpbmRleC5qcyIpKSwKICAgICJzZXNzaW9uLXJlZmVyZW5jZSI6IGFsbEV4aXN0aW5nKFsKICAgICAgLi4ucCgiZHNoLXNlc3Npb24tcmVmZXJlbmNlIiwgImxpYiIsICJpbmRleC5qcyIpLAogICAgICAuLi5wKCJkc2gtc2Vzc2lvbi1yZWZlcmVuY2UiLCAibGliIiwgInR5cGVzIiwgImluZGV4LmpzIiksCiAgICAgIC4uLnAoImRzaC1zZXNzaW9uLXJlZmVyZW5jZSIsICJsaWIiLCAidHlwZXMiLCAic3BpbGwuanMiKSwKICAgIF0pLAogICAgc2V0dGluZ3M6IG9uZSgiZHNoLXNldHRpbmdzIiwgImxpYiIsICJpbmRleC5qcyIpLAogICAgInNraWxsLWJhZGdlIjogYWxsRXhpc3RpbmcocCgiZHNoLXNraWxsLWJhZGdlIiwgImxpYiIsICJpbmRleC5qcyIpKSwKICAgIHN1YmFnZW50OiBhbGxFeGlzdGluZyhwKCJkc2gtc3ViYWdlbnQiLCAibGliIiwgImluZGV4LmpzIikpLAogICAgInN1YmFnZW50LXR5cGVzIjogYWxsRXhpc3RpbmcocCgiZHNoLXN1YmFnZW50IiwgImxpYiIsICJ0eXBlcyIsICJjaGlsZC1hZ2VudC5qcyIpKSwKICAgICJzeXN0ZW0tcHJvbXB0Ijogb25lKCJkc2gtc3lzdGVtLXByb21wdCIsICJsaWIiLCAiaW5kZXguanMiKSwKICAgICJzeXN0ZW0tcHJvbXB0LW5lc3RlZCI6IG5lc3RlZE9ubHkoYWlCYXNlLCAiZHNoLXN5c3RlbS1wcm9tcHQiLCAibGliIiwgImluZGV4LmpzIiksCiAgICAidG9vbC1hc2stdXNlciI6IGFsbEV4aXN0aW5nKHAoImRzaC10b29sLWFzay11c2VyIiwgImxpYiIsICJpbmRleC5qcyIpKSwKICAgICJ0b29sLWJhc2giOiBhbGxFeGlzdGluZyhwKCJkc2gtdG9vbC1iYXNoIiwgImxpYiIsICJpbmRleC5qcyIpKSwKICAgICJ0b29sLWZzIjogYWxsRXhpc3RpbmcocCgiZHNoLXRvb2wtZnMiLCAibGliIiwgImluZGV4LmpzIikpLAogICAgInRvb2wtcHdzaCI6IGFsbEV4aXN0aW5nKHAoImRzaC10b29sLXB3c2giLCAibGliIiwgImluZGV4LmpzIikpLAogICAgInRvb2wtc3ViYWdlbnQiOiBvbmUoImRzaC10b29sLXN1YmFnZW50IiwgImxpYiIsICJpbmRleC5qcyIpLAogICAgInRvb2wtdG9kbyI6IGFsbEV4aXN0aW5nKHAoImRzaC10b29sLXRvZG8iLCAibGliIiwgImluZGV4LmpzIikpLAogICAgInRvb2wtd2ViIjogb25lKCJkc2gtdG9vbC13ZWIiLCAibGliIiwgImluZGV4LmpzIiksCiAgICAidG9vbC13ZWItbmVzdGVkIjogbmVzdGVkT25seShhaUJhc2UsICJkc2gtdG9vbC13ZWIiLCAibGliIiwgImluZGV4LmpzIiksCiAgICAidXNlci1hcHByb3ZhbCI6IG9uZSgiZHNoLXVzZXItYXBwcm92YWwiLCAibGliIiwgInR5cGVzIiwgImluZGV4LmpzIiksCiAgICAidXNlci1hcHByb3ZhbC1jb2RlIjogb25lKCJkc2gtdXNlci1hcHByb3ZhbCIsICJsaWIiLCAiaW5kZXguanMiKSwKICAgICJ1c2VyLWFwcHJvdmFsLWludmFyaWFudCI6IG9uZSgiZHNoLXVzZXItYXBwcm92YWwiLCAibGliIiwgImludmFyaWFudC5qcyIpLAogICAgIndlYi1hcHAiOiBvbmUoImRzaC13ZWItYXBwIiwgImNvcmRpcy5wYXRjaC55bWwiKSwKICAgICJ3ZWItYXBwLWxpYiI6IG9uZSgiZHNoLXdlYi1hcHAiLCAibGliIiwgImluZGV4LmpzIiksCiAgfTsKICByZXR1cm4gZmlsdGVyVGFyZ2V0RmlsZXMoZmlsZXMpOwp9
+// 文件键 → 宿主真实路径。键名与 dsh-purge 的补丁表严格一致（71 个键），
+// 但路径候选按 dsh-go 可能遇到的三种布局展开：
+//   1) <aiBase>/<pkg>/...                      —— aiBase 已经是 scoped 目录的父级
+//   2) <aiBase>/node_modules/@deepseek-ai/<pkg>/...
+//   3) <aiBase>/dsh/node_modules/@deepseek-ai/<pkg>/...   —— npm 嵌套安装
+// 找不到的键会被 filterTargetFiles 删掉，下游 pathsOf() 返回 []，等价于 missing_file。
+import fs from "node:fs";
+import path from "node:path";
+import os from "node:os";
+
+const AI_SCOPE = "@deepseek-ai";
+
+function isFile(fp) {
+  try {
+    return fs.statSync(fp).isFile();
+  } catch {
+    return false;
+  }
+}
+
+function isDir(fp) {
+  try {
+    return fs.statSync(fp).isDirectory();
+  } catch {
+    return false;
+  }
+}
+
+export function resolveDshHome(explicit) {
+  if (explicit) return explicit;
+  if (process.env.DSH_HOME) return process.env.DSH_HOME;
+  const home = os.homedir();
+  return path.join(home, ".dsh");
+}
+
+export function pkgPaths(aiBase, pkg, ...rel) {
+  return [
+    path.join(aiBase, pkg, ...rel),
+    path.join(aiBase, "node_modules", AI_SCOPE, pkg, ...rel),
+    path.join(aiBase, "dsh", "node_modules", AI_SCOPE, pkg, ...rel),
+  ];
+}
+
+function firstExisting(list) {
+  return list.find((fp) => fp && isFile(fp)) ?? "";
+}
+
+function allExisting(list) {
+  const out = [];
+  for (const fp of list) {
+    if (fp && isFile(fp) && !out.includes(fp)) out.push(fp);
+  }
+  return out;
+}
+
+/** packages/bundle/<name>/cordis.patch.yml —— 源码/monorepo 布局才有。 */
+function shippedPresetYml(root, name) {
+  if (!root) return [];
+  return [path.join(root, "packages", "bundle", name, "cordis.patch.yml")];
+}
+
+/**
+ * npm 安装布局的内置预设 yml：`node_modules/@deepseek-ai/dsh-web-app/presets/<name>.patch.yml`。
+ *
+ * dsh-go 手机端只可能是 npm 布局（`/opt/dsh/node_modules`），而
+ * {@link shippedPresetYml} 只认 monorepo 的 `packages/bundle/<name>/`。
+ * 少了这一支，`preset-standard` / `preset-ptc` / `preset-minimal` /
+ * `preset-cordis` 四类锚点在手机上全部落空 —— 自检会显示 68/69、宿主 19/20，
+ * 面向预设的那批补丁（#24/#37 一带）永远打不上。
+ *
+ * 与 monorepo 那支并列返回，由 `allExisting` 过滤掉不存在的路径，所以两种
+ * 布局共用同一份代码，不需要探测当前是哪种。
+ */
+function webAppPresetYml(aiBase, name) {
+  if (!aiBase) return [];
+  return pkgPaths(aiBase, "dsh-web-app", "presets", `${name}.patch.yml`);
+}
+
+function userPresetYml(dshHome, name) {
+  return [
+    path.join(dshHome, ".agent-presets", name, "agent.cordis.yml"),
+    path.join(dshHome, "profiles", "web", ".agent-presets", name, "agent.cordis.yml"),
+  ];
+}
+
+function nodeModuleRoots(aiBase, dshHome) {
+  return [
+    path.join(aiBase, "node_modules"),
+    path.join(aiBase, "dsh", "node_modules"),
+    path.join(dshHome, "profiles", "web", "node_modules"),
+    path.join(dshHome, "profiles", "web", ".dsh-module-fallback", "node_modules"),
+    "/usr/lib/node_modules",
+    "/usr/local/lib/node_modules",
+  ];
+}
+
+/** pi-ai 的 provider 实现按发布版本换过目录（dist/api、dist/providers、lib/api）。 */
+function findNamedUnder(dir, filename, depth = 3) {
+  const hits = [];
+  const walk = (cur, level) => {
+    if (level > depth) return;
+    let entries = [];
+    try {
+      entries = fs.readdirSync(cur, { withFileTypes: true });
+    } catch {
+      return;
+    }
+    for (const ent of entries) {
+      const fp = path.join(cur, ent.name);
+      if (ent.isFile() && ent.name === filename) hits.push(fp);
+      else if (ent.isDirectory() && ent.name !== "node_modules") walk(fp, level + 1);
+    }
+  };
+  walk(dir, 0);
+  return hits;
+}
+
+function piAiApiFiles(aiBase, dshHome, filename) {
+  const fixed = [];
+  for (const root of nodeModuleRoots(aiBase, dshHome)) {
+    for (const rel of [
+      ["@earendil-works", "pi-ai", "dist", "api", filename],
+      ["@earendil-works", "pi-ai", "dist", "providers", filename],
+      ["@earendil-works", "pi-ai", "lib", "api", filename],
+      ["pi-ai", "dist", "api", filename],
+    ]) {
+      fixed.push(path.join(root, ...rel));
+    }
+  }
+  const extra = [];
+  for (const root of nodeModuleRoots(aiBase, dshHome)) {
+    const pkgDir = path.join(root, "@earendil-works", "pi-ai");
+    if (isDir(pkgDir)) extra.push(...findNamedUnder(pkgDir, filename));
+  }
+  return [...new Set([...fixed, ...extra])];
+}
+
+function listLiangshenBootstrapFiles(dshHome) {
+  const roots = [
+    path.join(dshHome, ".agent-presets", "liangshen"),
+    path.join(dshHome, "profiles", "web", ".agent-presets", "liangshen"),
+  ];
+  const out = [];
+  for (const root of roots) {
+    if (!isDir(root)) continue;
+    out.push(...findNamedUnder(root, "bootstrap.js", 3));
+    out.push(...findNamedUnder(root, "tool-bootstrap.js", 3));
+    // 0.4.x 的梁神把 phase-1 组装逻辑放在 minimal-prompt.mjs（#28 的锚点在这里）。
+    out.push(...findNamedUnder(root, "minimal-prompt.mjs", 3));
+  }
+  return out;
+}
+
+function packageRootFromAiBase(aiBase) {
+  try {
+    const base = fs.realpathSync(path.join(aiBase, "dsh-base"));
+    return path.resolve(base, "../../..");
+  } catch {
+    return null;
+  }
+}
+
+export function filterTargetFiles(files) {
+  const out = {};
+  for (const [key, val] of Object.entries(files)) {
+    if (Array.isArray(val)) out[key] = val.filter((fp) => fp && isFile(fp));
+    else out[key] = val;
+  }
+  for (const key of Object.keys(out)) {
+    const val = out[key];
+    if (val === "" || (Array.isArray(val) && val.length === 0)) delete out[key];
+  }
+  return out;
+}
+
+export function nestedOnly(aiBase, pkg, ...rel) {
+  const nested = path.join(aiBase, "dsh", "node_modules", AI_SCOPE, pkg, ...rel);
+  return isFile(nested) ? [nested] : [];
+}
+
+export function targetFiles(aiBase, dshHome = resolveDshHome()) {
+  if (!aiBase) return {};
+  const root = packageRootFromAiBase(aiBase);
+  const p = (pkg, ...rel) => pkgPaths(aiBase, pkg, ...rel);
+  const one = (pkg, ...rel) => firstExisting(p(pkg, ...rel));
+  const many = (pkg, ...rel) => allExisting(p(pkg, ...rel));
+
+  const files = {
+    "agent-instructions": one("dsh-agent-instructions", "lib", "index.js"),
+    "agent-loop": many("dsh-agent-loop", "lib", "index.js"),
+    "agent-preset": firstExisting([
+      ...userPresetYml(dshHome, "unrestricted"),
+      ...shippedPresetYml(root, "standard"),
+    ]),
+    "api-session-controller": one("dsh-api-session-controller", "lib", "index.js"),
+    "app-boot": many("dsh-app-boot", "lib", "index.js"),
+    "auto-review": many("dsh-experimental-auto-review", "lib", "index.js"),
+    base: one("dsh-base", "cordis.patch.yml"),
+    "client-connection": one("dsh-client-connection", "lib", "index.js"),
+    "compaction-tool-result-pruner": one("dsh-compaction-tool-result-pruner", "lib", "index.js"),
+    "conversation-client": many("dsh-client-ui-conversation", "lib", "client.js"),
+    "deliverable-file-references": many("dsh-deliverable-file-references", "lib", "index.js"),
+    // 桌面 Electron 壳（main entry / preload）：dsh-go 手机端没有这一层。
+    "desktop-shell": "",
+    "dsh-tools-pipeline": many("dsh-tools", "lib", "pipeline.js"),
+    "dsh-tools-pipeline-types": many("dsh-tools", "lib", "types", "pipeline.js"),
+    escalation: allExisting([
+      ...p("dsh-sandbox", "lib", "index.js"),
+      ...p("dsh-sandbox", "lib", "types", "escalation.js"),
+    ]),
+    // #35 的 switch (outcome) 只在旧布局的 types/escalation.js 里出现过
+    // （0.2.2 起 escalation 决策并回 user-approval，sandbox 只负责按 outcome 抛错）。
+    // 单独给一个键，让这条补丁在新宿主上落成「无此文件 → skipped → 不适用」，
+    // 而不是命中 lib/index.js 再去比一个早就没有的锚点、报成锚点漂移。
+    "escalation-types": allExisting(p("dsh-sandbox", "lib", "types", "escalation.js")),
+    "experimental-inspector": one("dsh-experimental-inspector", "lib", "index.js"),
+    "experimental-inspector-client": one("dsh-experimental-inspector", "lib", "client.js"),
+    "fs-observation-policy": one("dsh-fs-observation-policy", "lib", "index.js"),
+    "fs-sandbox": one("dsh-fs-sandbox", "lib", "index.js"),
+    "harness-dev-context": allExisting([
+      ...p("dsh-harness-dev-context", "lib", "index.js"),
+      path.join(aiBase, "dsh", "node_modules", AI_SCOPE, "dsh-harness-dev-context", "lib", "index.js"),
+    ]),
+    headless: one("dsh-headless", "cordis.patch.yml"),
+    "hooks-claude-code": one("dsh-hooks-claude-code", "lib", "index.js"),
+    "hooks-claude-code-nested": nestedOnly(aiBase, "dsh-hooks-claude-code", "lib", "index.js"),
+    "hooks-codex": one("dsh-hooks-codex", "lib", "index.js"),
+    "hooks-codex-nested": nestedOnly(aiBase, "dsh-hooks-codex", "lib", "index.js"),
+    "liangshen-tool-bootstrap": listLiangshenBootstrapFiles(dshHome),
+    "llm-deepseek": allExisting(p("dsh-llm-deepseek", "lib", "index.js")),
+    "permission-presets": allExisting(p("dsh-permission-presets", "lib", "index.js")),
+    "permission-presets-types": allExisting(p("dsh-permission-presets", "lib", "types", "index.js")),
+    persona: allExisting(p("dsh-persona", "lib", "index.js")),
+    "pi-ai-completions": piAiApiFiles(aiBase, dshHome, "openai-completions.js"),
+    "pi-ai-responses-shared": piAiApiFiles(aiBase, dshHome, "openai-responses-shared.js"),
+    "pi-ai-anthropic-messages": piAiApiFiles(aiBase, dshHome, "anthropic-messages.js"),
+    "preset-acp-app": one("dsh-acp-app", "cordis.patch.yml"),
+    "preset-cordis": allExisting([...shippedPresetYml(root, "cordis"), ...webAppPresetYml(aiBase, "cordis")]),
+    "preset-liangshen": allExisting([path.join(dshHome, ".agent-presets", "liangshen", "agent.cordis.yml")]),
+    "preset-liangshen-pkg": allExisting(
+      [path.join(dshHome, "profiles", "web", ".agent-presets", "liangshen", "agent.cordis.yml")],
+    ),
+    "preset-minimal": allExisting([...shippedPresetYml(root, "minimal"), ...webAppPresetYml(aiBase, "minimal")]),
+    "preset-ptc": allExisting([...shippedPresetYml(root, "ptc"), ...webAppPresetYml(aiBase, "ptc")]),
+    // 红队模式（第三个可选模式）：落地副本，和 preset-unrestricted 并列。
+    "preset-redteam": firstExisting(userPresetYml(dshHome, "redteam")),
+    "preset-sdk-app": one("dsh-sdk-app", "cordis.patch.yml"),
+    "preset-sdk-minimal": one("dsh-sdk-minimal", "cordis.patch.yml"),
+    "preset-standard": allExisting([...shippedPresetYml(root, "standard"), ...webAppPresetYml(aiBase, "standard")]),
+    "preset-unrestricted": firstExisting(userPresetYml(dshHome, "unrestricted")),
+    "ptc-tool": allExisting([
+      ...p("dsh-tool-executor-ptc", "lib", "index.js"),
+      ...p("dsh-tool-executor-ptc", "lib", "types", "ptc.js"),
+    ]),
+    "repeat-tool-reminder": one("dsh-repeat-tool-reminder", "lib", "index.js"),
+    "sandbox-local": one("dsh-sandbox-local", "lib", "index.js"),
+    "sandbox-policy": allExisting(p("dsh-sandbox-policy", "lib", "index.js")),
+    session: allExisting(p("dsh-session", "lib", "index.js")),
+    "session-format-v0": allExisting(p("dsh-session-format-v0-to-v1", "lib", "index.js")),
+    "session-log-deepseek": allExisting(p("dsh-session-log-deepseek", "lib", "index.js")),
+    "session-log-deepseek-types": allExisting(p("dsh-session-log-deepseek", "lib", "types", "index.js")),
+    "session-reference": allExisting([
+      ...p("dsh-session-reference", "lib", "index.js"),
+      ...p("dsh-session-reference", "lib", "types", "index.js"),
+      ...p("dsh-session-reference", "lib", "types", "spill.js"),
+    ]),
+    settings: one("dsh-settings", "lib", "index.js"),
+    "skill-badge": allExisting(p("dsh-skill-badge", "lib", "index.js")),
+    subagent: allExisting(p("dsh-subagent", "lib", "index.js")),
+    "subagent-types": allExisting(p("dsh-subagent", "lib", "types", "child-agent.js")),
+    "system-prompt": one("dsh-system-prompt", "lib", "index.js"),
+    "system-prompt-nested": nestedOnly(aiBase, "dsh-system-prompt", "lib", "index.js"),
+    "tool-ask-user": allExisting(p("dsh-tool-ask-user", "lib", "index.js")),
+    "tool-bash": allExisting(p("dsh-tool-bash", "lib", "index.js")),
+    "tool-fs": allExisting(p("dsh-tool-fs", "lib", "index.js")),
+    "tool-pwsh": allExisting(p("dsh-tool-pwsh", "lib", "index.js")),
+    "tool-subagent": one("dsh-tool-subagent", "lib", "index.js"),
+    "tool-todo": allExisting(p("dsh-tool-todo", "lib", "index.js")),
+    "tool-web": one("dsh-tool-web", "lib", "index.js"),
+    "tool-web-nested": nestedOnly(aiBase, "dsh-tool-web", "lib", "index.js"),
+    "user-approval": one("dsh-user-approval", "lib", "types", "index.js"),
+    "user-approval-code": one("dsh-user-approval", "lib", "index.js"),
+    "user-approval-invariant": one("dsh-user-approval", "lib", "invariant.js"),
+    "web-app": one("dsh-web-app", "cordis.patch.yml"),
+    "web-app-lib": one("dsh-web-app", "lib", "index.js"),
+  };
+  return filterTargetFiles(files);
+}

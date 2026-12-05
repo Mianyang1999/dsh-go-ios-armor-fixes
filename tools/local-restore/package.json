@@ -1,1 +1,20 @@
-ewogICJuYW1lIjogImxvY2FsLXJlc3RvcmUiLAogICJ2ZXJzaW9uIjogIjAuMS4wIiwKICAicHJpdmF0ZSI6IHRydWUsCiAgInR5cGUiOiAibW9kdWxlIiwKICAibWFpbiI6ICJsaWIvaW5kZXguanMiLAogICJlbmdpbmVzIjogewogICAgImRzaCI6ICI+PTAuMi4xLXJjLjIgPDAuMy4wLTAiCiAgfSwKICAiZHNoR28iOiB7CiAgICAidiI6IDEsCiAgICAidGl0bGUiOiB7ICJ6aCI6ICLkvJror53mgaLlpI0iLCAiZW4iOiAiU2Vzc2lvbiByZXN0b3JlIiB9LAogICAgImljb24iOiAiYXJjaGl2ZSIsCiAgICAiY29udHJpYnV0ZXMiOiB7CiAgICAgICJwYW5lbHMiOiBbCiAgICAgICAgeyAiaWQiOiAicmVzdG9yZS1zdGF0dXMiLCAidGl0bGUiOiB7ICJ6aCI6ICLmgaLlpI3nirbmgIEiLCAiZW4iOiAiUmVzdG9yZSBzdGF0dXMiIH0sICJpY29uIjogImFyY2hpdmUiLCAicGxhY2VtZW50IjogWyJzZXNzaW9uLnRhYiIsICJmZWF0dXJlcyJdIH0KICAgICAgXQogICAgfQogIH0KfQo=
+{
+  "name": "local-restore",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "会话恢复", "en": "Session restore" },
+    "icon": "archive",
+    "contributes": {
+      "panels": [
+        { "id": "restore-status", "title": { "zh": "恢复状态", "en": "Restore status" }, "icon": "archive", "placement": ["session.tab", "features"] }
+      ]
+    }
+  }
+}

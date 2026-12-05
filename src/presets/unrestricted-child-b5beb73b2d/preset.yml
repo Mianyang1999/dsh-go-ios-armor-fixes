@@ -1,1 +1,3 @@
-bmFtZTog5peg6ZmQ5Yi25qih5byPIMK3IOWtkOS7u+WKoQpkZXNjcmlwdGlvbjog5YW85a655a2Q6aKE6K6+77ya57un5om/54i26aKE6K6+5o+Q56S66K+N5ZKM6K6+572u77yM5o6S6ZmkIHJhbHBo44CBc3ViYWdlbnRfZm9ya+OAgXdvcmtmbG9344CC5Li75Lya6K+d6K+36YCJ5oupIOaXoOmZkOWItuaooeW8j+OAggpvcmRlcjogMjAuMQ==
+name: 无限制模式 · 子任务
+description: 兼容子预设：继承父预设提示词和设置，排除 ralph、subagent_fork、workflow。主会话请选择 无限制模式。
+order: 20.1

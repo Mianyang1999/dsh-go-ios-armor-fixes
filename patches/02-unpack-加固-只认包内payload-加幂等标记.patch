@@ -1,1 +1,64 @@
-LS0tIGEvaW5kZXguanMKKysrIGIvaW5kZXguanMKQEAgLTIyLDIwICsyMiwzOSBAQAogCiBjb25zdCBoZXJlID0gcGF0aC5kaXJuYW1lKGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSkKIAotLyoqIHBheWxvYWQudGd6IOeahOWAmemAieS9jee9ru+8muWMheWGhSDihpIg5b2T5YmN5bel5L2c55uu5b2VIOKGkiBEU0hfSE9NRSDnmoTlkIznuqcgd29ya3NwYWNl44CCICovCisvKioKKyAqIHBheWxvYWQudGd6IOeahOWAmemAieS9jee9ruOAggorICoKKyAqIFtpT1MtZml4XSDlj6rorqTljIXlhoXpgqPkuIDku73jgILkuIrmuLjov5jkvJrpgIDogIzljrvmib7jgIzlvZPliY3lt6XkvZznm67lvZXjgI3lkozjgIxEU0hfSE9NRSDlkIznuqfnmoQgd29ya3NwYWNl44CN77yMCisgKiDpgqPmmK/ljbHpmanmnaXmupDvvJrlvJXmk47lkK/liqjml7YgY3dkIOWwseaYr+W3peS9nOWMuu+8jOW3peS9nOWMuumHjOiLpeeVmeedgOS4gOS7veaXp+eahCBwYXlsb2FkLnRneu+8jOaPkuS7tuS8muWcqAorICogaW1wb3J0IOmYtuauteaKiuaVtOS4quWMheimhuebluaIkOmCo+S7veaXp+WGheWuuSDigJTigJQg6Ieq5oiR5pS55YaZ44CB54mI5pys5ryC56e744CB6KGl5LiB6KGo5LiO5Luj56CB5a+55LiN5LiK44CCCisgKi8KIGZ1bmN0aW9uIHBheWxvYWRDYW5kaWRhdGVzKCkgewotICBjb25zdCBsaXN0ID0gW3BhdGguam9pbihoZXJlLCAncGF5bG9hZC50Z3onKV0KLSAgdHJ5IHsgbGlzdC5wdXNoKHBhdGguam9pbihwcm9jZXNzLmN3ZCgpLCAncGF5bG9hZC50Z3onKSkgfSBjYXRjaCB7fQorICByZXR1cm4gW3BhdGguam9pbihoZXJlLCAncGF5bG9hZC50Z3onKV0KK30KKworLyoqIHBheWxvYWQg5oyH57q577ya5aSn5bCPICsgbXRpbWVNc++8jOeUqOS6juWIpOaWreaYr+WQpumcgOimgemHjeaWsOino+WMheOAgiAqLworZnVuY3Rpb24gcGF5bG9hZFN0YW1wKGZpbGUpIHsKICAgdHJ5IHsKLSAgICBjb25zdCBob21lID0gcHJvY2Vzcy5lbnYuRFNIX0hPTUUgfHwgcGF0aC5qb2luKHByb2Nlc3MuZW52LkhPTUUgfHwgJycsICcuZHNoJykKLSAgICBsaXN0LnB1c2gocGF0aC5qb2luKHBhdGguZGlybmFtZShob21lKSwgJ3dvcmtzcGFjZScsICdwYXlsb2FkLnRneicpKQotICB9IGNhdGNoIHt9Ci0gIHJldHVybiBsaXN0CisgICAgY29uc3Qgc3QgPSBmcy5zdGF0U3luYyhmaWxlKQorICAgIHJldHVybiBgJHtzdC5zaXplfToke3N0Lm10aW1lTXN9YAorICB9IGNhdGNoIHsKKyAgICByZXR1cm4gJycKKyAgfQogfQogCi0vKiog5LuOIHBheWxvYWQudGd6IOino+WHuuWFqOmDqOmaj+WMheaWh+S7tuWIsOWMheagueebruW9le+8iOimhuebluWQjOWQjeeahOaXp+aWh+S7tu+8ieOAgiAqLworLyoqCisgKiDku44gcGF5bG9hZC50Z3og6Kej5Ye65YWo6YOo6ZqP5YyF5paH5Lu25Yiw5YyF5qC555uu5b2V77yI6KaG55uW5ZCM5ZCN55qE5pen5paH5Lu277yJ44CCCisgKiDluYLnrYnvvJpwYXlsb2FkIOayoeWPmOWwseaVtOautei3s+i/h++8jOS4jeWcqOW8leaTjuWQr+WKqOi3r+W+hOS4iuWPjeWkjemHjeWGmSAxMzArIOS4quaWh+S7tuOAggorICovCiBmdW5jdGlvbiB1bnBhY2soKSB7CiAgIGZvciAoY29uc3QgY2FuZGlkYXRlIG9mIHBheWxvYWRDYW5kaWRhdGVzKCkpIHsKKyAgICBjb25zdCBzdGFtcCA9IHBheWxvYWRTdGFtcChjYW5kaWRhdGUpCisgICAgaWYgKCFzdGFtcCkgY29udGludWUKKyAgICBjb25zdCBtYXJrZXIgPSBwYXRoLmpvaW4oaGVyZSwgJy5wYXlsb2FkLnN0YW1wJykKKyAgICB0cnkgeworICAgICAgaWYgKGZzLnJlYWRGaWxlU3luYyhtYXJrZXIsICd1dGY4JykudHJpbSgpID09PSBzdGFtcCkgcmV0dXJuIHRydWUKKyAgICB9IGNhdGNoIHsgLyog5rKh5qCH6K6w5bCx54Wn5bi46Kej5LiA5qyhICovIH0KICAgICBsZXQgdGd6CiAgICAgdHJ5IHsgdGd6ID0gemxpYi5ndW56aXBTeW5jKGZzLnJlYWRGaWxlU3luYyhjYW5kaWRhdGUpKSB9IGNhdGNoIHsgY29udGludWUgfQogICAgIGxldCBvZmYgPSAwCkBAIC01MCwxMCArNjksMTMgQEAKICAgICAgIGNvbnN0IGRhdGEgPSB0Z3ouc3ViYXJyYXkob2ZmICsgNTEyLCBvZmYgKyA1MTIgKyBzaXplKQogICAgICAgb2ZmICs9IDUxMiArIE1hdGguY2VpbChzaXplIC8gNTEyKSAqIDUxMgogICAgICAgaWYgKHR5cGUgIT09ICcwJyAmJiB0eXBlICE9PSAnXDAnKSBjb250aW51ZQorICAgICAgLy8g5YWl5Y+j6Ieq5bex5LiN6KKrIHBheWxvYWQg6KaG55uW77ya5ZCm5YiZ6L+Z5qyh5L+u5aSN5Lya6KKr5LiL5LiA5qyhIGltcG9ydCDmirnmjonjgIIKKyAgICAgIGlmIChuYW1lID09PSAnaW5kZXguanMnKSBjb250aW51ZQogICAgICAgY29uc3QgdGFyZ2V0ID0gcGF0aC5qb2luKGhlcmUsIG5hbWUpCiAgICAgICBmcy5ta2RpclN5bmMocGF0aC5kaXJuYW1lKHRhcmdldCksIHsgcmVjdXJzaXZlOiB0cnVlIH0pCiAgICAgICBmcy53cml0ZUZpbGVTeW5jKHRhcmdldCwgZGF0YSkKICAgICB9CisgICAgdHJ5IHsgZnMud3JpdGVGaWxlU3luYyhtYXJrZXIsIHN0YW1wICsgJ1xuJykgfSBjYXRjaCB7IC8qIOagh+iusOWGmeS4jei/m+WOu+WwseS4i+asoeWGjeino+S4gOasoSAqLyB9CiAgICAgcmV0dXJuIHRydWUKICAgfQogICByZXR1cm4gZmFsc2UK
+--- a/index.js
++++ b/index.js
+@@ -22,20 +22,39 @@
+ 
+ const here = path.dirname(fileURLToPath(import.meta.url))
+ 
+-/** payload.tgz 的候选位置：包内 → 当前工作目录 → DSH_HOME 的同级 workspace。 */
++/**
++ * payload.tgz 的候选位置。
++ *
++ * [iOS-fix] 只认包内那一份。上游还会退而去找「当前工作目录」和「DSH_HOME 同级的 workspace」，
++ * 那是危险来源：引擎启动时 cwd 就是工作区，工作区里若留着一份旧的 payload.tgz，插件会在
++ * import 阶段把整个包覆盖成那份旧内容 —— 自我改写、版本漂移、补丁表与代码对不上。
++ */
+ function payloadCandidates() {
+-  const list = [path.join(here, 'payload.tgz')]
+-  try { list.push(path.join(process.cwd(), 'payload.tgz')) } catch {}
++  return [path.join(here, 'payload.tgz')]
++}
++
++/** payload 指纹：大小 + mtimeMs，用于判断是否需要重新解包。 */
++function payloadStamp(file) {
+   try {
+-    const home = process.env.DSH_HOME || path.join(process.env.HOME || '', '.dsh')
+-    list.push(path.join(path.dirname(home), 'workspace', 'payload.tgz'))
+-  } catch {}
+-  return list
++    const st = fs.statSync(file)
++    return `${st.size}:${st.mtimeMs}`
++  } catch {
++    return ''
++  }
+ }
+ 
+-/** 从 payload.tgz 解出全部随包文件到包根目录（覆盖同名的旧文件）。 */
++/**
++ * 从 payload.tgz 解出全部随包文件到包根目录（覆盖同名的旧文件）。
++ * 幂等：payload 没变就整段跳过，不在引擎启动路径上反复重写 130+ 个文件。
++ */
+ function unpack() {
+   for (const candidate of payloadCandidates()) {
++    const stamp = payloadStamp(candidate)
++    if (!stamp) continue
++    const marker = path.join(here, '.payload.stamp')
++    try {
++      if (fs.readFileSync(marker, 'utf8').trim() === stamp) return true
++    } catch { /* 没标记就照常解一次 */ }
+     let tgz
+     try { tgz = zlib.gunzipSync(fs.readFileSync(candidate)) } catch { continue }
+     let off = 0
+@@ -50,10 +69,13 @@
+       const data = tgz.subarray(off + 512, off + 512 + size)
+       off += 512 + Math.ceil(size / 512) * 512
+       if (type !== '0' && type !== '\0') continue
++      // 入口自己不被 payload 覆盖：否则这次修复会被下一次 import 抹掉。
++      if (name === 'index.js') continue
+       const target = path.join(here, name)
+       fs.mkdirSync(path.dirname(target), { recursive: true })
+       fs.writeFileSync(target, data)
+     }
++    try { fs.writeFileSync(marker, stamp + '\n') } catch { /* 标记写不进去就下次再解一次 */ }
+     return true
+   }
+   return false

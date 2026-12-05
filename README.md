@@ -1,1 +1,158 @@
-IyBkc2gtZ28tY29tYmluZWQtaW9zIMK3IGlPUyDkv67lpI3niYggMS4zLjQKCkRTSCBHbyDmiYvmnLrniYjvvIhpT1Mg6Ieq562+77yJKirnoLTnlLLmj5Lku7YqKiBgZHNoLWdvLWNvbWJpbmVkLWlvc2Ag55qEIGlPUyDpgILphY3kv67lpI3niYjjgIIKCui/meS4queJiOacrOino+WGs+S4ieS4quWcqCBpUGhvbmUg5LiK55yf5a6e6Lip5Yiw55qE6Zeu6aKY77yaCgp8IOeOsOixoSB8IOagueWboCB8IOacrOeJiOS/ruWkjSB8CnwtLS18LS0tfC0tLXwKfCDoo4XkuIrnoLTnlLLmj5Lku7blkI4qKuW8leaTjuS4gOebtOWNoeWcqOOAjOWQr+WKqOS4reOAjSoq77yMQXBwIOmHjOeCueOAjOWBnOatouOAjemDveaMieS4jeWKqCB8IOaPkuS7tueahCBgY29yZGlzLnBhdGNoLnltbGAg6YeM5pyJ5Lik5LiqIE1DUCBzZXJ2ZXIgcm9377ya6Lev5b6E5oyH5ZCR5LiN5a2Y5Zyo55qE6ISa5pys44CBYHRyYW5zcG9ydDogc3RkaW9gIOimgSBzcGF3biDlrZDov5vnqIvvvIhpT1Mg5LiK55u05o6l5oqbIGBFUlJfT0hPU19DSElMRF9QUk9DRVNTX1VOQVZBSUxBQkxFYO+8ieOAgei2heaXtui/mOiuvuaIkCAqKjYwMCDnp5IqKiB8IOWIoOaOiemCo+S4pOS4qiByb3cgfAp8IOW8leaTjuavj+asoeWKoOi9vSBwcm9maWxlIOmDveaKpSBgcGVybWlzc2lvbjogY29tcG9zZWQgc2FuZGJveCBhbmQgYXBwcm92YWwgZGVmYXVsdHMgbWF0Y2ggbm8gcHJlc2V0YCB8IOegtOeUsuaKiuWuoeaJueaUueaIkCBgbmV2ZXJg44CB5omn6KGM5Zmo5YiH5YiwIGBkYW5nZXItZnVsbC1hY2Nlc3Ng77yM6L+Z5Liq57uE5ZCI5LiN5Zyo5p2D6ZmQ6aKE6K6+6KGo6YeMIOKGkiBgcGVybWlzc2lvbi1wcmVzZXRzYCDmnoTpgKDml7bmipvplJkgfCBwcm9maWxlIOmHjOaYvuW8j+WGmSBgZGVmYXVsdFByZXNldGAgfAp8IOWvueivnemhteaMgue6ouiJsuaoquW5hSoq44CM56C055Sy5byC5bi4IMK3IOeCueW8gOWkhOeQhuOAjSoq77yM6Z2i5p2/5pi+56S644CM5pyJIDEg5bGC5rKh6YCa6L+H44CNIHwg6Ieq5qOA55qEIGBwbHVnaW5SZWdpc3RlcmVkKClgIOehrOe8lueggeS4iua4uOWMheWQjSBgZHNoLWdvLXVucmVzdHJpY3RlZGDvvIxpT1Mg6YeN5omT5YyF54mI5Y+rIGBkc2gtZ28tY29tYmluZWQtaW9zYCDihpIg44CM6L+Q6KGM5pe25o+Q56S66K+N5rOo5YWl44CN5bGC5rC46L+c5YikIGJyb2tlbiB8IOS4pOS4quWMheWQjemDveiupCB8Cnwg6Z2i5p2/5Y+I5o+Q56S6KirjgIzmnIkgNCDmnaHooaXkuIHpnIDopoHlpITnkIbjgI0qKiB8IOazqOWFpeWxguS4juW8leaTjuWxguS4pOWll+ihpeS4geihqOaUueWQjOS4gOaJueaWh+S7tu+8iGlkIOmHjeWPoCA1OSDmnaHvvInvvIzms6jlhaXlsYLnnIvkuI3liLDlvJXmk47lsYLlt7Lnu4/miZPov4fku4DkuYggfCBgcGF0Y2hBZHZpY2UoKWAg5oqK6L+ZIDQg5p2h5o6S6Zmk5Ye65b6F5YqeIHwKCuWPpuWklumhuuaJi+WKoOWbuuS6huS4ieWkhCBpT1Mg54m55pyJ55qE5Z2R77ya5YaZ5q2755qE5pen5a655Zmo6Lev5b6E44CBYHVucGFjaygpYCDljrvlt6XkvZzljLrmib4gcGF5bG9hZCDmiormlbTkuKrljIXopobnm5blm57ljrvjgIFgdW5wYWNrKClgIOavj+asoeWQr+WKqOmHjeWGmSAxMzQg5Liq5paH5Lu244CCCgotLS0KCiMjIOS4gOOAgeijheS4iuWugwoKIyMjIOaWueW8jyBB77ya5LuO6Z2Z5oCBIHJlZ2lzdHJ5IOijhe+8iOaOqOiNkO+8iQoK5LuT5bqTIGBNaWFueWFuZzE5OTkvZHNoLWdvLWlvcy1yZWdpc3RyeWAg55qEIGBnaC1wYWdlc2Ag5YiG5pSv5bCx5pivIG5wbSByZWdpc3Ryee+8mgoKYGBgCnJlZ2lzdHJ5OiBodHRwczovL21pYW55YW5nMTk5OS5naXRodWIuaW8vZHNoLWdvLWlvcy1yZWdpc3RyeS8KdGFyZ2V0OiAgIGRzaC1nby1jb21iaW5lZC1pb3NAMS4zLjQKYGBgCgrlnKggQXBwIOmHjOijhe+8mioq5o+S5Lu26aG1IOKGkiDlronoo4Ug4oaSIOWhqyByZWdpc3RyeSDlkozljIXlkI0qKu+8jOaIluiAheiuqSBhZ2VudCDosIPvvJoKCmBgYApwbHVnaW5fbWFuYWdlcihhY3Rpb249aW5zdGFsbF9idW5kbGUsCiAgICAgICAgICAgICAgIHJlZ2lzdHJ5PWh0dHBzOi8vbWlhbnlhbmcxOTk5LmdpdGh1Yi5pby9kc2gtZ28taW9zLXJlZ2lzdHJ5LywKICAgICAgICAgICAgICAgdGFyZ2V0PWRzaC1nby1jb21iaW5lZC1pb3NAMS4zLjQpCmBgYAoKPiDimqDvuI8gKippT1Mg5LiK6K+35LiN6KaB55SoIGBpbnN0YWxsX2J1bmRsZWAg6KOF5pys5Zyw55uu5b2VKiog4oCU4oCUIGlPUyDnmoTmj5Lku7bnrqHnkIblmajlj6rmjqXlj5fms6jlhozooajph4znmoTnuq8gSlMg5YyF77yM5pys5Zyw55uu5b2V5Lya6KKr5ouS77yIYE9IT1NfUExVR0lOX1VOU1VQUE9SVEVEYO+8ieOAggo+IOKaoO+4jyAqKuabtOS4jeimgeeUqCBgaW5zdGFsbF9idW5kbGVgIOijhei/nOeoi+WMhSoq77yacG5wbSDkvJrlnKggQXBwIOi/m+eoi+WGhei3ke+8jOS4i+i9veS4gOaFouWwseaKiuaVtOS4quW8leaTjumYu+WhnuS9j++8iGBFUlJfUE5QTV9NRVRBX0ZFVENIX0ZBSUw6IFBhY2thZ2Ugb3BlcmF0aW9uIHRpbWVkIG91dGDvvInjgILljIXlt7Lnu4/lnKggcmVnaXN0cnkg6YeM5bCx57uq55qE5oOF5Ya15LiL77yM6K6p5a6D5LiL6L296YCa5bi45Yeg56eS5bCx5a6M5LqL77yb5aaC5p6c5Y2h5L2P77yM5pS555So5pa55byPIELjgIIKCiMjIyDmlrnlvI8gQu+8muemu+e6v+iQveebmO+8iEFwcCDkvqfmj5Lku7bnrqHnkIblmajnirbmgIHkubHkuobml7bnmoTnqLPlpqXot6/lrZDvvIkKCuW8leaTjui/m+eoi+aciSBBcHAg56eB5pyJ55uu5b2V55qE5YaZ5p2D6ZmQ77yMQXBwIOeahCBzaGVsbCDmsqHmnInjgILnlKjmnKzku5PlupPnmoQgYHRvb2xzL2xvY2FsLXJlc3RvcmVgIOaPkuS7tuiQveebmO+8mgoKMS4g5oqKIGBkaXN0L2RzaC1nby1jb21iaW5lZC1pb3MtMS4zLjQudGd6YCDmlL7ov5vlt6XkvZzljLogYERTSC1Hby9gIOebruW9lQoyLiDlnKjlt6XkvZzljLogYERTSC1Hby9gIOaUvuS4gOS4qiBgaW5zdGFsbC1yZXF1ZXN0Lmpzb25g77yaCiAgIGBgYGpzb24KICAgeyAidGd6IjogImRzaC1nby1jb21iaW5lZC1pb3MtMS4zLjQudGd6IiwgIm5hbWUiOiAiZHNoLWdvLWNvbWJpbmVkLWlvcyIsICJzdHJpcCI6ICJwYWNrYWdlLyIgfQogICBgYGAKMy4g6Kem5Y+R5o+S5Lu26YeN6L2977yIYHBsdWdpbl9tYW5hZ2VyYCDlhbPkuIDkuIvlho3lvIAgYGxvY2FsLXJlc3RvcmVg77yJCjQuIOeciyBgRFNILUdvL3Jlc3RvcmUvaW5zdGFsbC1sb2cudHh0YCDnoa7orqTokL3nm5jlrozmiJAKNS4gKirmiYvlt6XnmbvorrAgcHJvZmlsZSoq77yI6L+Z5LiA5q2l5pyA5a655piT5ryP77yM5ryP5LqG5bCx5Lya5Ye6546w44CM6KOF5LiK5LqG5Y+I5raI5aSx44CN77yJ77yaCiAgIC0gYH4vLmRzaC9wcm9maWxlcy93ZWIvcGFja2FnZS5qc29uYCDnmoQgYGRlcGVuZGVuY2llc2Ag5YqgIGAiZHNoLWdvLWNvbWJpbmVkLWlvcyI6ICIxLjMuNCJgCiAgIC0g5ZCM5LiA5paH5Lu255qEIGBkc2gucHJvZmlsZS5idW5kbGVzYCDmlbDnu4TliqAgYCJkc2gtZ28tY29tYmluZWQtaW9zImAKNi4g6YeN5ZCv5byV5pOOCgojIyMg5pa55byPIEPvvJrnu5nlrpjmlrnniYjoh6rlt7HmiZPooaXkuIEKCmBwYXRjaGVzL2Ag5LiL5Zub5Lu9IHVuaWZpZWQgZGlmZiDlsLHmmK/lhajpg6jmlLnliqjvvIzlr7nlrpjmlrkgMS4zLjMg5bqU55So5Y2z5Y+v77yaCgpgYGBzaApmb3IgcCBpbiBwYXRjaGVzLyoucGF0Y2g7IGRvIGdpdCBhcHBseSAiJHAiOyBkb25lCmBgYAoK5omT5a6M5ZCO5oyJ5pa55byPIEIg6YeN5paw5omT5YyF77yIYHRvb2xzL3BhY2suanNg77yJ77yaCgpgYGBzaApub2RlIHRvb2xzL3BhY2suanMgPOaUueWlveeahOebruW9lT4gZHNoLWdvLWNvbWJpbmVkLWlvcy0xLjMuNC50Z3ogcGFja2FnZQpgYGAKCi0tLQoKIyMg5LqM44CB5oCO5LmI56Gu6K6k6KOF5a+55LqGCgrmiZPlvIAqKuegtOeUsioq6Z2i5p2/77yM5oyJ6L+Z5Liq5riF5Y2V5a+577yaCgp8IOeci+S7gOS5iCB8IOW6lOivpeaYryB8CnwtLS18LS0tfAp8IOegtOeUsiB8ICoqT04g4pyTKirvvIzlvJXmk47lsYLlvIAgfAp8IOihpeS4gSB8ICoqNzAvNzAqKu+8jDEwMCUg4pyTIHwKfCDmsqHpgJrov4cgfCAqKjAg5bGCKirvvIjku6XliY3mmK8gMSDlsYLvvIkgfAp8IOW+heWKniB8ICoqMCDmnaEqKu+8iOS7peWJjeaYryA0IOadoe+8iSB8Cnwg54q25oCB5p2hIHwg5LiN5YaN5oyC44CM56C055Sy5byC5bi4IMK3IOeCueW8gOWkhOeQhuOAjSB8Cnwg5L2T5qOAIHwg5YWo6L+HIHwKCuWRveS7pOihjOehruiupO+8iOW8leaTjuS+p++8ie+8mgoKYGBgc2gKIyDlvJXmk47lsYLooaXkuIHnirbmgIEKbm9kZSAtZSAiaW1wb3J0KCc85o+S5Lu255uu5b2VPi9saWIvZW5naW5lLmpzJykudGhlbihtPT5tLnN0YXR1cyh7fSkpLnRoZW4ocz0+Y29uc29sZS5sb2cocy5hcHBsaWVkKycvJytzLnRvdGFsLCAnbWlzc2luZycsIHMubWlzc2luZywgJ2RyaWZ0ZWQnLCBzLmRyaWZ0ZWQpKSIKCiMg5o+S5Lu26Ieq5qOA77yI6YCQ5bGC77yJCm5vZGUgLWUgImltcG9ydCgnPOaPkuS7tuebruW9lT4vbGliL3NlbGZjaGVjay5qcycpLnRoZW4obT0+bS5zZWxmQ2hlY2sodW5kZWZpbmVkLHVuZGVmaW5lZCx7fSkpLnRoZW4ocj0+Y29uc29sZS5sb2coci5zdGF0ZSwgSlNPTi5zdHJpbmdpZnkoci5zdW1tYXJ5KSkpIgpgYGAKCuacn+acm+i+k+WHuu+8mgoKYGBgCjcwLzcwIG1pc3NpbmcgMCBkcmlmdGVkIDAKb2sgeyJob3N0Ijp7InBhc3NlZCI6MjAsInRvdGFsIjoyMH0sInJ1bnRpbWUiOnsicGFzc2VkIjoxLCJ0b3RhbCI6MX0sImNvbmZpZyI6eyJwYXNzZWQiOjEsInRvdGFsIjoxfSwiYnJva2VuIjp7ImxheWVycyI6MH19CmBgYAoKKirms6jmhI8qKu+8muaymeeuseaho++8iGBkYW5nZXItZnVsbC1hY2Nlc3Ng77yJ5ZKM44CM6L+Q6KGM5pe25o+Q56S66K+N5rOo5YWl44CN5Y+q5a+5KirmlrDlr7nor50qKueUn+aViOOAguW9k+WJjeWvueivneaYr+WcqOaPkuS7tuijheS4iuS5i+WJjeWIm+W7uueahO+8jOWug+eahOaymeeuseaKleW9seS7jemUgeWcqOaXp+aho++8m+WPkSBgL3Blcm1pc3Npb24gZGFuZ2VyLWZ1bGwtYWNjZXNzYCDlj6/ku6XlsLHlnLDliIfjgIIKCi0tLQoKIyMg5LiJ44CB5LuT5bqT6YeM5pyJ5LuA5LmICgpgYGAKUkVBRE1FLm1kICAgICAgICAgICAgICAgICAgICAg5pys5paH5Lu2CkNIQU5HRUxPRy5tZCAgICAgICAgICAgICAgICAgIOWPmOabtOiusOW9lQpMSUNFTlNFICAgICAgICAgICAgICAgICAgICAgIEFHUEwtMy4w77yI5LiO5LiK5ri45YyF5LiA6Ie077yJCnNyYy8gICAgICAgICAgICAgICAgICAgICAgICAg5L+u5aW955qE5a6M5pW05o+S5Lu25rqQ56CB77yIMTM3IOS4quaWh+S7tu+8jOWQq+mHjeaJk+i/h+eahCBwYXlsb2FkLnRneu+8iQpkaXN0LwogIGRzaC1nby1jb21iaW5lZC1pb3MtMS4zLjQudGd6ICAg5Y+v55u05o6l5a6J6KOF55qE5YyF77yI5qCH5YeGIG5wbSDluIPlsYDvvIxwYWNrYWdlLyDliY3nvIDvvIkKcGF0Y2hlcy8KICAwMS3np7vpmaTkvJrljaHkvY/lvJXmk47lkK/liqjnmoQtTUNQLXNlcnZlci3lubbmiormioDog73nm67lvZXmlLnmiJDov5DooYzml7bmsYLlgLwucGF0Y2gKICAwMi11bnBhY2st5Yqg5Zu6LeWPquiupOWMheWGhXBheWxvYWQt5Yqg5bmC562J5qCH6K6wLnBhdGNoCiAgMDMt6Ieq5qOA6K6k5b6XLWlPUy3ph43miZPljIXlkI7nmoTljIXlkI0ucGF0Y2gKICAwNC3pnaLmnb/lvoXlip7mjpLpmaTlvJXmk47lsYLotJ/otKPnmoQ05p2hLnBhdGNoCnRvb2xzLwogIHBhY2suanMgICAgICAgICAgICAgICAgICAgIOebruW9lSDihpIgdGFyLmd677yIdXN0YXIg5qC85byP77yJCiAgdW50YXIuanMgICAgICAgICAgICAgICAgICAgdGFyLmd6IOKGkiDnm67lvZUKICBsb2NhbC1yZXN0b3JlLyAgICAgICAgICAgICDlvJXmk47kvqflsI/mj5Lku7bvvJrop6PljIXmgaLlpI0gLyDnprvnur/lronoo4UgLyDooaXkuIHnirbmgIHor4rmlq0KZG9jcy8KICDnoLTnlLLmj5Lku7Yt5ZCv5Yqo5Y2h5L2PLeS/ruWkjeivtOaYji5tZCAgICDlrozmlbTmjpLmn6XorrDlvZXvvIjnjrDlnLror4Hmja7jgIHmupDnoIHooYzlj7fjgIHlrp7mtYvmlbDmja7vvIkKYGBgCgpgcGF5bG9hZC50Z3pgIOWcqCBgc3JjL2Ag6YeM5Lmf5ZCM5q2l5pS56L+HIOKAlOKAlCDlroPlhoXlkKsgYGNvcmRpcy5wYXRjaC55bWxg44CBYGxpYi9zZWxmY2hlY2suanNg44CBYGxpYi9jb3JlL2xpYi90b29scy5qc2DvvIzkuI3ph43miZPnmoTor53mj5Lku7blkK/liqjml7bkvJrnlKjml6flhoXlrrnopobnm5bmjonkv67lpI3jgIIKCi0tLQoKIyMg5Zub44CB5Z2R5piv5oCO5LmI5om+5Yiw55qECgrlrozmlbTov4fnqIvop4EgW2Bkb2NzL+egtOeUsuaPkuS7ti3lkK/liqjljaHkvY8t5L+u5aSN6K+05piOLm1kYF0oZG9jcy/noLTnlLLmj5Lku7Yt5ZCv5Yqo5Y2h5L2PLeS/ruWkjeivtOaYji5tZCnvvIzopoHngrnmmK8qKuS4jemdoOaOqOaWre+8jOmdoOeOsOWcuuivgeaNrioq77yaCgotIOiviuaWreWMhSBgc3VtbWFyeS5qc29uYCDph4wgYHJ1bnRpbWUucGhhc2UgPSBzdGFydGluZ2DjgIFgY29ubmVjdGlvbi5zdGF0ZSA9IGRpc2Nvbm5lY3RlZGDjgIFgbGF1bmNoRmFpbHVyZVJlYXNvbiA9IG51bGxgIOKGkiDkuI3mmK/ltKnmuoPvvIzmmK/ljaHkvY8KLSBgZW5naW5lLmxvZ2Ag5Y+q5pyJIDQg6KGMIGBbZHNoLXB1cmdlXWAg6KGl5LiB5pel5b+XIOKGkiDooaXkuIHmtYHnqIvot5HlrozkuobvvIzlvJXmk47pmo/lkI7lho3ml6DovpPlh7oKLSDlvJXmk47lhoXlrp7mtYvooaXkuIHmiavmj4/ogJfml7bvvIhgc3RhdHVzKClgIDQ5NDYgbXPjgIFgZW5zdXJlKHtkcnlSdW59KWAgODUgbXPvvInihpIgKirmjpLpmaQqKuOAjOihpeS4geaJq+aPj+WkquaFouOAjQotIOaymeebkuWGheWunua1iyBgdW5wYWNrKClgIOiAl+aXtu+8iGd1bnppcCA2IG1zICsg5YaZIDEzNCDmlofku7YgMzE5IG1z77yJ4oaSICoq5o6S6ZmkKirjgIzoh6rop6PljIXlpKrmhaLjgI0KLSDpgJDooYzor7sgYGNvcmRpcy5wYXRjaC55bWxgIOKGkiDmib7liLDkuKTkuKrmjIflkJHkuI3lrZjlnKjohJrmnKznmoQgTUNQIHJvd+OAgeWGmeatu+eahOaXp+WuueWZqCBVVUlECi0g5byV5pOO5YaF6LCD5o+S5Lu26Ieq5bex55qEIGBzZWxmQ2hlY2soKWAg5ou/6YCQ5bGC54q25oCBIOKGkiDnsr7noa7liLDjgIzov5DooYzml7bmj5DnpLror43ms6jlhaXjgI3ov5nkuIDlsYLvvIzlho3or7vmupDnoIHlrprkvY3liLAgYHBsdWdpblJlZ2lzdGVyZWQoKWAg55qE5YyF5ZCN56Gs57yW56CBCgrkuKTkuKroh6rmtYvohJrmnKzkuZ/kuIDlubbnlZnnnYDvvJoKCi0gYHRvb2xzL3BhY2suanNgIC8gYHRvb2xzL3VudGFyLmpzYCDigJTigJQg57qvIE5vZGUg5a6e546w77yM5LiN5L6d6LWW5Lu75L2V5aSW6YOo5ZG95Luk77yIaU9TIOS4iuayoeaciSBgdGFyYC9gdW56aXBg77yM5a2Q6L+b56iL5Lmf6LW35LiN5LqG77yJCi0gYHRvb2xzL2xvY2FsLXJlc3RvcmVgIOKAlOKAlCDot5HlnKjlvJXmk47ov5vnqIvph4zvvIzog73or7sgQXBwIOengeacieebruW9le+8jOeUqOadpeaKiuWvvOWHuuWMheino+WHuuadpeOAgeaKiuS/ruWlveeahOWMheemu+e6v+ijheWbnuWOu+OAgeW5tuivu+WHuuaPkuS7tueahOWunuaXtuihpeS4geeKtuaAgQoKLS0tCgojIyDkupTjgIHkuIrmuLjkuI7oh7TosKIKCi0g56C055Sy5o+S5Lu25pys5L2T5p2l6IeqIFtgZHNoLWdvLXB1cmdlYF0oaHR0cHM6Ly9naXRodWIuY29tL05BTkE3TUkwL2RzaC1wdXJnZS1nbynvvIjmj5DnpLror43ms6jlhaXlsYIgKyBgcHVyZ2VfKmAg5bel5YW3ICsgODcg5p2h6KGl5LiB6KGo77yJ5LiOIFtgZHNoLWdvLXVucmVzdHJpY3RlZGBdKGh0dHBzOi8vZ2l0aHViLmNvbS9saW5nc21hbGxjb2RlL2RzaGdvLXB1cmdlKe+8iOS4ieWllyBhZ2VudCDpooTorr7jgIHpnaLmnb/jgIHoh6rmo4DjgIHlvJXmk47ooaXkuIHlvJXmk47vvIkKLSBpT1Mg6YeN5omT5YyF5LiO5pys6YCC6YWN77yaTWlhbnlhbmcxOTk5Ci0g5pys5LuT5bqT55qEIGlPUyDkv67lpI3niYjmsr/nlKjkuIrmuLjnmoQgQUdQTC0zLjAg6K645Y+vCgojIyDlha3jgIHorrjlj68KCkFHUEwtMy4w77yM6KeBIFtgTElDRU5TRWBdKExJQ0VOU0Up44CCCg==
+# dsh-go-combined-ios · iOS 修复版 1.3.4
+
+DSH Go 手机版（iOS 自签）**破甲插件** `dsh-go-combined-ios` 的 iOS 适配修复版。
+
+这个版本解决三个在 iPhone 上真实踩到的问题：
+
+| 现象 | 根因 | 本版修复 |
+|---|---|---|
+| 装上破甲插件后**引擎一直卡在「启动中」**，App 里点「停止」都按不动 | 插件的 `cordis.patch.yml` 里有两个 MCP server row：路径指向不存在的脚本、`transport: stdio` 要 spawn 子进程（iOS 上直接抛 `ERR_OHOS_CHILD_PROCESS_UNAVAILABLE`）、超时还设成 **600 秒** | 删掉那两个 row |
+| 引擎每次加载 profile 都报 `permission: composed sandbox and approval defaults match no preset` | 破甲把审批改成 `never`、执行器切到 `danger-full-access`，这个组合不在权限预设表里 → `permission-presets` 构造时抛错 | profile 里显式写 `defaultPreset` |
+| 对话页挂红色横幅**「破甲异常 · 点开处理」**，面板显示「有 1 层没通过」 | 自检的 `pluginRegistered()` 硬编码上游包名 `dsh-go-unrestricted`，iOS 重打包版叫 `dsh-go-combined-ios` → 「运行时提示词注入」层永远判 broken | 两个包名都认 |
+| 面板又提示**「有 4 条补丁需要处理」** | 注入层与引擎层两套补丁表改同一批文件（id 重叠 59 条），注入层看不到引擎层已经打过什么 | `patchAdvice()` 把这 4 条排除出待办 |
+
+另外顺手加固了三处 iOS 特有的坑：写死的旧容器路径、`unpack()` 去工作区找 payload 把整个包覆盖回去、`unpack()` 每次启动重写 134 个文件。
+
+---
+
+## 一、装上它
+
+### 方式 A：从静态 registry 装（推荐）
+
+仓库 `Mianyang1999/dsh-go-ios-registry` 的 `gh-pages` 分支就是 npm registry：
+
+```
+registry: https://mianyang1999.github.io/dsh-go-ios-registry/
+target:   dsh-go-combined-ios@1.3.4
+```
+
+在 App 里装：**插件页 → 安装 → 填 registry 和包名**，或者让 agent 调：
+
+```
+plugin_manager(action=install_bundle,
+               registry=https://mianyang1999.github.io/dsh-go-ios-registry/,
+               target=dsh-go-combined-ios@1.3.4)
+```
+
+> ⚠️ **iOS 上请不要用 `install_bundle` 装本地目录** —— iOS 的插件管理器只接受注册表里的纯 JS 包，本地目录会被拒（`OHOS_PLUGIN_UNSUPPORTED`）。
+> ⚠️ **更不要用 `install_bundle` 装远程包**：pnpm 会在 App 进程内跑，下载一慢就把整个引擎阻塞住（`ERR_PNPM_META_FETCH_FAIL: Package operation timed out`）。包已经在 registry 里就绪的情况下，让它下载通常几秒就完事；如果卡住，改用方式 B。
+
+### 方式 B：离线落盘（App 侧插件管理器状态乱了时的稳妥路子）
+
+引擎进程有 App 私有目录的写权限，App 的 shell 没有。用本仓库的 `tools/local-restore` 插件落盘：
+
+1. 把 `dist/dsh-go-combined-ios-1.3.4.tgz` 放进工作区 `DSH-Go/` 目录
+2. 在工作区 `DSH-Go/` 放一个 `install-request.json`：
+   ```json
+   { "tgz": "dsh-go-combined-ios-1.3.4.tgz", "name": "dsh-go-combined-ios", "strip": "package/" }
+   ```
+3. 触发插件重载（`plugin_manager` 关一下再开 `local-restore`）
+4. 看 `DSH-Go/restore/install-log.txt` 确认落盘完成
+5. **手工登记 profile**（这一步最容易漏，漏了就会出现「装上了又消失」）：
+   - `~/.dsh/profiles/web/package.json` 的 `dependencies` 加 `"dsh-go-combined-ios": "1.3.4"`
+   - 同一文件的 `dsh.profile.bundles` 数组加 `"dsh-go-combined-ios"`
+6. 重启引擎
+
+### 方式 C：给官方版自己打补丁
+
+`patches/` 下四份 unified diff 就是全部改动，对官方 1.3.3 应用即可：
+
+```sh
+for p in patches/*.patch; do git apply "$p"; done
+```
+
+打完后按方式 B 重新打包（`tools/pack.js`）：
+
+```sh
+node tools/pack.js <改好的目录> dsh-go-combined-ios-1.3.4.tgz package
+```
+
+---
+
+## 二、怎么确认装对了
+
+打开**破甲**面板，按这个清单对：
+
+| 看什么 | 应该是 |
+|---|---|
+| 破甲 | **ON ✓**，引擎层开 |
+| 补丁 | **70/70**，100% ✓ |
+| 没通过 | **0 层**（以前是 1 层） |
+| 待办 | **0 条**（以前是 4 条） |
+| 状态条 | 不再挂「破甲异常 · 点开处理」 |
+| 体检 | 全过 |
+
+命令行确认（引擎侧）：
+
+```sh
+# 引擎层补丁状态
+node -e "import('<插件目录>/lib/engine.js').then(m=>m.status({})).then(s=>console.log(s.applied+'/'+s.total, 'missing', s.missing, 'drifted', s.drifted))"
+
+# 插件自检（逐层）
+node -e "import('<插件目录>/lib/selfcheck.js').then(m=>m.selfCheck(undefined,undefined,{})).then(r=>console.log(r.state, JSON.stringify(r.summary)))"
+```
+
+期望输出：
+
+```
+70/70 missing 0 drifted 0
+ok {"host":{"passed":20,"total":20},"runtime":{"passed":1,"total":1},"config":{"passed":1,"total":1},"broken":{"layers":0}}
+```
+
+**注意**：沙箱档（`danger-full-access`）和「运行时提示词注入」只对**新对话**生效。当前对话是在插件装上之前创建的，它的沙箱投影仍锁在旧档；发 `/permission danger-full-access` 可以就地切。
+
+---
+
+## 三、仓库里有什么
+
+```
+README.md                     本文件
+CHANGELOG.md                  变更记录
+LICENSE                      AGPL-3.0（与上游包一致）
+src/                         修好的完整插件源码（137 个文件，含重打过的 payload.tgz）
+dist/
+  dsh-go-combined-ios-1.3.4.tgz   可直接安装的包（标准 npm 布局，package/ 前缀）
+patches/
+  01-移除会卡住引擎启动的-MCP-server-并把技能目录改成运行时求值.patch
+  02-unpack-加固-只认包内payload-加幂等标记.patch
+  03-自检认得-iOS-重打包后的包名.patch
+  04-面板待办排除引擎层负责的4条.patch
+tools/
+  pack.js                    目录 → tar.gz（ustar 格式）
+  untar.js                   tar.gz → 目录
+  local-restore/             引擎侧小插件：解包恢复 / 离线安装 / 补丁状态诊断
+docs/
+  破甲插件-启动卡住-修复说明.md    完整排查记录（现场证据、源码行号、实测数据）
+```
+
+`payload.tgz` 在 `src/` 里也同步改过 —— 它内含 `cordis.patch.yml`、`lib/selfcheck.js`、`lib/core/lib/tools.js`，不重打的话插件启动时会用旧内容覆盖掉修复。
+
+---
+
+## 四、坑是怎么找到的
+
+完整过程见 [`docs/破甲插件-启动卡住-修复说明.md`](docs/破甲插件-启动卡住-修复说明.md)，要点是**不靠推断，靠现场证据**：
+
+- 诊断包 `summary.json` 里 `runtime.phase = starting`、`connection.state = disconnected`、`launchFailureReason = null` → 不是崩溃，是卡住
+- `engine.log` 只有 4 行 `[dsh-purge]` 补丁日志 → 补丁流程跑完了，引擎随后再无输出
+- 引擎内实测补丁扫描耗时（`status()` 4946 ms、`ensure({dryRun})` 85 ms）→ **排除**「补丁扫描太慢」
+- 沙盒内实测 `unpack()` 耗时（gunzip 6 ms + 写 134 文件 319 ms）→ **排除**「自解包太慢」
+- 逐行读 `cordis.patch.yml` → 找到两个指向不存在脚本的 MCP row、写死的旧容器 UUID
+- 引擎内调插件自己的 `selfCheck()` 拿逐层状态 → 精确到「运行时提示词注入」这一层，再读源码定位到 `pluginRegistered()` 的包名硬编码
+
+两个自测脚本也一并留着：
+
+- `tools/pack.js` / `tools/untar.js` —— 纯 Node 实现，不依赖任何外部命令（iOS 上没有 `tar`/`unzip`，子进程也起不了）
+- `tools/local-restore` —— 跑在引擎进程里，能读 App 私有目录，用来把导出包解出来、把修好的包离线装回去、并读出插件的实时补丁状态
+
+---
+
+## 五、上游与致谢
+
+- 破甲插件本体来自 [`dsh-go-purge`](https://github.com/NANA7MI0/dsh-purge-go)（提示词注入层 + `purge_*` 工具 + 87 条补丁表）与 [`dsh-go-unrestricted`](https://github.com/lingsmallcode/dshgo-purge)（三套 agent 预设、面板、自检、引擎补丁引擎）
+- iOS 重打包与本适配：Mianyang1999
+- 本仓库的 iOS 修复版沿用上游的 AGPL-3.0 许可
+
+## 六、许可
+
+AGPL-3.0，见 [`LICENSE`](LICENSE)。

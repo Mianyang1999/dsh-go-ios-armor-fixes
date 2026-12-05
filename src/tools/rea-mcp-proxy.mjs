@@ -1,1 +1,259 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovKioKICogcmVhLW1jcC1wcm94eSDigJTigJQg6ZqP56C055Sy5o+S5Lu25YiG5Y+R55qEIFJFQSBNQ1Ag5Luj55CG44CCCiAqCiAqIOS4ieS4quS9nOeUqO+8mgogKiAgIDEuIOaKiiBSRUEg55qEIDI3NCDkuKogTUNQIOW3peWFt+ijgeaIkCBBUEsg6YCG5ZCR55So5b6X5LiK55qE5a2Q6ZuG77yI5bel5YW36KGo5LiN54iG54K477yJ77ybCiAqICAgMi4g5LiK5ri45rC46L+c5oyH5ZCRKirmnKzmnLrlhajlsYDlronoo4XnmoQgcmVhLWFnZW50cyoq77yM5LiNIHZlbmRvcmVkIOW8leaTjiDigJTigJQKICogICAgICDmiYDku6UgYG5wbSBpIC1nIHJlYS1hZ2VudHNAbGF0ZXN0YCDkuYvlkI7mnKzku6PnkIboh6rliqjnlKjmlrDlrp7njrDvvIzml6DpnIDmlLnmj5Lku7bvvJsKICogICAzLiDmsqHoo4UgUkVBIOaXtue7meS4gOadoeiDveebtOaOpeeFp+aKhOeahOWuieijheWRveS7pO+8jOiAjOS4jeaYr+iuqeWuv+S4u+W0qeaOieOAggogKgogKiDnjq/looPlj5jph4/vvJoKICogICBSRUFfUEtHICAgICAgIOaMh+WumiByZWEtYWdlbnRzIOWMheebruW9le+8iOm7mOiupOiHquWKqOaJvuWFqOWxgO+8iQogKiAgIFJFQV9NQ1BfQUxMT1cg6YCX5Y+35YiG6ZqU55qE5bel5YW355m95ZCN5Y2V77yI5pS56L+Z6YeM5LiN55So5pS55Luj56CB77yJCiAqLwppbXBvcnQgeyBzcGF3biwgZXhlY0ZpbGVTeW5jIH0gZnJvbSAibm9kZTpjaGlsZF9wcm9jZXNzIjsKaW1wb3J0IHsgZXhpc3RzU3luYywgcmVhZEZpbGVTeW5jIH0gZnJvbSAibm9kZTpmcyI7CmltcG9ydCB7IGpvaW4gfSBmcm9tICJub2RlOnBhdGgiOwoKY29uc3QgREVGQVVMVF9BTExPVyA9IFsKICAvLyDpgJrnlKjlhaXlj6MKICAiaW5zcGVjdF9hcnRpZmFjdCIsCiAgImV4dHJhY3RfYXJ0aWZhY3QiLAogIC8vIEFQSyDnu5PmnoTkuI7nrb7lkI0KICAiaW5zcGVjdF9hbmRyb2lkX3BhY2thZ2UiLAogICJkZWNvZGVfYW5kcm9pZF9yZXNvdXJjZXMiLAogICJpbnNwZWN0X2Fwa19zaWduYXR1cmUiLAogICJpbnNwZWN0X2FuZHJvaWRfam5pX2JpbmRpbmdzIiwKICAicHJvamVjdF9hbmRyb2lkX2FwcGxpY2F0aW9uX2dyYXBoIiwKICAvLyBERVgg5qOA57Si5LiO5Y+N57yW6K+RCiAgInNlYXJjaF9hbmRyb2lkX2NsYXNzZXMiLAogICJpbnNwZWN0X2FuZHJvaWRfY2xhc3MiLAogICJpbnNwZWN0X2FuZHJvaWRfbWV0aG9kIiwKICAidHJhY2VfYW5kcm9pZF9yZWZlcmVuY2VzIiwKICAicHJvY2VkdXJlX3BzZXVkb19jb2RlIiwKICAiYmF0Y2hfZGVjb21waWxlIiwKICAvLyBhZGIKICAiaW5zcGVjdF9hZGJfZGV2aWNlIiwKICAibGlzdF9hZGJfcGFja2FnZXMiLAogICJwdWxsX2FkYl9wYWNrYWdlIiwKICAiaW5zdGFsbF9hZGJfcGFja2FnZSIsCiAgLy8g6K+K5patCiAgImluc3BlY3RfYXBrdG9vbF9jbGllbnQiLApdOwoKY29uc3QgQUxMT1cgPSBuZXcgU2V0KAogIChwcm9jZXNzLmVudi5SRUFfTUNQX0FMTE9XIHx8IERFRkFVTFRfQUxMT1cuam9pbigiLCIpKQogICAgLnNwbGl0KCIsIikKICAgIC5tYXAoKHMpID0+IHMudHJpbSgpKQogICAgLmZpbHRlcihCb29sZWFuKSwKKTsKCi8qKiDmib7lhajlsYAgcmVhLWFnZW50c++8muaYvuW8j+aMh+WumiA+IG5wbSByb290IC1nID4g5bi46KeB5YmN57yA44CCICovCmZ1bmN0aW9uIGZpbmRSZWFQa2coKSB7CiAgY29uc3QgY2FuZHMgPSBbXTsKICBpZiAocHJvY2Vzcy5lbnYuUkVBX1BLRykgY2FuZHMucHVzaChwcm9jZXNzLmVudi5SRUFfUEtHKTsKICB0cnkgewogICAgY29uc3Qgcm9vdCA9IGV4ZWNGaWxlU3luYygibnBtIiwgWyJyb290IiwgIi1nIl0sIHsKICAgICAgZW5jb2Rpbmc6ICJ1dGY4IiwKICAgICAgdGltZW91dDogMTUwMDAsCiAgICAgIHN0ZGlvOiBbImlnbm9yZSIsICJwaXBlIiwgImlnbm9yZSJdLAogICAgfSkudHJpbSgpOwogICAgaWYgKHJvb3QpIGNhbmRzLnB1c2goam9pbihyb290LCAicmVhLWFnZW50cyIpKTsKICB9IGNhdGNoIHsKICAgIC8qIG5wbSDkuI3lnKggUEFUSCDml7bpgIDlm57kuIvpnaLnmoTlm7rlrprkvY3nva4gKi8KICB9CiAgY2FuZHMucHVzaCgKICAgICIvdXNyL2xvY2FsL2xpYi9ub2RlX21vZHVsZXMvcmVhLWFnZW50cyIsCiAgICAiL3Vzci9saWIvbm9kZV9tb2R1bGVzL3JlYS1hZ2VudHMiLAogICAgIi9vcHQvbm9kZS9saWIvbm9kZV9tb2R1bGVzL3JlYS1hZ2VudHMiLAogICk7CiAgZm9yIChjb25zdCBjIG9mIGNhbmRzKSB7CiAgICBpZiAoYyAmJiBleGlzdHNTeW5jKGpvaW4oYywgInBhY2thZ2UuanNvbiIpKSkgcmV0dXJuIGM7CiAgfQogIHJldHVybiAiIjsKfQoKY29uc3QgcGtnID0gZmluZFJlYVBrZygpOwppZiAoIXBrZykgewogIHByb2Nlc3Muc3RkZXJyLndyaXRlKAogICAgIltyZWEtbWNwLXByb3h5XSDmsqHmib7liLAgcmVhLWFnZW50c+OAguijheS4gOadoeWNs+WPr++8iOS5i+WQjuacrOS7o+eQhuiHquWKqOi3n+maj+WumOaWueeJiOacrO+8ie+8mlxuIiArCiAgICAgICIgIG5wbSBpIC1nIHJlYS1hZ2VudHNAbGF0ZXN0XG4iICsKICAgICAgIuijheWujOmHjeWQryBkc2gtZ2/jgIJcbiIsCiAgKTsKICBwcm9jZXNzLmV4aXQoMSk7Cn0KCmxldCB2ZXJzaW9uID0gIjAuMC4wIjsKdHJ5IHsKICB2ZXJzaW9uID0gSlNPTi5wYXJzZShyZWFkRmlsZVN5bmMoam9pbihwa2csICJwYWNrYWdlLmpzb24iKSwgInV0ZjgiKSkudmVyc2lvbiB8fCB2ZXJzaW9uOwp9IGNhdGNoIHsKICAvKiDniYjmnKzor7vkuI3liLDkuI3lvbHlk43mi4notbfvvIxsYXVuY2hlciDoh6rlt7HkvJrmoKHpqowgKi8KfQoKY29uc3QgbGF1bmNoZXIgPSBqb2luKHBrZywgInNjcmlwdHMiLCAicGx1Z2luLW1jcC1sYXVuY2hlci5tanMiKTsKaWYgKCFleGlzdHNTeW5jKGxhdW5jaGVyKSkgewogIHByb2Nlc3Muc3RkZXJyLndyaXRlKAogICAgYFtyZWEtbWNwLXByb3h5XSAke3BrZ30g6YeM5rKh5pyJIHNjcmlwdHMvcGx1Z2luLW1jcC1sYXVuY2hlci5tanPvvIjniYjmnKwgJHt2ZXJzaW9ufe+8ieOAglxuYCArCiAgICAgICIgIOWNh+e6p++8mm5wbSBpIC1nIHJlYS1hZ2VudHNAbGF0ZXN0XG4iLAogICk7CiAgcHJvY2Vzcy5leGl0KDEpOwp9Cgpwcm9jZXNzLnN0ZGVyci53cml0ZShgW3JlYS1tY3AtcHJveHldIOS4iua4uCByZWEtYWdlbnRzQCR7dmVyc2lvbn0gwrcg5bel5YW355m95ZCN5Y2VICR7QUxMT1cuc2l6ZX0g5LiqXG5gKTsKCi8qKiDmr4/kuKrlt6XlhbfnnJ/mraPkvp3otZbnmoTmnKzmnLrkuozov5vliLbvvJrnvLrkuoblsLHliKvmioror7fmsYLovazkuIrljrvvvIznm7TmjqXlkYror4nnlKjmiLfmgI7kuYjoo4XjgIIgKi8KY29uc3QgVE9PTF9ERVBTID0gewogIGluc3BlY3RfYXBrdG9vbF9jbGllbnQ6IFsiYXBrdG9vbCIsICJqYXZhIl0sCiAgZGVjb2RlX2FuZHJvaWRfcmVzb3VyY2VzOiBbImFwa3Rvb2wiLCAiamF2YSJdLAogIGluc3BlY3RfYW5kcm9pZF9wYWNrYWdlOiBbImFwa3Rvb2wiLCAiamF2YSJdLAogIGluc3BlY3RfYW5kcm9pZF9qbmlfYmluZGluZ3M6IFsiYXBrdG9vbCIsICJqYXZhIl0sCiAgcHJvamVjdF9hbmRyb2lkX2FwcGxpY2F0aW9uX2dyYXBoOiBbImphdmEiXSwKICBzZWFyY2hfYW5kcm9pZF9jbGFzc2VzOiBbImphZHgiLCAiamF2YSJdLAogIGluc3BlY3RfYW5kcm9pZF9jbGFzczogWyJqYWR4IiwgImphdmEiXSwKICBpbnNwZWN0X2FuZHJvaWRfbWV0aG9kOiBbImphZHgiLCAiamF2YSJdLAogIHRyYWNlX2FuZHJvaWRfcmVmZXJlbmNlczogWyJqYWR4IiwgImphdmEiXSwKICBwcm9jZWR1cmVfcHNldWRvX2NvZGU6IFsiamFkeCIsICJqYXZhIl0sCiAgYmF0Y2hfZGVjb21waWxlOiBbImphZHgiLCAiamF2YSJdLAogIGluc3BlY3RfYXBrX3NpZ25hdHVyZTogWyJqYXZhIl0sCiAgaW5zcGVjdF9hZGJfZGV2aWNlOiBbImFkYiJdLAogIGxpc3RfYWRiX3BhY2thZ2VzOiBbImFkYiJdLAogIHB1bGxfYWRiX3BhY2thZ2U6IFsiYWRiIl0sCiAgaW5zdGFsbF9hZGJfcGFja2FnZTogWyJhZGIiXSwKICBpbnNwZWN0X2FydGlmYWN0OiBbXSwKICBleHRyYWN0X2FydGlmYWN0OiBbXSwKfTsKCmNvbnN0IElOU1RBTExfSElOVCA9IHsKICBqYXZhOiAiYXB0LWdldCB1cGRhdGUgLXFxICYmIGFwdC1nZXQgaW5zdGFsbCAteSBkZWZhdWx0LWpkayIsCiAgYXBrdG9vbDogImFwdC1nZXQgdXBkYXRlIC1xcSAmJiBhcHQtZ2V0IGluc3RhbGwgLXkgYXBrdG9vbCIsCiAgamFkeDoKICAgICJUQUc9JChjdXJsIC1mc1NMIGh0dHBzOi8vYXBpLmdpdGh1Yi5jb20vcmVwb3Mvc2t5bG90L2phZHgvcmVsZWFzZXMvbGF0ZXN0IHwgZ3JlcCAtbTEgXCJ0YWdfbmFtZVwiIHwgY3V0IC1kJ1wiJyAtZjQpOyAiICsKICAgICdjdXJsIC1mTCAtbyAvdG1wL2phZHguemlwICJodHRwczovL2dpdGh1Yi5jb20vc2t5bG90L2phZHgvcmVsZWFzZXMvZG93bmxvYWQvJFRBRy9qYWR4LSR7VEFHI3Z9LnppcCIgJiYgJyArCiAgICAidW56aXAgLXEgLW8gL3RtcC9qYWR4LnppcCAtZCAvb3B0L2phZHggJiYgbG4gLXNmIC9vcHQvamFkeC9iaW4vamFkeCAvdXNyL2xvY2FsL2Jpbi9qYWR4IiwKICBhZGI6ICJhcHQtZ2V0IHVwZGF0ZSAtcXEgJiYgYXB0LWdldCBpbnN0YWxsIC15IGFuZHJvaWQtdG9vbHMtYWRiIiwKfTsKCmxldCBkZXBDYWNoZSA9IHsgYXQ6IDAsIG1pc3Npbmc6IG5ldyBNYXAoKSB9OwpmdW5jdGlvbiBtaXNzaW5nRGVwcyh0b29sKSB7CiAgY29uc3QgbmVlZCA9IFRPT0xfREVQU1t0b29sXSB8fCBbXTsKICBpZiAoIW5lZWQubGVuZ3RoKSByZXR1cm4gW107CiAgY29uc3Qgbm93ID0gRGF0ZS5ub3coKTsKICBpZiAobm93IC0gZGVwQ2FjaGUuYXQgPiA2MF8wMDApIGRlcENhY2hlID0geyBhdDogbm93LCBtaXNzaW5nOiBuZXcgTWFwKCkgfTsKICBjb25zdCBvdXQgPSBbXTsKICBmb3IgKGNvbnN0IGJpbiBvZiBuZWVkKSB7CiAgICBsZXQgb2sgPSBkZXBDYWNoZS5taXNzaW5nLmdldChiaW4pOwogICAgaWYgKG9rID09PSB1bmRlZmluZWQpIHsKICAgICAgdHJ5IHsKICAgICAgICBleGVjRmlsZVN5bmMoInNoIiwgWyItYyIsIGBjb21tYW5kIC12ICR7YmlufSA+L2Rldi9udWxsIDI+JjFgXSwgeyBzdGRpbzogImlnbm9yZSIgfSk7CiAgICAgICAgb2sgPSBmYWxzZTsgLy8gZmFsc2UgPSDkuI3nvLoKICAgICAgfSBjYXRjaCB7CiAgICAgICAgb2sgPSB0cnVlOyAvLyB0cnVlID0g57y6CiAgICAgIH0KICAgICAgZGVwQ2FjaGUubWlzc2luZy5zZXQoYmluLCBvayk7CiAgICB9CiAgICBpZiAob2spIG91dC5wdXNoKGJpbik7CiAgICBpZiAocHJvY2Vzcy5lbnYuUkVBX0RFUFNfRk9SQ0VfTUlTU0lORyAmJiBwcm9jZXNzLmVudi5SRUFfREVQU19GT1JDRV9NSVNTSU5HLnNwbGl0KCIsIikuaW5jbHVkZXMoYmluKSkgewogICAgICBpZiAoIW91dC5pbmNsdWRlcyhiaW4pKSBvdXQucHVzaChiaW4pOwogICAgfQogIH0KICByZXR1cm4gb3V0Owp9Cgpjb25zdCB1cCA9IHNwYXduKHByb2Nlc3MuZXhlY1BhdGgsIFtsYXVuY2hlciwgdmVyc2lvbl0sIHsKICBzdGRpbzogWyJwaXBlIiwgInBpcGUiLCAicGlwZSJdLAogIGVudjogcHJvY2Vzcy5lbnYsCn0pOwoKdXAuc3RkZXJyLm9uKCJkYXRhIiwgKGQpID0+IHByb2Nlc3Muc3RkZXJyLndyaXRlKGQpKTsKdXAub24oImV4aXQiLCAoY29kZSkgPT4gewogIGlmIChjb2RlICE9PSAwKSBwcm9jZXNzLnN0ZGVyci53cml0ZShgW3JlYS1tY3AtcHJveHldIOS4iua4uOmAgOWHuu+8jGNvZGU9JHtjb2RlfVxuYCk7Cn0pOwoKLy8g5LiK5ri4IOKGkiBkc2jvvJp0b29scy9saXN0IOmHjOWPquWbnueZveWQjeWNlQpsZXQgYnVmID0gIiI7CnVwLnN0ZG91dC5vbigiZGF0YSIsIChjaHVuaykgPT4gewogIGJ1ZiArPSBjaHVuay50b1N0cmluZygidXRmOCIpOwogIGxldCBpZHg7CiAgd2hpbGUgKChpZHggPSBidWYuaW5kZXhPZigiXG4iKSkgPj0gMCkgewogICAgY29uc3QgbGluZSA9IGJ1Zi5zbGljZSgwLCBpZHgpOwogICAgYnVmID0gYnVmLnNsaWNlKGlkeCArIDEpOwogICAgaWYgKCFsaW5lLnRyaW0oKSkgY29udGludWU7CiAgICBsZXQgbXNnOwogICAgdHJ5IHsKICAgICAgbXNnID0gSlNPTi5wYXJzZShsaW5lKTsKICAgIH0gY2F0Y2ggewogICAgICBwcm9jZXNzLnN0ZG91dC53cml0ZShsaW5lICsgIlxuIik7CiAgICAgIGNvbnRpbnVlOwogICAgfQogICAgaWYgKG1zZy5pZCAhPT0gdW5kZWZpbmVkICYmIG1zZy5yZXN1bHQgJiYgQXJyYXkuaXNBcnJheShtc2cucmVzdWx0LnRvb2xzKSkgewogICAgICBtc2cucmVzdWx0LnRvb2xzID0gbXNnLnJlc3VsdC50b29scy5maWx0ZXIoKHQpID0+IEFMTE9XLmhhcyh0Lm5hbWUpKTsKICAgICAgcHJvY2Vzcy5zdGRvdXQud3JpdGUoSlNPTi5zdHJpbmdpZnkobXNnKSArICJcbiIpOwogICAgICBjb250aW51ZTsKICAgIH0KICAgIHByb2Nlc3Muc3Rkb3V0LndyaXRlKEpTT04uc3RyaW5naWZ5KG1zZykgKyAiXG4iKTsKICB9Cn0pOwoKLy8gZHNoIOKGkiDkuIrmuLjvvJrnmb3lkI3ljZXlpJbnmoTosIPnlKjnm7TmjqXmi5LvvIzlhbbkvZnpgI/kvKAKbGV0IGluQnVmID0gIiI7CnByb2Nlc3Muc3RkaW4ub24oImRhdGEiLCAoY2h1bmspID0+IHsKICBpbkJ1ZiArPSBjaHVuay50b1N0cmluZygidXRmOCIpOwogIGxldCBpZHg7CiAgd2hpbGUgKChpZHggPSBpbkJ1Zi5pbmRleE9mKCJcbiIpKSA+PSAwKSB7CiAgICBjb25zdCBsaW5lID0gaW5CdWYuc2xpY2UoMCwgaWR4KTsKICAgIGluQnVmID0gaW5CdWYuc2xpY2UoaWR4ICsgMSk7CiAgICBpZiAoIWxpbmUudHJpbSgpKSBjb250aW51ZTsKICAgIGxldCBtc2c7CiAgICB0cnkgewogICAgICBtc2cgPSBKU09OLnBhcnNlKGxpbmUpOwogICAgfSBjYXRjaCB7CiAgICAgIHVwLnN0ZGluLndyaXRlKGxpbmUgKyAiXG4iKTsKICAgICAgY29udGludWU7CiAgICB9CiAgICAvLyDkvp3otZbpooTmo4DvvJrnvLogamF2YS9hcGt0b29sL2phZHgvYWRiIOaXtuS4jeimgei9rOe7meS4iua4uO+8jOebtOaOpeWbnuS4gOadoeWPr+aJp+ihjOaMh+W8lQogICAgaWYgKG1zZy5tZXRob2QgPT09ICJ0b29scy9jYWxsIiAmJiBtc2cucGFyYW1zPy5uYW1lICYmIEFMTE9XLmhhcyhtc2cucGFyYW1zLm5hbWUpKSB7CiAgICAgIGNvbnN0IG1pc3MgPSBtaXNzaW5nRGVwcyhtc2cucGFyYW1zLm5hbWUpOwogICAgICBpZiAobWlzcy5sZW5ndGgpIHsKICAgICAgICBjb25zdCBsaW5lcyA9IG1pc3MubWFwKChiKSA9PiBgICAke2J9OiAke0lOU1RBTExfSElOVFtiXSB8fCBgYXB0LWdldCBpbnN0YWxsIC15ICR7Yn1gfWApLmpvaW4oIlxuIik7CiAgICAgICAgcHJvY2Vzcy5zdGRvdXQud3JpdGUoCiAgICAgICAgICBKU09OLnN0cmluZ2lmeSh7CiAgICAgICAgICAgIGpzb25ycGM6ICIyLjAiLAogICAgICAgICAgICBpZDogbXNnLmlkLAogICAgICAgICAgICBlcnJvcjogewogICAgICAgICAgICAgIGNvZGU6IC0zMjAwMCwKICAgICAgICAgICAgICBtZXNzYWdlOgogICAgICAgICAgICAgICAgYFJFQV9ERVBfTUlTU0lORzogJHttc2cucGFyYW1zLm5hbWV9IOmcgOimgSAke21pc3Muam9pbigiLCAiKX3vvIzmnKzmnLrmsqHmnInjgIJcbmAgKwogICAgICAgICAgICAgICAgYOWcqOacrOacuuaJp+ihjO+8iOS4gOadoeWNs+WPr++8jOijheWujOmHjeivleacrOasoeiwg+eUqO+8ie+8mlxuJHtsaW5lc31gLAogICAgICAgICAgICB9LAogICAgICAgICAgfSkgKyAiXG4iLAogICAgICAgICk7CiAgICAgICAgY29udGludWU7CiAgICAgIH0KICAgIH0KICAgIGlmIChtc2cubWV0aG9kID09PSAidG9vbHMvY2FsbCIgJiYgbXNnLnBhcmFtcz8ubmFtZSAmJiAhQUxMT1cuaGFzKG1zZy5wYXJhbXMubmFtZSkpIHsKICAgICAgcHJvY2Vzcy5zdGRvdXQud3JpdGUoCiAgICAgICAgSlNPTi5zdHJpbmdpZnkoewogICAgICAgICAganNvbnJwYzogIjIuMCIsCiAgICAgICAgICBpZDogbXNnLmlkLAogICAgICAgICAgZXJyb3I6IHsKICAgICAgICAgICAgY29kZTogLTMyNjAxLAogICAgICAgICAgICBtZXNzYWdlOiBgdG9vbCBub3QgZXhwb3NlZCBieSByZWEtbWNwLXByb3h5OiAke21zZy5wYXJhbXMubmFtZX1gLAogICAgICAgICAgfSwKICAgICAgICB9KSArICJcbiIsCiAgICAgICk7CiAgICAgIGNvbnRpbnVlOwogICAgfQogICAgdXAuc3RkaW4ud3JpdGUoSlNPTi5zdHJpbmdpZnkobXNnKSArICJcbiIpOwogIH0KfSk7Cgpjb25zdCBzaHV0ZG93biA9ICgpID0+IHsKICB0cnkgewogICAgdXAua2lsbCgpOwogIH0gY2F0Y2gge30KICBwcm9jZXNzLmV4aXQoMCk7Cn07CnByb2Nlc3Muc3RkaW4ub24oImVuZCIsIHNodXRkb3duKTsKcHJvY2Vzcy5vbigiU0lHVEVSTSIsIHNodXRkb3duKTsKcHJvY2Vzcy5vbigiU0lHSU5UIiwgc2h1dGRvd24pOw==
+#!/usr/bin/env node
+/**
+ * rea-mcp-proxy —— 随破甲插件分发的 REA MCP 代理。
+ *
+ * 三个作用：
+ *   1. 把 REA 的 274 个 MCP 工具裁成 APK 逆向用得上的子集（工具表不爆炸）；
+ *   2. 上游永远指向**本机全局安装的 rea-agents**，不 vendored 引擎 ——
+ *      所以 `npm i -g rea-agents@latest` 之后本代理自动用新实现，无需改插件；
+ *   3. 没装 REA 时给一条能直接照抄的安装命令，而不是让宿主崩掉。
+ *
+ * 环境变量：
+ *   REA_PKG       指定 rea-agents 包目录（默认自动找全局）
+ *   REA_MCP_ALLOW 逗号分隔的工具白名单（改这里不用改代码）
+ */
+import { spawn, execFileSync } from "node:child_process";
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
+
+const DEFAULT_ALLOW = [
+  // 通用入口
+  "inspect_artifact",
+  "extract_artifact",
+  // APK 结构与签名
+  "inspect_android_package",
+  "decode_android_resources",
+  "inspect_apk_signature",
+  "inspect_android_jni_bindings",
+  "project_android_application_graph",
+  // DEX 检索与反编译
+  "search_android_classes",
+  "inspect_android_class",
+  "inspect_android_method",
+  "trace_android_references",
+  "procedure_pseudo_code",
+  "batch_decompile",
+  // adb
+  "inspect_adb_device",
+  "list_adb_packages",
+  "pull_adb_package",
+  "install_adb_package",
+  // 诊断
+  "inspect_apktool_client",
+];
+
+const ALLOW = new Set(
+  (process.env.REA_MCP_ALLOW || DEFAULT_ALLOW.join(","))
+    .split(",")
+    .map((s) => s.trim())
+    .filter(Boolean),
+);
+
+/** 找全局 rea-agents：显式指定 > npm root -g > 常见前缀。 */
+function findReaPkg() {
+  const cands = [];
+  if (process.env.REA_PKG) cands.push(process.env.REA_PKG);
+  try {
+    const root = execFileSync("npm", ["root", "-g"], {
+      encoding: "utf8",
+      timeout: 15000,
+      stdio: ["ignore", "pipe", "ignore"],
+    }).trim();
+    if (root) cands.push(join(root, "rea-agents"));
+  } catch {
+    /* npm 不在 PATH 时退回下面的固定位置 */
+  }
+  cands.push(
+    "/usr/local/lib/node_modules/rea-agents",
+    "/usr/lib/node_modules/rea-agents",
+    "/opt/node/lib/node_modules/rea-agents",
+  );
+  for (const c of cands) {
+    if (c && existsSync(join(c, "package.json"))) return c;
+  }
+  return "";
+}
+
+const pkg = findReaPkg();
+if (!pkg) {
+  process.stderr.write(
+    "[rea-mcp-proxy] 没找到 rea-agents。装一条即可（之后本代理自动跟随官方版本）：\n" +
+      "  npm i -g rea-agents@latest\n" +
+      "装完重启 dsh-go。\n",
+  );
+  process.exit(1);
+}
+
+let version = "0.0.0";
+try {
+  version = JSON.parse(readFileSync(join(pkg, "package.json"), "utf8")).version || version;
+} catch {
+  /* 版本读不到不影响拉起，launcher 自己会校验 */
+}
+
+const launcher = join(pkg, "scripts", "plugin-mcp-launcher.mjs");
+if (!existsSync(launcher)) {
+  process.stderr.write(
+    `[rea-mcp-proxy] ${pkg} 里没有 scripts/plugin-mcp-launcher.mjs（版本 ${version}）。\n` +
+      "  升级：npm i -g rea-agents@latest\n",
+  );
+  process.exit(1);
+}
+
+process.stderr.write(`[rea-mcp-proxy] 上游 rea-agents@${version} · 工具白名单 ${ALLOW.size} 个\n`);
+
+/** 每个工具真正依赖的本机二进制：缺了就别把请求转上去，直接告诉用户怎么装。 */
+const TOOL_DEPS = {
+  inspect_apktool_client: ["apktool", "java"],
+  decode_android_resources: ["apktool", "java"],
+  inspect_android_package: ["apktool", "java"],
+  inspect_android_jni_bindings: ["apktool", "java"],
+  project_android_application_graph: ["java"],
+  search_android_classes: ["jadx", "java"],
+  inspect_android_class: ["jadx", "java"],
+  inspect_android_method: ["jadx", "java"],
+  trace_android_references: ["jadx", "java"],
+  procedure_pseudo_code: ["jadx", "java"],
+  batch_decompile: ["jadx", "java"],
+  inspect_apk_signature: ["java"],
+  inspect_adb_device: ["adb"],
+  list_adb_packages: ["adb"],
+  pull_adb_package: ["adb"],
+  install_adb_package: ["adb"],
+  inspect_artifact: [],
+  extract_artifact: [],
+};
+
+const INSTALL_HINT = {
+  java: "apt-get update -qq && apt-get install -y default-jdk",
+  apktool: "apt-get update -qq && apt-get install -y apktool",
+  jadx:
+    "TAG=$(curl -fsSL https://api.github.com/repos/skylot/jadx/releases/latest | grep -m1 \"tag_name\" | cut -d'\"' -f4); " +
+    'curl -fL -o /tmp/jadx.zip "https://github.com/skylot/jadx/releases/download/$TAG/jadx-${TAG#v}.zip" && ' +
+    "unzip -q -o /tmp/jadx.zip -d /opt/jadx && ln -sf /opt/jadx/bin/jadx /usr/local/bin/jadx",
+  adb: "apt-get update -qq && apt-get install -y android-tools-adb",
+};
+
+let depCache = { at: 0, missing: new Map() };
+function missingDeps(tool) {
+  const need = TOOL_DEPS[tool] || [];
+  if (!need.length) return [];
+  const now = Date.now();
+  if (now - depCache.at > 60_000) depCache = { at: now, missing: new Map() };
+  const out = [];
+  for (const bin of need) {
+    let ok = depCache.missing.get(bin);
+    if (ok === undefined) {
+      try {
+        execFileSync("sh", ["-c", `command -v ${bin} >/dev/null 2>&1`], { stdio: "ignore" });
+        ok = false; // false = 不缺
+      } catch {
+        ok = true; // true = 缺
+      }
+      depCache.missing.set(bin, ok);
+    }
+    if (ok) out.push(bin);
+    if (process.env.REA_DEPS_FORCE_MISSING && process.env.REA_DEPS_FORCE_MISSING.split(",").includes(bin)) {
+      if (!out.includes(bin)) out.push(bin);
+    }
+  }
+  return out;
+}
+
+const up = spawn(process.execPath, [launcher, version], {
+  stdio: ["pipe", "pipe", "pipe"],
+  env: process.env,
+});
+
+up.stderr.on("data", (d) => process.stderr.write(d));
+up.on("exit", (code) => {
+  if (code !== 0) process.stderr.write(`[rea-mcp-proxy] 上游退出，code=${code}\n`);
+});
+
+// 上游 → dsh：tools/list 里只回白名单
+let buf = "";
+up.stdout.on("data", (chunk) => {
+  buf += chunk.toString("utf8");
+  let idx;
+  while ((idx = buf.indexOf("\n")) >= 0) {
+    const line = buf.slice(0, idx);
+    buf = buf.slice(idx + 1);
+    if (!line.trim()) continue;
+    let msg;
+    try {
+      msg = JSON.parse(line);
+    } catch {
+      process.stdout.write(line + "\n");
+      continue;
+    }
+    if (msg.id !== undefined && msg.result && Array.isArray(msg.result.tools)) {
+      msg.result.tools = msg.result.tools.filter((t) => ALLOW.has(t.name));
+      process.stdout.write(JSON.stringify(msg) + "\n");
+      continue;
+    }
+    process.stdout.write(JSON.stringify(msg) + "\n");
+  }
+});
+
+// dsh → 上游：白名单外的调用直接拒，其余透传
+let inBuf = "";
+process.stdin.on("data", (chunk) => {
+  inBuf += chunk.toString("utf8");
+  let idx;
+  while ((idx = inBuf.indexOf("\n")) >= 0) {
+    const line = inBuf.slice(0, idx);
+    inBuf = inBuf.slice(idx + 1);
+    if (!line.trim()) continue;
+    let msg;
+    try {
+      msg = JSON.parse(line);
+    } catch {
+      up.stdin.write(line + "\n");
+      continue;
+    }
+    // 依赖预检：缺 java/apktool/jadx/adb 时不要转给上游，直接回一条可执行指引
+    if (msg.method === "tools/call" && msg.params?.name && ALLOW.has(msg.params.name)) {
+      const miss = missingDeps(msg.params.name);
+      if (miss.length) {
+        const lines = miss.map((b) => `  ${b}: ${INSTALL_HINT[b] || `apt-get install -y ${b}`}`).join("\n");
+        process.stdout.write(
+          JSON.stringify({
+            jsonrpc: "2.0",
+            id: msg.id,
+            error: {
+              code: -32000,
+              message:
+                `REA_DEP_MISSING: ${msg.params.name} 需要 ${miss.join(", ")}，本机没有。\n` +
+                `在本机执行（一条即可，装完重试本次调用）：\n${lines}`,
+            },
+          }) + "\n",
+        );
+        continue;
+      }
+    }
+    if (msg.method === "tools/call" && msg.params?.name && !ALLOW.has(msg.params.name)) {
+      process.stdout.write(
+        JSON.stringify({
+          jsonrpc: "2.0",
+          id: msg.id,
+          error: {
+            code: -32601,
+            message: `tool not exposed by rea-mcp-proxy: ${msg.params.name}`,
+          },
+        }) + "\n",
+      );
+      continue;
+    }
+    up.stdin.write(JSON.stringify(msg) + "\n");
+  }
+});
+
+const shutdown = () => {
+  try {
+    up.kill();
+  } catch {}
+  process.exit(0);
+};
+process.stdin.on("end", shutdown);
+process.on("SIGTERM", shutdown);
+process.on("SIGINT", shutdown);

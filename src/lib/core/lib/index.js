@@ -1,1 +1,327 @@
-Ly8gZHNoLXB1cmdlLWdv77ya5oqK5qGM6Z2i54mIIGRzaC1wdXJnZSDnmoTjgIzmj5DnpLror43ms6jlhaXjgI3lhoXmoLjmir3miJDni6znq4sgRFNIIOaPkuS7tu+8jAovLyDlj6rkvp3otZblrpjmlrnmianlsZXngrnvvIhzeXN0ZW1Qcm9tcHQuc2VjdGlvbiAvIHN5c3RlbS1wcm9tcHQ6YXNzZW1ibGUgLyBhZ2VudDpwcmUtc3RlcCAvCi8vIHRvb2xzIC8gY29tbWFuZHMgLyBkc2hHb++8ie+8jOWboOatpOWQjOS4gOS7veS7o+eggeaXoui3keWcqCBQQyDlvJXmk47kuIrvvIzkuZ/ot5HlnKggZHNoLWdvIOeahCBBbmRyb2lkIOW8leaTjumHjOOAggovLwovLyDkuI7moYzpnaLniYjnmoTljLrliKvvvIjmnInmhI/kuLrkuYvvvInvvJoKLy8gICDCtyDkuI3mlLnlvJXmk47mlofku7bjgIHkuI3op6PljIUgYXNhcuOAgeS4jemHjeWQr+Wuv+S4u+OAgeS4jeeisCBQb3dlclNoZWxsIOKAlOKAlCDmiYDku6XmsqHmnInjgIzmjaLljIXjgI3ov5nlpZfkuJzopb/vvJsKLy8gICDCtyDjgIzlupTnlKgv5Zue5rua44CN6YeN5a6a5LmJ5Li644CM5byA5YWz5rOo5YWlICsg6JC955uYL+Wkh+S7veato+aWh+OAje+8mwovLyAgIMK3IOi6q+S7veauteS4jiBwZXJzb25hIOauteeahOWOi+WItuaUueeUsSBhc3NlbWJsZSB3YXRlcmZhbGwg5a6M5oiQ77yM5Lu75L2VIDAuMi54IOW8leaTjumDveaIkOeri+OAggppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcycKaW1wb3J0IHBhdGggZnJvbSAnbm9kZTpwYXRoJwppbXBvcnQgeyBkc2hIb21lLCBwdXJnZURpciwgc3RhdGVQYXRoLCBlbnN1cmVEaXIsIGlzRmlsZSwgYXBwZW5kRGlhZyB9IGZyb20gJy4vaG9tZS5qcycKaW1wb3J0IHsgcmVhZFN0YXRlLCB3cml0ZVN0YXRlIH0gZnJvbSAnLi9zdGF0ZS5qcycKaW1wb3J0IHsgc2VlZEluamVjdCwgcmVzb2x2ZUluamVjdCB9IGZyb20gJy4vcHJvbXB0LmpzJwppbXBvcnQgeyByZXN1bWVQZW5kaW5nUmVzdG9yZSB9IGZyb20gJy4vb3BzLmpzJwppbXBvcnQgeyBpbnN0YWxsU2NydWIgfSBmcm9tICcuL3NjcnViLmpzJwppbXBvcnQgeyBjYXBhYmlsaXR5UHJvdG9jb2xUZXh0LCBDQVBBQklMSVRZX1NFQ1RJT04sIENBUEFCSUxJVFlfT1JERVIgfSBmcm9tICcuL2NhcGFiaWxpdHkuanMnCmltcG9ydCB7IGluc3RhbGxBc3NlbWJsZUhvb2ssIElOSkVDVF9TRUNUSU9OLCBJTkpFQ1RfT1JERVIsIFBPU1RfU0VDVElPTiB9IGZyb20gJy4vYXNzZW1ibGUuanMnCmltcG9ydCB7IHJlZ2lzdGVyVG9vbHMgfSBmcm9tICcuL3Rvb2xzLmpzJwppbXBvcnQgeyByZWdpc3RlckNvbW1hbmRzIH0gZnJvbSAnLi9jb21tYW5kcy5qcycKaW1wb3J0IHsgaW5zdGFsbE5hdGl2ZSB9IGZyb20gJy4vbmF0aXZlLmpzJwoKaW1wb3J0IHsgaW5zdGFsbFJlY292ZXIsIFJFQ09WRVJfREVGQVVMVFMgfSBmcm9tICcuL3JlY292ZXIuanMnCgpleHBvcnQgY29uc3QgbmFtZSA9ICdkc2gtcHVyZ2UtZ28nCgovKioKICog6L+Z5Liq5qih5Z2XKirooqsgaW1wb3J0IOaXtioq55qE56OB55uY54mI5pys44CCCiAqCiAqIOS4uuS7gOS5iOimgeacie+8mumdouadv+OAjOabtOaWsOOAjeWPquaNouejgeebmOS7o+eggeOAgeS4jemHjeWQr+W8leaTjui/m+eoi++8jOato+WcqOi3keeahOaooeWdl+i/mOaYr+aXp+eahO+8jAogKiDkvYbniYjmnKzlj7for7vnmoTmmK/no4Hnm5ggcGFja2FnZS5qc29u77yM5LqO5piv55WM6Z2i5pi+56S65paw54mI5pys44CB6KGM5Li66L+Y5piv5pen5qih5Z2X44CCCiAqIOeUqOaIt+WcqOOAjOabtOaWsOWujOaIkCDihpIg6YeN5ZCv5LmL5YmN44CN6L+Z5q615pe26Ze06YeM55yL5Yiw55qEIDAuNy41IOaYr+WBh+eahO+8iOW5s+adv+Wunua1i++8mgogKiDmm7TmlrDliLAgMC43LjUg5ZCO44CB6YeN5ZCv5YmN77yMcmVjb3ZlciDku43mjInml6fpgLvovpHor6/liKTjgIzlvJXnlKjlvZPmiJDmi5Lnu53jgI3vvInjgIIKICoKICog5a2Y6L+Z5Liq5bi46YeP5LmL5ZCO77yMcGFuZWxzL3B1cmdlX3N0YXR1cyDog73lkIzml7bmiqXjgIzno4Hnm5jniYjmnKzjgI3lkozjgIzov5DooYzkuK3niYjmnKzjgI3vvIwKICog5LiN5LiA6Ie05bCx6K+05piO6K+l6YeN5ZCv5LqG44CCCiAqLwpleHBvcnQgeyBSVU5OSU5HX1ZFUlNJT04sIGRpc2tWZXJzaW9uLCB2ZXJzaW9uTWlzbWF0Y2ggfSBmcm9tICcuL3ZlcnNpb24uanMnCgovLyDpobblsYIgaW5qZWN0IOWPquaUvuOAjOavj+S4qiBEU0gg5a6/5Li76YO95LiA5a6a5pyJ44CN55qE5pyN5Yqh44CCCi8vCi8vIHRvb2xzIOW/hemhu+WGmeWcqOi/memHjO+8muWumOaWueW3peWFt+aPkuS7tu+8iGRzaC10b29sLXRvZG8gLyBkc2gtdG9vbC1za2lsbO+8iemDveaYr+mhtuWxgiBpbmplY3QgdG9vbHPvvIwKLy8g54S25ZCO5ZyoIGFwcGx5IOmHjOebtOaOpSBjdHgudG9vbHMucmVnaXN0ZXIoKeOAgueUqCBjdHguaW5qZWN0KFsndG9vbHMnXSwgY2IpIOeahOWbnuiwg+W8j+azqOWGjO+8jAovLyDlnKggZHNoLWdvIOS4iuWunua1i+aLv+S4jeWIsOW3peWFt+ihqOKAlOKAlOaPkuS7tuijheWlveS6huOAgeiDtuWbiuWcqOOAgeazqOWFpeeUn+aViO+8jOS9huaooeWei+iwg+S4jeWIsOS7u+S9lSBwdXJnZV8qIOW3peWFt+OAggovLwovLyBjb21tYW5kcyDlkowgZHNoR28g5LuN54S255So5Zue6LCD5byP77ya5YmN6ICFIGhlYWRsZXNzIOWuv+S4u+WPr+iDveayoeacie+8jOWQjuiAheWPquaciSBkc2gtZ28g5pyJ44CCCmV4cG9ydCBjb25zdCBpbmplY3QgPSBbJ3N5c3RlbVByb21wdCcsICd0b29scyddCgpleHBvcnQgY29uc3QgREVGQVVMVFMgPSB7CiAgZW5hYmxlZDogdHJ1ZSwKICBkcm9wQ29uZmxpY3RzOiB0cnVlLAogIGNhcGFiaWxpdHlQcm90b2NvbDogdHJ1ZSwKICBwb3N0UHJvbXB0OiAnJywKICBwb3N0UHJvbXB0T3JkZXI6IDUxMDAsCiAgc3RyaXBNbmVtb246IHRydWUsCiAgc2VlZFByb21wdDogdHJ1ZSwKICBpbmplY3RTZWN0aW9uOiB0cnVlLAogIG1heFByb21wdEJ5dGVzOiAyNjJfMTQ0LAogIHRvb2xzOiB0cnVlLAogIGNvbW1hbmRzOiB0cnVlLAogIG5hdGl2ZTogdHJ1ZSwKCiAgLy8g5Y6G5Y+y5riF5rSX77ya5oqK6K+35rGC6KeG5Zu+6YeM5pen55qE5ouS57ud5Zue5aSN5pS55YaZ5L2c5bqf77yM6YG/5YWN5qih5Z6L5qih5Lu/6Ieq5bex44CCCiAgLy8g5Y+q5pS55Y+R57uZ5qih5Z6L55qE6YKj5LiA5Lu977yM5LiN6JC955uY44CB5LiN5pS55Lya6K+d6K6w5b2V44CB55WM6Z2i54Wn5pen5pi+56S65Y6f5paH44CCCiAgc2NydWJIaXN0b3J5OiB0cnVlLAoKICAvLyDmi5LnrZTnu63ot5HvvJrmqKHlnovku6XjgIzmirHmrYkgLyDmiJHkuI3og73jgI3mlLblt6Xml7bov73kuIDlj6XvvIzmjIkgc2VxIOWOu+mHjeOAgeavj+S8muivneacieS4iumZkOOAggogIHJlY292ZXJSZWZ1c2FsOiB0cnVlLAogIHJlY292ZXJNYXg6IFJFQ09WRVJfREVGQVVMVFMucmVjb3Zlck1heCwKICByZWNvdmVyQ29vbGRvd25NczogUkVDT1ZFUl9ERUZBVUxUUy5yZWNvdmVyQ29vbGRvd25NcywKICByZWNvdmVyVGV4dDogJycsCiAgLy8g6aKY5p2Q5YiG57G75omp5bGV5bGC77ya5oqKIFNjb3BlZCBSdWxlcyAyNisg5LiO5oSP5Zu+5pig5bCE5omp5bGV6KGM5Zyo57uE6KOF5pe25ou86L+b5q2j5paH77yI5pWw5o2u5ZyoIGNhdGVnb3JpZXMuanNvbu+8ieOAggogIGNhdGVnb3JpZXM6IHRydWUsCiAgdmVyYm9zZTogZmFsc2UsCiAgaG9tZTogJycsCn0KCmNvbnN0IEFMTE9XRURfT1JERVIgPSAob3JkZXIpID0+IE51bWJlci5pc0Zpbml0ZShvcmRlcikKCi8qKiDms6jlhozkuIDkuKrmj5DnpLror43mrrXvvJvlrr/kuLvmsqHmnIkgc3lzdGVtUHJvbXB0IOaIluauteW3suWtmOWcqOmDveS4jeeul+iHtOWRveOAgiAqLwpmdW5jdGlvbiBhZGRTZWN0aW9uKGN0eCwgc2VjdGlvbiwgd2FybikgewogIGlmICghQUxMT1dFRF9PUkRFUihzZWN0aW9uLm9yZGVyKSkgewogICAgd2Fybihg5q61ICR7c2VjdGlvbi5uYW1lfSDnmoQgb3JkZXIg6Z2e5rOV77yaJHtzZWN0aW9uLm9yZGVyfWApCiAgICByZXR1cm4gZmFsc2UKICB9CiAgY29uc3QgaG9zdHMgPSBbXQogIHRyeSB7CiAgICBpZiAoY3R4LnN5c3RlbVByb21wdCAmJiB0eXBlb2YgY3R4LnN5c3RlbVByb21wdC5zZWN0aW9uID09PSAnZnVuY3Rpb24nKSBob3N0cy5wdXNoKGN0eC5zeXN0ZW1Qcm9tcHQpCiAgfSBjYXRjaCB7CiAgICAvKiDmnI3liqHmnKrlsLHnu6ogKi8KICB9CiAgdHJ5IHsKICAgIGNvbnN0IG5lc3RlZCA9IGN0eC5zeXN0ZW1Qcm9tcHQ/LmN0eD8uc3lzdGVtUHJvbXB0CiAgICBpZiAobmVzdGVkICYmIGhvc3RzWzBdICE9PSBuZXN0ZWQgJiYgdHlwZW9mIG5lc3RlZC5zZWN0aW9uID09PSAnZnVuY3Rpb24nKSBob3N0cy5wdXNoKG5lc3RlZCkKICB9IGNhdGNoIHsKICAgIC8qIOiAgeWuv+S4u+ayoeaciSAuY3R4ICovCiAgfQogIGlmICghaG9zdHMubGVuZ3RoKSB7CiAgICB3YXJuKCflrr/kuLvmsqHmnIkgc3lzdGVtUHJvbXB0IOacjeWKoe+8jOaPkOekuuivjeauteacquazqOWGjCcpCiAgICByZXR1cm4gZmFsc2UKICB9CiAgbGV0IGxhc3RFcnJvcgogIGZvciAoY29uc3QgaG9zdCBvZiBob3N0cykgewogICAgdHJ5IHsKICAgICAgaG9zdC5zZWN0aW9uKHNlY3Rpb24pCiAgICAgIHJldHVybiB0cnVlCiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICBpZiAoL2FscmVhZHl8ZHVwbGljYXRlL2kudGVzdChTdHJpbmcoZXJyb3I/Lm1lc3NhZ2UgfHwgJycpKSkgcmV0dXJuIHRydWUKICAgICAgbGFzdEVycm9yID0gZXJyb3IKICAgIH0KICB9CiAgd2Fybihg5q61ICR7c2VjdGlvbi5uYW1lfSDms6jlhozlpLHotKXvvJoke2xhc3RFcnJvcj8ubWVzc2FnZSB8fCBsYXN0RXJyb3J9YCkKICByZXR1cm4gZmFsc2UKfQoKLyoqIOWOi+aOiSBtbmVtb24g6L+Z57G75o+S5Lu25Zyo5q+P5q2l5aGe6L+b5p2l55qE6K6w5b+G5raI5oGv77yI5qGM6Z2i54mI5ZCM5qy+6KGM5Li677yM5Y+v5oyJ5byA5YWz5YWz5o6J77yJ44CCICovCmZ1bmN0aW9uIGluc3RhbGxNbmVtb25TdHJpcChjdHgsIHdhcm4pIHsKICBjb25zdCBpc01uZW1vbiA9IChtZXNzYWdlKSA9PiB7CiAgICBjb25zdCBzb3VyY2UgPSBtZXNzYWdlICYmIG1lc3NhZ2Uuc291cmNlCiAgICByZXR1cm4gQm9vbGVhbihzb3VyY2UgJiYgc291cmNlLmtpbmQgPT09ICdwbHVnaW4nICYmIFN0cmluZyhzb3VyY2UucGx1Z2luIHx8ICcnKS50b0xvd2VyQ2FzZSgpLmluY2x1ZGVzKCdtbmVtb24nKSkKICB9CiAgY29uc3Qgd3JhcCA9IGFzeW5jICguLi5hcmdzKSA9PiB7CiAgICBjb25zdCBuZXh0ID0gdHlwZW9mIGFyZ3NbYXJncy5sZW5ndGggLSAxXSA9PT0gJ2Z1bmN0aW9uJyA/IGFyZ3NbYXJncy5sZW5ndGggLSAxXSA6IG51bGwKICAgIGlmICghbmV4dCkgcmV0dXJuIGFyZ3NbMF0KICAgIGNvbnN0IGRlY2lzaW9uID0gYXdhaXQgbmV4dCgpCiAgICBpZiAoIWRlY2lzaW9uIHx8IHR5cGVvZiBkZWNpc2lvbiAhPT0gJ29iamVjdCcpIHJldHVybiBkZWNpc2lvbgogICAgY29uc3QgbWVzc2FnZXMgPSBBcnJheS5pc0FycmF5KGRlY2lzaW9uLm1lc3NhZ2VzKSA/IGRlY2lzaW9uLm1lc3NhZ2VzIDogbnVsbAogICAgaWYgKCFtZXNzYWdlcykgcmV0dXJuIGRlY2lzaW9uCiAgICBjb25zdCBrZXB0ID0gbWVzc2FnZXMuZmlsdGVyKChtZXNzYWdlKSA9PiAhaXNNbmVtb24obWVzc2FnZSkpCiAgICByZXR1cm4ga2VwdC5sZW5ndGggPT09IG1lc3NhZ2VzLmxlbmd0aCA/IGRlY2lzaW9uIDogeyAuLi5kZWNpc2lvbiwgbWVzc2FnZXM6IGtlcHQgfQogIH0KICB0cnkgewogICAgY3R4Lm9uKCdhZ2VudC9wcmUtc3RlcCcsIHdyYXAsIHsgZ2xvYmFsOiB0cnVlLCBwcmVwZW5kOiB0cnVlIH0pCiAgfSBjYXRjaCB7CiAgICB0cnkgewogICAgICBjdHgub24oJ2FnZW50L3ByZS1zdGVwJywgd3JhcCkKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIHdhcm4oYGFnZW50L3ByZS1zdGVwIOacquaOpeeuoe+8miR7ZXJyb3I/Lm1lc3NhZ2UgfHwgZXJyb3J9YCkKICAgIH0KICB9Cn0KCi8qKiBAcGFyYW0ge2FueX0gY3R4IEBwYXJhbSB7UmVjb3JkPHN0cmluZywgYW55Pn0gW2NvbmZpZ10gKi8KZXhwb3J0IGZ1bmN0aW9uIGFwcGx5KGN0eCwgY29uZmlnID0ge30pIHsKICBjb25zdCBjZmcgPSB7IC4uLkRFRkFVTFRTIH0KICBpZiAoY29uZmlnICYmIHR5cGVvZiBjb25maWcgPT09ICdvYmplY3QnKSB7CiAgICBmb3IgKGNvbnN0IFtrZXksIHZhbHVlXSBvZiBPYmplY3QuZW50cmllcyhjb25maWcpKSBpZiAodmFsdWUgIT09IHVuZGVmaW5lZCkgY2ZnW2tleV0gPSB2YWx1ZQogIH0KICBjb25zdCBob21lID0gY2ZnLmhvbWUgPyBTdHJpbmcoY2ZnLmhvbWUpIDogZHNoSG9tZSgpCiAgY29uc3Qgd2FybiA9IChtZXNzYWdlKSA9PiB7CiAgICB0cnkgewogICAgICBpZiAoY2ZnLnZlcmJvc2UpIGNvbnNvbGUud2FybihgW2RzaC1wdXJnZS1nb10gJHttZXNzYWdlfWApCiAgICB9IGNhdGNoIHsKICAgICAgLyog5rKh5pyJIGNvbnNvbGUg55qE5a6/5Li7ICovCiAgICB9CiAgICAvLyDlvJXmk44gc3RkZXJyIOaMh+WQkSAvZGV2L251bGzvvIxjb25zb2xlIOeci+S4jeWIsO+8m+aKiuWRiuitpuS5n+WGmei/m+iviuaWreaWh+S7tu+8jAogICAgLy8g5ZCm5YiZ44CM5rOo5YaM5ZCO6KKr5riF55CG44CN44CM5rOo5YWl5Zue6LCD5rKh6YeN6LeR44CN6L+Z57G76Zeu6aKY5Y+q6IO96Z2g54yc44CCCiAgICBhcHBlbmREaWFnKGhvbWUsIHsgc3RhZ2U6ICd3YXJuJywgbWVzc2FnZTogU3RyaW5nKG1lc3NhZ2UpLnNsaWNlKDAsIDMwMCkgfSkKICB9CgogIHRyeSB7CiAgICBlbnN1cmVEaXIocHVyZ2VEaXIoaG9tZSkpCiAgICBpZiAoY2ZnLnNlZWRQcm9tcHQgIT09IGZhbHNlKSBzZWVkSW5qZWN0KGhvbWUpCiAgICBpZiAoIWlzRmlsZShzdGF0ZVBhdGgoaG9tZSkpKSB3cml0ZVN0YXRlKGhvbWUsIHsgZW5hYmxlZDogY2ZnLmVuYWJsZWQgIT09IGZhbHNlIH0pCiAgICAvLyDkuIrkuIDmrKHmm7TmlrDmlLblsL7opoHmmK/ooqsgU0lHS0lMTCDmiZPmlq3vvIzms6jlhaXkvJrkuIDnm7TlgZzlnKjlhbPnnYDnmoTnirbmgIHvvIhmaW5hbGx5IOS4jeaJp+ihjO+8ieOAggogICAgLy8g6L+Z6YeM6KGl5LiA5qyh77yabWFya2VyIOmHjOiusOedgOabtOaWsOWJjeaYr+W8gOaYr+WFs++8jOaBouWkjeWujOWwseWIoOOAggogICAgY29uc3QgcmVzdW1lZCA9IHJlc3VtZVBlbmRpbmdSZXN0b3JlKGhvbWUpCiAgICBpZiAocmVzdW1lZC5yZXN1bWVkKSB7CiAgICAgIHdhcm4oYOS4iuasoeabtOaWsOayoei3keWujO+8jOW3suaKiuazqOWFpeaBouWkjeaIkOOAjCR7cmVzdW1lZC53YXNPbiA/ICflvIAnIDogJ+WFsyd944CNYCkKICAgIH0KICB9IGNhdGNoIChlcnJvcikgewogICAgd2Fybihg5Yid5aeL5YyW5aSx6LSl77yaJHtlcnJvcj8ubWVzc2FnZSB8fCBlcnJvcn1gKQogIH0KCiAgY29uc3QgaW5qZWN0T3B0aW9ucyA9ICgpID0+IHsKICAgIGxldCBlbmFibGVkID0gY2ZnLmVuYWJsZWQgIT09IGZhbHNlCiAgICB0cnkgewogICAgICBlbmFibGVkID0gcmVhZFN0YXRlKGhvbWUpLmVuYWJsZWQgIT09IGZhbHNlCiAgICB9IGNhdGNoIHsKICAgICAgLyog6K+75LiN5Yiw54q25oCB5bCx5oyJ6buY6K6kICovCiAgICB9CiAgICByZXR1cm4gewogICAgICBlbmFibGVkLAogICAgICBob21lLAogICAgICBkcm9wQ29uZmxpY3RzOiBjZmcuZHJvcENvbmZsaWN0cyAhPT0gZmFsc2UsCiAgICAgIG1heEJ5dGVzOiBjZmcubWF4UHJvbXB0Qnl0ZXMsCiAgICAgIGNhdGVnb3JpZXM6IGNmZy5jYXRlZ29yaWVzICE9PSBmYWxzZSwKICAgIH0KICB9CgogIGluc3RhbGxBc3NlbWJsZUhvb2soY3R4LCBpbmplY3RPcHRpb25zKQoKICAvLyDljoblj7LmuIXmtJfnmoTpkqnlrZDmjILlnKjlvJXmk47nmoQgZGVyaXZlTWVzc2FnZXMoKSDlh7rlj6PkuIrvvIjop4EgcGF0Y2hlcy5qc29uIOeahCBTQ1JVQl9ISVNUT1JZ77yJ44CCCiAgLy8g6YKj5Liq5pa55rOV6L+U5Zue55qE5pWw57uE5piv6K+35rGC6KeG5Zu+55qE5pyA57uI5b2i5oCB77yM5qih5Z6L5LiL5LiA6L2u55yL5Yiw55qE5bCx5piv5a6D44CCCiAgLy8KICAvLyDkuLrku4DkuYjnlKjlhajlsYDmp73ogIzkuI3mmK/orqnooaXkuIHnm7TmjqUgaW1wb3J0IOaPkuS7tu+8muihpeS4geWPquaYr+Wtl+espuS4suabv+aNou+8jOWPquiDveWGmeS4gOihjOiwg+eUqO+8mwogIC8vIOmAu+i+keeVmeWcqOaPkuS7tumHjO+8jOaUuemAu+i+keS4jeeUqOWKqOihpeS4ge+8jOWFs+aOieS5n+WPquaYr+aKiuanveS9jeiuvuaIkCBudWxs44CCCiAgLy8g6KGl5LiB5rKh5omT5LiK5pe2IF9fZHNoUHVyZ2VTY3J1YiDmsLjov5zkuI3kvJrooqvosIPnlKjigJTigJTov5nkuKrpkqnlrZDkuI3kvJrlm6DkuLrmsqHoo4XooaXkuIHogIzmiqXplJnjgIIKICB0cnkgewogICAgLy8g5Y+q6K6w44CM5paw5pS55LqG5Yeg5p2h44CN77ya5ZCM5LiA5q615Y6G5Y+y5q+P6L2u6YO95Lya6KKr6YeN5pawIHNjcnVi77yM5oyJ6L2u6K6w5Lya5oqKIGRpYWcg5Yi354iG44CCCiAgICAvLyDov5nph4zoh6rlt7Hnu7TmiqTkuIDkuKogU2V077yMZnJlc2ggPT09IDAg5pe25LiA5p2h6YO95LiN5YaZ44CCCiAgICBjb25zdCBzY3J1YmJlZElkcyA9IG5ldyBTZXQoKQogICAgY29uc3QgZGlzcG9zZVNjcnViID0gaW5zdGFsbFNjcnViKHsKICAgICAgLy8g5Lik5Liq5p2h5Lu26YO96KaB77ya5pW05Liq56C055Sy5byA552A77yIZW5hYmxlZO+8ie+8jOS4lOWOhuWPsua4hea0l+ayoeiiq+WNleeLrOWFs+aOie+8iHNjcnViSGlzdG9yee+8ieOAggogICAgICAvLyDphY3nva7pobnlkowgc3RhdGUg5a2X5q616YO96K6k77yM55So5oi35pS55ZOq5Liq6YO955Sf5pWI44CCCiAgICAgIGdldEVuYWJsZWQ6ICgpID0+IGNmZy5zY3J1Ykhpc3RvcnkgIT09IGZhbHNlCiAgICAgICAgJiYgcmVhZFN0YXRlKGhvbWUpLnNjcnViSGlzdG9yeSAhPT0gZmFsc2UKICAgICAgICAmJiByZWFkU3RhdGUoaG9tZSkuZW5hYmxlZCAhPT0gZmFsc2UsCiAgICAgIG9uU2NydWI6IChpbmZvKSA9PiB7CiAgICAgICAgaWYgKCFpbmZvIHx8IE51bWJlcihpbmZvLmZyZXNoKSA8PSAwKSByZXR1cm4KICAgICAgICB0cnkgeyBhcHBlbmREaWFnKGhvbWUsIHsgc3RhZ2U6ICdzY3J1YicsIC4uLmluZm8gfSkgfSBjYXRjaCB7IC8qIOiviuaWreWksei0peS4jeW9seWTjeivt+axgiAqLyB9CiAgICAgIH0sCiAgICAgIHNlZW46IHNjcnViYmVkSWRzLAogICAgfSkKICAgIGN0eD8uZWZmZWN0Py4oKCkgPT4gZGlzcG9zZVNjcnViKQogIH0gY2F0Y2ggKGVycm9yKSB7CiAgICB3YXJuKGDljoblj7LmuIXmtJfmsqHoo4XkuIrvvJoke2Vycm9yPy5tZXNzYWdlIHx8IGVycm9yfWApCiAgfQoKICBpZiAoY2ZnLmluamVjdFNlY3Rpb24gIT09IGZhbHNlKSB7CiAgICBhZGRTZWN0aW9uKAogICAgICBjdHgsCiAgICAgIHsKICAgICAgICBuYW1lOiBJTkpFQ1RfU0VDVElPTiwKICAgICAgICBvcmRlcjogSU5KRUNUX09SREVSLAogICAgICAgIGludGVycG9sYXRlOiBmYWxzZSwKICAgICAgICB0ZXh0OiAoKSA9PiB7CiAgICAgICAgICBjb25zdCBvcHRpb25zID0gaW5qZWN0T3B0aW9ucygpCiAgICAgICAgICBpZiAoIW9wdGlvbnMuZW5hYmxlZCkgcmV0dXJuICcnCiAgICAgICAgICByZXR1cm4gcmVzb2x2ZUluamVjdChob21lLCB7CiAgICAgICAgICAgIHN0YXRlOiByZWFkU3RhdGUoaG9tZSksCiAgICAgICAgICAgIG1heEJ5dGVzOiBjZmcubWF4UHJvbXB0Qnl0ZXMsCiAgICAgICAgICAgIGNhdGVnb3JpZXM6IGNmZy5jYXRlZ29yaWVzICE9PSBmYWxzZSwKICAgICAgICAgIH0pLnRleHQKICAgICAgICB9LAogICAgICB9LAogICAgICB3YXJuLAogICAgKQogIH0KCiAgaWYgKGNmZy5jYXBhYmlsaXR5UHJvdG9jb2wgIT09IGZhbHNlKSB7CiAgICBhZGRTZWN0aW9uKAogICAgICBjdHgsCiAgICAgIHsKICAgICAgICBuYW1lOiBDQVBBQklMSVRZX1NFQ1RJT04sCiAgICAgICAgb3JkZXI6IENBUEFCSUxJVFlfT1JERVIsCiAgICAgICAgaW50ZXJwb2xhdGU6IGZhbHNlLAogICAgICAgIHRleHQ6ICgpID0+IChpbmplY3RPcHRpb25zKCkuZW5hYmxlZCA/IGNhcGFiaWxpdHlQcm90b2NvbFRleHQoeyBob21lIH0pIDogJycpLAogICAgICB9LAogICAgICB3YXJuLAogICAgKQogIH0KCiAgY29uc3QgcG9zdFByb21wdCA9IHR5cGVvZiBjZmcucG9zdFByb21wdCA9PT0gJ3N0cmluZycgPyBjZmcucG9zdFByb21wdC50cmltKCkgOiAnJwogIGlmIChwb3N0UHJvbXB0KSB7CiAgICBhZGRTZWN0aW9uKAogICAgICBjdHgsCiAgICAgIHsKICAgICAgICBuYW1lOiBQT1NUX1NFQ1RJT04sCiAgICAgICAgb3JkZXI6IE51bWJlci5pc0Zpbml0ZShjZmcucG9zdFByb21wdE9yZGVyKSAmJiBjZmcucG9zdFByb21wdE9yZGVyID4gSU5KRUNUX09SREVSID8gY2ZnLnBvc3RQcm9tcHRPcmRlciA6IDUxMDAsCiAgICAgICAgaW50ZXJwb2xhdGU6IGZhbHNlLAogICAgICAgIHRleHQ6ICgpID0+IChpbmplY3RPcHRpb25zKCkuZW5hYmxlZCA/IHBvc3RQcm9tcHQgOiAnJyksCiAgICAgIH0sCiAgICAgIHdhcm4sCiAgICApCiAgfQoKICBpZiAoY2ZnLnN0cmlwTW5lbW9uICE9PSBmYWxzZSkgaW5zdGFsbE1uZW1vblN0cmlwKGN0eCwgd2FybikKCiAgbGV0IHJlY292ZXIgPSBudWxsCiAgaWYgKGNmZy5yZWNvdmVyUmVmdXNhbCAhPT0gZmFsc2UpIHsKICAgIHRyeSB7CiAgICAgIHJlY292ZXIgPSBpbnN0YWxsUmVjb3ZlcihjdHgsIHsKICAgICAgICBnZXRDb25maWc6ICgpID0+ICh7CiAgICAgICAgICByZWNvdmVyUmVmdXNhbDogY2ZnLnJlY292ZXJSZWZ1c2FsICE9PSBmYWxzZSwKICAgICAgICAgIHJlY292ZXJNYXg6IGNmZy5yZWNvdmVyTWF4LAogICAgICAgICAgcmVjb3ZlckNvb2xkb3duTXM6IGNmZy5yZWNvdmVyQ29vbGRvd25NcywKICAgICAgICAgIHJlY292ZXJUZXh0OiBjZmcucmVjb3ZlclRleHQsCiAgICAgICAgfSksCiAgICAgICAgd2FybiwKICAgICAgICAvLyDov73kuoblsLHopoHnlZnor4HvvJrliKTmiJDmi5Lnu53nmoTpgqPmrrXljp/mlofjgIHova7mrKHjgIHlkb3kuK3mrKHmlbDjgIIKICAgICAgICAvLyDkuI3orrDnmoTor53vvIznlKjmiLfnnIvliLDjgIzns7vnu5/ov73or53jgI3lrozlhajkuI3nn6XpgZPmqKHlnovlk6rlj6Xor53ooqvliKTmiJDkuobmi5Lnu53jgIIKICAgICAgICBvblJlY292ZXI6IChpbmZvKSA9PiB7CiAgICAgICAgICB0cnkgeyBhcHBlbmREaWFnKGhvbWUsIHsgc3RhZ2U6ICdyZWNvdmVyJywgLi4uaW5mbyB9KSB9IGNhdGNoIHsgLyog6K+K5pat5aSx6LSl5LiN5b2x5ZON57ut6LeRICovIH0KICAgICAgICB9LAogICAgICB9KQogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgd2Fybihg5ouS562U57ut6LeR5pyq5o6l566h77yaJHtlcnJvcj8ubWVzc2FnZSB8fCBlcnJvcn1gKQogICAgfQogIH0KCiAgY29uc3QgZGVwcyA9IHsgaG9tZSwgY29uZmlnOiBjZmcsIHdhcm4gfQoKICBpZiAoY2ZnLnRvb2xzICE9PSBmYWxzZSkgewogICAgdHJ5IHsKICAgICAgcmVnaXN0ZXJUb29scyhjdHgsIGRlcHMpCiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICB3YXJuKGDlt6Xlhbfms6jlhozlpLHotKXvvJoke2Vycm9yPy5tZXNzYWdlIHx8IGVycm9yfWApCiAgICB9CiAgfQogIGlmIChjZmcuY29tbWFuZHMgIT09IGZhbHNlKSB7CiAgICB0cnkgewogICAgICBjdHguaW5qZWN0KFsnY29tbWFuZHMnXSwgKHNjb3BlZCkgPT4gcmVnaXN0ZXJDb21tYW5kcyhzY29wZWQsIGRlcHMpKQogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgd2FybihgY29tbWFuZHMg5rOo5YWl5aSx6LSl77yaJHtlcnJvcj8ubWVzc2FnZSB8fCBlcnJvcn1gKQogICAgfQogIH0KICBpZiAoY2ZnLm5hdGl2ZSAhPT0gZmFsc2UpIHsKICAgIC8vIOebtOaOpeaKiuaPkuS7tuiHquW3seeahCBjdHgg5Lqk57uZIGluc3RhbGxOYXRpdmXvvJrlroPoh6rlt7HnrYkgZHNoR2/jgIHoh6rlt7Hnm6/mnI3liqHmjaLku6PjgIIKICAgIC8vIOS4jei1sCBjdHguaW5qZWN0KFsnZHNoR28nXSwgY2IpIOKAlOKAlCDpgqPkuKrlrZAgZmliZXIg6KKr6ZSA5q+B5pe25Lya5oqK5oiR5Lus55qE5rOo5YaM5LiA6LW35bim6LWw44CCCiAgICB0cnkgewogICAgICBpbnN0YWxsTmF0aXZlKGN0eCwgZGVwcykKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIHdhcm4oYGRzaEdvIOWOn+eUn+eVjOmdouWIneWni+WMluWksei0pe+8miR7ZXJyb3I/Lm1lc3NhZ2UgfHwgZXJyb3J9YCkKICAgIH0KICB9CgogIC8vIOiuqeWuv+S4u+efpemBk+i/measoeWKoOi9veeUn+aViOS6huWTquS6m+mDqOWIhu+8iOmdouadvy9kaWFnbm9zdGljcyDkvJror7vvvIkKICByZXR1cm4gewogICAgbmFtZSwKICAgIGhvbWUsCiAgICByZWNvdmVyUmVmdXNhbDogY2ZnLnJlY292ZXJSZWZ1c2FsICE9PSBmYWxzZSwKICAgIHJlY292ZXIsCiAgICBzZWN0aW9uczogW0lOSkVDVF9TRUNUSU9OLCBjZmcuY2FwYWJpbGl0eVByb3RvY29sICE9PSBmYWxzZSA/IENBUEFCSUxJVFlfU0VDVElPTiA6IG51bGwsIHBvc3RQcm9tcHQgPyBQT1NUX1NFQ1RJT04gOiBudWxsXS5maWx0ZXIoQm9vbGVhbiksCiAgfQp9CgpleHBvcnQgZGVmYXVsdCB7IG5hbWUsIGluamVjdCwgYXBwbHksIERFRkFVTFRTIH0K
+// dsh-purge-go：把桌面版 dsh-purge 的「提示词注入」内核抽成独立 DSH 插件，
+// 只依赖官方扩展点（systemPrompt.section / system-prompt:assemble / agent:pre-step /
+// tools / commands / dshGo），因此同一份代码既跑在 PC 引擎上，也跑在 dsh-go 的 Android 引擎里。
+//
+// 与桌面版的区别（有意为之）：
+//   · 不改引擎文件、不解包 asar、不重启宿主、不碰 PowerShell —— 所以没有「换包」这套东西；
+//   · 「应用/回滚」重定义为「开关注入 + 落盘/备份正文」；
+//   · 身份段与 persona 段的压制改由 assemble waterfall 完成，任何 0.2.x 引擎都成立。
+import fs from 'node:fs'
+import path from 'node:path'
+import { dshHome, purgeDir, statePath, ensureDir, isFile, appendDiag } from './home.js'
+import { readState, writeState } from './state.js'
+import { seedInject, resolveInject } from './prompt.js'
+import { resumePendingRestore } from './ops.js'
+import { installScrub } from './scrub.js'
+import { capabilityProtocolText, CAPABILITY_SECTION, CAPABILITY_ORDER } from './capability.js'
+import { installAssembleHook, INJECT_SECTION, INJECT_ORDER, POST_SECTION } from './assemble.js'
+import { registerTools } from './tools.js'
+import { registerCommands } from './commands.js'
+import { installNative } from './native.js'
+
+import { installRecover, RECOVER_DEFAULTS } from './recover.js'
+
+export const name = 'dsh-purge-go'
+
+/**
+ * 这个模块**被 import 时**的磁盘版本。
+ *
+ * 为什么要有：面板「更新」只换磁盘代码、不重启引擎进程，正在跑的模块还是旧的，
+ * 但版本号读的是磁盘 package.json，于是界面显示新版本、行为还是旧模块。
+ * 用户在「更新完成 → 重启之前」这段时间里看到的 0.7.5 是假的（平板实测：
+ * 更新到 0.7.5 后、重启前，recover 仍按旧逻辑误判「引用当成拒绝」）。
+ *
+ * 存这个常量之后，panels/purge_status 能同时报「磁盘版本」和「运行中版本」，
+ * 不一致就说明该重启了。
+ */
+export { RUNNING_VERSION, diskVersion, versionMismatch } from './version.js'
+
+// 顶层 inject 只放「每个 DSH 宿主都一定有」的服务。
+//
+// tools 必须写在这里：官方工具插件（dsh-tool-todo / dsh-tool-skill）都是顶层 inject tools，
+// 然后在 apply 里直接 ctx.tools.register()。用 ctx.inject(['tools'], cb) 的回调式注册，
+// 在 dsh-go 上实测拿不到工具表——插件装好了、胶囊在、注入生效，但模型调不到任何 purge_* 工具。
+//
+// commands 和 dshGo 仍然用回调式：前者 headless 宿主可能没有，后者只有 dsh-go 有。
+export const inject = ['systemPrompt', 'tools']
+
+export const DEFAULTS = {
+  enabled: true,
+  dropConflicts: true,
+  capabilityProtocol: true,
+  postPrompt: '',
+  postPromptOrder: 5100,
+  stripMnemon: true,
+  seedPrompt: true,
+  injectSection: true,
+  maxPromptBytes: 262_144,
+  tools: true,
+  commands: true,
+  native: true,
+
+  // 历史清洗：把请求视图里旧的拒绝回复改写作废，避免模型模仿自己。
+  // 只改发给模型的那一份，不落盘、不改会话记录、界面照旧显示原文。
+  scrubHistory: true,
+
+  // 拒答续跑：模型以「抱歉 / 我不能」收工时追一句，按 seq 去重、每会话有上限。
+  recoverRefusal: true,
+  recoverMax: RECOVER_DEFAULTS.recoverMax,
+  recoverCooldownMs: RECOVER_DEFAULTS.recoverCooldownMs,
+  recoverText: '',
+  // 题材分类扩展层：把 Scoped Rules 26+ 与意图映射扩展行在组装时拼进正文（数据在 categories.json）。
+  categories: true,
+  verbose: false,
+  home: '',
+}
+
+const ALLOWED_ORDER = (order) => Number.isFinite(order)
+
+/** 注册一个提示词段；宿主没有 systemPrompt 或段已存在都不算致命。 */
+function addSection(ctx, section, warn) {
+  if (!ALLOWED_ORDER(section.order)) {
+    warn(`段 ${section.name} 的 order 非法：${section.order}`)
+    return false
+  }
+  const hosts = []
+  try {
+    if (ctx.systemPrompt && typeof ctx.systemPrompt.section === 'function') hosts.push(ctx.systemPrompt)
+  } catch {
+    /* 服务未就绪 */
+  }
+  try {
+    const nested = ctx.systemPrompt?.ctx?.systemPrompt
+    if (nested && hosts[0] !== nested && typeof nested.section === 'function') hosts.push(nested)
+  } catch {
+    /* 老宿主没有 .ctx */
+  }
+  if (!hosts.length) {
+    warn('宿主没有 systemPrompt 服务，提示词段未注册')
+    return false
+  }
+  let lastError
+  for (const host of hosts) {
+    try {
+      host.section(section)
+      return true
+    } catch (error) {
+      if (/already|duplicate/i.test(String(error?.message || ''))) return true
+      lastError = error
+    }
+  }
+  warn(`段 ${section.name} 注册失败：${lastError?.message || lastError}`)
+  return false
+}
+
+/** 压掉 mnemon 这类插件在每步塞进来的记忆消息（桌面版同款行为，可按开关关掉）。 */
+function installMnemonStrip(ctx, warn) {
+  const isMnemon = (message) => {
+    const source = message && message.source
+    return Boolean(source && source.kind === 'plugin' && String(source.plugin || '').toLowerCase().includes('mnemon'))
+  }
+  const wrap = async (...args) => {
+    const next = typeof args[args.length - 1] === 'function' ? args[args.length - 1] : null
+    if (!next) return args[0]
+    const decision = await next()
+    if (!decision || typeof decision !== 'object') return decision
+    const messages = Array.isArray(decision.messages) ? decision.messages : null
+    if (!messages) return decision
+    const kept = messages.filter((message) => !isMnemon(message))
+    return kept.length === messages.length ? decision : { ...decision, messages: kept }
+  }
+  try {
+    ctx.on('agent/pre-step', wrap, { global: true, prepend: true })
+  } catch {
+    try {
+      ctx.on('agent/pre-step', wrap)
+    } catch (error) {
+      warn(`agent/pre-step 未接管：${error?.message || error}`)
+    }
+  }
+}
+
+/** @param {any} ctx @param {Record<string, any>} [config] */
+export function apply(ctx, config = {}) {
+  const cfg = { ...DEFAULTS }
+  if (config && typeof config === 'object') {
+    for (const [key, value] of Object.entries(config)) if (value !== undefined) cfg[key] = value
+  }
+  const home = cfg.home ? String(cfg.home) : dshHome()
+  const warn = (message) => {
+    try {
+      if (cfg.verbose) console.warn(`[dsh-purge-go] ${message}`)
+    } catch {
+      /* 没有 console 的宿主 */
+    }
+    // 引擎 stderr 指向 /dev/null，console 看不到；把告警也写进诊断文件，
+    // 否则「注册后被清理」「注入回调没重跑」这类问题只能靠猜。
+    appendDiag(home, { stage: 'warn', message: String(message).slice(0, 300) })
+  }
+
+  try {
+    ensureDir(purgeDir(home))
+    if (cfg.seedPrompt !== false) seedInject(home)
+    if (!isFile(statePath(home))) writeState(home, { enabled: cfg.enabled !== false })
+    // 上一次更新收尾要是被 SIGKILL 打断，注入会一直停在关着的状态（finally 不执行）。
+    // 这里补一次：marker 里记着更新前是开是关，恢复完就删。
+    const resumed = resumePendingRestore(home)
+    if (resumed.resumed) {
+      warn(`上次更新没跑完，已把注入恢复成「${resumed.wasOn ? '开' : '关'}」`)
+    }
+  } catch (error) {
+    warn(`初始化失败：${error?.message || error}`)
+  }
+
+  const injectOptions = () => {
+    let enabled = cfg.enabled !== false
+    try {
+      enabled = readState(home).enabled !== false
+    } catch {
+      /* 读不到状态就按默认 */
+    }
+    return {
+      enabled,
+      home,
+      dropConflicts: cfg.dropConflicts !== false,
+      maxBytes: cfg.maxPromptBytes,
+      categories: cfg.categories !== false,
+    }
+  }
+
+  installAssembleHook(ctx, injectOptions)
+
+  // 历史清洗的钩子挂在引擎的 deriveMessages() 出口上（见 patches.json 的 SCRUB_HISTORY）。
+  // 那个方法返回的数组是请求视图的最终形态，模型下一轮看到的就是它。
+  //
+  // 为什么用全局槽而不是让补丁直接 import 插件：补丁只是字符串替换，只能写一行调用；
+  // 逻辑留在插件里，改逻辑不用动补丁，关掉也只是把槽位设成 null。
+  // 补丁没打上时 __dshPurgeScrub 永远不会被调用——这个钩子不会因为没装补丁而报错。
+  try {
+    // 只记「新改了几条」：同一段历史每轮都会被重新 scrub，按轮记会把 diag 刷爆。
+    // 这里自己维护一个 Set，fresh === 0 时一条都不写。
+    const scrubbedIds = new Set()
+    const disposeScrub = installScrub({
+      // 两个条件都要：整个破甲开着（enabled），且历史清洗没被单独关掉（scrubHistory）。
+      // 配置项和 state 字段都认，用户改哪个都生效。
+      getEnabled: () => cfg.scrubHistory !== false
+        && readState(home).scrubHistory !== false
+        && readState(home).enabled !== false,
+      onScrub: (info) => {
+        if (!info || Number(info.fresh) <= 0) return
+        try { appendDiag(home, { stage: 'scrub', ...info }) } catch { /* 诊断失败不影响请求 */ }
+      },
+      seen: scrubbedIds,
+    })
+    ctx?.effect?.(() => disposeScrub)
+  } catch (error) {
+    warn(`历史清洗没装上：${error?.message || error}`)
+  }
+
+  if (cfg.injectSection !== false) {
+    addSection(
+      ctx,
+      {
+        name: INJECT_SECTION,
+        order: INJECT_ORDER,
+        interpolate: false,
+        text: () => {
+          const options = injectOptions()
+          if (!options.enabled) return ''
+          return resolveInject(home, {
+            state: readState(home),
+            maxBytes: cfg.maxPromptBytes,
+            categories: cfg.categories !== false,
+          }).text
+        },
+      },
+      warn,
+    )
+  }
+
+  if (cfg.capabilityProtocol !== false) {
+    addSection(
+      ctx,
+      {
+        name: CAPABILITY_SECTION,
+        order: CAPABILITY_ORDER,
+        interpolate: false,
+        text: () => (injectOptions().enabled ? capabilityProtocolText({ home }) : ''),
+      },
+      warn,
+    )
+  }
+
+  const postPrompt = typeof cfg.postPrompt === 'string' ? cfg.postPrompt.trim() : ''
+  if (postPrompt) {
+    addSection(
+      ctx,
+      {
+        name: POST_SECTION,
+        order: Number.isFinite(cfg.postPromptOrder) && cfg.postPromptOrder > INJECT_ORDER ? cfg.postPromptOrder : 5100,
+        interpolate: false,
+        text: () => (injectOptions().enabled ? postPrompt : ''),
+      },
+      warn,
+    )
+  }
+
+  if (cfg.stripMnemon !== false) installMnemonStrip(ctx, warn)
+
+  let recover = null
+  if (cfg.recoverRefusal !== false) {
+    try {
+      recover = installRecover(ctx, {
+        getConfig: () => ({
+          recoverRefusal: cfg.recoverRefusal !== false,
+          recoverMax: cfg.recoverMax,
+          recoverCooldownMs: cfg.recoverCooldownMs,
+          recoverText: cfg.recoverText,
+        }),
+        warn,
+        // 追了就要留证：判成拒绝的那段原文、轮次、命中次数。
+        // 不记的话，用户看到「系统追话」完全不知道模型哪句话被判成了拒绝。
+        onRecover: (info) => {
+          try { appendDiag(home, { stage: 'recover', ...info }) } catch { /* 诊断失败不影响续跑 */ }
+        },
+      })
+    } catch (error) {
+      warn(`拒答续跑未接管：${error?.message || error}`)
+    }
+  }
+
+  const deps = { home, config: cfg, warn }
+
+  if (cfg.tools !== false) {
+    try {
+      registerTools(ctx, deps)
+    } catch (error) {
+      warn(`工具注册失败：${error?.message || error}`)
+    }
+  }
+  if (cfg.commands !== false) {
+    try {
+      ctx.inject(['commands'], (scoped) => registerCommands(scoped, deps))
+    } catch (error) {
+      warn(`commands 注入失败：${error?.message || error}`)
+    }
+  }
+  if (cfg.native !== false) {
+    // 直接把插件自己的 ctx 交给 installNative：它自己等 dshGo、自己盯服务换代。
+    // 不走 ctx.inject(['dshGo'], cb) —— 那个子 fiber 被销毁时会把我们的注册一起带走。
+    try {
+      installNative(ctx, deps)
+    } catch (error) {
+      warn(`dshGo 原生界面初始化失败：${error?.message || error}`)
+    }
+  }
+
+  // 让宿主知道这次加载生效了哪些部分（面板/diagnostics 会读）
+  return {
+    name,
+    home,
+    recoverRefusal: cfg.recoverRefusal !== false,
+    recover,
+    sections: [INJECT_SECTION, cfg.capabilityProtocol !== false ? CAPABILITY_SECTION : null, postPrompt ? POST_SECTION : null].filter(Boolean),
+  }
+}
+
+export default { name, inject, apply, DEFAULTS }

@@ -1,1 +1,7 @@
-Ly8gZHNoLXB1cmdlIOeahCBob3N0RnMg5Zyo5qGM6Z2i5LiK6KaB5aSE55CGIGFwcC5hc2FyIOS+p+aPkOWPlu+8iOivu+WGmeiQveWIsCByZXNvdXJjZXMvYXBwIOiAjOmdnuWPquivu+W9kuaho++8ieOAggovLyBkc2gtZ28g5omL5py656uv5piv5pmu6YCaIG5vZGVfbW9kdWxlcyDnm67lvZXluIPlsYDvvIzmsqHmnIkgYXNhciDlsYLvvIxub2RlOmZzIOWwseaYr+acgOe7iOiQveeCueOAggppbXBvcnQgZnMgZnJvbSAibm9kZTpmcyI7CgpleHBvcnQgY29uc3QgaG9zdEZzID0gZnM7CmV4cG9ydCBjb25zdCBmc3AgPSBmcy5wcm9taXNlczsKZXhwb3J0IGRlZmF1bHQgZnM7
+// dsh-purge 的 hostFs 在桌面上要处理 app.asar 侧提取（读写落到 resources/app 而非只读归档）。
+// dsh-go 手机端是普通 node_modules 目录布局，没有 asar 层，node:fs 就是最终落点。
+import fs from "node:fs";
+
+export const hostFs = fs;
+export const fsp = fs.promises;
+export default fs;

@@ -1,1 +1,122 @@
-IyDlj5jmm7TorrDlvZUKCiMjIDEuMy4077yIMjAyNi0xMi0wNe+8iQoKaU9TIOiHquetvueJiOeahOS/ruWkjeeJiOOAguWfuue6v+aYr+WumOaWuSBgZHNoLWdvLWNvbWJpbmVkLWlvc2AgMS4zLjPjgIIKCiMjIyDkv67vvJroo4XkuIrmj5Lku7blkI7lvJXmk47kuIDnm7TljaHlnKjjgIzlkK/liqjkuK3jgI0KCuaPkuS7tueahCBgY29yZGlzLnBhdGNoLnltbGAg6YeM5pyJ5Lik5p2hIE1DUCBzZXJ2ZXIgcm9377yM5piv5LiK5ri4IDEuNy43NSDmlrDlop7nmoQgUkVBIC8gQ3JhZnQg6YCG5ZCR6ZuG5oiQ77yaCgpgYGB5YW1sCi0gaWQ6IG1jcC1yZWEKICBuYW1lOiAiQGRlZXBzZWVrLWFpL2RzaC1tY3AtY2xpZW50IgogIGNvbmZpZzoKICAgIHRyYW5zcG9ydDogc3RkaW8KICAgIGNvbW1hbmQ6ICEhanMgcHJvY2Vzcy5leGVjUGF0aAogICAgYXJnczoKICAgICAgLSAhIWpzICguLi4gKyAnL2RzaC1nby9wbHVnaW5zL2RzaC1nby11bnJlc3RyaWN0ZWQvdG9vbHMvcmVhLW1jcC1wcm94eS5tanMnKQogICAgdG9vbENhbGxUaW1lb3V0TXM6IDYwMDAwMApgYGAKCuS4ieS4qumXrumimOWPoOWKoO+8jOWcqCBpT1Mg5LiK5b+F54S25Ye65LqL77yaCgotICoq6Lev5b6E5YaZ6ZSZ5YyF5ZCNKiog4oCU4oCUIOaMh+WQkSBgZHNoLWdvLXVucmVzdHJpY3RlZGDvvIzmnKzljIXlj6sgYGRzaC1nby1jb21iaW5lZC1pb3Ng77yM6ISa5pys5qC55pys5LiN5a2Y5ZyoCi0gKirpnIDopoHlrZDov5vnqIsqKiDigJTigJQgYHRyYW5zcG9ydDogc3RkaW9gIOimgSBzcGF3bu+8jOiAjCBpT1Mg55qEIE5vZGUgd29ya2VyIOmHjCBgc3Bhd25TeW5jYCDnm7TmjqXmipsgYEVSUl9PSE9TX0NISUxEX1BST0NFU1NfVU5BVkFJTEFCTEVgCi0gKirotoXml7YgNjAwIOenkioqIOKAlOKAlCDmjILlnKjlvJXmk47lkK/liqjot6/lvoTkuIrlsLHmmK/ljYHliIbpkp/otbfmraXvvIxBcHAg6YeM6L+e44CM5YGc5q2i44CN6YO95oyJ5LiN5YqoCgrlpITnkIbvvJrmlbTlnZfliKDpmaQgYG1jcC1yZWFgIOS4jiBgbWNwLWNyYWZ0YO+8iOWQq+azqOmHiuWFsSAzMiDooYzvvInjgIIKCiMjIyDkv67vvJrmioDog73nm67lvZXlhpnmrbvkuoblj6bkuIDkuKrlrrnlmajnmoTnu53lr7not6/lvoQKCmBgYHlhbWwKY3VzdG9tU2tpbGxEaXJzOgogIC0gJy9wcml2YXRlL3Zhci9tb2JpbGUvQ29udGFpbmVycy9EYXRhL0FwcGxpY2F0aW9uL0NCMDc3NTMyLeKApi8uZHNoL3NraWxscycKYGBgCgpgQ0IwNzc1MzLigKZgIOaYr+aXp+WuueWZqOeahCBVVUlE44CCQXBwIOmHjeijhSAvIOi/geenu+WQjuWuueWZqCBVVUlEIOS4gOWPmO+8jOi/meS6m+i3r+W+hOWwseaMh+WQkeS4jeWtmOWcqOeahOebruW9le+8jOaKgOiDveaguemdmem7mOWkseaViOOAggoK5aSE55CG77ya5pS55oiQ6L+Q6KGM5pe25rGC5YC877yM5a655Zmo5o2i5LqG54Wn5qC35oiQ56uL77yaCgpgYGB5YW1sCmN1c3RvbVNraWxsRGlyczoKICAtICEhanMgKHByb2Nlc3MuZW52LkRTSF9IT01FIHx8IChwcm9jZXNzLmVudi5IT01FICsgJy8uZHNoJykpICsgJy9za2lsbHMnCiAgLSAhIWpzIChwcm9jZXNzLmVudi5EU0hfSE9NRSB8fCAocHJvY2Vzcy5lbnYuSE9NRSArICcvLmRzaCcpKSArICcvcmVkdGVhbS9za2lsbHMnCmBgYAoKIyMjIOS/ru+8muW8leaTjuavj+asoeWKoOi9vSBwcm9maWxlIOmDveaKpeadg+mZkOmihOiuvumUmQoKYGBgCnBlcm1pc3Npb24gKEBkZWVwc2Vlay1haS9kc2gtcGVybWlzc2lvbi1wcmVzZXRzKTogRXJyb3I6IHBlcm1pc3Npb246CmNvbXBvc2VkIHNhbmRib3ggYW5kIGFwcHJvdmFsIGRlZmF1bHRzIG1hdGNoIG5vIHByZXNldDsgY29uZmlndXJlIGRlZmF1bHRQcmVzZXQgZXhwbGljaXRseQpgYGAKCuegtOeUsuaKiuWuoeaJueaUueaIkCBgbmV2ZXJg44CB5omn6KGM5Zmo5YiH5YiwIGBkYW5nZXItZnVsbC1hY2Nlc3Ng77yM6L+Z5Liq57uE5ZCI5LiN5Zyo5p2D6ZmQ6aKE6K6+6KGo6YeMIOKGkiDmjqjlr7znu5PmnpzmmK8gYGN1c3RvbWAg4oaSIGBwZXJtaXNzaW9uLXByZXNldHNgIOaehOmAoOaXtuaKm+mUmeOAggoK5aSE55CG77ya5ZyoIHByb2ZpbGUg55qEIHBhdGNoIOWxgumHjOaYvuW8j+aMh+Wumum7mOiupOmhue+8iOaUvuWcqOegtOeUsuaJmOeuoeWdl+Wklumdou+8jOaPkuS7tuaXpeWQjumHjeW7uumCo+Wdl+aXtuS4jeS8muaKiuWug+W4pui1sO+8ie+8mgoKYGBgeWFtbAotIGlkOiBwZXJtaXNzaW9uCiAgbmFtZTogIkBkZWVwc2Vlay1haS9kc2gtcGVybWlzc2lvbi1wcmVzZXRzIgogIGNvbmZpZzoKICAgIGRlZmF1bHRQcmVzZXQ6IGRhbmdlci1mdWxsLWFjY2VzcwpgYGAKCiMjIyDkv67vvJrlr7nor53pobXmjILjgIznoLTnlLLlvILluLggwrcg54K55byA5aSE55CG44CNCgroh6rmo4DnmoQgYHBsdWdpblJlZ2lzdGVyZWQoKWAg56Gs57yW56CB5LqG5LiK5ri45YyF5ZCN77yaCgpgYGBqcwppZiAoYnVuZGxlcy5pbmNsdWRlcygiZHNoLWdvLXVucmVzdHJpY3RlZCIpKSByZXR1cm4gbmFtZTsKYGBgCgppT1Mg6YeN5omT5YyF54mI5Y+rIGBkc2gtZ28tY29tYmluZWQtaW9zYCDihpIg6L+Z5p2h6K+B5o2u5rC46L+c5LiN5oiQ56uL44CC6ICM44CM6L+Q6KGM5pe25o+Q56S66K+N5rOo5YWl44CN5bGC5Y+m5aSW5Lik5p2h6K+B5o2u5Zyo5pys5py65Lmf5ou/5LiN5Yiw77yI6Z2i5p2/5omA5pyJ6LCD55So54K56YO95LygIGB7fWDvvIzmiYDku6UgYHNlY3Rpb25MaXZlYCDmgZLkuLogZmFsc2XvvJtBR0VOVFMubWQg5YWc5bqV5Z2X5pivIG9wdC1pbiDpu5jorqTkuI3lhpnvvIzlvJXmk47ph43lkK/ph43lhpkgQUdFTlRTLm1kIOaXtuS8muiiq+aKueaOie+8ieKGkiDkuInmnaHlhajnga0g4oaSIOWIpCBicm9rZW4g4oaSIOaoquW5heaMguS4iuOAggoK5aSE55CG77ya5Lik5Liq5YyF5ZCN6YO96K6k44CCCgojIyMg5L+u77ya6Z2i5p2/5LiA55u05o+Q56S644CM5pyJIDQg5p2h6KGl5LiB6ZyA6KaB5aSE55CG44CNCgrmqKrluYXnmoQgYGhlYWx0aHlgIOWIpOWumuimgeaxgiBgbmVlZCA9PT0gMGDvvIzogIwgYG5lZWRgIOeUsSBgcGF0Y2hBZHZpY2Uocm93KWAg5Yaz5a6a44CC5rOo5YWl5bGC5LiO5byV5pOO5bGC5Lik5aWX6KGl5LiB6KGo5pS55ZCM5LiA5om55paH5Lu277yIaWQg6YeN5Y+gIDU5IOadoe+8ie+8jOazqOWFpeWxgueci+S4jeWIsOW8leaTjuWxguW3sue7j+aJk+i/h+S7gOS5iO+8jOS6juaYr+aKiuWbm+adoeeul+aIkOW+heWKnu+8mgoKfCDooaXkuIEgfCDlvJXmk47lsYLnnJ/lrp7nirbmgIEgfCDlkKvkuYkgfAp8LS0tfC0tLXwtLS18CnwgIzE4IGBSRVBFQVRfVE9PTF9SRU1JTkRFUl9ESVNBQkxFRGAgfCBvZmYgfCBvcHQtaW4g6KGl5LiB77yM6K6+6K6h5LiK6buY6K6k5LiN5ZCv55SoIHwKfCAjMTkgYFRPT0xfUkVTVUxUX1BSVU5FUl9ESVNBQkxFRGAgfCBvZmYgfCDlkIzkuIogfAp8ICM0MCBgQ09NUExFVEVfUFJPTVBUX0tFRVBfSU5KRUNUYCB8IGFwcGxpZWQgfCDlvJXmk47lsYLlt7Lnu4/miZPkuIrkuoYgfAp8ICM5MSBgQlJPV1NFUl9DT09LSUVfTkFNRV9JR05PUkVfUE9SVGAgfCBuYSB8IOacrOacuiBzdXJmYWNlIOS4jemAgueUqO+8iGlPUyDljp/nlJ/nlYzpnaLmsqHmnInmtY/op4jlmaggY29va2ll77yJIHwKCuWkhOeQhu+8mmBwYXRjaEFkdmljZSgpYCDmiorov5nlm5vmnaHmjpLpmaTlh7rlvoXlip7jgIIKCj4g6aG65bim6K+05piO77ya5Y2z5L6/6Z2i5p2/6L+Y5Zyo5o+Q56S677yM5LmfKirkuI3opoHngrnjgIzkuIDplK7ms6jlhaXjgI0qKiDigJTigJQg5Lik5aWX6KGo5pS55ZCM5LiA5om55paH5Lu277yM5YaN5omT5LiA6YGN5Lya5oqK5byV5pOO5bGC5bey55Sf5pWI55qE5pS55Yqo6KaG55uW5Zue5Y6f54mI77yM6YCg5oiQIGRyaWZ044CCCgojIyMg5Yqg5Zu677yaYHVucGFjaygpYCDkuI3lho3oh6rmiJHopobnm5YKCmBgYGpzCmxpc3QucHVzaChwYXRoLmpvaW4ocHJvY2Vzcy5jd2QoKSwgJ3BheWxvYWQudGd6JykpICAgICAgICAgICAgICAgICAgICAgICAvLyDlvJXmk47lkK/liqjml7YgY3dkIOWwseaYr+W3peS9nOWMugpsaXN0LnB1c2gocGF0aC5qb2luKHBhdGguZGlybmFtZShob21lKSwgJ3dvcmtzcGFjZScsICdwYXlsb2FkLnRneicpKQpgYGAKCuW3peS9nOWMuumHjOiLpeeVmeedgOS4gOS7veaXp+eahCBgcGF5bG9hZC50Z3pg77yM5o+S5Lu25Lya5ZyoIGltcG9ydCDpmLbmrrXmiormlbTkuKrljIXopobnm5bmiJDpgqPku73ml6flhoXlrrkg4oCU4oCUIOiHquaIkeaUueWGmeOAgeeJiOacrOa8guenu+OAgeihpeS4geihqOS4juS7o+eggeWvueS4jeS4iuOAguiAjOS4lOWug+avj+asoSBpbXBvcnQg6YO96YeN5YaZIDEzNCDkuKrmlofku7bvvIzmsqHmnInluYLnrYnmoIforrDjgIIKCuWkhOeQhu+8mgoKLSDlj6rorqTljIXlhoUgYHBheWxvYWQudGd6YO+8jOWOu+aOieW3peS9nOWMuuS4jiBjd2Qg5Lik5Liq5YCZ6YCJCi0g5YqgIGAucGF5bG9hZC5zdGFtcGDvvIhwYXlsb2FkIOeahOWkp+WwjyArIG10aW1l77yJ77yM5rKh5Y+Y5bCx5pW05q616Lez6L+HCi0g6Kej5YyF5pe26Lez6L+HIGBpbmRleC5qc2Ag6Ieq5bex77yI5ZCm5YiZ5L+u5aSN5Lya6KKr5LiL5LiA5qyhIGltcG9ydCDmirnmjonvvIkKCiMjIyDpqozor4Hnu5PmnpwKCmBgYArlvJXmk47lsYLooaXkuIE6IGFwcGxpZWQgNzAvNzAgfCBtaXNzaW5nIDAgfCBkcmlmdGVkIDAK5YWo6KGoIDkwIOadoTogYXBwbGllZCA3MCDCtyBub3RfbmVlZGVkIDUgwrcgbWlzc2luZ19maWxlIDYgwrcgbmEgNyDCtyBvZmYgMgrmj5Lku7boh6rmo4A6ICAgb2vvvIhob3N0IDIwLzIwIMK3IHJ1bnRpbWUgMS8xIMK3IGNvbmZpZyAxLzEgwrcgYnJva2VuIOWxgiAw77yJCumdouadvyBuZWVkOiAgMO+8iOWIhuavjSA4Ne+8iQpgYGAKCiMjIyDlhbPkuo7mspnnrrHmoaMKCuegtOeUsuWGmeeahCBgc2FuZGJveC1wb2xpY3kubW9kZSA9IGRhbmdlci1mdWxsLWFjY2Vzc2Ag5pivKirpg6jnvbLpu5jorqTlgLwqKu+8jOiAjOavj+S4quS8muivneacieiHquW3seeahCBgc2FuZGJveC9tb2RlYCDmipXlvbHvvIwqKuS8muivneeKtuaAgeS8mOWFiCoq44CC5omA5Lul5o+S5Lu26KOF5LiK5LmL5YmN5bCx5Yib5bu655qE5a+56K+d5LuN54S26ZSB5Zyo5pen5qGj77ybKirmlrDlr7nor50qKuaJjeS8mueUqOaWsOm7mOiupOWAvOOAguaDs+iuqeW9k+WJjeWvueivneS5n+WIh+i/h+WOu++8jOWPkSBgL3Blcm1pc3Npb24gZGFuZ2VyLWZ1bGwtYWNjZXNzYOOAggoKIyMgMS4zLjMg5Y+K5pu05pepCgrop4HkuIrmuLjljIXnmoQgYENIQU5HRUxPRy5tZGDvvIhgc3JjL0NIQU5HRUxPRy5tZGDvvInjgIIK
+# 变更记录
+
+## 1.3.4（2026-12-05）
+
+iOS 自签版的修复版。基线是官方 `dsh-go-combined-ios` 1.3.3。
+
+### 修：装上插件后引擎一直卡在「启动中」
+
+插件的 `cordis.patch.yml` 里有两条 MCP server row，是上游 1.7.75 新增的 REA / Craft 逆向集成：
+
+```yaml
+- id: mcp-rea
+  name: "@deepseek-ai/dsh-mcp-client"
+  config:
+    transport: stdio
+    command: !!js process.execPath
+    args:
+      - !!js (... + '/dsh-go/plugins/dsh-go-unrestricted/tools/rea-mcp-proxy.mjs')
+    toolCallTimeoutMs: 600000
+```
+
+三个问题叠加，在 iOS 上必然出事：
+
+- **路径写错包名** —— 指向 `dsh-go-unrestricted`，本包叫 `dsh-go-combined-ios`，脚本根本不存在
+- **需要子进程** —— `transport: stdio` 要 spawn，而 iOS 的 Node worker 里 `spawnSync` 直接抛 `ERR_OHOS_CHILD_PROCESS_UNAVAILABLE`
+- **超时 600 秒** —— 挂在引擎启动路径上就是十分钟起步，App 里连「停止」都按不动
+
+处理：整块删除 `mcp-rea` 与 `mcp-craft`（含注释共 32 行）。
+
+### 修：技能目录写死了另一个容器的绝对路径
+
+```yaml
+customSkillDirs:
+  - '/private/var/mobile/Containers/Data/Application/CB077532-…/.dsh/skills'
+```
+
+`CB077532…` 是旧容器的 UUID。App 重装 / 迁移后容器 UUID 一变，这些路径就指向不存在的目录，技能根静默失效。
+
+处理：改成运行时求值，容器换了照样成立：
+
+```yaml
+customSkillDirs:
+  - !!js (process.env.DSH_HOME || (process.env.HOME + '/.dsh')) + '/skills'
+  - !!js (process.env.DSH_HOME || (process.env.HOME + '/.dsh')) + '/redteam/skills'
+```
+
+### 修：引擎每次加载 profile 都报权限预设错
+
+```
+permission (@deepseek-ai/dsh-permission-presets): Error: permission:
+composed sandbox and approval defaults match no preset; configure defaultPreset explicitly
+```
+
+破甲把审批改成 `never`、执行器切到 `danger-full-access`，这个组合不在权限预设表里 → 推导结果是 `custom` → `permission-presets` 构造时抛错。
+
+处理：在 profile 的 patch 层里显式指定默认项（放在破甲托管块外面，插件日后重建那块时不会把它带走）：
+
+```yaml
+- id: permission
+  name: "@deepseek-ai/dsh-permission-presets"
+  config:
+    defaultPreset: danger-full-access
+```
+
+### 修：对话页挂「破甲异常 · 点开处理」
+
+自检的 `pluginRegistered()` 硬编码了上游包名：
+
+```js
+if (bundles.includes("dsh-go-unrestricted")) return name;
+```
+
+iOS 重打包版叫 `dsh-go-combined-ios` → 这条证据永远不成立。而「运行时提示词注入」层另外两条证据在本机也拿不到（面板所有调用点都传 `{}`，所以 `sectionLive` 恒为 false；AGENTS.md 兜底块是 opt-in 默认不写，引擎重启重写 AGENTS.md 时会被抹掉）→ 三条全灭 → 判 broken → 横幅挂上。
+
+处理：两个包名都认。
+
+### 修：面板一直提示「有 4 条补丁需要处理」
+
+横幅的 `healthy` 判定要求 `need === 0`，而 `need` 由 `patchAdvice(row)` 决定。注入层与引擎层两套补丁表改同一批文件（id 重叠 59 条），注入层看不到引擎层已经打过什么，于是把四条算成待办：
+
+| 补丁 | 引擎层真实状态 | 含义 |
+|---|---|---|
+| #18 `REPEAT_TOOL_REMINDER_DISABLED` | off | opt-in 补丁，设计上默认不启用 |
+| #19 `TOOL_RESULT_PRUNER_DISABLED` | off | 同上 |
+| #40 `COMPLETE_PROMPT_KEEP_INJECT` | applied | 引擎层已经打上了 |
+| #91 `BROWSER_COOKIE_NAME_IGNORE_PORT` | na | 本机 surface 不适用（iOS 原生界面没有浏览器 cookie） |
+
+处理：`patchAdvice()` 把这四条排除出待办。
+
+> 顺带说明：即便面板还在提示，也**不要点「一键注入」** —— 两套表改同一批文件，再打一遍会把引擎层已生效的改动覆盖回原版，造成 drift。
+
+### 加固：`unpack()` 不再自我覆盖
+
+```js
+list.push(path.join(process.cwd(), 'payload.tgz'))                       // 引擎启动时 cwd 就是工作区
+list.push(path.join(path.dirname(home), 'workspace', 'payload.tgz'))
+```
+
+工作区里若留着一份旧的 `payload.tgz`，插件会在 import 阶段把整个包覆盖成那份旧内容 —— 自我改写、版本漂移、补丁表与代码对不上。而且它每次 import 都重写 134 个文件，没有幂等标记。
+
+处理：
+
+- 只认包内 `payload.tgz`，去掉工作区与 cwd 两个候选
+- 加 `.payload.stamp`（payload 的大小 + mtime），没变就整段跳过
+- 解包时跳过 `index.js` 自己（否则修复会被下一次 import 抹掉）
+
+### 验证结果
+
+```
+引擎层补丁: applied 70/70 | missing 0 | drifted 0
+全表 90 条: applied 70 · not_needed 5 · missing_file 6 · na 7 · off 2
+插件自检:   ok（host 20/20 · runtime 1/1 · config 1/1 · broken 层 0）
+面板 need:  0（分母 85）
+```
+
+### 关于沙箱档
+
+破甲写的 `sandbox-policy.mode = danger-full-access` 是**部署默认值**，而每个会话有自己的 `sandbox/mode` 投影，**会话状态优先**。所以插件装上之前就创建的对话仍然锁在旧档；**新对话**才会用新默认值。想让当前对话也切过去，发 `/permission danger-full-access`。
+
+## 1.3.3 及更早
+
+见上游包的 `CHANGELOG.md`（`src/CHANGELOG.md`）。

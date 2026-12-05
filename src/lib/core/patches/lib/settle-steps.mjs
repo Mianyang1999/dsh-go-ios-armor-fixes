@@ -1,1 +1,135 @@
-aW1wb3J0IGZzIGZyb20gJ25vZGU6ZnMnCmltcG9ydCBwYXRoIGZyb20gJ25vZGU6cGF0aCcKCi8vIOabtOaWsOaUtuWwvueahOWFreatpSDigJTigJQg5Y+q5q2k5LiA5aSE5a6e546w44CCCi8vCi8vIOS4uuS7gOS5iOaKveWHuuadpe+8mui/meWll+atpemqpOWOn+acrOWcqCBzZXR0bGUubWpzIOWSjCB1cGRhdGUtd29ya2VyLm1qcyDph4zlkITlhpnkuobkuIDpgY3vvIwKLy8g5Yeg5LmO6YCQ6KGM55u45ZCM77yM5L2G5Y+q5pyJIHVwZGF0ZS13b3JrZXIg6YKj5Lu95bimIHRvcFVw77yI6KGl5aSH5Lu977yJ44CC5Lik6L655YiG5Y+J55qE55u05o6l5ZCO5p6c5piv77yaCi8vIOmdouadv+eCueabtOaWsOiDveihpeWkh+S7veOAgeWRveS7pOihjOS4jeiDve+8jOS6juaYr+WQjOS4gOWPsOacuuWZqOOAjOeCueaMiemSruiDveaJk+S4iuihpeS4geOAgei3kSBpbnN0YWxsLnNoIOaJk+S4jeS4iuOAjeOAggovLwovLyDosIPnlKjmlrnotJ/otKPlh4blpIcgY3R477yaCi8vICAgaG9tZSAgICAgIERTSF9IT01FCi8vICAgcm9vdCAgICAgIOW8leaTjuWMheagueebruW9le+8iEBkZWVwc2Vlay1haSDnmoTkuIrkuIDlsYLvvIkKLy8gICB3YXNPbiAgICAg5pu05paw5YmN5rOo5YWl5byA5rKh5byACi8vICAgb3BzICAgICAgIHsgcGF0Y2hSZXZlcnQsIHBhdGNoQXBwbHkgfQovLyAgIHN5bmMgICAgICB7IHN5bmNOYXRpdmUgfQovLyAgIHN0YXRlICAgICB7IHNldEVuYWJsZWQgfQovLyAgIHByZXBhcmUgICB7IHByZXBhcmVCYWNrdXAgfSAgIOWPr+mAie+8m+e7meS6huWwseWcqOi/mOWOn+WJjeihpeWkh+S7vQovLyAgIGxvZyAgICAgICAoc3RlcCwgZGV0YWlsLCBleHRyYSkgPT4gdm9pZAovLwovLyDov5Tlm54geyBwcm9ibGVtczogc3RyaW5nW10gfe+8muepuuaVsOe7hOihqOekuuWFreatpeWFqOW5suWHgOOAggpleHBvcnQgYXN5bmMgZnVuY3Rpb24gcnVuU2V0dGxlU3RlcHMoY3R4KSB7CiAgY29uc3QgeyBob21lLCByb290LCB3YXNPbiwgb3BzLCBzeW5jLCBzdGF0ZSwgcHJlcGFyZSwgbG9nIH0gPSBjdHgKICBjb25zdCB7IHBhdGNoUmV2ZXJ0LCBwYXRjaEFwcGx5IH0gPSBvcHMKICBjb25zdCB7IHN5bmNOYXRpdmUgfSA9IHN5bmMKICBjb25zdCB7IHNldEVuYWJsZWQgfSA9IHN0YXRlCiAgY29uc3QgcHJvYmxlbXMgPSBbXQoKICAvLyAwLiDlhYjmiorjgIzmm7TmlrDliY3ms6jlhaXmmK/lvIDmmK/lhbPjgI3lhpnov5sgbWFya2Vy44CCCiAgLy8g5omL5py65LiK5ZCO5Y+w6L+b56iL6KKrIFNJR0tJTEwg5piv5bi45oCB77yIU0lHS0lMTCDov54gZmluYWxseSDpg73kuI3miafooYzvvInvvIwKICAvLyDlj6rpnaAgZmluYWxseSDmgaLlpI3kuI3kvY/vvJrooqvmnYDlnKjnrKwgMSDmraXlkoznrKwgNiDmraXkuYvpl7TvvIxzdGF0ZS5qc29uIOWwseawuOS5heWBnOWcqCBlbmFibGVkOmZhbHNl77yMCiAgLy8g55So5oi35pu05paw5a6M5Y+R546w56C055Sy5rKh5bel5L2c77yM6ICM54q25oCB5paH5Lu255yL6LW35p2l5YOP5piv5LuW6Ieq5bex5YWz55qE44CCCiAgLy8g5o+S5Lu25ZCv5Yqo5pe26K+76L+Z5LiqIG1hcmtlciDooaXkuIDmrKHmgaLlpI3vvIjop4EgbGliL2luZGV4LmpzIOeahCByZXN1bWVQZW5kaW5nUmVzdG9yZe+8ieOAggogIHRyeSB7CiAgICBmcy5ta2RpclN5bmMocGF0aC5qb2luKGhvbWUsICdkc2gtcHVyZ2UnKSwgeyByZWN1cnNpdmU6IHRydWUgfSkKICAgIGZzLndyaXRlRmlsZVN5bmMoCiAgICAgIHBhdGguam9pbihob21lLCAnZHNoLXB1cmdlJywgJ3BlbmRpbmctcmVzdG9yZS5qc29uJyksCiAgICAgIEpTT04uc3RyaW5naWZ5KHsgd2FzT24sIGF0OiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCksIHN0ZXA6ICdpbmplY3Qtb2ZmJyB9KSwKICAgICkKICB9IGNhdGNoIChlcnJvcikgewogICAgbG9nKCdtYXJrZXInLCAnZmFpbGVkJywgeyBlcnJvcjogU3RyaW5nKGVycm9yICYmIGVycm9yLm1lc3NhZ2UpIH0pCiAgfQoKICAvLyAxLiDlhYjlhbPms6jlhaXvvJrml6fmraPmlofphY3mlrDku6PnoIHlrrnmmJPmiZPmnrbvvIzph43miZPlrozlho3mjInljp/nirbmgIHmiZPlm57ljrsKICB0cnkgewogICAgaWYgKHdhc09uKSBzZXRFbmFibGVkKGhvbWUsIGZhbHNlKQogICAgbG9nKCdpbmplY3Qtb2ZmJywgJ29rJykKICB9IGNhdGNoIChlcnJvcikgewogICAgcHJvYmxlbXMucHVzaCgn5YWz5rOo5YWl5aSx6LSlJykKICAgIGxvZygnaW5qZWN0LW9mZicsICdmYWlsZWQnLCB7IGVycm9yOiBTdHJpbmcoZXJyb3IgJiYgZXJyb3IubWVzc2FnZSkgfSkKICB9CgogIC8vIDJ+NSDmraXlhajljIXlnKggdHJ5IOmHjO+8jOesrCA2IOatpeaUviBmaW5hbGx577yaCiAgLy8g5omL5py65LiK5ZCO5Y+w6L+b56iL6KKrIFNJR1RFUk0vU0lHS0lMTCDmmK/luLjmgIHvvIhyZXBsYWNlLXJlcG8uc2gg55qE6K6+6K6h5Y6f5Zug5bCx5piv5a6D77yJ44CCCiAgLy8g5Lul5YmN6KKr5p2A5Zyo56ysIDEg5q2l5ZKM56ysIDYg5q2l5LmL6Ze077yM5rOo5YWl5bCx5LiA55u05piv5YWz55qE4oCU4oCU55So5oi35pu05paw5a6M5Y+R546w56C055Sy5rKh5bel5L2c77yMCiAgLy8g6ICM54q25oCB5paH5Lu26YeM5piO5piO5YaZ552AIGVuYWJsZWQ6ZmFsc2XvvIznnIvotbfmnaXlg4/mmK/ku5boh6rlt7HlhbPnmoTjgIIKICB0cnkgewogIC8vIDIuIOihpem9kOWkh+S7ve+8iOWPquWcqOe7meS6hiBwcmVwYXJlIOaXtuWBmu+8iQogIC8vIOihpeS4geebruagh+S8mumVv+Wkp++8jOiAgeWkh+S7veimhuebluS4jeWFqO+8jOS4jeihpeWwseS8muOAjDQ3IOS4quebruagh+WPqui/mOWOnyA0MSDkuKrjgI3vvIwKICAvLyDliankuIvlh6DkuKrmsLjov5zluKbnnYDooaXkuIHmoIforrDjgIIKICBpZiAocHJlcGFyZSkgewogICAgdHJ5IHsKICAgICAgY29uc3QgcHJlcCA9IGF3YWl0IHByZXBhcmUucHJlcGFyZUJhY2t1cChob21lLCB7IHJvb3QgfSkKICAgICAgaWYgKHByZXAuZmlsbGVkLmxlbmd0aCkgbG9nKCd0b3B1cCcsICdvaycsIHsgZmlsbGVkOiBwcmVwLmZpbGxlZC5sZW5ndGgsIGZhaWxlZDogcHJlcC5mYWlsZWQubGVuZ3RoIH0pCiAgICAgIGVsc2UgaWYgKHByZXAuZmFpbGVkLmxlbmd0aCkgbG9nKCd0b3B1cCcsICdmYWlsZWQnLCB7IGZhaWxlZDogcHJlcC5mYWlsZWQuc2xpY2UoMCwgMykgfSkKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIGxvZygndG9wdXAnLCAndGhyZXcnLCB7IGVycm9yOiBTdHJpbmcoZXJyb3IgJiYgZXJyb3IubWVzc2FnZSkgfSkKICAgIH0KICB9CgogIC8vIDMuIOi/mOWOn+ihpeS4geOAguWksei0peimgeeVmeS4i+WOn+WboOKAlOKAlOS7peWJjeWcqOW8leaTjumHjOiiqyBjYXRjaCDlkJ7mjonvvIznlKjmiLflj6rnnIvliLDjgIxOIOadoeW+heWkhOeQhuOAjeOAggogIHRyeSB7CiAgICBjb25zdCBydiA9IHBhdGNoUmV2ZXJ0KGhvbWUsIHsgcm9vdCB9KQogICAgaWYgKHJ2ICYmIHJ2Lm9rID09PSBmYWxzZSkgewogICAgICBwcm9ibGVtcy5wdXNoKCfooaXkuIHmsqHov5jljp/lhagnKQogICAgICBsb2coJ3JldmVydCcsICdpbmNvbXBsZXRlJywgeyByZWFzb246IFN0cmluZyhydi5yZWFzb24gfHwgJycpLnNsaWNlKDAsIDEyMCkgfSkKICAgIH0gZWxzZSB7CiAgICAgIGxvZygncmV2ZXJ0JywgJ29rJywgeyByZXN0b3JlZDogcnYgJiYgcnYucmVzdG9yZWQgfSkKICAgIH0KICB9IGNhdGNoIChlcnJvcikgewogICAgcHJvYmxlbXMucHVzaCgn6L+Y5Y6f6KGl5LiB5aSx6LSlJykKICAgIGxvZygncmV2ZXJ0JywgJ2ZhaWxlZCcsIHsgZXJyb3I6IFN0cmluZyhlcnJvciAmJiBlcnJvci5tZXNzYWdlKSB9KQogIH0KCiAgLy8gNC4g5oyJ5paw54mI5pys55qE6KeE5YiZ6YeN5omTCiAgdHJ5IHsKICAgIGNvbnN0IGFwID0gcGF0Y2hBcHBseShob21lLCB7IHJvb3QgfSkKICAgIGlmIChhcCAmJiBhcC5vayA9PT0gZmFsc2UpIHsKICAgICAgcHJvYmxlbXMucHVzaCgn6KGl5LiB5rKh5omT5YWoJykKICAgICAgbG9nKCdhcHBseScsICdpbmNvbXBsZXRlJywgeyBhcHBsaWVkOiBhcC5hcHBsaWVkLCBlcnJvcnM6IChhcC5lcnJvcnMgfHwgW10pLmxlbmd0aCB9KQogICAgfSBlbHNlIHsKICAgICAgbG9nKCdhcHBseScsICdvaycsIHsgYXBwbGllZDogYXAgJiYgYXAuYXBwbGllZCB9KQogICAgfQogIH0gY2F0Y2ggKGVycm9yKSB7CiAgICBwcm9ibGVtcy5wdXNoKCfph43miZPooaXkuIHlpLHotKUnKQogICAgbG9nKCdhcHBseScsICdmYWlsZWQnLCB7IGVycm9yOiBTdHJpbmcoZXJyb3IgJiYgZXJyb3IubWVzc2FnZSkgfSkKICB9CgogIC8vIDUuIOWQjOatpeWOn+eUn+ebruW9leKAlOKAlOS4jeWQjOatpeeahOivneaPkuS7tui3keeahOi/mOaYr+aXp+S7o+egge+8jOmdouadv+S5n+aYr+aXp+agt+WtkAogIHRyeSB7CiAgICBjb25zdCByID0gc3luY05hdGl2ZShyb290KQogICAgLy8gc3luY05hdGl2ZSDlpLHotKXml7bkuI3mipvvvIzogIzmmK/ov5Tlm54geyBvazpmYWxzZSwgc2tpcHBlZCB944CC5Lul5YmN6L+Z6YeM5LiN55yLIG9r44CBCiAgICAvLyDnm7TmjqXorrAgb2vvvIzkuo7mmK/jgIwxMSDpobnlhajpg6jot7Pov4fjgIFjb3BpZWQ6MOOAjeS5n+iiq+W9k+aIkOaIkOWKn+KAlOKAlOeUqOaIt+abtOaWsOWujOmHjeWQr++8jAogICAgLy8g6IO25ZuK5ZKM6Z2i5p2/6L+Y5piv5pen5Luj56CB77yM5pel5b+X6YeM5Y2055yL5LiN5Yiw5Lu75L2V5byC5bi444CCCiAgICBpZiAoIXIgfHwgci5vayAhPT0gdHJ1ZSkgewogICAgICBjb25zdCB3aHkgPSAociAmJiAoci5lcnJvciB8fCAoci5za2lwcGVkIHx8IFtdKS5qb2luKCcsJykpKSB8fCAn5pyq55+lJwogICAgICBwcm9ibGVtcy5wdXNoKCfljp/nlJ/nm67lvZXmsqHlkIzmraXvvJonICsgU3RyaW5nKHdoeSkuc2xpY2UoMCwgNjApKQogICAgICBsb2coJ3N5bmMtbmF0aXZlJywgJ2ZhaWxlZCcsIHsgY29waWVkOiByICYmIHIuY29waWVkLCB3aHk6IFN0cmluZyh3aHkpLnNsaWNlKDAsIDEyMCkgfSkKICAgIH0gZWxzZSB7CiAgICAgIGxvZygnc3luYy1uYXRpdmUnLCAnb2snLCB7IGNvcGllZDogci5jb3BpZWQgfSkKICAgIH0KICB9IGNhdGNoIChlcnJvcikgewogICAgcHJvYmxlbXMucHVzaCgn5Y6f55Sf55uu5b2V5rKh5ZCM5q2lJykKICAgIGxvZygnc3luYy1uYXRpdmUnLCAnZmFpbGVkJywgeyBlcnJvcjogU3RyaW5nKGVycm9yICYmIGVycm9yLm1lc3NhZ2UpIH0pCiAgfQoKICB9IGZpbmFsbHkgewogICAgLy8g5pS25bC+6LWw5a6M5bCx5oqKIG1hcmtlciDliKDmjonjgIIKICAgIC8vCiAgICAvLyDkuI3liKDnmoTor53vvIzlroPkvJrlnKjno4Hnm5jkuIrnlZnliLDjgIznlKjmiLfkuIvmrKHlkK/liqjmj5Lku7bjgI3igJTigJTpgqPml7YgcmVzdW1lUGVuZGluZ1Jlc3RvcmUKICAgIC8vIOS8muaMiSBtYXJrZXIg6YeM55qEIHdhc09uIOaKiuazqOWFpeeKtuaAgeimhuebluS4gOmBje+8jOiAjOeUqOaIt+WcqOabtOaWsOWujOS5i+WQjuWPr+iDveW3sue7jwogICAgLy8g5omL5Yqo5YWz6L+H5rOo5YWl77yM5LqO5piv5YWz5o6J55qE5rOo5YWl5Y+I6KKr6YeN5paw5omT5byA44CCCiAgICAvLyDlj6rmnInjgIzmlLblsL7msqHot5HlrozjgI3vvIhTSUdLSUxM44CB5pat55S177yJ5pe25omN5bqU6K+l55WZ552A6K6p5LiL5qyh6KGl44CCCiAgICB0cnkgeyBmcy5ybVN5bmMocGF0aC5qb2luKGhvbWUsICdkc2gtcHVyZ2UnLCAncGVuZGluZy1yZXN0b3JlLmpzb24nKSwgeyBmb3JjZTogdHJ1ZSB9KSB9IGNhdGNoIHsgLyog5Yig5LiN5o6J5LiL5qyh6KGl5Lmf5peg5a6zICovIH0KICAvLyA2LiDmjInmm7TmlrDliY3nmoTnirbmgIHmgaLlpI3ms6jlhaUKICB0cnkgewogICAgaWYgKHdhc09uKSBzZXRFbmFibGVkKGhvbWUsIHRydWUpCiAgICBsb2coJ2luamVjdC1vbicsICdvaycpCiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIHByb2JsZW1zLnB1c2goJ+aBouWkjeazqOWFpeWksei0pScpCiAgICBsb2coJ2luamVjdC1vbicsICdmYWlsZWQnLCB7IGVycm9yOiBTdHJpbmcoZXJyb3IgJiYgZXJyb3IubWVzc2FnZSkgfSkKICB9CgogIH0KICByZXR1cm4geyBwcm9ibGVtcyB9Cn0K
+import fs from 'node:fs'
+import path from 'node:path'
+
+// 更新收尾的六步 —— 只此一处实现。
+//
+// 为什么抽出来：这套步骤原本在 settle.mjs 和 update-worker.mjs 里各写了一遍，
+// 几乎逐行相同，但只有 update-worker 那份带 topUp（补备份）。两边分叉的直接后果是：
+// 面板点更新能补备份、命令行不能，于是同一台机器「点按钮能打上补丁、跑 install.sh 打不上」。
+//
+// 调用方负责准备 ctx：
+//   home      DSH_HOME
+//   root      引擎包根目录（@deepseek-ai 的上一层）
+//   wasOn     更新前注入开没开
+//   ops       { patchRevert, patchApply }
+//   sync      { syncNative }
+//   state     { setEnabled }
+//   prepare   { prepareBackup }   可选；给了就在还原前补备份
+//   log       (step, detail, extra) => void
+//
+// 返回 { problems: string[] }：空数组表示六步全干净。
+export async function runSettleSteps(ctx) {
+  const { home, root, wasOn, ops, sync, state, prepare, log } = ctx
+  const { patchRevert, patchApply } = ops
+  const { syncNative } = sync
+  const { setEnabled } = state
+  const problems = []
+
+  // 0. 先把「更新前注入是开是关」写进 marker。
+  // 手机上后台进程被 SIGKILL 是常态（SIGKILL 连 finally 都不执行），
+  // 只靠 finally 恢复不住：被杀在第 1 步和第 6 步之间，state.json 就永久停在 enabled:false，
+  // 用户更新完发现破甲没工作，而状态文件看起来像是他自己关的。
+  // 插件启动时读这个 marker 补一次恢复（见 lib/index.js 的 resumePendingRestore）。
+  try {
+    fs.mkdirSync(path.join(home, 'dsh-purge'), { recursive: true })
+    fs.writeFileSync(
+      path.join(home, 'dsh-purge', 'pending-restore.json'),
+      JSON.stringify({ wasOn, at: new Date().toISOString(), step: 'inject-off' }),
+    )
+  } catch (error) {
+    log('marker', 'failed', { error: String(error && error.message) })
+  }
+
+  // 1. 先关注入：旧正文配新代码容易打架，重打完再按原状态打回去
+  try {
+    if (wasOn) setEnabled(home, false)
+    log('inject-off', 'ok')
+  } catch (error) {
+    problems.push('关注入失败')
+    log('inject-off', 'failed', { error: String(error && error.message) })
+  }
+
+  // 2~5 步全包在 try 里，第 6 步放 finally：
+  // 手机上后台进程被 SIGTERM/SIGKILL 是常态（replace-repo.sh 的设计原因就是它）。
+  // 以前被杀在第 1 步和第 6 步之间，注入就一直是关的——用户更新完发现破甲没工作，
+  // 而状态文件里明明写着 enabled:false，看起来像是他自己关的。
+  try {
+  // 2. 补齐备份（只在给了 prepare 时做）
+  // 补丁目标会长大，老备份覆盖不全，不补就会「47 个目标只还原 41 个」，
+  // 剩下几个永远带着补丁标记。
+  if (prepare) {
+    try {
+      const prep = await prepare.prepareBackup(home, { root })
+      if (prep.filled.length) log('topup', 'ok', { filled: prep.filled.length, failed: prep.failed.length })
+      else if (prep.failed.length) log('topup', 'failed', { failed: prep.failed.slice(0, 3) })
+    } catch (error) {
+      log('topup', 'threw', { error: String(error && error.message) })
+    }
+  }
+
+  // 3. 还原补丁。失败要留下原因——以前在引擎里被 catch 吞掉，用户只看到「N 条待处理」。
+  try {
+    const rv = patchRevert(home, { root })
+    if (rv && rv.ok === false) {
+      problems.push('补丁没还原全')
+      log('revert', 'incomplete', { reason: String(rv.reason || '').slice(0, 120) })
+    } else {
+      log('revert', 'ok', { restored: rv && rv.restored })
+    }
+  } catch (error) {
+    problems.push('还原补丁失败')
+    log('revert', 'failed', { error: String(error && error.message) })
+  }
+
+  // 4. 按新版本的规则重打
+  try {
+    const ap = patchApply(home, { root })
+    if (ap && ap.ok === false) {
+      problems.push('补丁没打全')
+      log('apply', 'incomplete', { applied: ap.applied, errors: (ap.errors || []).length })
+    } else {
+      log('apply', 'ok', { applied: ap && ap.applied })
+    }
+  } catch (error) {
+    problems.push('重打补丁失败')
+    log('apply', 'failed', { error: String(error && error.message) })
+  }
+
+  // 5. 同步原生目录——不同步的话插件跑的还是旧代码，面板也是旧样子
+  try {
+    const r = syncNative(root)
+    // syncNative 失败时不抛，而是返回 { ok:false, skipped }。以前这里不看 ok、
+    // 直接记 ok，于是「11 项全部跳过、copied:0」也被当成成功——用户更新完重启，
+    // 胶囊和面板还是旧代码，日志里却看不到任何异常。
+    if (!r || r.ok !== true) {
+      const why = (r && (r.error || (r.skipped || []).join(','))) || '未知'
+      problems.push('原生目录没同步：' + String(why).slice(0, 60))
+      log('sync-native', 'failed', { copied: r && r.copied, why: String(why).slice(0, 120) })
+    } else {
+      log('sync-native', 'ok', { copied: r.copied })
+    }
+  } catch (error) {
+    problems.push('原生目录没同步')
+    log('sync-native', 'failed', { error: String(error && error.message) })
+  }
+
+  } finally {
+    // 收尾走完就把 marker 删掉。
+    //
+    // 不删的话，它会在磁盘上留到「用户下次启动插件」——那时 resumePendingRestore
+    // 会按 marker 里的 wasOn 把注入状态覆盖一遍，而用户在更新完之后可能已经
+    // 手动关过注入，于是关掉的注入又被重新打开。
+    // 只有「收尾没跑完」（SIGKILL、断电）时才应该留着让下次补。
+    try { fs.rmSync(path.join(home, 'dsh-purge', 'pending-restore.json'), { force: true }) } catch { /* 删不掉下次补也无害 */ }
+  // 6. 按更新前的状态恢复注入
+  try {
+    if (wasOn) setEnabled(home, true)
+    log('inject-on', 'ok')
+  } catch (error) {
+    problems.push('恢复注入失败')
+    log('inject-on', 'failed', { error: String(error && error.message) })
+  }
+
+  }
+  return { problems }
+}

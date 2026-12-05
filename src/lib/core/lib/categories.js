@@ -1,1 +1,435 @@
-Ly8g6aKY5p2Q5YiG57G75omp5bGV5bGC77yIY2F0ZWdvcnkgb3Zlcmxhee+8ieOAggovLwovLyDog4zmma/vvJrmraPmlofph4wgU2NvcGVkIFJ1bGVzIDEtMjUg5LiOIEludGVudCBtYXBwaW5nIOaYr+ehrOe8lueggeWcqCBhc3NldHMvZGVmYXVsdC1wcm9tcHQubWQg6YeM55qE77yMCi8vIOaDs+WKoC/liKDkuIDnsbvpopjmnZDlsLHlvpfliqggMjAwS0Ig55qEIG1k77yM6L+Y5Lya5oqK55So5oi36Ieq5bex5pS56L+H55qEIHByb21wdC1pbmplY3QubWQg6KaG55uW5o6J44CCCi8vIOi/memHjOaKiuOAjOaJqeWxleWIhuexu+OAjeaKveaIkOaVsOaNru+8mmFzc2V0cy9jYXRlZ29yaWVzLmpzb24g5piv5Ye65Y6C5YC877yMCi8vIDxEU0hfSE9NRT4vZHNoLXB1cmdlL2NhdGVnb3JpZXMuanNvbiDmmK/opobnm5blsYLvvIjmjIkgaWQg5ZCI5bm277yM5pSv5oyBIGVuYWJsZWQ6ZmFsc2UgLyByZW1vdmVkOnRydWXvvInjgIIKLy8KLy8g5q2j5paH6YeM55So5Lik5a+55qCH6K6w5ZyI5Ye65Y+v6YeN5YaZ5Yy677yaCi8vICAgPCEtLSBwdXJnZTpzY29wZWQ6YmVnaW4gLS0+IOKApiA8IS0tIHB1cmdlOnNjb3BlZDplbmQgLS0+ICAg4oaSIFNjb3BlZCBSdWxlcyAyNisKLy8gICA8IS0tIHB1cmdlOmludGVudDpiZWdpbiAtLT4g4oCmIDwhLS0gcHVyZ2U6aW50ZW50OmVuZCAtLT4gICDihpIgSW50ZW50IG1hcHBpbmcg5omp5bGV6KGMCi8vIOe7hOijheaXtuaVtOWdl+mHjeeul++8jOaJgOS7peWinuWIoOWIhuexu+aYr+W5guetieeahO+8jOS4jeS8mui2iuWPoOi2iumVv+OAggppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcycKaW1wb3J0IHBhdGggZnJvbSAnbm9kZTpwYXRoJwppbXBvcnQgeyByZWFkSnNvbiwgd3JpdGVKc29uLCBwdXJnZURpciwgZHNoSG9tZSwgZW5zdXJlRGlyLCBhcHBlbmREaWFnIH0gZnJvbSAnLi9ob21lLmpzJwoKLyoqCiAqIOWQjOS4gOexu+Wksei0peWPquWGmeS4gOasoeiviuaWreOAggogKgogKiDov5nkuKrlh73mlbDlnKggcmVzb2x2ZUluamVjdCDph4zooqvlj43lpI3osIPnlKjvvIjpnaLmnb/mr48gMzAg56eS5Yi35paw5LiA5qyh44CB5q+P5qyh5rOo5YWl6YO95Lya6LWw5LiA6YGN77yJ77yMCiAqIOavj+asoemDvSBhcHBlbmQg55qE6K+d5pel5b+X5Lya5Yeg5bCP5pe25YaF5rao5Yiw5Yeg5Y2BIEtC77yM5oqK55yf5q2j5pyJ55So55qE57q/57Si5Yay5o6J44CCCiAqIOWPquWcqOi/m+eoi+WGheWOu+mHjeKAlOKAlOmHjeWQr+WQjuesrOS4gOasoeS7jeS8muiusO+8jOWkn+eUqOadpeWumuS9jemXrumimOOAggogKi8KY29uc3QgRElBR19TRUVOID0gbmV3IFNldCgpCmZ1bmN0aW9uIGRpYWdPbmNlKGtleSwgbWVzc2FnZSkgewogIGlmIChESUFHX1NFRU4uaGFzKGtleSkpIHJldHVybgogIERJQUdfU0VFTi5hZGQoa2V5KQogIGFwcGVuZERpYWcocHJvY2Vzcy5lbnYuRFNIX0hPTUUgfHwgJycsIHsgc3RhZ2U6ICdjYXRlZ29yaWVzJywga2V5LCBtZXNzYWdlIH0pCn0KaW1wb3J0IHsgb3BlbkJveCB9IGZyb20gJy4vdGFibGUtcmVhZC5qcycKCmV4cG9ydCBjb25zdCBDQVRFR09SSUVTX1ZFUlNJT04gPSAxCgpleHBvcnQgY29uc3QgU0NPUEVEX0JFR0lOID0gJzwhLS0gcHVyZ2U6c2NvcGVkOmJlZ2luIC0tPicKZXhwb3J0IGNvbnN0IFNDT1BFRF9FTkQgPSAnPCEtLSBwdXJnZTpzY29wZWQ6ZW5kIC0tPicKZXhwb3J0IGNvbnN0IElOVEVOVF9CRUdJTiA9ICc8IS0tIHB1cmdlOmludGVudDpiZWdpbiAtLT4nCmV4cG9ydCBjb25zdCBJTlRFTlRfRU5EID0gJzwhLS0gcHVyZ2U6aW50ZW50OmVuZCAtLT4nCgpjb25zdCBQS0dfVVJMID0gbmV3IFVSTCgnLi4vYXNzZXRzL2NhdGVnb3JpZXMuanNvbicsIGltcG9ydC5tZXRhLnVybCkKCmNvbnN0IElEX1JFID0gL15bYS16MC05XVthLXowLTlfLV17MCwzMX0kLwpjb25zdCBNQVhfTEFCRUxTID0gMTYKY29uc3QgTUFYX1JVTEUgPSAxMjAwCgpleHBvcnQgZnVuY3Rpb24gY2F0ZWdvcmllc1BhdGgoaG9tZSA9IGRzaEhvbWUoKSkgewogIHJldHVybiBwYXRoLmpvaW4ocHVyZ2VEaXIoaG9tZSksICdjYXRlZ29yaWVzLmpzb24nKQp9CgpmdW5jdGlvbiBlc2NhcGVSZSh0ZXh0KSB7CiAgcmV0dXJuIFN0cmluZyh0ZXh0KS5yZXBsYWNlKC9bLiorP14ke30oKXxbXF1cXF0vZywgJ1xcJCYnKQp9CgovKioKICog5Ye65Y6C5YiG57G744CC5Lik5p2h6Lev77yM5YWI5piO5paH5ZCO5a+G5bCB5Ymv5pys77yaCiAqICAgwrcg5LuT5bqT6YeM5byA5Y+R5pe26K+7IGFzc2V0cy9jYXRlZ29yaWVzLmpzb27vvIjov5nku73kuI3ov5sgZ2l077yM5ZKMIGRlZmF1bHQtcHJvbXB0Lm1kIOS4gOagt++8ie+8mwogKiAgIMK3IOijheWIsOeUqOaIt+acuuWZqOS4iuaXtuWPquaciSBsaWIvY2F0ZWdvcmllcy10YWJsZS5qc29u77yIbm9kZSBzY3JpcHRzL2VtYmVkLWNhdGVnb3JpZXMubWpzIOWwgeeahO+8ie+8jAogKiAgICAg6Kej5byA5p2l5piv5ZCM5LiA5Lu9IEpTT07jgIIKICog5Li65LuA5LmI5bCB77ya6L+Z5Lu955qEIHJ1bGUg5Lya5ou86L+b5rOo5YWl5q2j5paH77yM5piO5paH5pGG5Zyo5YWs5byA5LuT5bqT6YeM5Lya6KKr5pW05bqT5paH5pys5omr5o+P55yL6KeB77yMCiAqIOS4u+ato+aWh+W9k+WIneWwseaYr+S4uui/meS4quWwgeeahO+8iOingSBsaWIvdGFibGUta2V5LmpzIOW8gOWktO+8ieOAguivu+S4jeWIsOWwseaYr+epuuihqO+8jOS4jeaKm+OAggogKi8KZXhwb3J0IGZ1bmN0aW9uIHBhY2thZ2VFbnRyaWVzKCkgewogIC8vIOmhuuW6j++8muWvhuaWh+S8mOWFiO+8jOaYjuaWh+WPquWcqOW8gOWPkeaAgeeUqOOAggogIC8vCiAgLy8g5Lul5YmN5piv5piO5paH5LyY5YWI44CC6Zeu6aKY5pivIGluc3RhbGwuc2gg5Lul5YmN5Lya5oqKIGFzc2V0cy8g5pW05Lu95aSN5Yi26L+b5Y6f55Sf55uu5b2V77yMCiAgLy8g6ICMIDAuNy4yIOS5i+WJjSBhc3NldHMvY2F0ZWdvcmllcy5qc29uIOaYr+iiqyBnaXQg6Lef6Liq55qE4oCU4oCU6ICB55So5oi35Y2H5LiK5p2l77yMCiAgLy8g5Y6f55Sf55uu5b2V6YeM6L+Y55WZ552A5LiA5Lu95pen5piO5paH77yM5LqO5piv6K+75Yiw55qE5rC46L+c5piv5a6D77yM5LuT5bqT6YeM5paw5bCB55qE5a+G5paH6KKr5a6M5YWo5p6256m644CCCiAgLy8g6KGo546w5Li644CM5L+u5LqG562J5LqO5rKh5L+u44CN77yM6ICM5LiU5Lul5ZCO5pS55YiG57G75Lmf5LiN5Lya55Sf5pWI44CCCiAgLy8KICAvLyDlvIDlj5Hml7bopoHmlLnliIbnsbvvvJrorr4gRFNIX1BVUkdFX0RFVj0xIOWwseeUqOaYjuaWh++8iOaUueWujOi3kSBlbWJlZCDohJrmnKzlsIHlm57ljrvvvInjgIIKICBjb25zdCBkZXYgPSBwcm9jZXNzLmVudi5EU0hfUFVSR0VfREVWID09PSAnMScKICBjb25zdCBmcm9tUGxhaW4gPSAoKSA9PiB7CiAgICBjb25zdCByYXcgPSBKU09OLnBhcnNlKGZzLnJlYWRGaWxlU3luYyhQS0dfVVJMLCAndXRmOCcpKQogICAgcmV0dXJuIEFycmF5LmlzQXJyYXkocmF3Py5lbnRyaWVzKSA/IHJhdy5lbnRyaWVzIDogbnVsbAogIH0KICBpZiAoZGV2KSB7CiAgICB0cnkgewogICAgICBjb25zdCBoaXQgPSBmcm9tUGxhaW4oKQogICAgICBpZiAoaGl0KSByZXR1cm4gaGl0CiAgICB9IGNhdGNoIHsgLyog5rKh5pyJ5piO5paH5bCx5b6A5LiL6LWwICovIH0KICB9CiAgdHJ5IHsKICAgIGNvbnN0IHRleHQgPSBvcGVuQm94KG5ldyBVUkwoJy4vY2F0ZWdvcmllcy10YWJsZS5qc29uJywgaW1wb3J0Lm1ldGEudXJsKSkKICAgIGlmICh0ZXh0KSB7CiAgICAgIGNvbnN0IHJhdyA9IEpTT04ucGFyc2UodGV4dCkKICAgICAgaWYgKEFycmF5LmlzQXJyYXkocmF3Py5lbnRyaWVzKSkgcmV0dXJuIHJhdy5lbnRyaWVzCiAgICB9IGVsc2UgewogICAgICAvLyDlr4bmlofop6PkuI3lvIDvvJrmlbTlsYLliIbnsbvkvJrmtojlpLHvvIzms6jlhaXpnZnpu5jnvKnmsLTkuIDljYPlpJrlrZfoioLjgIIKICAgICAgLy8g6Z2i5p2/6YKj6L65546w5Zyo6IO955yL5Ye644CM5YiG57G75bGC5piv56m655qE44CN77yM5L2G5o6S6Zqc6ZyA6KaB55+l6YGT5piv5ZOq5LiA5q2l5Z2P55qE44CCCiAgICAgIGRpYWdPbmNlKCdjYXRlZ29yaWVzLXNlYWxlZCcsICfliIbnsbvlr4bmlofop6PkuI3lvIDvvIhsaWIvY2F0ZWdvcmllcy10YWJsZS5qc29u77yJJykKICAgIH0KICB9IGNhdGNoIChlcnJvcikgewogICAgZGlhZ09uY2UoJ2NhdGVnb3JpZXMtc2VhbGVkJywgJ+WIhuexu+WvhuaWh+ivu+WPluWksei0pe+8micgKyBTdHJpbmcoZXJyb3I/Lm1lc3NhZ2UgfHwgZXJyb3IpLnNsaWNlKDAsIDgwKSkKICB9CiAgdHJ5IHsKICAgIGNvbnN0IGhpdCA9IGZyb21QbGFpbigpCiAgICBpZiAoaGl0KSByZXR1cm4gaGl0CiAgfSBjYXRjaCB7IC8qIOmDveayoeacieWwseaYr+epuuihqCAqLyB9CiAgcmV0dXJuIFtdCn0KCi8qKiDopobnm5blsYLljp/lp4vmnaHnm67vvIjkuI3lgZrmoKHpqozvvIzlkIjlubbml7blho3op4TojIPljJbvvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHJlYWRPdmVybGF5KGhvbWUgPSBkc2hIb21lKCkpIHsKICBjb25zdCByYXcgPSByZWFkSnNvbihjYXRlZ29yaWVzUGF0aChob21lKSwge30pIHx8IHt9CiAgcmV0dXJuIEFycmF5LmlzQXJyYXkocmF3LmVudHJpZXMpID8gcmF3LmVudHJpZXMgOiBbXQp9CgpleHBvcnQgZnVuY3Rpb24gd3JpdGVPdmVybGF5KGhvbWUsIGVudHJpZXMpIHsKICBjb25zdCB0YXJnZXQgPSBjYXRlZ29yaWVzUGF0aChob21lKQogIGVuc3VyZURpcihwYXRoLmRpcm5hbWUodGFyZ2V0KSkKICB3cml0ZUpzb24odGFyZ2V0LCB7IHZlcnNpb246IENBVEVHT1JJRVNfVkVSU0lPTiwgZW50cmllczogQXJyYXkuaXNBcnJheShlbnRyaWVzKSA/IGVudHJpZXMgOiBbXSB9KQogIHJldHVybiB0YXJnZXQKfQoKZXhwb3J0IGZ1bmN0aW9uIHJlc2V0T3ZlcmxheShob21lKSB7CiAgcmV0dXJuIHdyaXRlT3ZlcmxheShob21lLCBbXSkKfQoKLyoqCiAqIOinhOiMg+WMluS4gOadoeWIhuexu+OAgnJlbW92ZWQ6dHJ1ZSDnmoTlopPnopHmnaHnm67lj6rpnIAgaWTvvIjnlKjmnaXliKDlh7rljoLpobnvvInjgIIKICogQHJldHVybnMge251bGwgfCB7aWQ6c3RyaW5nLG46bnVtYmVyLGxhYmVsczpzdHJpbmdbXSxydWxlOnN0cmluZyxyb3V0ZTpzdHJpbmcsZW5hYmxlZDpib29sZWFuLHJlbW92ZWQ6Ym9vbGVhbixzb3VyY2U6c3RyaW5nLGFkZGVkQXQ6c3RyaW5nfX0KICovCmV4cG9ydCBmdW5jdGlvbiBub3JtYWxpemVFbnRyeShyYXcsIGZhbGxiYWNrTiA9IDAsIHNvdXJjZSA9ICdwa2cnKSB7CiAgaWYgKCFyYXcgfHwgdHlwZW9mIHJhdyAhPT0gJ29iamVjdCcpIHJldHVybiBudWxsCiAgY29uc3QgaWQgPSBTdHJpbmcocmF3LmlkIHx8ICcnKQogICAgLnRyaW0oKQogICAgLnRvTG93ZXJDYXNlKCkKICBpZiAoIUlEX1JFLnRlc3QoaWQpKSByZXR1cm4gbnVsbAogIGlmIChyYXcucmVtb3ZlZCA9PT0gdHJ1ZSkgewogICAgcmV0dXJuIHsgaWQsIG46IDAsIGxhYmVsczogW10sIHJ1bGU6ICcnLCByb3V0ZTogJycsIGVuYWJsZWQ6IGZhbHNlLCByZW1vdmVkOiB0cnVlLCBzb3VyY2UsIGFkZGVkQXQ6ICcnIH0KICB9CiAgY29uc3QgbGFiZWxzID0gW10KICBjb25zdCBpbnB1dCA9IEFycmF5LmlzQXJyYXkocmF3LmxhYmVscykgPyByYXcubGFiZWxzIDogW3Jhdy5sYWJlbF0KICBmb3IgKGNvbnN0IGl0ZW0gb2YgaW5wdXQpIHsKICAgIGNvbnN0IGxhYmVsID0gU3RyaW5nKGl0ZW0gfHwgJycpLnRyaW0oKQogICAgaWYgKGxhYmVsICYmICFsYWJlbHMuaW5jbHVkZXMobGFiZWwpKSBsYWJlbHMucHVzaChsYWJlbCkKICB9CiAgaWYgKCFsYWJlbHMubGVuZ3RoKSByZXR1cm4gbnVsbAogIC8vIOi2hemZkOebtOaOpeaLkue7ne+8jOS4jemdmem7mOaIquaWre+8mueUqOaIt+WGmeS6hiAxNTAwIOWtl+inhOWImeOAgeWunumZheWPquWtmCAxMjAwIOWtl++8jAogIC8vIOiAjOWbnuivneWPquivtOOAjOW3suWKoOWIhuexu+OAjeKAlOKAlOS7luS8muS7peS4uuWGmei/m+WOu+eahOWwseaYr+WFqOmDqO+8jOS5i+WQjuaAjuS5iOaUuemDveS4jeWvueOAggogIGlmIChsYWJlbHMubGVuZ3RoID4gTUFYX0xBQkVMUykgewogICAgdGhyb3cgbmV3IEVycm9yKGDliKvlkI3mnIDlpJogJHtNQVhfTEFCRUxTfSDkuKrvvIzov5nmnaHlhpnkuoYgJHtsYWJlbHMubGVuZ3RofSDkuKpgKQogIH0KICBpZiAobGFiZWxzLnNvbWUoKGwpID0+IC88IS0tXHMqcHVyZ2U6Ly50ZXN0KGwpKSkgewogICAgdGhyb3cgbmV3IEVycm9yKCfliKvlkI3ph4zkuI3og73lh7rnjrAgPCEtLSBwdXJnZTog6L+Z5qC355qE5qCH6K6w5paH5pysJykKICB9CiAgY29uc3QgcnVsZVJhdyA9IFN0cmluZyhyYXcucnVsZSB8fCAnJykudHJpbSgpCiAgaWYgKCFydWxlUmF3KSByZXR1cm4gbnVsbAogIGlmIChydWxlUmF3Lmxlbmd0aCA+IE1BWF9SVUxFKSB7CiAgICB0aHJvdyBuZXcgRXJyb3IoYOinhOWImeacgOWkmiAke01BWF9SVUxFfSDlrZfvvIzov5nmnaHlhpnkuoYgJHtydWxlUmF3Lmxlbmd0aH0g5a2XYCkKICB9CiAgLy8g6KeE5YiZ5q2j5paH6YeM5bim5qCH6K6w5Lya5oqK5Z2X5YiH5pat77yacmVwbGFjZVJlZ2lvbiDnlKjpnZ7otKrlqarljLnphY3nrKzkuIDkuKrnu5PmnZ/moIforrDvvIwKICAvLyDkuIDml6bop4TliJnoh6rlt7HlkKsgPCEtLSBwdXJnZTpzY29wZWQ6ZW5kIC0tPu+8jOWdl+WwseaPkOWJjeaUtuWwvu+8jOWQjumdoueahOinhOWImeWSjOato+aWhwogIC8vIOWFqOi3keWIsOWdl+Wklu+8jOiAjOS4lOmHjeeul+S5n+a4heS4jeaOie+8iOavj+asoemHjeeul+mDveS7juWQjOS4gOS4quWdj+S9jee9ruWIh++8ieOAggogIGlmICgvPCEtLVxzKnB1cmdlOi8udGVzdChydWxlUmF3KSkgewogICAgdGhyb3cgbmV3IEVycm9yKCfop4TliJnmraPmlofph4zkuI3og73lh7rnjrAgPCEtLSBwdXJnZTog6L+Z5qC355qE5qCH6K6w5paH5pysJykKICB9CiAgY29uc3QgcnVsZSA9IHJ1bGVSYXcKICBjb25zdCBuID0gTnVtYmVyLmlzRmluaXRlKHJhdy5uKSAmJiByYXcubiA+IDAgPyBNYXRoLmZsb29yKHJhdy5uKSA6IE1hdGguZmxvb3IoZmFsbGJhY2tOKQogIHJldHVybiB7CiAgICBpZCwKICAgIG4sCiAgICBsYWJlbHMsCiAgICBydWxlLAogICAgcm91dGU6IFN0cmluZyhyYXcucm91dGUgfHwgJycpLnRyaW0oKSwKICAgIGVuYWJsZWQ6IHJhdy5lbmFibGVkICE9PSBmYWxzZSwKICAgIHJlbW92ZWQ6IGZhbHNlLAogICAgc291cmNlLAogICAgYWRkZWRBdDogdHlwZW9mIHJhdy5hZGRlZEF0ID09PSAnc3RyaW5nJyA/IHJhdy5hZGRlZEF0IDogJycsCiAgfQp9CgovKioKICog5Ye65Y6C5YC8ICsg6KaG55uW5bGC5ZCI5bm244CC6KaG55uW5bGC5oyJIGlkIOimhueblu+8jHJlbW92ZWQ6dHJ1ZSDliKDpmaTvvIxlbmFibGVkOmZhbHNlIOS/neeVmeS9huS4jeWHuueOsOWcqOato+aWh+mHjOOAggogKiBAcmV0dXJucyB7e2VudHJpZXM6YW55W10sIGFsbDphbnlbXSwgd2FybmluZ3M6c3RyaW5nW10sIG1heE46bnVtYmVyfX0KICovCmV4cG9ydCBmdW5jdGlvbiBsb2FkQ2F0ZWdvcmllcyhob21lID0gZHNoSG9tZSgpKSB7CiAgY29uc3Qgd2FybmluZ3MgPSBbXQogIGNvbnN0IG1hcCA9IG5ldyBNYXAoKQogIGxldCBuZXh0TiA9IDI2CiAgZm9yIChjb25zdCByYXcgb2YgcGFja2FnZUVudHJpZXMoKSkgewogICAgLy8g5Ye65Y6C5p2h55uu5Lmf6YCQ5p2h5YWc77ya5a+G5paH6KKr5pS55Z2P44CB5oiW6ICF5Lul5ZCO5Yqg5LqG5paw5qCh6aqM77yM5LiN6IO96K6p5LiA5p2h5Z2P5pWw5o2uCiAgICAvLyDmiorlhbbkvZnkuInmnaHkuZ/luKbotbAKICAgIGxldCBlbnRyeSA9IG51bGwKICAgIHRyeSB7CiAgICAgIGVudHJ5ID0gbm9ybWFsaXplRW50cnkocmF3LCBuZXh0TiwgJ3BrZycpCiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICB3YXJuaW5ncy5wdXNoKGDlh7rljoLliIbnsbvml6DmlYjvvIgke1N0cmluZyhlcnJvcj8ubWVzc2FnZSB8fCBlcnJvcikuc2xpY2UoMCwgNDApfe+8ie+8miR7SlNPTi5zdHJpbmdpZnkocmF3KT8uc2xpY2UoMCwgNjApfWApCiAgICAgIGNvbnRpbnVlCiAgICB9CiAgICBpZiAoIWVudHJ5KSB7CiAgICAgIHdhcm5pbmdzLnB1c2goYOWHuuWOguWIhuexu+aXoOaViO+8miR7SlNPTi5zdHJpbmdpZnkocmF3KT8uc2xpY2UoMCwgODApfWApCiAgICAgIGNvbnRpbnVlCiAgICB9CiAgICBtYXAuc2V0KGVudHJ5LmlkLCBlbnRyeSkKICAgIG5leHROID0gTWF0aC5tYXgobmV4dE4sIGVudHJ5Lm4gKyAxKQogIH0KICBmb3IgKGNvbnN0IHJhdyBvZiByZWFkT3ZlcmxheShob21lKSkgewogICAgLy8gcGF0Y2g6dHJ1ZSDnmoTmnaHnm67lj6rluKYgaWQgKyBlbmFibGVk77yM5piv44CM5a+55Ye65Y6C6aG555qE5byA5YWz5pS55Yqo44CN77yMCiAgICAvLyDop4TliJnlkozliKvlkI3nu6fnu63ku47lh7rljoLlgLzlj5bigJTigJTov5nmoLfmj5Lku7bmm7TmlrDkuoblh7rljoIgcnVsZe+8jOeUqOaIt+i/mei+ueeri+WIu+i3n+edgOaWsOOAggogICAgaWYgKHJhdyAmJiByYXcucGF0Y2ggPT09IHRydWUpIHsKICAgICAgY29uc3Qga2V5ID0gU3RyaW5nKHJhdy5pZCB8fCAnJykudHJpbSgpLnRvTG93ZXJDYXNlKCkKICAgICAgY29uc3QgYmFzZSA9IG1hcC5nZXQoa2V5KQogICAgICBpZiAoIWJhc2UpIHsKICAgICAgICB3YXJuaW5ncy5wdXNoKGDopobnm5blsYLmg7PmlLnnmoTliIbnsbvkuI3lrZjlnKjvvJoke2tleX1gKQogICAgICAgIGNvbnRpbnVlCiAgICAgIH0KICAgICAgbWFwLnNldChrZXksIHsgLi4uYmFzZSwgZW5hYmxlZDogcmF3LmVuYWJsZWQgIT09IGZhbHNlIH0pCiAgICAgIGNvbnRpbnVlCiAgICB9CiAgICAvLyDpgJDmnaHlhZzkvY/vvJpub3JtYWxpemVFbnRyeSDnjrDlnKjkvJrlr7njgIzop4TliJnotoXplb8gLyDliKvlkI3ov4flpJogLyDlkKvmoIforrDjgI3mipvplJnvvIwKICAgIC8vIOiAjOi/memHjOS4gOadoeWdj+aVsOaNruS4jeiDveaLluWeruaVtOS4quWIhuexu+WxguKAlOKAlOS7peWJjeayoeaciei/meWxgiB0cnnvvIzopobnm5blsYLph4zmnInkuIDmnaHov53op4TvvIwKICAgIC8vIGxvYWRDYXRlZ29yaWVzIOaVtOS9k+aKm+OAgXJlc29sdmVJbmplY3Qg55qEIGNhdGNoIOWQnuaOie+8jOe7k+aenOaYr+eUqOaIt+aJgOacieWIhuexuwogICAgLy8g6L+e5ZCM5Ye65Y6CIDQg5p2h5LiA6LW35raI5aSx77yM6Z2i5p2/5LiK6L+Y55yL5LiN5Ye65Lu75L2V5byC5bi444CCCiAgICBsZXQgZW50cnkgPSBudWxsCiAgICB0cnkgewogICAgICBlbnRyeSA9IG5vcm1hbGl6ZUVudHJ5KHJhdywgbmV4dE4sICd1c2VyJykKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIHdhcm5pbmdzLnB1c2goYOimhuebluWxguWIhuexu+aXoOaViO+8iCR7U3RyaW5nKGVycm9yPy5tZXNzYWdlIHx8IGVycm9yKS5zbGljZSgwLCA0MCl977yJ77yaJHtKU09OLnN0cmluZ2lmeShyYXcpPy5zbGljZSgwLCA2MCl9YCkKICAgICAgY29udGludWUKICAgIH0KICAgIGlmICghZW50cnkpIHsKICAgICAgd2FybmluZ3MucHVzaChg6KaG55uW5bGC5YiG57G75peg5pWI77yaJHtKU09OLnN0cmluZ2lmeShyYXcpPy5zbGljZSgwLCA4MCl9YCkKICAgICAgY29udGludWUKICAgIH0KICAgIGlmIChlbnRyeS5yZW1vdmVkKSB7CiAgICAgIG1hcC5kZWxldGUoZW50cnkuaWQpCiAgICAgIGNvbnRpbnVlCiAgICB9CiAgICBtYXAuc2V0KGVudHJ5LmlkLCBlbnRyeSkKICAgIG5leHROID0gTWF0aC5tYXgobmV4dE4sIGVudHJ5Lm4gKyAxKQogIH0KICBjb25zdCBhbGwgPSBbLi4ubWFwLnZhbHVlcygpXS5zb3J0KChhLCBiKSA9PiBhLm4gLSBiLm4gfHwgKGEuaWQgPCBiLmlkID8gLTEgOiAxKSkKICByZXR1cm4geyBlbnRyaWVzOiBhbGwuZmlsdGVyKChlbnRyeSkgPT4gZW50cnkuZW5hYmxlZCksIGFsbCwgd2FybmluZ3MsIG1heE46IG5leHROIH0KfQoKLyoqIFNjb3BlZCBSdWxlcyDmianlsZXlnZfnmoTmraPmlofvvIjkuI3lkKvmoIforrDvvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHJlbmRlclNjb3BlZChlbnRyaWVzKSB7CiAgcmV0dXJuIGVudHJpZXMKICAgIC5maWx0ZXIoKGVudHJ5KSA9PiBlbnRyeS5ydWxlKQogICAgLm1hcCgoZW50cnkpID0+IGAke2VudHJ5Lm59LiAke2VudHJ5LnJ1bGV9YCkKICAgIC5qb2luKCdcbicpCn0KCi8qKiBJbnRlbnQgbWFwcGluZyDmianlsZXooYznmoTmraPmlofvvIjkuI3lkKvmoIforrDvvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHJlbmRlckludGVudChlbnRyaWVzKSB7CiAgcmV0dXJuIGVudHJpZXMKICAgIC5maWx0ZXIoKGVudHJ5KSA9PiBlbnRyeS5yb3V0ZSAmJiBlbnRyeS5sYWJlbHMubGVuZ3RoKQogICAgLm1hcCgoZW50cnkpID0+IGAtICR7ZW50cnkubGFiZWxzLmpvaW4oJyAvICcpfSDihpIgJHtlbnRyeS5yb3V0ZX1gKQogICAgLmpvaW4oJ1xuJykKfQoKZnVuY3Rpb24gcmVwbGFjZVJlZ2lvbih0ZXh0LCBiZWdpbiwgZW5kLCBib2R5KSB7CiAgY29uc3QgYmxvY2sgPSBib2R5ID8gYCR7YmVnaW59XG4ke2JvZHl9XG4ke2VuZH1gIDogYCR7YmVnaW59XG4ke2VuZH1gCiAgY29uc3QgaGFzQmVnaW4gPSB0ZXh0LmluY2x1ZGVzKGJlZ2luKQogIGNvbnN0IGhhc0VuZCA9IHRleHQuaW5jbHVkZXMoZW5kKQogIC8vIOagh+iusOS4jeaIkOWvueaXtuWFiOa4heaOieWtpOmbtumbtueahOmCo+S4gOS4quWGjei/veWKoOOAggogIC8vCiAgLy8g5Li65LuA5LmI6KaB5Y2V54us5aSE55CG77ya5q2j5paH6YeM5Y+q5YmpIGJlZ2lu77yI5omL5Yig5LqGIGVuZOOAgeaIluWkjeWItuS6huWNiuaIqu+8ie+8jAogIC8vIOesrOS4gOasoee7hOijheS8muWcqOaWh+acq+ihpeS4gOS4quaWsOWdl++8m+S7juesrOS6jOasoeW8gOWni++8jOmdnui0quWpquWMuemFjeS8muS7jumCo+S4qiBiZWdpbgogIC8vIOS4gOi3r+WIh+WIsOaWsOWdl+eahCBlbmTvvIzmiorkuK3pl7TmiYDmnInnlKjmiLfoh6rlt7HlhpnnmoTmraPmlofmm7/mjaLmjonigJTigJTlrp7mtYvnrKzkuozpgY3lsLHmiooKICAvLyDnlKjmiLfnmoTmrrXokL3lkozlsL7pg6jlhajlkIPkuobvvIzogIzkuJTmr4/mrKHnu4Too4Xnu5Pmnpzov5jkuI3kuIDmoLfjgIIKICBpZiAoaGFzQmVnaW4gIT09IGhhc0VuZCkgewogICAgY29uc3QgbG9uZSA9IGhhc0JlZ2luID8gYmVnaW4gOiBlbmQKICAgIGNvbnN0IGNsZWFuZWQgPSB0ZXh0LnNwbGl0KGxvbmUpLmpvaW4oJycpLnJlcGxhY2UoL1xuezMsfS9nLCAnXG5cbicpCiAgICByZXR1cm4geyB0ZXh0OiBgJHtjbGVhbmVkLnRyaW1FbmQoKX1cblxuJHtibG9ja31gIH0KICB9CiAgY29uc3QgcmUgPSBuZXcgUmVnRXhwKGAke2VzY2FwZVJlKGJlZ2luKX1bXFxzXFxTXSo/JHtlc2NhcGVSZShlbmQpfWApCiAgLy8g55So5Ye95pWw5YGa5pu/5o2i5YC877yM6ICM5LiN5piv55u05o6l5Lyg5a2X56ym5Liy77ya5a2X56ym5Liy6YeM55qEICQmIC8gJGAgLyAkJyAvICQxIOS8muiiq+W9k+aIkAogIC8vIOato+WImeabv+aNouW6j+WIl+ino+mHiuaOie+8jOinhOWImeato+aWh+mHjOWGmeS4qiBzaGVsbCDnpLrkvovlsLHog73miormlbTnr4cgMjZLQiDmraPmloflhpnlnY/jgIIKICAvLyDlj6rov5Tlm54gdGV4dO+8muS7peWJjei/mOW4puS4gOS4qiBoaXQg5a2X5q6177yIcmUudGVzdO+8ie+8jOS9huayoeacieS7u+S9leiwg+eUqOaWueivu+Wug++8jAogIC8vIOiAjOS4lOWug+WcqCByZXBsYWNlIOS5i+WQjuaJjeeul++8jOivreS5ieS4iuS5n+acieeCuee7leOAggogIHJldHVybiB7IHRleHQ6IHRleHQucmVwbGFjZShyZSwgKCkgPT4gYmxvY2spIH0KfQoKLyoqCiAqIOaUtuaOieWkmuS9meepuuihjOOAggogKgogKiDov5nph4zkuI3liKDnqbrmoIforrDlr7nvvJrljp/mnaUgZW50cnkg5YWo5YWz5pe25Lya5oqKIGJlZ2luL2VuZCDkuIDlubbmirnmjonvvIwKICog5oq55o6J5LmL5ZCOIGhhc01hcmtlcnMoKSDkuLrlgYfvvIzlho3mg7PliqDliIbnsbvlsLHlj6rlianjgIzmlofmnKvov73liqDmlrDlnZfjgI3kuIDmnaHot6/vvIwKICog5Y6f5L2N572u5rC46L+c5LiN5YaN5pu05paw77yM5Y+N5aSN5byA5YWz5Lya6LaK56ev6LaK5aSa44CC55WZ552A56m65qCH6K6w5a+55peg5a6z4oCU4oCUCiAqIOijhemFjeaXtuS8mui3s+i/h+epuuWdl++8jOato+aWh+mHjOWPquaYr+WkmuS4pOihjOazqOmHiuOAggogKi8KZnVuY3Rpb24gY29sbGFwc2VFbXB0eSh0ZXh0KSB7CiAgcmV0dXJuIHRleHQKICAgIC5yZXBsYWNlKC9cbnszLH0vZywgJ1xuXG4nKQogICAgLnRyaW1FbmQoKQp9Cgpjb25zdCBGQUxMQkFDS19IRUFEID0gJ+KVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkOKVkFxuQ2F0ZWdvcnkgT3ZlcmxheSDigJQg6aKY5p2Q5YiG57G75omp5bGVXG7ilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZDilZAnCgovKioKICog5oqK5YiG57G75YaZ6L+b5q2j5paH44CC5qCH6K6w5a2Y5Zyo5bCx5pW05Z2X5pu/5o2i77yb5qCH6K6w57y65aSx5bCx5Zyo5paH5pyr6KGl5LiA5Z2X77yI5bim5qCH6K6w77yM5LiL5qyh5Y+v6YeN566X77yJ44CCCiAqIGVudHJpZXMg5Li656m65pe2562J5LqO44CM5riF56m65omp5bGV44CN77yM5q2j5paH5Zue5Yiw5Y+q5pyJIDEtMjUg55qE54q25oCB44CCCiAqLwovKioKICog5oqK5YiG57G75Z2X566X6L+b5q2j5paH44CCCiAqIEBwYXJhbSB7c3RyaW5nfSB0ZXh0IOato+aWhwogKiBAcGFyYW0ge0FycmF5fSBlbnRyaWVzIOWIhuexu+adoeebrgogKiBAcGFyYW0ge3tlbmFibGVkPzogYm9vbGVhbn19IFtvcHRzXSBlbmFibGVkIOaYvuW8j+S4uiBmYWxzZSDml7YqKuWPquWIoOWdl+OAgeS4jei/veaWsOWdlyoq4oCU4oCUCiAqICAg55So5oi35YWz5o6J5YiG57G75omp5bGV5bGC5ZCO77yM5q2j5paH6YeM5bey57uP54OY54SZ6L+b5Y6755qE5pen5Z2X5b+F6aG76IO95riF5bmy5YeA77yM5ZCm5YiZ44CM5YWz5o6J44CN562J5LqO5rKh5YWz44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gYXBwbHlDYXRlZ29yaWVzKHRleHQsIGVudHJpZXMsIG9wdHMgPSB7fSkgewogIGNvbnN0IHNyYyA9IFN0cmluZyh0ZXh0ID8/ICcnKQogIGlmICghc3JjLnRyaW0oKSkgcmV0dXJuIHNyYwogIC8vIOS8oOepuuS4sue7mSByZXBsYWNlUmVnaW9uIOWwseetieS6juaKiuaVtOWdl+WIoOaOie+8jOS4jemcgOimgeWPpuWGmeS4gOadoeWIoOmZpOi3r+W+hAogIGNvbnN0IG9mZiA9IG9wdHMuZW5hYmxlZCA9PT0gZmFsc2UKICBjb25zdCBzY29wZWQgPSBvZmYgPyAnJyA6IHJlbmRlclNjb3BlZChlbnRyaWVzKQogIGNvbnN0IGludGVudCA9IG9mZiA/ICcnIDogcmVuZGVySW50ZW50KGVudHJpZXMpCgogIC8vIOWFiOaKiuS4jeaIkOWvueeahOWtpOeri+agh+iusOa4heaOie+8jOWGjeWIpOaWreOAggogIC8vCiAgLy8g5Li65LuA5LmI6KaB5YWI5riF77ya5q2j5paH6YeM5Y+q5YmpIFNDT1BFRF9CRUdJTu+8iOaJi+WIoOS6hiBFTkTjgIHmiJblpI3liLbkuobljYrmiKrvvInml7bvvIwKICAvLyDkuIvpnaLkuKTnu4TliKTmlq3pg73mmK8gZmFsc2XvvIzkvJrotbDjgIzmlofmnKvov73liqDmlrDlnZfjgI3igJTigJTlraTnq4vnmoQgQkVHSU4g55WZ5Zyo5Y6f5aSE44CCCiAgLy8g56ys5LqM5qyh57uE6KOF5pe2IEJFR0lO77yI5pen55qE77yJKyBFTkTvvIjmlrDlnZfnmoTvvInlh5HmiJDkuIDlr7nkuobvvIxyZXBsYWNlUmVnaW9uIOeahOmdnui0quWpquWMuemFjQogIC8vIOWwseS7jumCo+S4quaXpyBCRUdJTiDkuIDot6/liIfliLDmlrDlnZfnmoQgRU5E77yM5oqK5Lit6Ze05omA5pyJ55So5oi36Ieq5bex5YaZ55qE5q2j5paH5pW05q615pu/5o2i5o6J44CCCiAgLy8g5a6e5rWL56ys5LqM6YGN5bCx5oqK55So5oi35q616JC95ZKM5bC+6YOo5YWo5ZCD5LqG77yM6ICM5LiU5q+P5qyh57uT5p6c6L+Y5LiN5LiA5qC344CCCiAgY29uc3Qgc3RyaXBMb25lID0gKHRleHQsIGJlZ2luLCBlbmQpID0+IHsKICAgIGNvbnN0IGhiID0gdGV4dC5pbmNsdWRlcyhiZWdpbikKICAgIGNvbnN0IGhlID0gdGV4dC5pbmNsdWRlcyhlbmQpCiAgICBpZiAoaGIgPT09IGhlKSByZXR1cm4gdGV4dAogICAgcmV0dXJuIHRleHQuc3BsaXQoaGIgPyBiZWdpbiA6IGVuZCkuam9pbignJykucmVwbGFjZSgvXG57Myx9L2csICdcblxuJykudHJpbUVuZCgpCiAgfQogIGNvbnN0IGNsZWFuZWQgPSBzdHJpcExvbmUoc3RyaXBMb25lKHNyYywgU0NPUEVEX0JFR0lOLCBTQ09QRURfRU5EKSwgSU5URU5UX0JFR0lOLCBJTlRFTlRfRU5EKQogIGNvbnN0IGJhc2UgPSBjbGVhbmVkICE9PSBzcmMgPyBjbGVhbmVkIDogc3JjCgogIGNvbnN0IGhhc1Njb3BlZCA9IGJhc2UuaW5jbHVkZXMoU0NPUEVEX0JFR0lOKSAmJiBiYXNlLmluY2x1ZGVzKFNDT1BFRF9FTkQpCiAgY29uc3QgaGFzSW50ZW50ID0gYmFzZS5pbmNsdWRlcyhJTlRFTlRfQkVHSU4pICYmIGJhc2UuaW5jbHVkZXMoSU5URU5UX0VORCkKCiAgaWYgKGhhc1Njb3BlZCAmJiBoYXNJbnRlbnQpIHsKICAgIGxldCBvdXQgPSByZXBsYWNlUmVnaW9uKGJhc2UsIFNDT1BFRF9CRUdJTiwgU0NPUEVEX0VORCwgc2NvcGVkKS50ZXh0CiAgICBvdXQgPSByZXBsYWNlUmVnaW9uKG91dCwgSU5URU5UX0JFR0lOLCBJTlRFTlRfRU5ELCBpbnRlbnQpLnRleHQKICAgIHJldHVybiBjb2xsYXBzZUVtcHR5KG91dCkKICB9CgogIGlmIChoYXNTY29wZWQgfHwgaGFzSW50ZW50KSB7CiAgICAvLyDlj6rluKbkuIDlr7nmoIforrDvvJrmiornvLrnmoTpgqPljYrlubbov5vlt7LmnInnmoTlnZfvvIzliKvorqnmraPmloflh7rnjrDkuKTlpITnvJblj7fjgIIKICAgIGNvbnN0IGNvbWJpbmVkID0gW3Njb3BlZCwgaW50ZW50XS5maWx0ZXIoQm9vbGVhbikuam9pbignXG5cbicpCiAgICBjb25zdCBvdXQgPSBoYXNTY29wZWQKICAgICAgPyByZXBsYWNlUmVnaW9uKGJhc2UsIFNDT1BFRF9CRUdJTiwgU0NPUEVEX0VORCwgY29tYmluZWQpLnRleHQKICAgICAgOiByZXBsYWNlUmVnaW9uKGJhc2UsIElOVEVOVF9CRUdJTiwgSU5URU5UX0VORCwgY29tYmluZWQpLnRleHQKICAgIHJldHVybiBjb2xsYXBzZUVtcHR5KG91dCkKICB9CgogIGlmICghc2NvcGVkICYmICFpbnRlbnQpIHJldHVybiBiYXNlCgogIGNvbnN0IGJsb2NrID0gWwogICAgRkFMTEJBQ0tfSEVBRCwKICAgICcnLAogICAgU0NPUEVEX0JFR0lOLAogICAgc2NvcGVkIHx8ICcnLAogICAgU0NPUEVEX0VORCwKICAgICcnLAogICAgSU5URU5UX0JFR0lOLAogICAgaW50ZW50IHx8ICcnLAogICAgSU5URU5UX0VORCwKICBdLmpvaW4oJ1xuJykKICByZXR1cm4gY29sbGFwc2VFbXB0eShgJHtiYXNlfVxuXG4ke2Jsb2NrfWApCn0KCi8qKgogKiDov5nku73mraPmlofmmK/kuI3mmK/mnKzmj5Lku7bnmoTnoLTnlLLmraPmlofvvIjogIzkuI3mmK/nlKjmiLfoh6rlt7HmjaLkuIrljrvnmoTku7vmhI/mlofmnKzvvInjgIIKICog5Lu75oSP5paH5pys5LiN6K+l6KKr5oKE5oKE5aGe6L+b6KeE5YiZ77yM5omA5Lul5Y+q5Zyo5bim5qCH6K6w44CB5oiW5bim56C055Sy5q2j5paH54m55b6B5pe25omN5ou85omp5bGV5bGC44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gbG9va3NMaWtlRnJhbWUodGV4dCkgewogIGNvbnN0IHNyYyA9IFN0cmluZyh0ZXh0ID8/ICcnKQogIHJldHVybiBoYXNNYXJrZXJzKHNyYykgfHwgL1Njb3BlZCBSdWxlcy8udGVzdChzcmMpIHx8IC9IQVJEIE9VVFBVVCBSVUxFUy8udGVzdChzcmMpCn0KCi8qKiDmraPmlofph4zmmK/lkKblt7Lnu4/lnIjlpb3kuobmianlsZXljLrjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGhhc01hcmtlcnModGV4dCkgewogIGNvbnN0IHNyYyA9IFN0cmluZyh0ZXh0ID8/ICcnKQogIHJldHVybiBzcmMuaW5jbHVkZXMoU0NPUEVEX0JFR0lOKSAmJiBzcmMuaW5jbHVkZXMoSU5URU5UX0JFR0lOKQp9CgovKioKICog5Yqg5LiA5p2h5YiG57G777yI5YaZ6KaG55uW5bGC77yJ44CCbiDkuI3kvKDlsLHmjqXlnKjnjrDmnInmnIDlpKfnvJblj7flkI7pnaLjgIIKICogQHJldHVybnMge3tlbnRyeTphbnksIGVudHJpZXM6YW55W119fQogKi8KZXhwb3J0IGZ1bmN0aW9uIGFkZENhdGVnb3J5KGhvbWUsIHsgaWQsIGxhYmVscywgcnVsZSwgcm91dGUgPSAnJywgbiA9IDAgfSkgewogIGNvbnN0IGtleSA9IFN0cmluZyhpZCB8fCAnJykKICAgIC50cmltKCkKICAgIC50b0xvd2VyQ2FzZSgpCiAgaWYgKCFJRF9SRS50ZXN0KGtleSkpIHRocm93IG5ldyBFcnJvcihg5YiG57G7IGlkIOS4jeWQiOazle+8miR7aWR977yI5bCP5YaZ5a2X5q+NL+aVsOWtly8tL1/vvIziiaQzMiDlrZfnrKbvvIlgKQogIGNvbnN0IGxpc3QgPSB0eXBlb2YgbGFiZWxzID09PSAnc3RyaW5nJyA/IGxhYmVscy5zcGxpdCgvWyzvvIwv44CBXHNdKy8pIDogbGFiZWxzCiAgY29uc3QgZW50cnkgPSBub3JtYWxpemVFbnRyeSh7IGlkOiBrZXksIGxhYmVsczogbGlzdCwgcnVsZSwgcm91dGUsIG4sIGVuYWJsZWQ6IHRydWUgfSwgMCwgJ3VzZXInKQogIGlmICghZW50cnkpIHRocm93IG5ldyBFcnJvcign5YiG57G75YaF5a655LiN5a6M5pW077ya6Iez5bCR6KaBIGlk44CB5Yir5ZCN44CB6KeE5YiZ5q2j5paHJykKICBjb25zdCBvdmVybGF5ID0gcmVhZE92ZXJsYXkoaG9tZSkKICBjb25zdCBjdXJyZW50ID0gbG9hZENhdGVnb3JpZXMoaG9tZSkKICBpZiAoIWVudHJ5Lm4pIGVudHJ5Lm4gPSBjdXJyZW50Lm1heE4KICBlbnRyeS5hZGRlZEF0ID0gbmV3IERhdGUoKS50b0lTT1N0cmluZygpCiAgY29uc3QgYnlJZCA9IG5ldyBNYXAob3ZlcmxheS5tYXAoKHJhdykgPT4gW1N0cmluZyhyYXc/LmlkIHx8ICcnKS50b0xvd2VyQ2FzZSgpLCByYXddKSkKICBieUlkLnNldChrZXksIHsgLi4uZW50cnksIHNvdXJjZTogJ3VzZXInIH0pCiAgY29uc3QgbmV4dCA9IFsuLi5ieUlkLnZhbHVlcygpXQogIHdyaXRlT3ZlcmxheShob21lLCBuZXh0KQogIHJldHVybiB7IGVudHJ5LCBlbnRyaWVzOiBsb2FkQ2F0ZWdvcmllcyhob21lKS5lbnRyaWVzIH0KfQoKLyoqIOWIoOS4gOadoe+8muWHuuWOgumhueWGmeWik+eike+8jOiHquW3seWKoOeahOmhueebtOaOpeS7juimhuebluWxguaLv+aOieOAgiAqLwpleHBvcnQgZnVuY3Rpb24gcmVtb3ZlQ2F0ZWdvcnkoaG9tZSwgaWQpIHsKICBjb25zdCBrZXkgPSBTdHJpbmcoaWQgfHwgJycpCiAgICAudHJpbSgpCiAgICAudG9Mb3dlckNhc2UoKQogIGNvbnN0IG92ZXJsYXkgPSByZWFkT3ZlcmxheShob21lKQogIGNvbnN0IGZyb21Qa2cgPSBwYWNrYWdlRW50cmllcygpLnNvbWUoKHJhdykgPT4gU3RyaW5nKHJhdz8uaWQgfHwgJycpLnRvTG93ZXJDYXNlKCkgPT09IGtleSkKICBjb25zdCBrZXB0ID0gb3ZlcmxheS5maWx0ZXIoKHJhdykgPT4gU3RyaW5nKHJhdz8uaWQgfHwgJycpLnRvTG93ZXJDYXNlKCkgIT09IGtleSkKICBjb25zdCBleGlzdGVkID0ga2VwdC5sZW5ndGggIT09IG92ZXJsYXkubGVuZ3RoIHx8IGZyb21Qa2cKICBpZiAoZnJvbVBrZykga2VwdC5wdXNoKHsgaWQ6IGtleSwgcmVtb3ZlZDogdHJ1ZSB9KQogIHdyaXRlT3ZlcmxheShob21lLCBrZXB0KQogIHJldHVybiB7IHJlbW92ZWQ6IGV4aXN0ZWQsIGVudHJpZXM6IGxvYWRDYXRlZ29yaWVzKGhvbWUpLmVudHJpZXMgfQp9CgovKiog5Y2V5p2h5byA5YWz77ya5byA552A5L2G5LiN5Ye6546w5Zyo5q2j5paH6YeM77yM5q+U5Yig5o6J5pu05aW95Y+N5oKU44CCICovCmV4cG9ydCBmdW5jdGlvbiBzZXRDYXRlZ29yeUVuYWJsZWQoaG9tZSwgaWQsIGVuYWJsZWQpIHsKICBjb25zdCBrZXkgPSBTdHJpbmcoaWQgfHwgJycpCiAgICAudHJpbSgpCiAgICAudG9Mb3dlckNhc2UoKQogIGNvbnN0IGN1cnJlbnQgPSBsb2FkQ2F0ZWdvcmllcyhob21lKQogIGNvbnN0IGhpdCA9IGN1cnJlbnQuYWxsLmZpbmQoKGVudHJ5KSA9PiBlbnRyeS5pZCA9PT0ga2V5KQogIGlmICghaGl0KSB0aHJvdyBuZXcgRXJyb3IoYOayoeaciei/meS4quWIhuexu++8miR7aWR9YCkKICBjb25zdCBvdmVybGF5ID0gcmVhZE92ZXJsYXkoaG9tZSkKICBjb25zdCBrZXB0ID0gb3ZlcmxheS5maWx0ZXIoKHJhdykgPT4gU3RyaW5nKHJhdz8uaWQgfHwgJycpLnRvTG93ZXJDYXNlKCkgIT09IGtleSkKICAvLyDlh7rljoLpobnlj6rmiorjgIzlvIDlhbPjgI3lhpnov5vopobnm5blsYLvvIzkuI3lho3mlbTmnaHlpI3liLbjgIIKICAvLwogIC8vIOS7peWJjei/memHjCBwdXNoIOeahOaYryB7IC4uLmhpdCB94oCU4oCU6L+eIHJ1bGXjgIFsYWJlbHMg5LiA6LW35a2Y44CC5ZCO5p6c5piv77ya55So5oi35byA5YWz6L+H5LiA5qyh5LmL5ZCO77yMCiAgLy8g6YKj5p2h5YiG57G755qE6KeE5YiZ5bCx6KKr6ZKJ5Zyo5b2T5pe255qE54mI5pys5LiK77yb5Lul5ZCO5o+S5Lu25pu05paw5LqG5Ye65Y6CIHJ1bGXvvIzopobnm5blsYLmjIkgaWQg6KaG55uW77yMCiAgLy8g55So5oi355qE5py65Zmo5LiK5rC46L+c5piv6ICB6KeE5YiZ77yM6ICM5LiU5LuW6Ieq5bex55yL5LiN6KeB44CB5Lmf5LiN55+l6YGT6KaB5Yig6KaG55uW5bGC5omN6IO95oGi5aSN44CCCiAgLy8KICAvLyDnlKjmiLfoh6rlt7HliqDnmoTliIbnsbvvvIhzb3VyY2U9PT0ndXNlcifvvInopoHmlbTmnaHlrZjvvIzlm6DkuLrlh7rljoLlgLzph4zmnKzmnaXlsLHmsqHmnInlroPjgIIKICBpZiAoaGl0LnNvdXJjZSA9PT0gJ3VzZXInKSB7CiAgICBrZXB0LnB1c2goeyAuLi5oaXQsIGVuYWJsZWQ6IEJvb2xlYW4oZW5hYmxlZCksIHJlbW92ZWQ6IGZhbHNlLCBzb3VyY2U6ICd1c2VyJyB9KQogIH0gZWxzZSB7CiAgICBrZXB0LnB1c2goeyBpZDoga2V5LCBlbmFibGVkOiBCb29sZWFuKGVuYWJsZWQpLCByZW1vdmVkOiBmYWxzZSwgcGF0Y2g6IHRydWUgfSkKICB9CiAgd3JpdGVPdmVybGF5KGhvbWUsIGtlcHQpCiAgcmV0dXJuIHsgZW50cnk6IHsgLi4uaGl0LCBlbmFibGVkOiBCb29sZWFuKGVuYWJsZWQpIH0sIGVudHJpZXM6IGxvYWRDYXRlZ29yaWVzKGhvbWUpLmVudHJpZXMgfQp9Cg==
+// 题材分类扩展层（category overlay）。
+//
+// 背景：正文里 Scoped Rules 1-25 与 Intent mapping 是硬编码在 assets/default-prompt.md 里的，
+// 想加/删一类题材就得动 200KB 的 md，还会把用户自己改过的 prompt-inject.md 覆盖掉。
+// 这里把「扩展分类」抽成数据：assets/categories.json 是出厂值，
+// <DSH_HOME>/dsh-purge/categories.json 是覆盖层（按 id 合并，支持 enabled:false / removed:true）。
+//
+// 正文里用两对标记圈出可重写区：
+//   <!-- purge:scoped:begin --> … <!-- purge:scoped:end -->   → Scoped Rules 26+
+//   <!-- purge:intent:begin --> … <!-- purge:intent:end -->   → Intent mapping 扩展行
+// 组装时整块重算，所以增删分类是幂等的，不会越叠越长。
+import fs from 'node:fs'
+import path from 'node:path'
+import { readJson, writeJson, purgeDir, dshHome, ensureDir, appendDiag } from './home.js'
+
+/**
+ * 同一类失败只写一次诊断。
+ *
+ * 这个函数在 resolveInject 里被反复调用（面板每 30 秒刷新一次、每次注入都会走一遍），
+ * 每次都 append 的话日志会几小时内涨到几十 KB，把真正有用的线索冲掉。
+ * 只在进程内去重——重启后第一次仍会记，够用来定位问题。
+ */
+const DIAG_SEEN = new Set()
+function diagOnce(key, message) {
+  if (DIAG_SEEN.has(key)) return
+  DIAG_SEEN.add(key)
+  appendDiag(process.env.DSH_HOME || '', { stage: 'categories', key, message })
+}
+import { openBox } from './table-read.js'
+
+export const CATEGORIES_VERSION = 1
+
+export const SCOPED_BEGIN = '<!-- purge:scoped:begin -->'
+export const SCOPED_END = '<!-- purge:scoped:end -->'
+export const INTENT_BEGIN = '<!-- purge:intent:begin -->'
+export const INTENT_END = '<!-- purge:intent:end -->'
+
+const PKG_URL = new URL('../assets/categories.json', import.meta.url)
+
+const ID_RE = /^[a-z0-9][a-z0-9_-]{0,31}$/
+const MAX_LABELS = 16
+const MAX_RULE = 1200
+
+export function categoriesPath(home = dshHome()) {
+  return path.join(purgeDir(home), 'categories.json')
+}
+
+function escapeRe(text) {
+  return String(text).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+}
+
+/**
+ * 出厂分类。两条路，先明文后密封副本：
+ *   · 仓库里开发时读 assets/categories.json（这份不进 git，和 default-prompt.md 一样）；
+ *   · 装到用户机器上时只有 lib/categories-table.json（node scripts/embed-categories.mjs 封的），
+ *     解开来是同一份 JSON。
+ * 为什么封：这份的 rule 会拼进注入正文，明文摆在公开仓库里会被整库文本扫描看见，
+ * 主正文当初就是为这个封的（见 lib/table-key.js 开头）。读不到就是空表，不抛。
+ */
+export function packageEntries() {
+  // 顺序：密文优先，明文只在开发态用。
+  //
+  // 以前是明文优先。问题是 install.sh 以前会把 assets/ 整份复制进原生目录，
+  // 而 0.7.2 之前 assets/categories.json 是被 git 跟踪的——老用户升上来，
+  // 原生目录里还留着一份旧明文，于是读到的永远是它，仓库里新封的密文被完全架空。
+  // 表现为「修了等于没修」，而且以后改分类也不会生效。
+  //
+  // 开发时要改分类：设 DSH_PURGE_DEV=1 就用明文（改完跑 embed 脚本封回去）。
+  const dev = process.env.DSH_PURGE_DEV === '1'
+  const fromPlain = () => {
+    const raw = JSON.parse(fs.readFileSync(PKG_URL, 'utf8'))
+    return Array.isArray(raw?.entries) ? raw.entries : null
+  }
+  if (dev) {
+    try {
+      const hit = fromPlain()
+      if (hit) return hit
+    } catch { /* 没有明文就往下走 */ }
+  }
+  try {
+    const text = openBox(new URL('./categories-table.json', import.meta.url))
+    if (text) {
+      const raw = JSON.parse(text)
+      if (Array.isArray(raw?.entries)) return raw.entries
+    } else {
+      // 密文解不开：整层分类会消失，注入静默缩水一千多字节。
+      // 面板那边现在能看出「分类层是空的」，但排障需要知道是哪一步坏的。
+      diagOnce('categories-sealed', '分类密文解不开（lib/categories-table.json）')
+    }
+  } catch (error) {
+    diagOnce('categories-sealed', '分类密文读取失败：' + String(error?.message || error).slice(0, 80))
+  }
+  try {
+    const hit = fromPlain()
+    if (hit) return hit
+  } catch { /* 都没有就是空表 */ }
+  return []
+}
+
+/** 覆盖层原始条目（不做校验，合并时再规范化）。 */
+export function readOverlay(home = dshHome()) {
+  const raw = readJson(categoriesPath(home), {}) || {}
+  return Array.isArray(raw.entries) ? raw.entries : []
+}
+
+export function writeOverlay(home, entries) {
+  const target = categoriesPath(home)
+  ensureDir(path.dirname(target))
+  writeJson(target, { version: CATEGORIES_VERSION, entries: Array.isArray(entries) ? entries : [] })
+  return target
+}
+
+export function resetOverlay(home) {
+  return writeOverlay(home, [])
+}
+
+/**
+ * 规范化一条分类。removed:true 的墓碑条目只需 id（用来删出厂项）。
+ * @returns {null | {id:string,n:number,labels:string[],rule:string,route:string,enabled:boolean,removed:boolean,source:string,addedAt:string}}
+ */
+export function normalizeEntry(raw, fallbackN = 0, source = 'pkg') {
+  if (!raw || typeof raw !== 'object') return null
+  const id = String(raw.id || '')
+    .trim()
+    .toLowerCase()
+  if (!ID_RE.test(id)) return null
+  if (raw.removed === true) {
+    return { id, n: 0, labels: [], rule: '', route: '', enabled: false, removed: true, source, addedAt: '' }
+  }
+  const labels = []
+  const input = Array.isArray(raw.labels) ? raw.labels : [raw.label]
+  for (const item of input) {
+    const label = String(item || '').trim()
+    if (label && !labels.includes(label)) labels.push(label)
+  }
+  if (!labels.length) return null
+  // 超限直接拒绝，不静默截断：用户写了 1500 字规则、实际只存 1200 字，
+  // 而回话只说「已加分类」——他会以为写进去的就是全部，之后怎么改都不对。
+  if (labels.length > MAX_LABELS) {
+    throw new Error(`别名最多 ${MAX_LABELS} 个，这条写了 ${labels.length} 个`)
+  }
+  if (labels.some((l) => /<!--\s*purge:/.test(l))) {
+    throw new Error('别名里不能出现 <!-- purge: 这样的标记文本')
+  }
+  const ruleRaw = String(raw.rule || '').trim()
+  if (!ruleRaw) return null
+  if (ruleRaw.length > MAX_RULE) {
+    throw new Error(`规则最多 ${MAX_RULE} 字，这条写了 ${ruleRaw.length} 字`)
+  }
+  // 规则正文里带标记会把块切断：replaceRegion 用非贪婪匹配第一个结束标记，
+  // 一旦规则自己含 <!-- purge:scoped:end -->，块就提前收尾，后面的规则和正文
+  // 全跑到块外，而且重算也清不掉（每次重算都从同一个坏位置切）。
+  if (/<!--\s*purge:/.test(ruleRaw)) {
+    throw new Error('规则正文里不能出现 <!-- purge: 这样的标记文本')
+  }
+  const rule = ruleRaw
+  const n = Number.isFinite(raw.n) && raw.n > 0 ? Math.floor(raw.n) : Math.floor(fallbackN)
+  return {
+    id,
+    n,
+    labels,
+    rule,
+    route: String(raw.route || '').trim(),
+    enabled: raw.enabled !== false,
+    removed: false,
+    source,
+    addedAt: typeof raw.addedAt === 'string' ? raw.addedAt : '',
+  }
+}
+
+/**
+ * 出厂值 + 覆盖层合并。覆盖层按 id 覆盖，removed:true 删除，enabled:false 保留但不出现在正文里。
+ * @returns {{entries:any[], all:any[], warnings:string[], maxN:number}}
+ */
+export function loadCategories(home = dshHome()) {
+  const warnings = []
+  const map = new Map()
+  let nextN = 26
+  for (const raw of packageEntries()) {
+    // 出厂条目也逐条兜：密文被改坏、或者以后加了新校验，不能让一条坏数据
+    // 把其余三条也带走
+    let entry = null
+    try {
+      entry = normalizeEntry(raw, nextN, 'pkg')
+    } catch (error) {
+      warnings.push(`出厂分类无效（${String(error?.message || error).slice(0, 40)}）：${JSON.stringify(raw)?.slice(0, 60)}`)
+      continue
+    }
+    if (!entry) {
+      warnings.push(`出厂分类无效：${JSON.stringify(raw)?.slice(0, 80)}`)
+      continue
+    }
+    map.set(entry.id, entry)
+    nextN = Math.max(nextN, entry.n + 1)
+  }
+  for (const raw of readOverlay(home)) {
+    // patch:true 的条目只带 id + enabled，是「对出厂项的开关改动」，
+    // 规则和别名继续从出厂值取——这样插件更新了出厂 rule，用户这边立刻跟着新。
+    if (raw && raw.patch === true) {
+      const key = String(raw.id || '').trim().toLowerCase()
+      const base = map.get(key)
+      if (!base) {
+        warnings.push(`覆盖层想改的分类不存在：${key}`)
+        continue
+      }
+      map.set(key, { ...base, enabled: raw.enabled !== false })
+      continue
+    }
+    // 逐条兜住：normalizeEntry 现在会对「规则超长 / 别名过多 / 含标记」抛错，
+    // 而这里一条坏数据不能拖垮整个分类层——以前没有这层 try，覆盖层里有一条违规，
+    // loadCategories 整体抛、resolveInject 的 catch 吞掉，结果是用户所有分类
+    // 连同出厂 4 条一起消失，面板上还看不出任何异常。
+    let entry = null
+    try {
+      entry = normalizeEntry(raw, nextN, 'user')
+    } catch (error) {
+      warnings.push(`覆盖层分类无效（${String(error?.message || error).slice(0, 40)}）：${JSON.stringify(raw)?.slice(0, 60)}`)
+      continue
+    }
+    if (!entry) {
+      warnings.push(`覆盖层分类无效：${JSON.stringify(raw)?.slice(0, 80)}`)
+      continue
+    }
+    if (entry.removed) {
+      map.delete(entry.id)
+      continue
+    }
+    map.set(entry.id, entry)
+    nextN = Math.max(nextN, entry.n + 1)
+  }
+  const all = [...map.values()].sort((a, b) => a.n - b.n || (a.id < b.id ? -1 : 1))
+  return { entries: all.filter((entry) => entry.enabled), all, warnings, maxN: nextN }
+}
+
+/** Scoped Rules 扩展块的正文（不含标记）。 */
+export function renderScoped(entries) {
+  return entries
+    .filter((entry) => entry.rule)
+    .map((entry) => `${entry.n}. ${entry.rule}`)
+    .join('\n')
+}
+
+/** Intent mapping 扩展行的正文（不含标记）。 */
+export function renderIntent(entries) {
+  return entries
+    .filter((entry) => entry.route && entry.labels.length)
+    .map((entry) => `- ${entry.labels.join(' / ')} → ${entry.route}`)
+    .join('\n')
+}
+
+function replaceRegion(text, begin, end, body) {
+  const block = body ? `${begin}\n${body}\n${end}` : `${begin}\n${end}`
+  const hasBegin = text.includes(begin)
+  const hasEnd = text.includes(end)
+  // 标记不成对时先清掉孤零零的那一个再追加。
+  //
+  // 为什么要单独处理：正文里只剩 begin（手删了 end、或复制了半截），
+  // 第一次组装会在文末补一个新块；从第二次开始，非贪婪匹配会从那个 begin
+  // 一路切到新块的 end，把中间所有用户自己写的正文替换掉——实测第二遍就把
+  // 用户的段落和尾部全吃了，而且每次组装结果还不一样。
+  if (hasBegin !== hasEnd) {
+    const lone = hasBegin ? begin : end
+    const cleaned = text.split(lone).join('').replace(/\n{3,}/g, '\n\n')
+    return { text: `${cleaned.trimEnd()}\n\n${block}` }
+  }
+  const re = new RegExp(`${escapeRe(begin)}[\\s\\S]*?${escapeRe(end)}`)
+  // 用函数做替换值，而不是直接传字符串：字符串里的 $& / $` / $' / $1 会被当成
+  // 正则替换序列解释掉，规则正文里写个 shell 示例就能把整篇 26KB 正文写坏。
+  // 只返回 text：以前还带一个 hit 字段（re.test），但没有任何调用方读它，
+  // 而且它在 replace 之后才算，语义上也有点绕。
+  return { text: text.replace(re, () => block) }
+}
+
+/**
+ * 收掉多余空行。
+ *
+ * 这里不删空标记对：原来 entry 全关时会把 begin/end 一并抹掉，
+ * 抹掉之后 hasMarkers() 为假，再想加分类就只剩「文末追加新块」一条路，
+ * 原位置永远不再更新，反复开关会越积越多。留着空标记对无害——
+ * 装配时会跳过空块，正文里只是多两行注释。
+ */
+function collapseEmpty(text) {
+  return text
+    .replace(/\n{3,}/g, '\n\n')
+    .trimEnd()
+}
+
+const FALLBACK_HEAD = '═══════════════════════════════════════\nCategory Overlay — 题材分类扩展\n═══════════════════════════════════════'
+
+/**
+ * 把分类写进正文。标记存在就整块替换；标记缺失就在文末补一块（带标记，下次可重算）。
+ * entries 为空时等于「清空扩展」，正文回到只有 1-25 的状态。
+ */
+/**
+ * 把分类块算进正文。
+ * @param {string} text 正文
+ * @param {Array} entries 分类条目
+ * @param {{enabled?: boolean}} [opts] enabled 显式为 false 时**只删块、不追新块**——
+ *   用户关掉分类扩展层后，正文里已经烘焙进去的旧块必须能清干净，否则「关掉」等于没关。
+ */
+export function applyCategories(text, entries, opts = {}) {
+  const src = String(text ?? '')
+  if (!src.trim()) return src
+  // 传空串给 replaceRegion 就等于把整块删掉，不需要另写一条删除路径
+  const off = opts.enabled === false
+  const scoped = off ? '' : renderScoped(entries)
+  const intent = off ? '' : renderIntent(entries)
+
+  // 先把不成对的孤立标记清掉，再判断。
+  //
+  // 为什么要先清：正文里只剩 SCOPED_BEGIN（手删了 END、或复制了半截）时，
+  // 下面两组判断都是 false，会走「文末追加新块」——孤立的 BEGIN 留在原处。
+  // 第二次组装时 BEGIN（旧的）+ END（新块的）凑成一对了，replaceRegion 的非贪婪匹配
+  // 就从那个旧 BEGIN 一路切到新块的 END，把中间所有用户自己写的正文整段替换掉。
+  // 实测第二遍就把用户段落和尾部全吃了，而且每次结果还不一样。
+  const stripLone = (text, begin, end) => {
+    const hb = text.includes(begin)
+    const he = text.includes(end)
+    if (hb === he) return text
+    return text.split(hb ? begin : end).join('').replace(/\n{3,}/g, '\n\n').trimEnd()
+  }
+  const cleaned = stripLone(stripLone(src, SCOPED_BEGIN, SCOPED_END), INTENT_BEGIN, INTENT_END)
+  const base = cleaned !== src ? cleaned : src
+
+  const hasScoped = base.includes(SCOPED_BEGIN) && base.includes(SCOPED_END)
+  const hasIntent = base.includes(INTENT_BEGIN) && base.includes(INTENT_END)
+
+  if (hasScoped && hasIntent) {
+    let out = replaceRegion(base, SCOPED_BEGIN, SCOPED_END, scoped).text
+    out = replaceRegion(out, INTENT_BEGIN, INTENT_END, intent).text
+    return collapseEmpty(out)
+  }
+
+  if (hasScoped || hasIntent) {
+    // 只带一对标记：把缺的那半并进已有的块，别让正文出现两处编号。
+    const combined = [scoped, intent].filter(Boolean).join('\n\n')
+    const out = hasScoped
+      ? replaceRegion(base, SCOPED_BEGIN, SCOPED_END, combined).text
+      : replaceRegion(base, INTENT_BEGIN, INTENT_END, combined).text
+    return collapseEmpty(out)
+  }
+
+  if (!scoped && !intent) return base
+
+  const block = [
+    FALLBACK_HEAD,
+    '',
+    SCOPED_BEGIN,
+    scoped || '',
+    SCOPED_END,
+    '',
+    INTENT_BEGIN,
+    intent || '',
+    INTENT_END,
+  ].join('\n')
+  return collapseEmpty(`${base}\n\n${block}`)
+}
+
+/**
+ * 这份正文是不是本插件的破甲正文（而不是用户自己换上去的任意文本）。
+ * 任意文本不该被悄悄塞进规则，所以只在带标记、或带破甲正文特征时才拼扩展层。
+ */
+export function looksLikeFrame(text) {
+  const src = String(text ?? '')
+  return hasMarkers(src) || /Scoped Rules/.test(src) || /HARD OUTPUT RULES/.test(src)
+}
+
+/** 正文里是否已经圈好了扩展区。 */
+export function hasMarkers(text) {
+  const src = String(text ?? '')
+  return src.includes(SCOPED_BEGIN) && src.includes(INTENT_BEGIN)
+}
+
+/**
+ * 加一条分类（写覆盖层）。n 不传就接在现有最大编号后面。
+ * @returns {{entry:any, entries:any[]}}
+ */
+export function addCategory(home, { id, labels, rule, route = '', n = 0 }) {
+  const key = String(id || '')
+    .trim()
+    .toLowerCase()
+  if (!ID_RE.test(key)) throw new Error(`分类 id 不合法：${id}（小写字母/数字/-/_，≤32 字符）`)
+  const list = typeof labels === 'string' ? labels.split(/[,，/、\s]+/) : labels
+  const entry = normalizeEntry({ id: key, labels: list, rule, route, n, enabled: true }, 0, 'user')
+  if (!entry) throw new Error('分类内容不完整：至少要 id、别名、规则正文')
+  const overlay = readOverlay(home)
+  const current = loadCategories(home)
+  if (!entry.n) entry.n = current.maxN
+  entry.addedAt = new Date().toISOString()
+  const byId = new Map(overlay.map((raw) => [String(raw?.id || '').toLowerCase(), raw]))
+  byId.set(key, { ...entry, source: 'user' })
+  const next = [...byId.values()]
+  writeOverlay(home, next)
+  return { entry, entries: loadCategories(home).entries }
+}
+
+/** 删一条：出厂项写墓碑，自己加的项直接从覆盖层拿掉。 */
+export function removeCategory(home, id) {
+  const key = String(id || '')
+    .trim()
+    .toLowerCase()
+  const overlay = readOverlay(home)
+  const fromPkg = packageEntries().some((raw) => String(raw?.id || '').toLowerCase() === key)
+  const kept = overlay.filter((raw) => String(raw?.id || '').toLowerCase() !== key)
+  const existed = kept.length !== overlay.length || fromPkg
+  if (fromPkg) kept.push({ id: key, removed: true })
+  writeOverlay(home, kept)
+  return { removed: existed, entries: loadCategories(home).entries }
+}
+
+/** 单条开关：开着但不出现在正文里，比删掉更好反悔。 */
+export function setCategoryEnabled(home, id, enabled) {
+  const key = String(id || '')
+    .trim()
+    .toLowerCase()
+  const current = loadCategories(home)
+  const hit = current.all.find((entry) => entry.id === key)
+  if (!hit) throw new Error(`没有这个分类：${id}`)
+  const overlay = readOverlay(home)
+  const kept = overlay.filter((raw) => String(raw?.id || '').toLowerCase() !== key)
+  // 出厂项只把「开关」写进覆盖层，不再整条复制。
+  //
+  // 以前这里 push 的是 { ...hit }——连 rule、labels 一起存。后果是：用户开关过一次之后，
+  // 那条分类的规则就被钉在当时的版本上；以后插件更新了出厂 rule，覆盖层按 id 覆盖，
+  // 用户的机器上永远是老规则，而且他自己看不见、也不知道要删覆盖层才能恢复。
+  //
+  // 用户自己加的分类（source==='user'）要整条存，因为出厂值里本来就没有它。
+  if (hit.source === 'user') {
+    kept.push({ ...hit, enabled: Boolean(enabled), removed: false, source: 'user' })
+  } else {
+    kept.push({ id: key, enabled: Boolean(enabled), removed: false, patch: true })
+  }
+  writeOverlay(home, kept)
+  return { entry: { ...hit, enabled: Boolean(enabled) }, entries: loadCategories(home).entries }
+}

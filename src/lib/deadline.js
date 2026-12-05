@@ -1,1 +1,86 @@
-LyoqCiAqIOe7neWvueaIquatouaXtumXtO+8iGRlYWRsaW5l77yJ4oCU4oCUIOWMuuWIq+S6jiB0aW1lb3V0IOeahCLnrYnlpJrkuYUi77yM6L+Z5pivIuWIsOWHoOeCueW/hemhu+e7k+adnyLjgIIKICoKICog55So6YCU77ya6ZW/5Lu75Yqh6LeR5YiG54mH44CB5aSa55uu5qCH5omr5o+P44CB5om56YeP5riy5p+T5pe277yM6ZyA6KaB5LiA5Liq5oC755qE5aKZ6ZKf5LiK6ZmQ77yMCiAqIOiAjOS4jeaYr+avj+S4quWtkOS7u+WKoeWQhOetieWQhOeahOOAguWtkOS7u+WKoeaKiiBzaWduYWwg5Lyg5LiL5Y675Y2z5Y+v6KKr57uf5LiA5Y+r5YGc44CCCiAqCiAqICAgY29uc3QgZCA9IGNyZWF0ZURlYWRsaW5lKHttczogNSAqIDYwXzAwMCwgbGFiZWw6ICdhcHBseS1hbGwnfSk7CiAqICAgYXdhaXQgZG9Xb3JrKHtzaWduYWw6IGQuc2lnbmFsfSk7CiAqICAgZC5jaGVjaygpOyAgICAgICAgICAgICAgICAgICAgIC8vIOi2heaXtuWwseaKmwogKiAgIGNvbnNvbGUubG9nKGQucmVtYWluaW5nKCkpOyAgICAvLyDliankvZnmr6vnp5IKICogICBkLmNsZWFyKCk7ICAgICAgICAgICAgICAgICAgICAgLy8g5q2j5bi457uT5p2f6KaB5riF5o6J5a6a5pe25ZmoCiAqLwppbXBvcnQgeyBzZXRUaW1lb3V0IGFzIGRlbGF5IH0gZnJvbSAnbm9kZTp0aW1lcnMvcHJvbWlzZXMnOwoKZXhwb3J0IGNsYXNzIERlYWRsaW5lRXhjZWVkZWQgZXh0ZW5kcyBFcnJvciB7CiAgY29uc3RydWN0b3IobGFiZWwsIGF0KSB7CiAgICBzdXBlcihgZGVhZGxpbmUgZXhjZWVkZWQke2xhYmVsID8gYDogJHtsYWJlbH1gIDogJyd977yI5oiq5q2iICR7bmV3IERhdGUoYXQpLnRvSVNPU3RyaW5nKCl977yJYCk7CiAgICB0aGlzLm5hbWUgPSAnRGVhZGxpbmVFeGNlZWRlZCc7CiAgICB0aGlzLmNvZGUgPSAnREVBRExJTkVfRVhDRUVERUQnOwogICAgdGhpcy5hdCA9IGF0OwogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIGNyZWF0ZURlYWRsaW5lKHsgbXMsIGF0LCBsYWJlbCA9ICcnIH0gPSB7fSkgewogIGNvbnN0IHN0YXJ0ID0gRGF0ZS5ub3coKTsKICBsZXQgYXRNczsKICBpZiAoYXQgIT0gbnVsbCkgYXRNcyA9IHR5cGVvZiBhdCA9PT0gJ251bWJlcicgPyBhdCA6IG5ldyBEYXRlKGF0KS5nZXRUaW1lKCk7CiAgZWxzZSBhdE1zID0gc3RhcnQgKyAobXMgPz8gNjBfMDAwKTsKICBpZiAoIU51bWJlci5pc0Zpbml0ZShhdE1zKSkgdGhyb3cgbmV3IFR5cGVFcnJvcignZGVhZGxpbmU6IG1zL2F0IOaXoOaViCcpOwoKICBjb25zdCBjb250cm9sbGVyID0gbmV3IEFib3J0Q29udHJvbGxlcigpOwogIGNvbnN0IGZpcmUgPSAoKSA9PiB7CiAgICBpZiAoIWNvbnRyb2xsZXIuc2lnbmFsLmFib3J0ZWQpIGNvbnRyb2xsZXIuYWJvcnQobmV3IERlYWRsaW5lRXhjZWVkZWQobGFiZWwsIGF0TXMpKTsKICB9OwogIGNvbnN0IHRpbWVyID0gc2V0VGltZW91dChmaXJlLCBNYXRoLm1heCgwLCBhdE1zIC0gRGF0ZS5ub3coKSkpOwogIHRpbWVyLnVucmVmPy4oKTsKCiAgY29uc3QgZGVhZGxpbmUgPSB7CiAgICBzaWduYWw6IGNvbnRyb2xsZXIuc2lnbmFsLAogICAgYXQ6IGF0TXMsCiAgICBzdGFydGVkQXQ6IHN0YXJ0LAogICAgbGFiZWwsCiAgICByZW1haW5pbmc6ICgpID0+IE1hdGgubWF4KDAsIGF0TXMgLSBEYXRlLm5vdygpKSwKICAgIGVsYXBzZWQ6ICgpID0+IERhdGUubm93KCkgLSBzdGFydCwKICAgIGV4cGlyZWQ6ICgpID0+IERhdGUubm93KCkgPj0gYXRNcywKICAgIGNoZWNrKCkgewogICAgICBpZiAoRGF0ZS5ub3coKSA+PSBhdE1zKSB0aHJvdyBuZXcgRGVhZGxpbmVFeGNlZWRlZChsYWJlbCwgYXRNcyk7CiAgICB9LAogICAgLyoqIOedoeWIsCBtaW4obXMsIOWJqeS9meaXtumXtCnvvJvliankvZnkuLogMCDml7bmipsgRGVhZGxpbmVFeGNlZWRlZCAqLwogICAgYXN5bmMgc2xlZXAobXMpIHsKICAgICAgZGVhZGxpbmUuY2hlY2soKTsKICAgICAgY29uc3Qgd2FpdCA9IE1hdGgubWluKG1zLCBkZWFkbGluZS5yZW1haW5pbmcoKSk7CiAgICAgIGF3YWl0IGRlbGF5KHdhaXQsIHVuZGVmaW5lZCwgeyBzaWduYWw6IGNvbnRyb2xsZXIuc2lnbmFsIH0pLmNhdGNoKChlKSA9PiB7CiAgICAgICAgaWYgKGNvbnRyb2xsZXIuc2lnbmFsLmFib3J0ZWQpIHRocm93IG5ldyBEZWFkbGluZUV4Y2VlZGVkKGxhYmVsLCBhdE1zKTsKICAgICAgICB0aHJvdyBlOwogICAgICB9KTsKICAgICAgZGVhZGxpbmUuY2hlY2soKTsKICAgIH0sCiAgICAvKiog5oqK5aSW6YOoIEFib3J0U2lnbmFsIOS4jiBkZWFkbGluZSDlkIjlubbmiJDkuIDkuKogKi8KICAgIGxpbmsoc2lnbmFsKSB7CiAgICAgIGlmICghc2lnbmFsKSByZXR1cm4gY29udHJvbGxlci5zaWduYWw7CiAgICAgIGNvbnN0IG1lcmdlZCA9IG5ldyBBYm9ydENvbnRyb2xsZXIoKTsKICAgICAgY29uc3Qgb25BYm9ydCA9IChzKSA9PiAoKSA9PiB7IGlmICghbWVyZ2VkLnNpZ25hbC5hYm9ydGVkKSBtZXJnZWQuYWJvcnQocy5yZWFzb24pOyB9OwogICAgICBpZiAoc2lnbmFsLmFib3J0ZWQpIG1lcmdlZC5hYm9ydChzaWduYWwucmVhc29uKTsKICAgICAgZWxzZSBzaWduYWwuYWRkRXZlbnRMaXN0ZW5lcignYWJvcnQnLCBvbkFib3J0KHNpZ25hbCksIHsgb25jZTogdHJ1ZSB9KTsKICAgICAgY29udHJvbGxlci5zaWduYWwuYWRkRXZlbnRMaXN0ZW5lcignYWJvcnQnLCBvbkFib3J0KGNvbnRyb2xsZXIuc2lnbmFsKSwgeyBvbmNlOiB0cnVlIH0pOwogICAgICByZXR1cm4gbWVyZ2VkLnNpZ25hbDsKICAgIH0sCiAgICBjbGVhcigpIHsgY2xlYXJUaW1lb3V0KHRpbWVyKTsgfSwKICB9OwogIHJldHVybiBkZWFkbGluZTsKfQoKLyoqIOe7meW3suaciSBwcm9taXNlIOWll+S4gOWxguaIquatou+8muWIsOeCuSByZWplY3TvvIzljp8gcHJvbWlzZSDnu6fnu63ot5HkvYbnu5PmnpzooqvkuKLlvIMgKi8KZXhwb3J0IGZ1bmN0aW9uIHJhY2VEZWFkbGluZShwcm9taXNlLCBkZWFkbGluZSkgewogIGlmICghZGVhZGxpbmUpIHJldHVybiBwcm9taXNlOwogIGlmIChkZWFkbGluZS5leHBpcmVkKCkpIHJldHVybiBQcm9taXNlLnJlamVjdChuZXcgRGVhZGxpbmVFeGNlZWRlZChkZWFkbGluZS5sYWJlbCwgZGVhZGxpbmUuYXQpKTsKICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUsIHJlamVjdCkgPT4gewogICAgY29uc3Qgb25BYm9ydCA9ICgpID0+IHJlamVjdChuZXcgRGVhZGxpbmVFeGNlZWRlZChkZWFkbGluZS5sYWJlbCwgZGVhZGxpbmUuYXQpKTsKICAgIGRlYWRsaW5lLnNpZ25hbC5hZGRFdmVudExpc3RlbmVyKCdhYm9ydCcsIG9uQWJvcnQsIHsgb25jZTogdHJ1ZSB9KTsKICAgIHByb21pc2UudGhlbigKICAgICAgKHYpID0+IHsgZGVhZGxpbmUuc2lnbmFsLnJlbW92ZUV2ZW50TGlzdGVuZXIoJ2Fib3J0Jywgb25BYm9ydCk7IHJlc29sdmUodik7IH0sCiAgICAgIChlKSA9PiB7IGRlYWRsaW5lLnNpZ25hbC5yZW1vdmVFdmVudExpc3RlbmVyKCdhYm9ydCcsIG9uQWJvcnQpOyByZWplY3QoZSk7IH0sCiAgICApOwogIH0pOwp9
+/**
+ * 绝对截止时间（deadline）—— 区别于 timeout 的"等多久"，这是"到几点必须结束"。
+ *
+ * 用途：长任务跑分片、多目标扫描、批量渲染时，需要一个总的墙钟上限，
+ * 而不是每个子任务各等各的。子任务把 signal 传下去即可被统一叫停。
+ *
+ *   const d = createDeadline({ms: 5 * 60_000, label: 'apply-all'});
+ *   await doWork({signal: d.signal});
+ *   d.check();                     // 超时就抛
+ *   console.log(d.remaining());    // 剩余毫秒
+ *   d.clear();                     // 正常结束要清掉定时器
+ */
+import { setTimeout as delay } from 'node:timers/promises';
+
+export class DeadlineExceeded extends Error {
+  constructor(label, at) {
+    super(`deadline exceeded${label ? `: ${label}` : ''}（截止 ${new Date(at).toISOString()}）`);
+    this.name = 'DeadlineExceeded';
+    this.code = 'DEADLINE_EXCEEDED';
+    this.at = at;
+  }
+}
+
+export function createDeadline({ ms, at, label = '' } = {}) {
+  const start = Date.now();
+  let atMs;
+  if (at != null) atMs = typeof at === 'number' ? at : new Date(at).getTime();
+  else atMs = start + (ms ?? 60_000);
+  if (!Number.isFinite(atMs)) throw new TypeError('deadline: ms/at 无效');
+
+  const controller = new AbortController();
+  const fire = () => {
+    if (!controller.signal.aborted) controller.abort(new DeadlineExceeded(label, atMs));
+  };
+  const timer = setTimeout(fire, Math.max(0, atMs - Date.now()));
+  timer.unref?.();
+
+  const deadline = {
+    signal: controller.signal,
+    at: atMs,
+    startedAt: start,
+    label,
+    remaining: () => Math.max(0, atMs - Date.now()),
+    elapsed: () => Date.now() - start,
+    expired: () => Date.now() >= atMs,
+    check() {
+      if (Date.now() >= atMs) throw new DeadlineExceeded(label, atMs);
+    },
+    /** 睡到 min(ms, 剩余时间)；剩余为 0 时抛 DeadlineExceeded */
+    async sleep(ms) {
+      deadline.check();
+      const wait = Math.min(ms, deadline.remaining());
+      await delay(wait, undefined, { signal: controller.signal }).catch((e) => {
+        if (controller.signal.aborted) throw new DeadlineExceeded(label, atMs);
+        throw e;
+      });
+      deadline.check();
+    },
+    /** 把外部 AbortSignal 与 deadline 合并成一个 */
+    link(signal) {
+      if (!signal) return controller.signal;
+      const merged = new AbortController();
+      const onAbort = (s) => () => { if (!merged.signal.aborted) merged.abort(s.reason); };
+      if (signal.aborted) merged.abort(signal.reason);
+      else signal.addEventListener('abort', onAbort(signal), { once: true });
+      controller.signal.addEventListener('abort', onAbort(controller.signal), { once: true });
+      return merged.signal;
+    },
+    clear() { clearTimeout(timer); },
+  };
+  return deadline;
+}
+
+/** 给已有 promise 套一层截止：到点 reject，原 promise 继续跑但结果被丢弃 */
+export function raceDeadline(promise, deadline) {
+  if (!deadline) return promise;
+  if (deadline.expired()) return Promise.reject(new DeadlineExceeded(deadline.label, deadline.at));
+  return new Promise((resolve, reject) => {
+    const onAbort = () => reject(new DeadlineExceeded(deadline.label, deadline.at));
+    deadline.signal.addEventListener('abort', onAbort, { once: true });
+    promise.then(
+      (v) => { deadline.signal.removeEventListener('abort', onAbort); resolve(v); },
+      (e) => { deadline.signal.removeEventListener('abort', onAbort); reject(e); },
+    );
+  });
+}

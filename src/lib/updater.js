@@ -1,1 +1,139 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovKioKICogdXBkYXRlLWFwcGx5IOKAlOKAlCDnoLTnlLLnmoTmm7TmlrDmiafooYzlmajvvIjlj6rkuIvovb0gKyDmoKHpqozvvIzkuI3mm7/nlKjmiLfot5Hlronoo4XvvInjgIIKICoKICog5Li65LuA5LmI5LiN5Zyo5ZCO5Y+w55u05o6l5Y2H57qn6Ieq5bex77ya5a6J6KOF5Zmo5Lya5bCx5Zyw5pu/5o2i5q2j5Zyo6L+Q6KGM55qE6YKj5qO15qCR77yMCiAqIOS4remAlOWksei0peWwseaYr+OAjOijheS4gOWNiuOAje+8iOi/meWRqOW3sue7j+i4qei/h+S4pOasoe+8ieOAguaJgOS7pei/memHjOeahOi+ueeVjOaYr++8mgogKiAgIOS4i+i9veWIsCAkRFNIX0hPTUUvZHNoLWdvL3VwZGF0ZXMvaW5zdGFsbC08dmVyPi5zaCDihpIg5qCh6aqMIHNoYTI1NiDihpIg5omT5Y2w5LiA5p2h5ZG95Luk44CCCiAqIOeUqOaIt+iHquW3seaJp+ihjOmCo+adoeWRveS7pO+8jOWksei0peWPr+Wbnua7mu+8iHZlcnNpb25zLyDph4zov5jmnInml6fniYjvvInjgIIKICoKICog55So5rOV77yaCiAqICAgbm9kZSBsaWIvdXBkYXRlci5qcyAtLWNoZWNrICAgICAgIyDlj6rnnIvmnInmsqHmnInmlrDniYjmnKwKICogICBub2RlIGxpYi91cGRhdGVyLmpzIC0tZG93bmxvYWQgICAjIOS4i+i9vSArIOagoemqjO+8jOe7meWHuuaJp+ihjOWRveS7pAogKiAgIG5vZGUgbGliL3VwZGF0ZXIuanMgLS1kb3dubG9hZCAtLWZvcmNlICAgIyDmnInmm7TmlrDkuZ/ph43mlrDkuIsKICoKICog6ZWc5YOP6aG65bqP77yaZ2l0aHViIOKGkiBnaHByb3h5IOKGkiBnaGZhc3TvvJvku7vkuIDmiJDlip/ljbPlgZzvvIzlhajpg6jlpLHotKXnu5nlh7ogUmVsZWFzZSDpobXjgIIKICovCmltcG9ydCB7IGNyZWF0ZUhhc2ggfSBmcm9tICdub2RlOmNyeXB0bycKaW1wb3J0IHsgbWtkaXJTeW5jLCB3cml0ZUZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgZGlybmFtZSwgam9pbiB9IGZyb20gJ25vZGU6cGF0aCcKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJwoKaW1wb3J0IHsgY2hlY2tPbmxpbmVWZXJzaW9uIH0gZnJvbSAnLi9wYW5lbC91cGRhdGUtY2hlY2suanMnCmltcG9ydCB7IFJPT1QsIGN1cnJlbnRWZXJzaW9uIH0gZnJvbSAnLi9idWlsZGluZm8uanMnCgpjb25zdCBIRVJFID0gZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpCmNvbnN0IFJFUE8gPSAnbGluZ3NtYWxsY29kZS9kc2hnby1wdXJnZScKY29uc3QgTUlSUk9SUyA9IFsKICBgaHR0cHM6Ly9naXRodWIuY29tLyR7UkVQT30vcmVsZWFzZXMvZG93bmxvYWRgLAogIGBodHRwczovL2docHJveHkubmV0L2h0dHBzOi8vZ2l0aHViLmNvbS8ke1JFUE99L3JlbGVhc2VzL2Rvd25sb2FkYCwKICBgaHR0cHM6Ly9naGZhc3QudG9wL2h0dHBzOi8vZ2l0aHViLmNvbS8ke1JFUE99L3JlbGVhc2VzL2Rvd25sb2FkYCwKXQpjb25zdCBUSU1FT1VUX01TID0gMTIwXzAwMAoKZnVuY3Rpb24gbG9jYWxWZXJzaW9uKCkgewogIHRyeSB7CiAgICByZXR1cm4gY3VycmVudFZlcnNpb24oKSB8fCAndW5rbm93bicKICB9IGNhdGNoIHsKICAgIHJldHVybiAndW5rbm93bicKICB9Cn0KCmZ1bmN0aW9uIG91dERpcigpIHsKICBjb25zdCBob21lID0gcHJvY2Vzcy5lbnYuRFNIX0hPTUUgfHwgam9pbihwcm9jZXNzLmVudi5IT01FIHx8ICcvcm9vdCcsICcuZHNoJykKICByZXR1cm4gam9pbihob21lLCAnZHNoLWdvJywgJ3VwZGF0ZXMnKQp9Cgphc3luYyBmdW5jdGlvbiBmZXRjaFRleHQodXJsKSB7CiAgY29uc3QgY3RsID0gbmV3IEFib3J0Q29udHJvbGxlcigpCiAgY29uc3QgdGltZXIgPSBzZXRUaW1lb3V0KCgpID0+IGN0bC5hYm9ydCgpLCBUSU1FT1VUX01TKQogIHRyeSB7CiAgICBjb25zdCByZXMgPSBhd2FpdCBmZXRjaCh1cmwsIHsgc2lnbmFsOiBjdGwuc2lnbmFsLCBjYWNoZTogJ25vLXN0b3JlJyB9KQogICAgaWYgKCFyZXMub2spIHRocm93IG5ldyBFcnJvcihgSFRUUCAke3Jlcy5zdGF0dXN9YCkKICAgIHJldHVybiBhd2FpdCByZXMudGV4dCgpCiAgfSBmaW5hbGx5IHsKICAgIGNsZWFyVGltZW91dCh0aW1lcikKICB9Cn0KCi8qKiDkuIvovb0gaW5zdGFsbC5zaO+8mui/lOWbniB7IHBhdGgsIHNoYTI1NiwgbWlycm9yIH0g5oiW5oqb5Ye65pyA5ZCO5LiA5aSE6ZSZ6K+v44CCICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBkb3dubG9hZEluc3RhbGxlcih2ZXJzaW9uKSB7CiAgY29uc3QgZGlyID0gb3V0RGlyKCkKICBta2RpclN5bmMoZGlyLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KQogIGNvbnN0IGRlc3QgPSBqb2luKGRpciwgYGluc3RhbGwtJHt2ZXJzaW9ufS5zaGApCgogIGxldCBzdW1zID0gJycKICBsZXQgbGFzdEVyciA9IG51bGwKICBmb3IgKGNvbnN0IG0gb2YgTUlSUk9SUykgewogICAgdHJ5IHsKICAgICAgc3VtcyA9IGF3YWl0IGZldGNoVGV4dChgJHttfS92JHt2ZXJzaW9ufS9TSEEyNTZTVU1TYCkKICAgICAgaWYgKHN1bXMuaW5jbHVkZXMoJ2luc3RhbGwuc2gnKSkgYnJlYWsKICAgIH0gY2F0Y2ggKGVycikgewogICAgICBsYXN0RXJyID0gZXJyCiAgICB9CiAgfQogIGNvbnN0IHdhbnQgPSAvXihbMC05YS1mXXs2NH0pXHMraW5zdGFsbFwuc2gvbS5leGVjKHN1bXMpPy5bMV0gfHwgJycKCiAgZm9yIChjb25zdCBtIG9mIE1JUlJPUlMpIHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IGJvZHkgPSBhd2FpdCBmZXRjaFRleHQoYCR7bX0vdiR7dmVyc2lvbn0vaW5zdGFsbC5zaGApCiAgICAgIGlmICghYm9keS5zdGFydHNXaXRoKCcjIScpKSB0aHJvdyBuZXcgRXJyb3IoJ+mVnOWDj+i/lOWbnueahOS4jeaYr+iEmuacrO+8iOWPr+iDveaYryBIVE1MIOmUmeivr+mhte+8iScpCiAgICAgIGNvbnN0IGdvdCA9IGNyZWF0ZUhhc2goJ3NoYTI1NicpLnVwZGF0ZShib2R5KS5kaWdlc3QoJ2hleCcpCiAgICAgIGlmICh3YW50ICYmIGdvdCAhPT0gd2FudCkgdGhyb3cgbmV3IEVycm9yKGBzaGEyNTYg5LiN5Yy56YWN77yI5pyf5pybICR7d2FudC5zbGljZSgwLCAxMil94oCm77yM5a6e6ZmFICR7Z290LnNsaWNlKDAsIDEyKX3igKbvvIlgKQogICAgICB3cml0ZUZpbGVTeW5jKGRlc3QsIGJvZHksIHsgbW9kZTogMG83NTUgfSkKICAgICAgcmV0dXJuIHsgcGF0aDogZGVzdCwgc2hhMjU2OiBnb3QsIG1pcnJvcjogbSwgdmVyaWZpZWQ6IEJvb2xlYW4od2FudCkgfQogICAgfSBjYXRjaCAoZXJyKSB7CiAgICAgIGxhc3RFcnIgPSBlcnIKICAgIH0KICB9CiAgY29uc3QgZSA9IG5ldyBFcnJvcihg5omA5pyJ6ZWc5YOP6YO95aSx6LSl77yaJHtsYXN0RXJyPy5tZXNzYWdlIHx8ICd1bmtub3duJ31gKQogIGUucmVsZWFzZVBhZ2UgPSBgaHR0cHM6Ly9naXRodWIuY29tLyR7UkVQT30vcmVsZWFzZXMvbGF0ZXN0YAogIHRocm93IGUKfQoKYXN5bmMgZnVuY3Rpb24gbWFpbigpIHsKICBjb25zdCBhcmd2ID0gcHJvY2Vzcy5hcmd2LnNsaWNlKDIpCiAgY29uc3Qgd2FudERvd25sb2FkID0gYXJndi5pbmNsdWRlcygnLS1kb3dubG9hZCcpCiAgY29uc3QgY3VyID0gbG9jYWxWZXJzaW9uKCkKCiAgY29uc3Qgb25saW5lID0gYXdhaXQgY2hlY2tPbmxpbmVWZXJzaW9uKHsgZm9yY2U6IHRydWUgfSkKICBpZiAoIW9ubGluZT8ub2spIHsKICAgIGNvbnNvbGUubG9nKGDmo4Dmn6XlpLHotKXvvJoke29ubGluZT8uZXJyb3IgfHwgJ3Vua25vd24nfWApCiAgICBjb25zb2xlLmxvZyhg5Y+v5omL5Yqo5omT5byA77yaaHR0cHM6Ly9naXRodWIuY29tLyR7UkVQT30vcmVsZWFzZXMvbGF0ZXN0YCkKICAgIHJldHVybiAyCiAgfQogIGNvbnNvbGUubG9nKGDmnKzlnLAgJHtjdXJ9IMK3IOe6v+S4iiAke29ubGluZS5yZW1vdGV9YCkKCiAgY29uc3QgbmV3ZXIgPSBvbmxpbmUucmVtb3RlICYmIG9ubGluZS5yZW1vdGUgIT09IGN1cgogIGlmICghd2FudERvd25sb2FkKSB7CiAgICBpZiAoIW5ld2VyKSBjb25zb2xlLmxvZygn5bey5piv5pyA5paw77yM5peg6ZyA5pu05pawJykKICAgIGVsc2UgY29uc29sZS5sb2coYOacieaWsOeJiOacrO+8mm5vZGUgbGliL3VwZGF0ZXIuanMgLS1kb3dubG9hZGApCiAgICByZXR1cm4gMAogIH0KICBpZiAoIW5ld2VyICYmICFhcmd2LmluY2x1ZGVzKCctLWZvcmNlJykpIHsKICAgIGNvbnNvbGUubG9nKCflt7LmmK/mnIDmlrDvvJvopoHnlKjnur/kuIrlkIzniYjopobnm5bmnKzmnLrliqAgLS1mb3JjZScpCiAgICByZXR1cm4gMAogIH0KCiAgdHJ5IHsKICAgIGNvbnN0IHIgPSBhd2FpdCBkb3dubG9hZEluc3RhbGxlcihvbmxpbmUucmVtb3RlIHx8IGN1cikKICAgIGNvbnNvbGUubG9nKGDlt7LkuIvovb3vvJoke3IucGF0aH1gKQogICAgY29uc29sZS5sb2coYHNoYTI1Nu+8miR7ci5zaGEyNTZ9JHtyLnZlcmlmaWVkID8gJ++8iOS4jiBTSEEyNTZTVU1TIOS4gOiHtO+8iScgOiAn77yI57q/5LiK5pyq5o+Q5L6bIFNIQTI1NlNVTVPvvIzku4XmnKzlnLDorqHnrpfvvIknfWApCiAgICBjb25zb2xlLmxvZygnJykKICAgIGNvbnNvbGUubG9nKCfkuIvkuIDmraXvvIjlnKjnu4jnq6/ph4zot5HvvInvvJonKQogICAgY29uc29sZS5sb2coYCAgYmFzaCAke3IucGF0aH1gKQogICAgY29uc29sZS5sb2coJ+ijheWujOWujOWFqOmAgOWHuiBkc2gtZ28g5YaN5omT5byA44CC5Zue5rua77yaYmFzaCBpbnN0YWxsLnNoIC0tcm9sbGJhY2sgPOaXp+eJiOacrD4nKQogICAgcmV0dXJuIDAKICB9IGNhdGNoIChlcnIpIHsKICAgIGNvbnNvbGUubG9nKGDkuIvovb3lpLHotKXvvJoke2Vyci5tZXNzYWdlfWApCiAgICBpZiAoZXJyLnJlbGVhc2VQYWdlKSBjb25zb2xlLmxvZyhg5omL5Yqo5Zyw5Z2A77yaJHtlcnIucmVsZWFzZVBhZ2V9YCkKICAgIHJldHVybiAyCiAgfQp9CgppZiAoaW1wb3J0Lm1ldGEudXJsID09PSBgZmlsZTovLyR7cHJvY2Vzcy5hcmd2WzFdfWAgfHwgcHJvY2Vzcy5hcmd2WzFdPy5lbmRzV2l0aCgndXBkYXRlLWFwcGx5LmpzJykpIHsKICBtYWluKCkudGhlbigoY29kZSkgPT4gcHJvY2Vzcy5leGl0KGNvZGUgPz8gMCkpLmNhdGNoKChlcnIpID0+IHsKICAgIGNvbnNvbGUuZXJyb3IoZXJyPy5tZXNzYWdlIHx8IGVycikKICAgIHByb2Nlc3MuZXhpdCgxKQogIH0pCn0=
+#!/usr/bin/env node
+/**
+ * update-apply —— 破甲的更新执行器（只下载 + 校验，不替用户跑安装）。
+ *
+ * 为什么不在后台直接升级自己：安装器会就地替换正在运行的那棵树，
+ * 中途失败就是「装一半」（这周已经踩过两次）。所以这里的边界是：
+ *   下载到 $DSH_HOME/dsh-go/updates/install-<ver>.sh → 校验 sha256 → 打印一条命令。
+ * 用户自己执行那条命令，失败可回滚（versions/ 里还有旧版）。
+ *
+ * 用法：
+ *   node lib/updater.js --check      # 只看有没有新版本
+ *   node lib/updater.js --download   # 下载 + 校验，给出执行命令
+ *   node lib/updater.js --download --force   # 有更新也重新下
+ *
+ * 镜像顺序：github → ghproxy → ghfast；任一成功即停，全部失败给出 Release 页。
+ */
+import { createHash } from 'node:crypto'
+import { mkdirSync, writeFileSync } from 'node:fs'
+import { dirname, join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+import { checkOnlineVersion } from './panel/update-check.js'
+import { ROOT, currentVersion } from './buildinfo.js'
+
+const HERE = dirname(fileURLToPath(import.meta.url))
+const REPO = 'lingsmallcode/dshgo-purge'
+const MIRRORS = [
+  `https://github.com/${REPO}/releases/download`,
+  `https://ghproxy.net/https://github.com/${REPO}/releases/download`,
+  `https://ghfast.top/https://github.com/${REPO}/releases/download`,
+]
+const TIMEOUT_MS = 120_000
+
+function localVersion() {
+  try {
+    return currentVersion() || 'unknown'
+  } catch {
+    return 'unknown'
+  }
+}
+
+function outDir() {
+  const home = process.env.DSH_HOME || join(process.env.HOME || '/root', '.dsh')
+  return join(home, 'dsh-go', 'updates')
+}
+
+async function fetchText(url) {
+  const ctl = new AbortController()
+  const timer = setTimeout(() => ctl.abort(), TIMEOUT_MS)
+  try {
+    const res = await fetch(url, { signal: ctl.signal, cache: 'no-store' })
+    if (!res.ok) throw new Error(`HTTP ${res.status}`)
+    return await res.text()
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
+/** 下载 install.sh：返回 { path, sha256, mirror } 或抛出最后一处错误。 */
+export async function downloadInstaller(version) {
+  const dir = outDir()
+  mkdirSync(dir, { recursive: true })
+  const dest = join(dir, `install-${version}.sh`)
+
+  let sums = ''
+  let lastErr = null
+  for (const m of MIRRORS) {
+    try {
+      sums = await fetchText(`${m}/v${version}/SHA256SUMS`)
+      if (sums.includes('install.sh')) break
+    } catch (err) {
+      lastErr = err
+    }
+  }
+  const want = /^([0-9a-f]{64})\s+install\.sh/m.exec(sums)?.[1] || ''
+
+  for (const m of MIRRORS) {
+    try {
+      const body = await fetchText(`${m}/v${version}/install.sh`)
+      if (!body.startsWith('#!')) throw new Error('镜像返回的不是脚本（可能是 HTML 错误页）')
+      const got = createHash('sha256').update(body).digest('hex')
+      if (want && got !== want) throw new Error(`sha256 不匹配（期望 ${want.slice(0, 12)}…，实际 ${got.slice(0, 12)}…）`)
+      writeFileSync(dest, body, { mode: 0o755 })
+      return { path: dest, sha256: got, mirror: m, verified: Boolean(want) }
+    } catch (err) {
+      lastErr = err
+    }
+  }
+  const e = new Error(`所有镜像都失败：${lastErr?.message || 'unknown'}`)
+  e.releasePage = `https://github.com/${REPO}/releases/latest`
+  throw e
+}
+
+async function main() {
+  const argv = process.argv.slice(2)
+  const wantDownload = argv.includes('--download')
+  const cur = localVersion()
+
+  const online = await checkOnlineVersion({ force: true })
+  if (!online?.ok) {
+    console.log(`检查失败：${online?.error || 'unknown'}`)
+    console.log(`可手动打开：https://github.com/${REPO}/releases/latest`)
+    return 2
+  }
+  console.log(`本地 ${cur} · 线上 ${online.remote}`)
+
+  const newer = online.remote && online.remote !== cur
+  if (!wantDownload) {
+    if (!newer) console.log('已是最新，无需更新')
+    else console.log(`有新版本：node lib/updater.js --download`)
+    return 0
+  }
+  if (!newer && !argv.includes('--force')) {
+    console.log('已是最新；要用线上同版覆盖本机加 --force')
+    return 0
+  }
+
+  try {
+    const r = await downloadInstaller(online.remote || cur)
+    console.log(`已下载：${r.path}`)
+    console.log(`sha256：${r.sha256}${r.verified ? '（与 SHA256SUMS 一致）' : '（线上未提供 SHA256SUMS，仅本地计算）'}`)
+    console.log('')
+    console.log('下一步（在终端里跑）：')
+    console.log(`  bash ${r.path}`)
+    console.log('装完完全退出 dsh-go 再打开。回滚：bash install.sh --rollback <旧版本>')
+    return 0
+  } catch (err) {
+    console.log(`下载失败：${err.message}`)
+    if (err.releasePage) console.log(`手动地址：${err.releasePage}`)
+    return 2
+  }
+}
+
+if (import.meta.url === `file://${process.argv[1]}` || process.argv[1]?.endsWith('update-apply.js')) {
+  main().then((code) => process.exit(code ?? 0)).catch((err) => {
+    console.error(err?.message || err)
+    process.exit(1)
+  })
+}

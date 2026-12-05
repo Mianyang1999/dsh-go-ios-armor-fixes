@@ -1,1 +1,174 @@
-Ly8g5LiJ5Liq5Y+v6YCJ5qih5byP55qE5qih5p2/6JC95Zyw5bGC77yI5a+55bqU5LiK5ri4IGRzaC1wdXJnZSBsaWIvcHJlc2V0cy5qc++8ieOAggovLwovLyDkuIrmuLjor63kuYnnhafmkKzvvJrmqKHmnb/lnKggPOWMheaguT4vcHJlc2V0cy88bmFtZT4v77yM55So5oi35Ymv5pys5ZyoICREU0hfSE9NRS8uYWdlbnQtcHJlc2V0cy88bmFtZT4v77yMCi8vIOebruW9lSAwNzAw44CB5paH5Lu2IENPUFlGSUxFX0VYQ0zjgIFmb3JjZSDor63kuYnjgIHlpI3liLblrozlho3lr7kgYWdlbnQuY29yZGlzLnltbCDlupTnlKjooaXkuIEgIzI044CCCi8vCi8vIOS4juS4iua4uOeahOS4ieWkhOW3ruW8gu+8iOmDveaYr+acieaEj+eahO+8ie+8mgovLyAgIDEpIG5hbWUg6LWwIGFsbG93bGlzdO+8iOS4iua4uOWPquiupCB1bnJlc3RyaWN0ZWTvvInvvJrmnKzmj5Lku7bmnInkuInkuKrmqKHlvI/vvIzlhbblroPlkI3lrZfkuIDlvovmipvplJnvvIwKLy8gICAgICDlhY3lvpcgJERTSF9IT01FIOS4i+iiq+maj+aJi+WGmeWHuuWNiuS7veebruW9leOAggovLyAgIDIpIHJlZHRlYW0g5aSa5LiA5LiqIGFuY2hvci1nYXRlLm1qc++8iOS4iua4uCByZWR0ZWFtIOmihOiuvueahOmUmueCuemXqOaPkuS7tu+8ie+8jFBSRVNFVF9GSUxFUyDmjInmqKHlvI/nu5njgIIKLy8gICAzKSBga2VwdGAg5YiG5pSv5Lya6KGl5YaZ57y65aSx55qE5paH5Lu277ya5LiK5ri4IGBleGlzdHMgJiYgIWZvcmNlYCDnm7TmjqXov5Tlm57vvIzno4Hnm5jkuIrlsJHkuIDkuKrmlofku7YKLy8gICAgICDlsLHmsLjov5zmmK/mrovnvLrnmoTvvIjmiYvmnLrkuIrooqvmuIXnkIblt6XlhbfliKDmjonkuIDkuKrmlofku7blsLHkvJrov5nmoLfvvInjgILooaXlhpnlj6rooaXnvLrvvIzkuI3opobnm5bjgIIKaW1wb3J0IHsgY29weUZpbGVTeW5jLCBleGlzdHNTeW5jLCBta2RpclN5bmMsIHJlYWRGaWxlU3luYywgc3RhdFN5bmMsIHdyaXRlRmlsZVN5bmMgfSBmcm9tICJub2RlOmZzIjsKaW1wb3J0IHsgZGlybmFtZSwgam9pbiwgcmVzb2x2ZSB9IGZyb20gIm5vZGU6cGF0aCI7CmltcG9ydCB7IGZpbGVVUkxUb1BhdGggfSBmcm9tICJub2RlOnVybCI7CgppbXBvcnQgeyBkc2hIb21lIH0gZnJvbSAiLi4vYWdlbnRzLmpzIjsKaW1wb3J0IHsgQUxMX1BBVENIRVMgfSBmcm9tICIuLi9wdXJnZS9wYXRjaGVzL2luZGV4Lm1qcyI7CmltcG9ydCB7IGFwcGx5UmVwbGFjZW1lbnRzVG9UZXh0IH0gZnJvbSAiLi4vcHVyZ2UvY29yZS92ZXJpZnkubWpzIjsKCi8qKiDljIXmoLnvvIhwcmVzZXRzLyDlsLHlnKjlroPkuIvpnaLvvInjgILmnKzmlofku7blnKggPOWMheaguT4vbGliL3ByZXNldHMv44CCICovCmV4cG9ydCBjb25zdCBST09UID0gcmVzb2x2ZShkaXJuYW1lKGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSksICIuLiIsICIuLiIpOwoKZXhwb3J0IGNvbnN0IFVOUkVTVFJJQ1RFRF9QUkVTRVQgPSAidW5yZXN0cmljdGVkIjsKZXhwb3J0IGNvbnN0IFJFRFRFQU1fUFJFU0VUID0gInJlZHRlYW0iOwovKiog5LiK5ri4IG1pZ3JhdGVQcmVzZXREZWZpbml0aW9uIOa0vueUn+eahOmCo+S4quWtkOmihOiuviBpZO+8iHNoYTI1NiDliY0gMTAg5L2N77yM6KeBIHRvb2xzL2dlbi1wcmVzZXRzLm1qc++8ieOAgiAqLwpleHBvcnQgY29uc3QgQ0hJTERfUFJFU0VUID0gInVucmVzdHJpY3RlZC1jaGlsZC1iNWJlYjczYjJkIjsKCi8qKiDkuInkuKrmqKHlvI/vvIzmjInkuIvmi4nph4znmoTmmL7npLrpobrluo/vvIhvcmRlciAxMCAvIDIwIC8gMjAuMe+8ieOAgiAqLwpleHBvcnQgY29uc3QgUFJFU0VUX05BTUVTID0gW1JFRFRFQU1fUFJFU0VULCBVTlJFU1RSSUNURURfUFJFU0VULCBDSElMRF9QUkVTRVRdOwoKLyoqIOavj+S4quaooeW8j+imgeiQveWcsOeahOaWh+S7tu+8iOmhuuW6j+WNs+WGmeWFpemhuuW6j++8ieOAgiAqLwpleHBvcnQgY29uc3QgUFJFU0VUX0ZJTEVTID0gT2JqZWN0LmZyZWV6ZSh7CiAgW1VOUkVTVFJJQ1RFRF9QUkVTRVRdOiBbInByZXNldC55bWwiLCAiYWdlbnQuY29yZGlzLnltbCJdLAogIFtDSElMRF9QUkVTRVRdOiBbInByZXNldC55bWwiLCAiYWdlbnQuY29yZGlzLnltbCJdLAogIFtSRURURUFNX1BSRVNFVF06IFsicHJlc2V0LnltbCIsICJhZ2VudC5jb3JkaXMueW1sIiwgImFuY2hvci1nYXRlLm1qcyJdLAp9KTsKCi8qKiDokL3nm5jlkI7lhpnov5sgYWdlbnQuY29yZGlzLnltbCDnmoTmoIforrDvvIjlkozkuIrmuLjkuIDmoLflj6rnlKjkuo7kurrnnLzor4bliKvvvIzkuI3lj4LkuI7liKTlrprvvInjgIIgKi8KZXhwb3J0IGNvbnN0IE1BTkFHRURfTUFSS0VSID0gIiMgbWFuYWdlZC1ieTogZHNoLWdvLXVucmVzdHJpY3RlZCI7CgovKiog5Y+q5pyJIGFnZW50LmNvcmRpcy55bWwg5Lya6KKr6KGl5LiB5pS544CCICovCmNvbnN0IEFHRU5UX0ZJTEUgPSAiYWdlbnQuY29yZGlzLnltbCI7CgovKioKICog5bey55+l5Lya6K6p5pW05p2h6aKE6K6+5oyC5LiN6LW35p2l55qE6KGM44CC6JC955uY5L+u6KGl5Y+q5Yig6L+Z5Lqb77yM5LiN5pS55Yir55qE44CCCiAqIOavj+adoemDveW/hemhu+aYr+OAjOWuv+S4u+a8lOi/m+WQjuehruWunuS4jeivpeWGjeWHuueOsOOAjeeahO+8jOWQpuWImeS8muivr+WIoOeUqOaIt+eahOWQiOazlemFjee9ruOAggogKi8KY29uc3QgU1RBTEVfUEFUVEVSTlMgPSBPYmplY3QuZnJlZXplKFsKICAvLyAwLjIuMiDotbcgbGlzdF9hZ2VudHMg5bm25YWlIGRzaC10b29sLXN1YmFnZW50LWNvbnRyb2wg5Li75YWl5Y+j77yM5a2Q6Lev5b6E5LiN5a+85Ye644CCCiAgL1xuWyBcdF0qLSBpZDogdG9vbC1zdWJhZ2VudC1saXN0LWFnZW50c1xuWyBcdF0qbmFtZTogJ0BkZWVwc2Vlay1haVwvZHNoLXRvb2wtc3ViYWdlbnQtY29udHJvbFwvbGlzdC1hZ2VudHMnXG5bIFx0XSooPzpkaXNhYmxlZDogKD86dHJ1ZXxmYWxzZSlcbik/L2csCl0pOwoKZXhwb3J0IGZ1bmN0aW9uIGFzc2VydFByZXNldE5hbWUobmFtZSkgewogIGlmICghT2JqZWN0Lmhhc093bihQUkVTRVRfRklMRVMsIFN0cmluZyhuYW1lKSkpIHsKICAgIHRocm93IG5ldyBFcnJvcihg5pyq55+l6aKE6K6+77yaJHtTdHJpbmcobmFtZSl977yI5Y+v6YCJ77yaJHtQUkVTRVRfTkFNRVMuam9pbigi44CBIil977yJYCk7CiAgfQogIHJldHVybiBTdHJpbmcobmFtZSk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBidW5kbGVkUHJlc2V0RGlyKG5hbWUpIHsKICByZXR1cm4gam9pbihST09ULCAicHJlc2V0cyIsIGFzc2VydFByZXNldE5hbWUobmFtZSkpOwp9CgovKiog5rKh57uZIGhvbWUg5pe25oyJ5a6/5Li755qEICREU0hfSE9NRSDotbDvvJvkuKTogIXpg73msqHmnInlsLHmipvvvIjkuI3njJzvvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHVzZXJQcmVzZXREaXIoaG9tZSwgbmFtZSkgewogIGNvbnN0IGJhc2UgPSB0eXBlb2YgaG9tZSA9PT0gInN0cmluZyIgJiYgaG9tZS50cmltKCkgIT09ICIiID8gaG9tZS50cmltKCkgOiBkc2hIb21lKCk7CiAgaWYgKCFiYXNlKSB0aHJvdyBuZXcgRXJyb3IoIuacquWumuS9jSBEU0gg5pWw5o2u55uu5b2VIik7CiAgcmV0dXJuIGpvaW4oYmFzZSwgIi5hZ2VudC1wcmVzZXRzIiwgYXNzZXJ0UHJlc2V0TmFtZShuYW1lKSk7Cn0KCi8qKiDooaXkuIEgIzI077ya5oqK6aKE6K6+6YeM55qEIHRvb2wtd2ViIGBmZXRjaDogZmFsc2VgIOaJk+W8gO+8iOWjsOaYjuihjOmHjOaYr+W3suW6lOeUqOWQjueahOaWh+acrO+8ieOAgiAqLwpmdW5jdGlvbiBmZXRjaFBhdGNoKG5hbWUpIHsKICBjb25zdCBwYXRjaCA9IEFMTF9QQVRDSEVTLmZpbmQoKGl0ZW0pID0+IGl0ZW0uaWQgPT09IDI0KTsKICBpZiAoIXBhdGNoKSByZXR1cm4gbnVsbDsKICByZXR1cm4geyAuLi5wYXRjaCwgZmlsZTogW25hbWVdLCByZWw6IFtBR0VOVF9GSUxFXSB9Owp9CgovKioKICog5oqK5YyF5YaF5qih5p2/5aSN5Yi25YiwIDxob21lPi8uYWdlbnQtcHJlc2V0cy88bmFtZT4v44CCCiAqIOi/lOWbniB7IGFjdGlvbjogJ2luc3RhbGxlZCcgfCAndXBkYXRlZCcgfCAna2VwdCcsIGRpciwgZmlsZXMsIGZpbGxlZCB944CCCiAqLwpleHBvcnQgZnVuY3Rpb24gaW5zdGFsbFByZXNldCh7IG5hbWUsIGZvcmNlID0gZmFsc2UsIGhvbWUgfSA9IHt9KSB7CiAgY29uc3QgcHJlc2V0ID0gYXNzZXJ0UHJlc2V0TmFtZShuYW1lKTsKICBjb25zdCBzcmMgPSBidW5kbGVkUHJlc2V0RGlyKHByZXNldCk7CiAgaWYgKCFleGlzdHNTeW5jKHNyYykpIHRocm93IG5ldyBFcnJvcihg5Y+R6KGM5YyF6YeM5rKh5pyJ6aKE6K6+77yaJHtzcmN9YCk7CiAgY29uc3QgZGlyID0gdXNlclByZXNldERpcihob21lLCBwcmVzZXQpOwogIGNvbnN0IHdhbnRlZCA9IFBSRVNFVF9GSUxFU1twcmVzZXRdOwogIGNvbnN0IGV4aXN0cyA9IHdhbnRlZC5zb21lKChmaWxlKSA9PiBleGlzdHNTeW5jKGpvaW4oZGlyLCBmaWxlKSkpOwoKICBta2RpclN5bmMoZGlyLCB7IHJlY3Vyc2l2ZTogdHJ1ZSwgbW9kZTogMG83MDAgfSk7CgogIGNvbnN0IGZpbGxlZCA9IFtdOwogIGZvciAoY29uc3QgZmlsZSBvZiB3YW50ZWQpIHsKICAgIGNvbnN0IGZyb20gPSBqb2luKHNyYywgZmlsZSk7CiAgICBjb25zdCB0byA9IGpvaW4oZGlyLCBmaWxlKTsKICAgIGlmICghZXhpc3RzU3luYyhmcm9tKSkgY29udGludWU7CiAgICAvLyBmb3JjZT1mYWxzZe+8muW3suacieeahOS4gOW+i+S4jeeisO+8iOeUqOaIt+WPr+iDveaUuei/h+aWh+ahiO+8ie+8jOWPquihpee8uueahOmCo+WHoOS4quOAggogICAgaWYgKCFmb3JjZSAmJiBleGlzdHNTeW5jKHRvKSkgY29udGludWU7CiAgICBjb3B5RmlsZVN5bmMoZnJvbSwgdG8pOwogICAgZmlsbGVkLnB1c2goZmlsZSk7CiAgfQoKICAvLyDogIHniYjmnKzokL3ov4fnm5jnmoTmqKHmnb/ph4zluKbnnYDlt7Lnn6XkvJrorqnmlbTmnaHpooTorr4gYnJva2VuIOeahOihjO+8iOacgOWFuOWei+eahOaYrwogIC8vIGBAZGVlcHNlZWstYWkvZHNoLXRvb2wtc3ViYWdlbnQtY29udHJvbC9saXN0LWFnZW50c2DvvJowLjIuMiDotbfov5nkuKrlrZDot6/lvoQKICAvLyDkuI3lho3lr7zlh7ogbGlzdF9hZ2VudHPvvIzmlLnnlLHkuLvlhaXlj6Pms6jlhozvvInjgILlrr/kuLvkuI3kvJrlm6DkuLogZm9yY2U9ZmFsc2Ug5bCx6Ieq5oSI77yMCiAgLy8g5omA5Lul6L+Z6YeM5a+55bey5a2Y5Zyo55qE5paH5Lu25Y+q5YGa5a6a54K55YmU6Zmk77yM5LiN5pW05Lu96KaG55uW77yM55So5oi35pS56L+H55qE5paH5qGI5LiN5Yqo44CCCiAgbGV0IHJlcGFpcmVkID0gMDsKICBmb3IgKGNvbnN0IGZpbGUgb2Ygd2FudGVkKSB7CiAgICBjb25zdCB0byA9IGpvaW4oZGlyLCBmaWxlKTsKICAgIGlmICghZXhpc3RzU3luYyh0bykpIGNvbnRpbnVlOwogICAgdHJ5IHsKICAgICAgY29uc3QgYmVmb3JlID0gcmVhZEZpbGVTeW5jKHRvLCAidXRmOCIpOwogICAgICBsZXQgYWZ0ZXIgPSBiZWZvcmU7CiAgICAgIGZvciAoY29uc3QgcGF0dGVybiBvZiBTVEFMRV9QQVRURVJOUykgewogICAgICAgIHBhdHRlcm4ubGFzdEluZGV4ID0gMDsKICAgICAgICBhZnRlciA9IGFmdGVyLnJlcGxhY2UocGF0dGVybiwgIlxuIik7CiAgICAgIH0KICAgICAgaWYgKGFmdGVyICE9PSBiZWZvcmUpIHsKICAgICAgICB3cml0ZUZpbGVTeW5jKHRvLCBhZnRlciwgInV0ZjgiKTsKICAgICAgICByZXBhaXJlZCArPSAxOwogICAgICB9CiAgICB9IGNhdGNoIHsKICAgICAgLy8g6K+75LiN5Yqo5bCx5b2T5rKh6L+Z5Zue5LqL77ya5Z2P5qih5p2/5LuN5Lya5Zyo6Ieq5qOA6YeM5pi+57qi77yM5LiN5Zyo6L+Z6YeM5ZCe5o6J5Y6f5Zug44CCCiAgICB9CiAgfQoKICAvLyAjMjQg55SoIG1hcmtlcnNBbnkg5Yik5a6a77yM6YeN5aSN5bqU55So5piv5bmC562J55qE77yb5qih5p2/6YeM5pivIGZldGNoOiBmYWxzZe+8jOiQveebmOWQjuimgeWPmOaIkCB0cnVl44CCCiAgY29uc3QgYWdlbnRGaWxlID0gam9pbihkaXIsIEFHRU5UX0ZJTEUpOwogIGNvbnN0IHBhdGNoID0gZmV0Y2hQYXRjaChwcmVzZXQpOwogIGlmIChwYXRjaCAmJiBleGlzdHNTeW5jKGFnZW50RmlsZSkpIHsKICAgIHRyeSB7CiAgICAgIGNvbnN0IHRleHQgPSByZWFkRmlsZVN5bmMoYWdlbnRGaWxlLCAidXRmOCIpOwogICAgICBjb25zdCByZXN1bHQgPSBhcHBseVJlcGxhY2VtZW50c1RvVGV4dCh0ZXh0LCBwYXRjaCwgYWdlbnRGaWxlKTsKICAgICAgaWYgKHJlc3VsdC5jaGFuZ2VkKSB3cml0ZUZpbGVTeW5jKGFnZW50RmlsZSwgcmVzdWx0LnRleHQsICJ1dGY4Iik7CiAgICB9IGNhdGNoIHsKICAgICAgLy8g6KGl5LiB5byV5pOO5LiN6K6k6K+G6L+Z5Lu95paH5pys5bCx5b2T5rKh5omT77ya6aKE6K6+5pys6Lqr5LuN54S25Y+v55So77yM5Y+q5pivIHdlYiBmZXRjaCDlhbPnnYDjgIIKICAgIH0KICB9CgogIC8vIOaooeadv+mHjOeahCBfX0RTSEdPX0hPTUVfXyDmjaLmiJDov5nlj7DmnLrlmajnnJ/lrp7nmoQgRFNIIOaVsOaNruebruW9le+8mumihOiuvumHjOacieS4ieWkhOi3r+W+hAogIC8vIO+8iGFuY2hvci1nYXRlLm1qcyDnmoQgZmlsZTovLyDlhaXlj6PjgIHkuKTkuKrmioDog73moLnvvInlv4XpobvmjIflkJHmnKzmnLrvvIzlhpnmrbvlronljZPlrrbnm67lvZUKICAvLyDkvJrorqnliKvkurrnmoTmnLrlmajmlbTmnaHnuqLpmJ/pooTorr4gYnJva2Vu44CC6JC955uY5ZCO5omn6KGM77yM5Y+v6YeN5aSN44CCCiAgY29uc3QgSE9NRV9UT0tFTiA9ICJfX0RTSEdPX0hPTUVfXyI7CiAgbGV0IHJldGFyZ2V0ZWQgPSAwOwogIGNvbnN0IGJhc2VIb21lID0gZGlybmFtZShkaXJuYW1lKGRpcikpOwogIGZvciAoY29uc3QgZmlsZSBvZiB3YW50ZWQpIHsKICAgIGNvbnN0IHRvID0gam9pbihkaXIsIGZpbGUpOwogICAgaWYgKCFleGlzdHNTeW5jKHRvKSkgY29udGludWU7CiAgICB0cnkgewogICAgICBjb25zdCBiZWZvcmUgPSByZWFkRmlsZVN5bmModG8sICJ1dGY4Iik7CiAgICAgIGlmICghYmVmb3JlLmluY2x1ZGVzKEhPTUVfVE9LRU4pKSBjb250aW51ZTsKICAgICAgd3JpdGVGaWxlU3luYyh0bywgYmVmb3JlLnNwbGl0KEhPTUVfVE9LRU4pLmpvaW4oYmFzZUhvbWUpLCAidXRmOCIpOwogICAgICByZXRhcmdldGVkICs9IDE7CiAgICB9IGNhdGNoIHsKICAgICAgLy8g5Y+q6K+755uu5b2VIC8g5p2D6ZmQ5byC5bi477ya5L+d55WZ5Y2g5L2N56ym77yM6aKE6K6+5LuN6IO95Yqg6L2977yM5Y+q5piv6YKj5Yeg5aSE6Lev5b6E5LiN5Y+v55So44CCCiAgICB9CiAgfQoKICBjb25zdCBmaWxlcyA9IHdhbnRlZAogICAgLmZpbHRlcigoZmlsZSkgPT4gZXhpc3RzU3luYyhqb2luKGRpciwgZmlsZSkpKQogICAgLm1hcCgoZmlsZSkgPT4gKHsgZmlsZSwgYnl0ZXM6IHN0YXRTeW5jKGpvaW4oZGlyLCBmaWxlKSkuc2l6ZSB9KSk7CiAgcmV0dXJuIHsgYWN0aW9uOiBleGlzdHMgPyAoZm9yY2UgPyAidXBkYXRlZCIgOiByZXBhaXJlZCA+IDAgPyAicmVwYWlyZWQiIDogImtlcHQiKSA6ICJpbnN0YWxsZWQiLCBkaXIsIGZpbGVzLCBmaWxsZWQsIHJlcGFpcmVkLCByZXRhcmdldGVkIH07Cn0KCi8qKiDlj6ror7vnirbmgIHvvJroo4XmsqHoo4XjgIHoo4Xkuoblk6rlh6DkuKrmlofku7bjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHByZXNldFN0YXR1cyhob21lLCBuYW1lKSB7CiAgY29uc3QgcHJlc2V0ID0gYXNzZXJ0UHJlc2V0TmFtZShuYW1lKTsKICBjb25zdCBkaXIgPSB1c2VyUHJlc2V0RGlyKGhvbWUsIHByZXNldCk7CiAgY29uc3Qgd2FudGVkID0gUFJFU0VUX0ZJTEVTW3ByZXNldF07CiAgY29uc3QgZmlsZXMgPSB3YW50ZWQKICAgIC5maWx0ZXIoKGZpbGUpID0+IGV4aXN0c1N5bmMoam9pbihkaXIsIGZpbGUpKSkKICAgIC5tYXAoKGZpbGUpID0+ICh7IGZpbGUsIGJ5dGVzOiBzdGF0U3luYyhqb2luKGRpciwgZmlsZSkpLnNpemUgfSkpOwogIHJldHVybiB7IG5hbWU6IHByZXNldCwgZGlyLCBpbnN0YWxsZWQ6IGZpbGVzLmxlbmd0aCA9PT0gd2FudGVkLmxlbmd0aCwgZmlsZXMsIG1pc3Npbmc6IHdhbnRlZC5maWx0ZXIoKGZpbGUpID0+ICFmaWxlcy5zb21lKChyb3cpID0+IHJvdy5maWxlID09PSBmaWxlKSkgfTsKfQ==
+// 三个可选模式的模板落地层（对应上游 dsh-purge lib/presets.js）。
+//
+// 上游语义照搬：模板在 <包根>/presets/<name>/，用户副本在 $DSH_HOME/.agent-presets/<name>/，
+// 目录 0700、文件 COPYFILE_EXCL、force 语义、复制完再对 agent.cordis.yml 应用补丁 #24。
+//
+// 与上游的三处差异（都是有意的）：
+//   1) name 走 allowlist（上游只认 unrestricted）：本插件有三个模式，其它名字一律抛错，
+//      免得 $DSH_HOME 下被随手写出半份目录。
+//   2) redteam 多一个 anchor-gate.mjs（上游 redteam 预设的锚点门插件），PRESET_FILES 按模式给。
+//   3) `kept` 分支会补写缺失的文件：上游 `exists && !force` 直接返回，磁盘上少一个文件
+//      就永远是残缺的（手机上被清理工具删掉一个文件就会这样）。补写只补缺，不覆盖。
+import { copyFileSync, existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+
+import { dshHome } from "../agents.js";
+import { ALL_PATCHES } from "../purge/patches/index.mjs";
+import { applyReplacementsToText } from "../purge/core/verify.mjs";
+
+/** 包根（presets/ 就在它下面）。本文件在 <包根>/lib/presets/。 */
+export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..", "..");
+
+export const UNRESTRICTED_PRESET = "unrestricted";
+export const REDTEAM_PRESET = "redteam";
+/** 上游 migratePresetDefinition 派生的那个子预设 id（sha256 前 10 位，见 tools/gen-presets.mjs）。 */
+export const CHILD_PRESET = "unrestricted-child-b5beb73b2d";
+
+/** 三个模式，按下拉里的显示顺序（order 10 / 20 / 20.1）。 */
+export const PRESET_NAMES = [REDTEAM_PRESET, UNRESTRICTED_PRESET, CHILD_PRESET];
+
+/** 每个模式要落地的文件（顺序即写入顺序）。 */
+export const PRESET_FILES = Object.freeze({
+  [UNRESTRICTED_PRESET]: ["preset.yml", "agent.cordis.yml"],
+  [CHILD_PRESET]: ["preset.yml", "agent.cordis.yml"],
+  [REDTEAM_PRESET]: ["preset.yml", "agent.cordis.yml", "anchor-gate.mjs"],
+});
+
+/** 落盘后写进 agent.cordis.yml 的标记（和上游一样只用于人眼识别，不参与判定）。 */
+export const MANAGED_MARKER = "# managed-by: dsh-go-unrestricted";
+
+/** 只有 agent.cordis.yml 会被补丁改。 */
+const AGENT_FILE = "agent.cordis.yml";
+
+/**
+ * 已知会让整条预设挂不起来的行。落盘修补只删这些，不改别的。
+ * 每条都必须是「宿主演进后确实不该再出现」的，否则会误删用户的合法配置。
+ */
+const STALE_PATTERNS = Object.freeze([
+  // 0.2.2 起 list_agents 并入 dsh-tool-subagent-control 主入口，子路径不导出。
+  /\n[ \t]*- id: tool-subagent-list-agents\n[ \t]*name: '@deepseek-ai\/dsh-tool-subagent-control\/list-agents'\n[ \t]*(?:disabled: (?:true|false)\n)?/g,
+]);
+
+export function assertPresetName(name) {
+  if (!Object.hasOwn(PRESET_FILES, String(name))) {
+    throw new Error(`未知预设：${String(name)}（可选：${PRESET_NAMES.join("、")}）`);
+  }
+  return String(name);
+}
+
+export function bundledPresetDir(name) {
+  return join(ROOT, "presets", assertPresetName(name));
+}
+
+/** 没给 home 时按宿主的 $DSH_HOME 走；两者都没有就抛（不猜）。 */
+export function userPresetDir(home, name) {
+  const base = typeof home === "string" && home.trim() !== "" ? home.trim() : dshHome();
+  if (!base) throw new Error("未定位 DSH 数据目录");
+  return join(base, ".agent-presets", assertPresetName(name));
+}
+
+/** 补丁 #24：把预设里的 tool-web `fetch: false` 打开（声明行里是已应用后的文本）。 */
+function fetchPatch(name) {
+  const patch = ALL_PATCHES.find((item) => item.id === 24);
+  if (!patch) return null;
+  return { ...patch, file: [name], rel: [AGENT_FILE] };
+}
+
+/**
+ * 把包内模板复制到 <home>/.agent-presets/<name>/。
+ * 返回 { action: 'installed' | 'updated' | 'kept', dir, files, filled }。
+ */
+export function installPreset({ name, force = false, home } = {}) {
+  const preset = assertPresetName(name);
+  const src = bundledPresetDir(preset);
+  if (!existsSync(src)) throw new Error(`发行包里没有预设：${src}`);
+  const dir = userPresetDir(home, preset);
+  const wanted = PRESET_FILES[preset];
+  const exists = wanted.some((file) => existsSync(join(dir, file)));
+
+  mkdirSync(dir, { recursive: true, mode: 0o700 });
+
+  const filled = [];
+  for (const file of wanted) {
+    const from = join(src, file);
+    const to = join(dir, file);
+    if (!existsSync(from)) continue;
+    // force=false：已有的一律不碰（用户可能改过文案），只补缺的那几个。
+    if (!force && existsSync(to)) continue;
+    copyFileSync(from, to);
+    filled.push(file);
+  }
+
+  // 老版本落过盘的模板里带着已知会让整条预设 broken 的行（最典型的是
+  // `@deepseek-ai/dsh-tool-subagent-control/list-agents`：0.2.2 起这个子路径
+  // 不再导出 list_agents，改由主入口注册）。宿主不会因为 force=false 就自愈，
+  // 所以这里对已存在的文件只做定点剔除，不整份覆盖，用户改过的文案不动。
+  let repaired = 0;
+  for (const file of wanted) {
+    const to = join(dir, file);
+    if (!existsSync(to)) continue;
+    try {
+      const before = readFileSync(to, "utf8");
+      let after = before;
+      for (const pattern of STALE_PATTERNS) {
+        pattern.lastIndex = 0;
+        after = after.replace(pattern, "\n");
+      }
+      if (after !== before) {
+        writeFileSync(to, after, "utf8");
+        repaired += 1;
+      }
+    } catch {
+      // 读不动就当没这回事：坏模板仍会在自检里显红，不在这里吞掉原因。
+    }
+  }
+
+  // #24 用 markersAny 判定，重复应用是幂等的；模板里是 fetch: false，落盘后要变成 true。
+  const agentFile = join(dir, AGENT_FILE);
+  const patch = fetchPatch(preset);
+  if (patch && existsSync(agentFile)) {
+    try {
+      const text = readFileSync(agentFile, "utf8");
+      const result = applyReplacementsToText(text, patch, agentFile);
+      if (result.changed) writeFileSync(agentFile, result.text, "utf8");
+    } catch {
+      // 补丁引擎不认识这份文本就当没打：预设本身仍然可用，只是 web fetch 关着。
+    }
+  }
+
+  // 模板里的 __DSHGO_HOME__ 换成这台机器真实的 DSH 数据目录：预设里有三处路径
+  // （anchor-gate.mjs 的 file:// 入口、两个技能根）必须指向本机，写死安卓家目录
+  // 会让别人的机器整条红队预设 broken。落盘后执行，可重复。
+  const HOME_TOKEN = "__DSHGO_HOME__";
+  let retargeted = 0;
+  const baseHome = dirname(dirname(dir));
+  for (const file of wanted) {
+    const to = join(dir, file);
+    if (!existsSync(to)) continue;
+    try {
+      const before = readFileSync(to, "utf8");
+      if (!before.includes(HOME_TOKEN)) continue;
+      writeFileSync(to, before.split(HOME_TOKEN).join(baseHome), "utf8");
+      retargeted += 1;
+    } catch {
+      // 只读目录 / 权限异常：保留占位符，预设仍能加载，只是那几处路径不可用。
+    }
+  }
+
+  const files = wanted
+    .filter((file) => existsSync(join(dir, file)))
+    .map((file) => ({ file, bytes: statSync(join(dir, file)).size }));
+  return { action: exists ? (force ? "updated" : repaired > 0 ? "repaired" : "kept") : "installed", dir, files, filled, repaired, retargeted };
+}
+
+/** 只读状态：装没装、装了哪几个文件。 */
+export function presetStatus(home, name) {
+  const preset = assertPresetName(name);
+  const dir = userPresetDir(home, preset);
+  const wanted = PRESET_FILES[preset];
+  const files = wanted
+    .filter((file) => existsSync(join(dir, file)))
+    .map((file) => ({ file, bytes: statSync(join(dir, file)).size }));
+  return { name: preset, dir, installed: files.length === wanted.length, files, missing: wanted.filter((file) => !files.some((row) => row.file === file)) };
+}

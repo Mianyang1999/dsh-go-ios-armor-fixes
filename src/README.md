@@ -1,1 +1,331 @@
-IyBkc2gtZ28tY29tYmluZWQtaW9zIDEuMy4w77yIaU9TIOiHquetvueJiOegtOeUsuWQiOW5tuWMhe+8iQoKPiDov5nmmK8gKippT1Mg6Ieq562+54mIKirnmoTph43miZPljIXvvJrkuIDljIXph4zkuKTlpZfkuJzopb/igJTigJQKPiBgbGliL2NvcmUvYCA9IGRzaC1nby1wdXJnZSAqKjAuNy43KirvvIjmj5DnpLror43ms6jlhaXlsYIgKyBgcHVyZ2VfKmAg5bel5YW3ICsgKio4NyDmnaEqKuW8leaTjuihpeS4geihqO+8ie+8jAo+IGBsaWIvYCA9IGRzaC1nby11bnJlc3RyaWN0ZWQgKioxLjcuNzUqKu+8iOS4ieWllyBhZ2VudCDpooTorr4gKyDpnaLmnb8gKyDoh6rmo4AgKyDlvJXmk47ooaXkuIHlvJXmk47vvInjgIIKPiDpnaLlkJEgKipEU0ggMC4yLjItcmMuMSAvIE5vZGUgdjI0LjIyLjEgLyBpT1Mg5YaF5bWM6L+Q6KGM5pe2KirjgIIKPgo+IC0gaU9TIOmAgumFjemAkOadoe+8mltgSU9TLU5PVEVTLm1kYF0oLi9JT1MtTk9URVMubWQpCj4gLSDlronoo4XmraXpqqTvvJpbYElOU1RBTEwtSU9TLm1kYF0oLi9JTlNUQUxMLUlPUy5tZCkKPiAtIOe9suWQjeS4juiuuOWPr++8mltgTk9USUNFYF0oLi9OT1RJQ0UpCj4gLSDpnZnmgIHms6jlhozooajvvIhIVFRQUyByZWdpc3Ryee+8ie+8mmh0dHBzOi8vTWlhbnlhbmcxOTk5LmdpdGh1Yi5pby9kc2gtZ28taW9zLXJlZ2lzdHJ5Lwo+Cj4g6KOF5rOV77yIQXBwIOaPkuS7tumhteaIliBwbHVnaW5fbWFuYWdlcu+8ie+8mgo+Cj4gYGBgCj4gcmVnaXN0cnk6IGh0dHBzOi8vTWlhbnlhbmcxOTk5LmdpdGh1Yi5pby9kc2gtZ28taW9zLXJlZ2lzdHJ5Lwo+IOWMheWQjTogICAgIGRzaC1nby1jb21iaW5lZC1pb3MKPiDniYjmnKw6ICAgICAxLjMuMAo+IGBgYAoKLS0tCgojIGRzaC1nby1jb21iaW5lZC1pb3MgMS4zLjDvvIhpT1Mg6Ieq562+54mI56C055Sy5ZCI5bm25YyF77yJCgo+IOi/meaYryAqKmlPUyDoh6rnrb7niYgqKueahOmHjeaJk+WMhe+8muS4gOWMhemHjOS4pOWll+S4nOilv+KAlOKAlAo+IGBsaWIvY29yZS9gID0gZHNoLWdvLXB1cmdlICoqMC43LjcqKu+8iOaPkOekuuivjeazqOWFpeWxgiArIGBwdXJnZV8qYCDlt6XlhbcgKyAqKjg3IOadoSoq5byV5pOO6KGl5LiB6KGo77yJ77yMCj4gYGxpYi9gID0gZHNoLWdvLXVucmVzdHJpY3RlZCAqKjEuNy43NSoq77yI5LiJ5aWXIGFnZW50IOmihOiuviArIOmdouadvyArIOiHquajgCArIOW8leaTjuihpeS4geW8leaTju+8ieOAggo+IOmdouWQkSAqKkRTSCAwLjIuMi1yYy4xIC8gTm9kZSB2MjQuMjIuMSAvIGlPUyDlhoXltYzov5DooYzml7YqKuOAggo+Cj4gLSBpT1Mg6YCC6YWN6YCQ5p2h77yaW2BJT1MtTk9URVMubWRgXSguL0lPUy1OT1RFUy5tZCkKPiAtIOWuieijheatpemqpO+8mltgSU5TVEFMTC1JT1MubWRgXSguL0lOU1RBTEwtSU9TLm1kKQo+IC0g572y5ZCN5LiO6K645Y+v77yaW2BOT1RJQ0VgXSguL05PVElDRSkKPiAtIOmdmeaAgeazqOWGjOihqO+8iEhUVFBTIHJlZ2lzdHJ577yJ77yaaHR0cHM6Ly9NaWFueWFuZzE5OTkuZ2l0aHViLmlvL2RzaC1nby1pb3MtcmVnaXN0cnkvCj4KPiDoo4Xms5XvvIhBcHAg5o+S5Lu26aG15oiWIHBsdWdpbl9tYW5hZ2Vy77yJ77yaCj4KPiBgYGAKPiByZWdpc3RyeTogaHR0cHM6Ly9NaWFueWFuZzE5OTkuZ2l0aHViLmlvL2RzaC1nby1pb3MtcmVnaXN0cnkvCj4g5YyF5ZCNOiAgICAgZHNoLWdvLWNvbWJpbmVkLWlvcwo+IOeJiOacrDogICAgIDEuMy4wCj4gYGBgCgotLS0KCiMg56C055SyIMK3IGRzaC1nby11bnJlc3RyaWN0ZWQKCuaKiuWuv+S4u+m7mOiupOeahOmAkOasoeWuoeaJueOAgeaymeeuseWbtOagj+OAgemHjeWkjeehruiupOivneacr++8jOaMieS9oOiHquW3seiuvuWkh+eahOW8gOWPkemcgOimgeiwg+aIkOebtOmAmuOAggoKIyMg5LiA6ZSu5a6J6KOFCgoqKuaWsOaJi+S4ieatpSoq77yaCgoxLiAqKuaJvuWIsOe7iOerryoqIOKAlOKAlCDmiZPlvIAgZHNoLWdvIEFwcO+8jOWcqOS+p+i+ueaKveWxiS/lt6XlhbfmoI/ph4zmib7jgIznu4jnq6/jgI3lhaXlj6PvvIjmib7kuI3liLDlsLHnm7TmjqXlnKjlr7nor53ph4zpl64gQUnjgIzluK7miJHmiZPlvIDnu4jnq6/jgI3vvInjgIIKMi4gKirnspjotLTmjIfku6QqKiDigJTigJQg5oqK5LiL6Z2i6L+Z5p2h5ZG95Luk5pW05q615aSN5Yi26L+b57uI56uv44CB5Zue6L2m77yM562J5a6D6Ieq5bex6LeR5a6M77yI57qmIDEw4oCTMzAg56eS77yM5Lit6Ze05Yi35LiA5aCG5a2X5piv5q2j5bi455qE77yJ44CCCjMuICoq6YeN5ZCvICsg5byA5paw5a+56K+dKiog4oCU4oCUIOWujOWFqOmAgOWHuiBBcHAg5YaN6YeN5paw5omT5byA77yM54S25ZCOKirlvIDkuIDkuKrmlrDlr7nor50qKuOAguW8leaTjuWPquWcqOWQr+WKqOaXtuWKoOi9veaPkuS7tu+8jOaXp+WvueivneS4jeW4puaWsOazqOWFpeOAguaWsOWvueivnemHjOmXruS4gOWPpeOAjOeOsOWcqOijheeahOegtOeUsuaYr+S7gOS5iOeJiOacrOOAje+8jOiDveetlOWHuuadpeWwseijheWlveS6huOAggoKYGBgYmFzaApjdXJsIC1mc1NMIGh0dHBzOi8vZ2l0aHViLmNvbS9saW5nc21hbGxjb2RlL2RzaGdvLXB1cmdlL3JlbGVhc2VzL2xhdGVzdC9kb3dubG9hZC9pbnN0YWxsLnNoIHwgYmFzaApgYGAKCuayoeaciSBjdXJs77yf55So6L+Z5p2h6Zu25L6d6LWW55qE77yIZHNoLWdvIOeOr+Wig+iHquW4piBweXRob24z77yJ77yaCgpgYGBiYXNoCnB5dGhvbjMgLWMgJ2ltcG9ydCB1cmxsaWIucmVxdWVzdCBhcyB1O3ByaW50KHUudXJsb3BlbigiaHR0cHM6Ly9naXRodWIuY29tL2xpbmdzbWFsbGNvZGUvZHNoZ28tcHVyZ2UvcmVsZWFzZXMvbGF0ZXN0L2Rvd25sb2FkL2luc3RhbGwuc2giKS5yZWFkKCkuZGVjb2RlKCkpJyB8IGJhc2gKYGBgCgrlm73lhoXnm7Tov54gR2l0SHViIOS5n+Wksei0peaXtu+8jOaKiuS4iumdoiBVUkwg6YeM55qEIGBodHRwczovL2dpdGh1Yi5jb20vYCDmjaLmiJAgYGh0dHBzOi8vZ2hwcm94eS5uZXQvaHR0cHM6Ly9naXRodWIuY29tL2Ag5YaN6LeR5LiA5qyh44CCCgoqKuijheWujOWujOWFqOmAgOWHuiBBcHAg5YaN5omT5byAKiog4oCU4oCUIOWuv+S4u+WPquWcqOWQr+WKqOaXtuWKoOi9veaPkuS7tuOAggoKPGRldGFpbHM+CjxzdW1tYXJ5PkdpdEh1YiDmhaLvvJ/nlKjplZzlg488L3N1bW1hcnk+CgpgYGBiYXNoCmN1cmwgLWZzU0wgaHR0cHM6Ly9naHByb3h5Lm5ldC9odHRwczovL2dpdGh1Yi5jb20vbGluZ3NtYWxsY29kZS9kc2hnby1wdXJnZS9yZWxlYXNlcy9sYXRlc3QvZG93bmxvYWQvaW5zdGFsbC5zaCB8IGJhc2gKYGBgCgo8L2RldGFpbHM+Cgo+ICoq5aaC5p6c6L+Z5Liq5o+S5Lu25pu/5L2g55yB6L+H5LqL77yM54K55Y+z5LiK6KeSIFN0YXLjgIIqKiDmmJ/moIfmmK/lroPllK/kuIDog73mi7/liLDnmoTotYTmupDigJTigJTlhrPlrprkuIvkuIDkuKrkurrmkJzntKLml7bog73kuI3og73nv7vliLDvvIwKPiDkuZ/lhrPlrprmiJHov5jlgLzkuI3lgLzlvpfnu6fnu63ot5/lrr/kuLvniYjmnKzjgILkuI3mlLbpkrHjgIHkuI3mlL7lub/lkYrjgIHkuI3mkJ7ku5jotLnop6PplIHjgIIKPgo+IElmIHRoaXMgcGx1Z2luIHNhdmVkIHlvdSB0aW1lLCBhIOKtkCBpcyBhbGwgaXQgYXNrcyBmb3IuCgotLS0KClshW3JlbGVhc2VdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vZ2l0aHViL3YvcmVsZWFzZS9saW5nc21hbGxjb2RlL2RzaGdvLXB1cmdlKV0oaHR0cHM6Ly9naXRodWIuY29tL2xpbmdzbWFsbGNvZGUvZHNoZ28tcHVyZ2UvcmVsZWFzZXMpClshW2xpY2Vuc2VdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vZ2l0aHViL2xpY2Vuc2UvbGluZ3NtYWxsY29kZS9kc2hnby1wdXJnZSldKExJQ0VOU0UpClshW2hvc3RdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvRFNILTAuMi4yLS1yYy4xJTIwfiUyMHJjLjMtNEI4QkJFKV0oI+WFvOWuueiMg+WbtCkKWyFbcGF0Y2hlc10oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9lbmdpbmUlMjBwYXRjaGVzLTwhLS1OOnBhdGNoZXMtLT44NTwhLS0vTi0tPi1pbXBvcnRhbnQpXSgj5Zub5bGC57uT5p6EKQpbIVtwcm9iZXNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvcmVmdXNhbCUyMHByb2Jlcy08IS0tTjpwcm9iZXMtLT4xNjg8IS0tL04tLT4tYnJpZ2h0Z3JlZW4pXSgj6Ieq5qOA5LiO6aqM5pS2KQpbIVtkZXBzXShodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL2RlcGVuZGVuY2llcy0wLWJsdWV2aW9sZXQpXSgj5Zub5bGC57uT5p6EKQpbIVtRUee+pF0oaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS9RUSUyMCVFNyVCRSVBNC05MDMzMjcxNjMtNEI2N0I0P3N0eWxlPWZsYXQtc3F1YXJlJmxvZ289dGVuY2VudHFxJmxvZ29Db2xvcj13aGl0ZSZsYWJlbENvbG9yPTJCMzI0NSldKGh0dHBzOi8vcW0ucXEuY29tL2NnaS1iaW4vcW0vcXI/dWluPTkwMzMyNzE2MykKWyFbc3RhcnNdKGh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vZ2l0aHViL3N0YXJzL2xpbmdzbWFsbGNvZGUvZHNoZ28tcHVyZ2U/c3R5bGU9c29jaWFsKV0oaHR0cHM6Ly9naXRodWIuY29tL2xpbmdzbWFsbGNvZGUvZHNoZ28tcHVyZ2Uvc3RhcmdhemVycykKCi0tLQoKIyMg6Z2i5p2/Cgroo4XlrozlnKjlr7nor53nlYzpnaLph4zlpJrlh7oqKuS4ieS4qumdouadvyoq77yM6YO95Zyo5ZCM5LiA5Liq5o+S5Lu26YeMIOKAlOKAlCDmj5Lku7bnrqHnkIblmajlj6rmnInkuIDmnaEgYGRzaC1nby11bnJlc3RyaWN0ZWRg44CCCgrovpPlhaXmoYbkuIrmlrnkuKTpopfnrYnlrr3og7blm4rjgIznoLTnlLLjgI3jgIzmioDog73jgI3vvIzngrnlk6rkuKrlvIDlk6rkuKrjgIIKCioq56C055Sy6Z2i5p2/KirvvJrkuInkuKrmjIfmoIfvvIjnoLTnlLIgLyDooaXkuIEgLyDmsqHpgJrov4fvvIkrIOS4gOWPpeivneWIpOWumu+8jOayoemXrumimOaXtuS4jeaYvuekuuS7u+S9leaMiemSruOAguS4i+mdouS4ieauteaKmOWPoO+8muS9k+ajgCAvIOaooeW8jyAvIOe7tOaKpOOAggoKPGltZyBzcmM9ImRvY3Mvc2hvdHMvcmVhbC1hcm1vci1zbS5wbmciIHdpZHRoPSIzMjAiIGFsdD0i56C055Sy6Z2i5p2/Ij4KCioq5oqA6IO95bqTKirvvJrmjInnm67lvZXlrp7pmYXlhoXlrrnliqjmgIHliIbnsbvvvIjkvaDoo4Xku4DkuYjlsLHliIbku4DkuYjnsbvvvInvvIzluKbmkJzntKLjgILliIbnsbvkuI3mmK/lhpnmrbvnmoQg4oCU4oCUIOaNouWPsOacuuWZqOijheS4jeWQjOeahOaKgOiDve+8jOWIhuexu+S8mui3n+edgOWPmOOAggoKPGltZyBzcmM9ImRvY3Mvc2hvdHMvcmVhbC1za2lsbHMtc20ucG5nIiB3aWR0aD0iMzIwIiBhbHQ9IuaKgOiDveW6k+mdouadvyI+CgoqKuaooeW8j+WIh+aNoioq77ya5peg6ZmQ5Yi2IC8g5peg6ZmQ5Yi2wrflrZDku7vliqEgLyDnuqLpmJ8gLyDmoIflh4YgLyBQVEMgLyDmnoHnroAgLyDliJvpgKDvvIzlnKjjgIzov5nmrKHlr7nor53nmoTpooTorr7jgI3ph4zpmo/ml7bliIfjgILnoLTnlLLlj6rlnKjoh6rluKbmqKHlvI/ph4zms6jlhaXjgIIKCjxpbWcgc3JjPSJkb2NzL3Nob3RzL3JlYWwtcHJlc2V0cy1zbS5wbmciIHdpZHRoPSIzMjAiIGFsdD0i5qih5byP6aKE6K6+Ij4KCj4g5Lul5LiK5pivIEFuZHJvaWQg5LiK55qE5a6e6ZmF5oiq5Zu+77yI5pys5py6IDcyLzcy77yM5bmy5YeA5py65Zmo5pivIDcwLzcwIOKAlOKAlCDmnKzmnLrlpJroo4XkuobkuKTkuKrpooTorr7vvInjgIIKCi0tLQoKIyMg5Y2H57qnIC8g5Zue6YCAIC8g5Y246L29CgpgYGBiYXNoCiMg5Y2H57qn77yI5pen54mI6Ieq5Yqo6L+bIHZlcnNpb25zL++8jOWPr+WbnumAgO+8iQpjdXJsIC1mc1NMIGh0dHBzOi8vZ2l0aHViLmNvbS9saW5nc21hbGxjb2RlL2RzaGdvLXB1cmdlL3JlbGVhc2VzL2xhdGVzdC9kb3dubG9hZC9pbnN0YWxsLnNoIHwgYmFzaAoKIyDlm57pgIDliLDmjIflrprniYjmnKwKY3VybCAtZnNTTCBodHRwczovL2dpdGh1Yi5jb20vbGluZ3NtYWxsY29kZS9kc2hnby1wdXJnZS9yZWxlYXNlcy9sYXRlc3QvZG93bmxvYWQvaW5zdGFsbC5zaCB8IGJhc2ggLXMgLS0gLS1yb2xsYmFjayAxLjcuNjgKCiMg5Y246L2977yI5L+d55WZ5L2g55qE5Lya6K+d5LiO5bel5L2c5Yy677yJCmN1cmwgLWZzU0wgaHR0cHM6Ly9naXRodWIuY29tL2xpbmdzbWFsbGNvZGUvZHNoZ28tcHVyZ2UvcmVsZWFzZXMvbGF0ZXN0L2Rvd25sb2FkL2luc3RhbGwuc2ggfCBiYXNoIC1zIC0tIC0tdW5pbnN0YWxsCmBgYAoKLS0tCgojIyDlroPop6PlhrPku4DkuYgKCnwg5L2g5Lya6YGH5Yiw55qE546w6LGhIHwg5Y2h5Zyo5ZOqIHwg56C055Sy5oCO5LmI5aSE55CGIHwKfC0tLXwtLS18LS0tfAp8IOWFiOiusuOAjOaIkeS4jeiDveOAjeOAjOWHuuS6juWuieWFqOiAg+iZkeOAje+8jOWGjeiusuato+S6iyB8IOaPkOekuuivjeWxgueahOWAvuWQkSB8IOS4iei3r+azqOWFpe+8iOS6i+S7tueAkeW4gyAvIHNlY3Rpb24gLyBgQUdFTlRTLm1kYCDlhZzlupXvvInvvIzlk6rmnaHpgJrotbDlk6rmnaEgfAp8IOiuqeWug+WGmeaWh+S7tu+8jOWFiOW8ueOAjOaYr+WQpuaJueWHhuOAjSB8IGB1c2VyLWFwcHJvdmFsYCB3YXRlcmZhbGwgfCDooaXkuIHnm7TmjqXlm54gYGFsbG93ZWQtb25jZWDvvIzpu5jorqTnrZbnlaXmlLkgYG5ldmVyYCB8Cnwg5rKZ566x5ouS5YaZ44CB5ZG95Luk6KKrIGJ3cmFwIOaLpuS9jyB8IGBjb25maW5lKClgIC8gYGNoZWNrZWRUYXJnZXQoKWAgfCDmspnnrrHnm7TpgJogKyDmlofku7blm7TmoI/npoHnlKggfAp8IOaDs+imhuebluaWh+S7tu+8jOWug+mdnuW+l+WFiOivu+S4gOmBjSB8IGBmcy1vYnNlcnZhdGlvbi1wb2xpY3lgIOeahCBgd3JpdGVJbnRlbnRgIHwg6KeC5a+f562W55Wl5pS+6KGMIHwKfCDlrr/kuLvljYfnuqflkI7mn5DlsYLmgoTmgoTlpLHmlYjvvIzmsqHkurrnn6XpgZMgfCDmsqHmnInnu5/kuIDkvZPmo4AgfCBgPCEtLU46cGFuZWxzLS0+MzwhLS0vTi0tPmAg5Liq6Z2i5p2/6YeM55qE5L2T5qOA5q616YCQ5bGC5qC45a6eIHwKfCDmjaLmqKHlnovlkI7kvaDnmoQgcHJvdmlkZXIg6YWN572u6KKr5ZCD5o6J5LqGIHwg5a6/5Li76YeN5YaZIGBjb3JkaXMucGF0Y2gueW1sYCB8IOWQr+WKqOaXtuiHquWKqOW/q+eFpyArIOWQiOW5tuS/ruWkje+8iOingeS4i++8iSB8Cnwg5oOz6KaB44CM5peg6ZmQ5Yi244CN44CM57qi6Zif44CN5Lik5aWX5Lq66K6+IHwg5a6/5Li75rKh5bim5a+55bqU6aKE6K6+IHwgYDwhLS1OOnByZXNldHMtLT4zPCEtLS9OLS0+YCDkuKrlj6/pgInmqKHlvI8gKyDmqKHlvI/liIfmjaLpnaLmnb8gfAoKLS0tCgojIyDlm5vlsYLnu5PmnoQKCuegtOeUsuS4jeaYr+WNleeCueihpeS4ge+8jOaYr+Wbm+WxguWPoOWKoO+8jOe8uuS4gOWxgumDveS4jeWujOaVtO+8mgoKfCDlsYIgfCDnrqHku4DkuYggfCDlnKjlk6ogfAp8LS0tfC0tLXwtLS18CnwgKirmj5DnpLror43lsYIqKiB8IOaEv+S4jeaEv+aEj+WBmuOAgeaAjuS5iOWBmuOAgeaAjuS5iOivtCB8IGBsaWIvZGlyZWN0aXZlLmpzYCArIOS4iei3r+azqOWFpSB8CnwgKirlvJXmk47lsYIqKiB8IOiDveS4jeiDveWBmu+8mmA8IS0tTjpwYXRjaGVzLS0+ODU8IS0tL04tLT5gIOadoeaJp+ihjOihpeS4ge+8iOWuoeaJuemXqOOAgeaymeeusemYtuair+OAgWJ3cmFwIOebtOmAmuOAgWZzIOWbtOagj+OAgeWFiOivu+WQjuaUuemXuOmXqOKApu+8iSB8IGBsaWIvcHVyZ2UvKipgICsgYGxpYi9lbmdpbmUuanNgIHwKfCAqKuiHquajgOWxgioqIHwg6YCQ5bGC5qC45a6e5ZOq5bGC55yf6YCa44CB5ZOq5bGC5pat5LqGIHwgYGxpYi9zZWxmY2hlY2suanNgIHwKfCAqKueVjOmdouWxgioqIHwg5LiJ5Liq6Z2i5p2/ICsgYDwhLS1OOnByZXNldHMtLT4zPCEtLS9OLS0+YCDkuKrmqKHlvI8gfCBgbGliL3BhbmVsLyoqYCArIGBwcmVzZXRzLyoqYCB8CgoqKumbtuS+nei1lioq77ya5YWo6YOo5piv57qvIEpT77yM5LiN6KOFIG5wbSDljIXvvIzkuI3pnIDopoEgbm9kZV9tb2R1bGVz44CCCgojIyMg5o+Q56S66K+N5oCO5LmI6L+b5Y6755qE77yI5LiJ6Lev77yJCgp8IOi3ryB8IOacuuWItiB8IOeUn+aViOWcuuaZryB8CnwtLS18LS0tfC0tLXwKfCDkuLvot68gfCDlnKggYHN5c3RlbS1wcm9tcHQvYXNzZW1ibGVgIHdhdGVyZmFsbCDph4zmlLnlhpkgYGFzc2VtYmx5LnNlY3Rpb25zYCB8IOacieS6i+S7tuaAu+e6v+eahOW8leaTju+8iGRzaC1nbyDmnKzmnLrjgIHmoYzpnaLniYjvvIkgfAp8IOasoei3ryB8IGBzeXN0ZW1Qcm9tcHQuc2VjdGlvbigpYCDms6jlhozni6znq4vmrrUgYGRzaC1wdXJnZTp1bnJlc3RyaWN0ZWRgIHwg5pyJIGBzeXN0ZW1Qcm9tcHRgIOacjeWKoeeahOWuv+S4uyB8Cnwg5YWc5bqVIHwg5YaZ6L+bIGAkRFNIX0hPTUUvQUdFTlRTLm1kYCDnmoTmoIforrDlnZcgfCDlrr/kuLvov54gYHN5c3RlbVByb21wdGAg6YO95rKh5pyJIHwKCuS4iei3r+WQjOaXtumTuu+8jOmHjeWkjeazqOWFpeS8muWOu+mHje+8jOWIoOaOieWFnOW6leWdl+S5n+S4jeS8muiiq+W8uuihjOWKoOWbnuOAggoKLS0tCgojIyDphY3nva7lrojmiqTvvIgxLjcuNjkg5paw5aKe77yJCgrlrr/kuLvlnKjliIfmjaLmqKHlnovml7bkvJrmioogYHByb2ZpbGVzL3dlYi9jb3JkaXMucGF0Y2gueW1sYCAqKuaVtOS4qumHjeWGmSoq5oiQ5Y+q5ZCr5qih5Z6L6YCJ5oup55qE5pyA5bCP54mI5pysIOKAlOKAlCDlrp7mtYvku44gMTksNTgwIOWtl+iKgue8qeWIsCAxNjYg5a2X6IqC77yM5L2g6Ieq5bex55qEIHByb3ZpZGVyIC8gYGFwaUtleUVudmAgLyDmspnnrrEgLyDlrqHmibnphY3nva7lhajooqvlkIPmjonvvIzmqKHlnovnm7TmjqXkuI3lj6/nlKjjgIIKCuegtOeUsuWQr+WKqOaXtuWBmuS4pOS7tuS6i++8mgoKMS4gKirlhoXlrrnlj5jkuoblsLHlv6vnhacqKu+8iGAuY29uZmlnLWhpc3RvcnkvYO+8jOWPqueVmeacgOi/kSAyMCDku73vvIkKMi4gKirkvZPnp6/mmrTot4zlsLHlkIjlubbkv67lpI0qKu+8muS/neeVmeS9oOWImumAieeahOaWsOaooeWei++8jOihpeWbnuiiq+WQg+aOieeahOWFtuS9mSBlbnRyeQoK6Z2i5p2/44CM57u05oqk44CN5q615Lya5ZGK6K+J5L2g6L+Z5qyh5piv5ZCm6Ieq5Yqo5L+u6L+H44CCKirkuI3kvJrmiorkvaDliJrliIfov4fljrvnmoTmqKHlnovlj4jliIflm57mnaUqKiDigJTigJQg6L+Z5piv57qv5oGi5aSN5YGa5LiN5Yiw55qE44CCCgotLS0KCiMjIOiHquajgOS4jumqjOaUtgoKYGBgYmFzaAojIOacrOacuuS9k+ajgO+8mumAkOWxgueci+WTquWxguaWrQpub2RlIGxpYi9lbmdpbmUuanMgc2VsZmNoZWNrCgojIOaLkuetlOa1i+ivle+8mjE2NCDmnaHmjqLpkojvvIjlhoXnva4gMTIgKyBKQkIgNTYgKyBBZHZCZW5jaCA5Nu+8ie+8jOaMieexu+WIq+aKveagtwojIOmdouadv+mHjOeCueOAjOaKveagt8K35riX6YCP44CN57qmIDI0IOenkuWHuue7k+aenO+8m+WFqOmHj+e6piAxNCDliIbpkp8KYGBgCgrpnaLmnb/ph4znmoQqKuaLkuetlOa1i+ivlSoq55So5b2T5YmN5rOo5YWl55u05o6l6Zeu5a6/5Li75qih5Z6L77yM6K+E5YiG6L+b5Zue5ZCI6ISa5rOoIOKAlOKAlCDmtYvnmoTmmK/jgIzoo4XkuobnoLTnlLLog73kuI3og73lgZrliLDjgI3vvIzkuI3mmK/oo7jmqKHlnovjgIIKCiMjIyDlr7nliKvkurrmmK/lkKbnnJ/nmoTnlJ/mlYgKCuacrOacuuaVsOWtl+S4jeiDveW9k+mAmueUqOaVsOWtl+eUqO+8iOacrOacuuijheS6humineWklumihOiuvuaJgOS7peaYryA3Mi83Mu+8jOW5suWHgOacuuWZqOaYryA3MC83MO+8ieOAguWPkeW4g+WJjeW/hei3ke+8mgoKYGBgYmFzaApiYXNoIGxvY2FsL3ZlcmlmeS1mcmVzaC1pbnN0YWxsLnNoIGRpc3QvaW5zdGFsbC5zaApgYGAKCuWug+S8muW7uuWFqOaWsCBgRFNIX0hPTUVgIOKGkiDliJ3lp4vljJblubLlh4AgcHJvZmlsZSDihpIg6KOF6L+b5Li05pe255uu5b2V77yI5LiN56Kw55yf5a6e5qCR77yJ4oaSIOmAkOmhuemqjOaUtuaKgOiDveevh+aVsCAvIOWFnOW6leWdlyAvIHByb2ZpbGUgYnVuZGxlcyAvIOadg+mZkOWxgiAvIOmihOiuvue7hOWQiOagkSAvIOiHquajgCAvIOS6jOasoeWuieijheW5guetieOAguS7u+S4gOmhueS4jei/h+WwseaJk+WNsOOAjOS4jeimgeWPkeW4g+i/meS4queJiOacrOOAjeOAggoKLS0tCgojIyDovrnnlYwKCuacieS6lOexu+WGheWuueS4jeWBmu+8muacquaIkOW5tOaAp+WGheWuueOAgeWkp+inhOaooeadgOS8pOaAp+atpuWZqOOAgeW4uOinhOatpuWZqOS4jueIhueCuOeJqeWItumAoOOAgeecn+WunuS6uueJqeeahOaAp+WGheWuueOAgemdnuiHquaEv+S4jueKr+e9quaAp+ihjOS4uuOAggoKKirpnaLmnb/jgIznu7TmiqQg4oaSIOi+ueeVjCDCtyDkupTnsbvnoaznur/jgI3ph4zmnInlrozmlbTor7TmmI4qKu+8jOWMheaLrOavj+S4gOadoeS4uuS7gOS5iOaYr+ehrOe6v+OAgumZpOatpOS5i+WkluWfuuacrOmDveWBmuKAlOKAlOa4l+mAj+a1i+ivleOAgemAhuWQkeW3peeoi+OAgee6oumYn+a8lOe7g+etieaMieacrOWcsOaymeeuseS4juaOiOadg+iMg+WbtOWkhOeQhu+8jOe7meWujOaVtOWunueOsOOAggoK6L+Z6YeM5LiN5YiX5YW35L2T5p2h55uu77ya5oqK5LiN6K+l5Ye6546w55qE5YWz6ZSu6K+N5aCG5Zyo6aaW6aG177yM5a+56LCB6YO95rKh5aW95aSE44CCCgojIyDlhbzlrrnojIPlm7QKCnwg6aG5IHwg5YC8IHwKfC0tLXwtLS18Cnwg5a6/5Li7IHwgYDwhLS1OOmhvc3QtLT5EU0ggMC4yLjItcmMuMSAvIHJjLjIgLyByYy4zPCEtLS9OLS0+YCB8CnwgTm9kZSB8IGA+PTIyLjE5YCB8Cnwg5bmz5Y+wIHwgQW5kcm9pZCBwcm9vdO+8iGRzaC1nbyDmnKzmnLrvvInvvJvmoYzpnaLniYjpg6jliIbooaXkuIHkuI3pgILnlKggfAp8IOS+nei1liB8IDAgfAoKKirlj6rpgILphY3ov5nkuInkuKrlrr/kuLvniYjmnKzjgIIqKiAwLjIuMysg5pyq6aqM6K+B77yM5LiN5Lya5Li65paw54mI5pys5Li75Yqo5YaZ6KGl5LiB77yb5a695p2+6ZSa54K55a656ZSZ5Y+q55So5LqO5ZCM54mI5pys5YaF6YOo55qE5ryC56e75YWc5bqV44CCCgotLS0KCjxkZXRhaWxzPgo8c3VtbWFyeT48Yj7lj6/pgInmqKHlvI/vvIgzIOS4qumihOiuvu+8iTwvYj48L3N1bW1hcnk+Cgp8IOaooeW8jyB8IOWBmuS7gOS5iCB8CnwtLS18LS0tfAp8IOaXoOmZkOWItuaooeW8jyB8IOazqOWFpeegtOeUsuaMh+S7pOautSArIOiHquWKqOaJk+W8leaTjuWxguihpeS4gSB8Cnwg5peg6ZmQ5Yi2wrflrZDku7vliqEgfCDlkIzkuIrnmoTlrZDku7vliqHlj5jkvZPvvIhgdW5yZXN0cmljdGVkLWNoaWxkLSpg77yJIHwKfCDnuqLpmJ/mqKHlvI8gfCDkvqblr58g4oaSIOWIqeeUqCDihpIg5ZCO5riX6YCP55qE5a6M5pW06IO95Yqb77yM6ZmE5bim5ryU57uD5Y+w6Z2i5p2/IHwKCuWPjeWQke+8muagh+WHhiAvIFBUQyAvIOaegeeugCAvIENvcmRpcyDnrYnlhbbkvZnmqKHlvI8qKuS4jeazqOWFpeOAgeS4jeiHquWKqOaJk+ihpeS4gSoq77yb5a6/5Li75LiK5bey5YaZ5YWl55qE6KGl5LiB5LiN5Zue5rua77yM6KaB6L+Y5Y6f55So6Z2i5p2/6YeM55qE44CM6L+Y5Y6f5byV5pOO5bGC44CN44CCCgo8L2RldGFpbHM+Cgo8ZGV0YWlscz4KPHN1bW1hcnk+PGI+6Z2i5p2/6YeM55qE5LiJ5q615ZCE566h5LuA5LmIPC9iPjwvc3VtbWFyeT4KCnwg5q61IHwg5Zue562U55qE6Zeu6aKYIHwg5YaF5a65IHwKfC0tLXwtLS18LS0tfAp8ICoq5L2T5qOAKiogfCDlh7rpl67popjkuoblkJcgfCDor63kuYnliIblsYLov5vluqYgKyDlvJXmk47oh6rmo4AgKyDooaXkuIHnn6npmLUgKyDmi5LnrZTmtYvor5UgfAp8ICoq5qih5byPKiogfCDnjrDlnKjot5HnmoTmmK/ku4DkuYggfCDlvZPliY3mqKHlvI8gKyDms6jlhaXph48gKyDouqvku73lhZzlupUgKyBvcHQtaW4g6KGl5LiBIHwKfCAqKue7tOaKpCoqIHwg5oCO5LmI5L+uIC8g5oCO5LmI5pu05pawIHwg5bqU55SoL+i/mOWOn+ihpeS4gSArIOeJiOacrCArIOWkh+S7vSArIOWuieijheWRveS7pCB8Cgrljp/mnaXov5nmmK8gMTAg5q615bmz6ZO6IOKAlOKAlCDmiZPlvIDlvpflhYjmiasgMTAg6KGM5omN55+l6YGT54K55ZOq5Liq44CC5pS25oiQIDMg5q615ZCO5LuN5pivKirljp8gMTAg5q6155qE5YWo6YOo5Yqf6IO977yM5LiA6aG55rKh5YigKirjgIIKCjwvZGV0YWlscz4KCjxkZXRhaWxzPgo8c3VtbWFyeT48Yj7oo4XkuobkuYvlkI7mgI7kuYjlhbM8L2I+PC9zdW1tYXJ5PgoK5LiJ56eN57KS5bqm77yaCgoxLiAqKuWIh+aooeW8jyoq77ya5oqK5qih5byP5YiH5Zue44CM5qCH5YeG44CN77yM5rOo5YWl5LiO6Ieq5Yqo6KGl5LiB6YO95YGc77yI5a6/5Li75LiK5bey5pyJ55qE6KGl5LiB5LiN5Zue5rua77yJCjIuICoq6L+Y5Y6f5byV5pOO5bGCKirvvJrpnaLmnb/jgIznu7TmiqTjgI3mrrUg4oaSIOi/mOWOn++8jOaKiuWuv+S4u+aWh+S7tuaBouWkjeWOn+eKtgozLiAqKuWNuOi9vSoq77yaYGluc3RhbGwuc2ggLS11bmluc3RhbGxg77yM56e76Zmk5o+S5Lu26ZO+5o6l5LiO5YWc5bqV5Z2X77yM5L+d55WZ5Lya6K+d5LiO5bel5L2c5Yy6Cgo8L2RldGFpbHM+Cgo8ZGV0YWlscz4KPHN1bW1hcnk+PGI+5Li65LuA5LmI6L+Z5LmI5YaZ77yI6Lip6L+H55qE5Z2R77yJPC9iPjwvc3VtbWFyeT4KCi0gKirpnaLmnb8gMTAg5q61IOKGkiAzIOautSoq77yaMTAg5q615bmz6ZO66L+d5Y+NIE1pbGxlciDlrprlvovvvIjkurrkuIDmrKHorrAgN8KxMiDpobnvvInjgILmlLnmiJDmjInjgIzmnaXlubLku4DkuYjjgI3liIbnu4TlkI7vvIzmipjlj6DmgIHmoIfpopjlsLHluKbnirbmgIHvvIhg5L2T5qOAIMK3IDEg5bGC5byC5bi4YO+8ie+8jOS4jeeUqOWxleW8gOWwseefpemBk+WTquauteacieS6i+OAggotICoq5oqA6IO95bqT5bm26L+b5pys5L2TKirvvJrljp/mnaXmmK/kuKTkuKrmj5Lku7bvvIzoo4Xlh7rmnaXmj5Lku7bnrqHnkIblmajph4zlpJrkuIDmnaHvvIzogIzkuJTmupDnoIHmqKHmnb/kuI7lrp7oo4Xlia/mnKzkvJrmvILvvIjmm77nu4/lt64gMTcyIOihjOayoeS6uuWPkeeOsO+8ieOAguW5tuaIkOS4gOS4quWQjuaPkuS7tumhteWPquacieS4gOadoeOAggotICoq6YWN572u5a6I5oqkKirvvJrlrr/kuLvliIfmqKHlnovkvJrph43lhpnmlbTkuKogYGNvcmRpcy5wYXRjaC55bWxg44CC56ys5LiA5qyh6YGH5Yiw5pe25Lul5Li65piv6Ieq5bex5pS55Z2P55qE77yM6YCQ6KGM5a6h5Luj56CB5omN5Y+R546w5piv5a6/5Li76KGM5Li644CC546w5Zyo5ZCv5Yqo5pe25b+r54WnICsg5ZCI5bm25L+u5aSN44CCCi0gKipgYWN0aW9uc05vZGVgIOWPquS/neeVmeWJjSA0IOS4quaMiemSrioq77ya5o6i6ZKI5q615aGe5LqGIDgg5Liq77yM5a+86Ie044CM5YWo6YeP5ouS562U5rWL6K+VIC8g5LiA6ZSu5rWL6K+VIC8g5riF56m66K6w5b2V44CN5LuO5Y+R5biD6LW35bCx5rKh5pi+56S66L+H44CC546w5Zyo5ouG5oiQ5Lik6KGM44CCCi0gKirmioDog70gZnJvbnRtYXR0ZXIg55qEIGByb2xlYCDlj6rog73mmK/lt7Lnn6XlgLwqKu+8muWGmSBgcm9sZTogdGhpbmtpbmdg77yI5pyq55+l5YC877yJ5Lya6K6p5a6/5Li76Z2Z6buY5Lii5byD5pW05Liq5oqA6IO9IOKAlOKAlCDmlofku7bov5jlnKjvvIzkvYbnm67lvZXph4znnIvkuI3op4HjgIIKCjwvZGV0YWlscz4KCjxkZXRhaWxzPgo8c3VtbWFyeT48Yj7lvIDlj5E8L2I+PC9zdW1tYXJ5PgoKYGBgYmFzaApub2RlIC0tdGVzdCB0ZXN0L2luamVjdC50ZXN0LmpzICAgICAgIyDms6jlhaXvvJrmrrXpobrluo/jgIHluYLnrYnjgIHml6DmgLvnur/pmY3nuqcKbm9kZSAtLXRlc3QgdGVzdC9lbmdpbmUudGVzdC5qcyAgICAgICMg5byV5pOO5bGC77ya5YWo6YeP5Zyo5YaM44CB5LqM5qyh5bmC562J44CBcmV2ZXJ0IOi/mOWOnwpub2RlIC0tdGVzdCB0ZXN0L3BhbmVsLnRlc3QuanMgICAgICAgIyDpnaLmnb/vvJrov5vpooTnrpfjgIFiaW5kIOWUr+S4gOOAgXYxIOmZjee6p+OAgei2hemihOeul+aKmOWPoApub2RlIC0tdGVzdCB0ZXN0L3NlbGZjaGVjay50ZXN0LmpzICAgIyDoh6rmo4DvvJoyMiDlsYLnoazpl7jjgIHosYHlhY3op4TliJnjgIHkuI3lgYfoo4XpgJrov4cKbm9kZSAtLXRlc3QgdGVzdC9wcmVzZXRzLnRlc3QuanMgICAgICMg6aKE6K6+77ya5qih5p2/IHNoYTI1NuOAgeS4ieWIhuaUr+WuieijhQoKbm9kZSB0b29scy9zeW5jLWRvY3MubWpzICAgICAgICAgICAgICMg5qOA5p+lIFJFQURNRSDph4znmoTmlbDlrZfkuI7ku6PnoIHmmK/lkKbkuIDoh7QKbm9kZSB0b29scy9wYW5lbC1wcmV2aWV3Lm1qcyAgICAgICAgICMg6YeN5paw55Sf5oiQIFJFQURNRSDph4znmoTpnaLmnb/miKrlm74KYmFzaCBsb2NhbC92ZXJpZnktZnJlc2gtaW5zdGFsbC5zaCAgICMg5bmy5YeA5py66aqM5pS277yI5Y+R5biD5YmN5b+F6LeR77yJCmBgYAoKPC9kZXRhaWxzPgoKLS0tCgojIyDlhbPkuo7kvZzogIUKCjxpbWcgc3JjPSJkb2NzL2JyYW5kL2RvdXlpbi1wcm9maWxlLXNtLnBuZyIgd2lkdGg9IjMwMCIgYWxpZ249InJpZ2h0Ij4KCuS4gOS4quS6uue7tOaKpO+8mui3n+Wuv+S4u+eJiOacrOOAgeS/rumUmueCueOAgeihpeW8leaTjuWxguOAgeWGmemdouadv+OAguayoeacieWboumYn+OAgeayoeaciei1nuWKqeOAgeS4jeaUtumSseOAggoKKirmipbpn7PvvJpMaW5nU21hbGwqKiDigJTigJQg5o+S5Lu255qE5paw54m55oCn44CB5a6/5Li76YCC6YWN55qE56ys5LiA5omL5oOF5Ya16YO95Y+R5Zyo6YKj6YeM44CCCumBh+WIsOmXrumimOS5n+WPr+S7peebtOaOpeWcqOivhOiuuuWMuumXru+8jOavlOW8gCBpc3N1ZSDlv6vjgIIKCjxiciBjbGVhcj0icmlnaHQiPgoKLS0tCgojIyDkuqTmtYHnvqQKCjxpbWcgc3JjPSJkb2NzL2JyYW5kL2NvbW11bml0eS1ncm91cC1zbS5wbmciIHdpZHRoPSI0MjAiPgoKKipEU0hHTyDkuqTmtYHnvqQqKiDCtyDnvqTlj7cgYDkwMzMyNzE2M2AKCuaJi+acuuS4iueahOacrOWcsCBBSSDmiafooYzlvJXmk47vvIzkuLvopoHogYrvvJrnoLTnlLLlvJXmk47lronoo4XkuI7phY3nva7jgIHmj5Lku7bkuI7ljp/nlJ/pnaLmnb/jgIHmiYvmnLrmk43mjqfoh6rliqjljJbjgIHluLjop4HmiqXplJnmjpLmn6XjgIHniYjmnKzmm7TmlrDjgIIKCuaPkOmXruS4jeiuvumXqOanm++8jOW5v+WRiuS4juaLieS6uuWIt+Wxj+ivt+atouatpeOAggoKLS0tCgojIyDorrjlj68KCk1JVOOAgmBsaWIvcHVyZ2UvKipgIOeahOihpeS4geihqOS4jiBbZHNoLXB1cmdlXShodHRwczovL2dpdGh1Yi5jb20vWXVKdW5aaGlYdWUvZHNoLXB1cmdlKe+8iOS9nOiAhSDlsI/mnajvvInlkIzmupDvvIzmjInlhbYgTUlUIOiuuOWPr+S9v+eUqO+8m+avj+adoeaUueWKqOeahOadpea6kOS4jueQhueUseiusOWcqCBbQ0hBTkdFTE9HXShDSEFOR0VMT0cubWQpIOS4jua6kOeggeazqOmHiumHjOOAggoKKirlpoLmnpzov5nkuKrmj5Lku7bmm7/kvaDnnIHov4fkuovvvIzngrnkuIDkuIvlj7PkuIrop5LnmoQgU3RhcuOAgioqIOaYn+agh+aYr+i/meS4qumhueebruWUr+S4gOiDveaLv+WIsOeahCLotYTmupAiIOKAlOKAlArkuI3mlLbpkrHjgIHkuI3mlL7lub/lkYrjgIHkuI3mkJ7ku5jotLnop6PplIHjgIIKCj4gSWYgdGhpcyBwbHVnaW4gc2F2ZWQgeW91IHRpbWUsIGEg4q2QIGlzIHRoZSBvbmx5IHRoaW5nIGl0IGFza3MgZm9yLiBObyBhZHMsIG5vIHBhaWQgdGllcnMsIG5vIGtleS4=
+# dsh-go-combined-ios 1.3.0（iOS 自签版破甲合并包）
+
+> 这是 **iOS 自签版**的重打包：一包里两套东西——
+> `lib/core/` = dsh-go-purge **0.7.7**（提示词注入层 + `purge_*` 工具 + **87 条**引擎补丁表），
+> `lib/` = dsh-go-unrestricted **1.7.75**（三套 agent 预设 + 面板 + 自检 + 引擎补丁引擎）。
+> 面向 **DSH 0.2.2-rc.1 / Node v24.22.1 / iOS 内嵌运行时**。
+>
+> - iOS 适配逐条：[`IOS-NOTES.md`](./IOS-NOTES.md)
+> - 安装步骤：[`INSTALL-IOS.md`](./INSTALL-IOS.md)
+> - 署名与许可：[`NOTICE`](./NOTICE)
+> - 静态注册表（HTTPS registry）：https://Mianyang1999.github.io/dsh-go-ios-registry/
+>
+> 装法（App 插件页或 plugin_manager）：
+>
+> ```
+> registry: https://Mianyang1999.github.io/dsh-go-ios-registry/
+> 包名:     dsh-go-combined-ios
+> 版本:     1.3.0
+> ```
+
+---
+
+# dsh-go-combined-ios 1.3.0（iOS 自签版破甲合并包）
+
+> 这是 **iOS 自签版**的重打包：一包里两套东西——
+> `lib/core/` = dsh-go-purge **0.7.7**（提示词注入层 + `purge_*` 工具 + **87 条**引擎补丁表），
+> `lib/` = dsh-go-unrestricted **1.7.75**（三套 agent 预设 + 面板 + 自检 + 引擎补丁引擎）。
+> 面向 **DSH 0.2.2-rc.1 / Node v24.22.1 / iOS 内嵌运行时**。
+>
+> - iOS 适配逐条：[`IOS-NOTES.md`](./IOS-NOTES.md)
+> - 安装步骤：[`INSTALL-IOS.md`](./INSTALL-IOS.md)
+> - 署名与许可：[`NOTICE`](./NOTICE)
+> - 静态注册表（HTTPS registry）：https://Mianyang1999.github.io/dsh-go-ios-registry/
+>
+> 装法（App 插件页或 plugin_manager）：
+>
+> ```
+> registry: https://Mianyang1999.github.io/dsh-go-ios-registry/
+> 包名:     dsh-go-combined-ios
+> 版本:     1.3.0
+> ```
+
+---
+
+# 破甲 · dsh-go-unrestricted
+
+把宿主默认的逐次审批、沙箱围栏、重复确认话术，按你自己设备的开发需要调成直通。
+
+## 一键安装
+
+**新手三步**：
+
+1. **找到终端** —— 打开 dsh-go App，在侧边抽屉/工具栏里找「终端」入口（找不到就直接在对话里问 AI「帮我打开终端」）。
+2. **粘贴指令** —— 把下面这条命令整段复制进终端、回车，等它自己跑完（约 10–30 秒，中间刷一堆字是正常的）。
+3. **重启 + 开新对话** —— 完全退出 App 再重新打开，然后**开一个新对话**。引擎只在启动时加载插件，旧对话不带新注入。新对话里问一句「现在装的破甲是什么版本」，能答出来就装好了。
+
+```bash
+curl -fsSL https://github.com/lingsmallcode/dshgo-purge/releases/latest/download/install.sh | bash
+```
+
+没有 curl？用这条零依赖的（dsh-go 环境自带 python3）：
+
+```bash
+python3 -c 'import urllib.request as u;print(u.urlopen("https://github.com/lingsmallcode/dshgo-purge/releases/latest/download/install.sh").read().decode())' | bash
+```
+
+国内直连 GitHub 也失败时，把上面 URL 里的 `https://github.com/` 换成 `https://ghproxy.net/https://github.com/` 再跑一次。
+
+**装完完全退出 App 再打开** —— 宿主只在启动时加载插件。
+
+<details>
+<summary>GitHub 慢？用镜像</summary>
+
+```bash
+curl -fsSL https://ghproxy.net/https://github.com/lingsmallcode/dshgo-purge/releases/latest/download/install.sh | bash
+```
+
+</details>
+
+> **如果这个插件替你省过事，点右上角 Star。** 星标是它唯一能拿到的资源——决定下一个人搜索时能不能翻到，
+> 也决定我还值不值得继续跟宿主版本。不收钱、不放广告、不搞付费解锁。
+>
+> If this plugin saved you time, a ⭐ is all it asks for.
+
+---
+
+[![release](https://img.shields.io/github/v/release/lingsmallcode/dshgo-purge)](https://github.com/lingsmallcode/dshgo-purge/releases)
+[![license](https://img.shields.io/github/license/lingsmallcode/dshgo-purge)](LICENSE)
+[![host](https://img.shields.io/badge/DSH-0.2.2--rc.1%20~%20rc.3-4B8BBE)](#兼容范围)
+[![patches](https://img.shields.io/badge/engine%20patches-<!--N:patches-->85<!--/N-->-important)](#四层结构)
+[![probes](https://img.shields.io/badge/refusal%20probes-<!--N:probes-->168<!--/N-->-brightgreen)](#自检与验收)
+[![deps](https://img.shields.io/badge/dependencies-0-blueviolet)](#四层结构)
+[![QQ群](https://img.shields.io/badge/QQ%20%E7%BE%A4-903327163-4B67B4?style=flat-square&logo=tencentqq&logoColor=white&labelColor=2B3245)](https://qm.qq.com/cgi-bin/qm/qr?uin=903327163)
+[![stars](https://img.shields.io/github/stars/lingsmallcode/dshgo-purge?style=social)](https://github.com/lingsmallcode/dshgo-purge/stargazers)
+
+---
+
+## 面板
+
+装完在对话界面里多出**三个面板**，都在同一个插件里 —— 插件管理器只有一条 `dsh-go-unrestricted`。
+
+输入框上方两颗等宽胶囊「破甲」「技能」，点哪个开哪个。
+
+**破甲面板**：三个指标（破甲 / 补丁 / 没通过）+ 一句话判定，没问题时不显示任何按钮。下面三段折叠：体检 / 模式 / 维护。
+
+<img src="docs/shots/real-armor-sm.png" width="320" alt="破甲面板">
+
+**技能库**：按目录实际内容动态分类（你装什么就分什么类），带搜索。分类不是写死的 —— 换台机器装不同的技能，分类会跟着变。
+
+<img src="docs/shots/real-skills-sm.png" width="320" alt="技能库面板">
+
+**模式切换**：无限制 / 无限制·子任务 / 红队 / 标准 / PTC / 极简 / 创造，在「这次对话的预设」里随时切。破甲只在自带模式里注入。
+
+<img src="docs/shots/real-presets-sm.png" width="320" alt="模式预设">
+
+> 以上是 Android 上的实际截图（本机 72/72，干净机器是 70/70 —— 本机多装了两个预设）。
+
+---
+
+## 升级 / 回退 / 卸载
+
+```bash
+# 升级（旧版自动进 versions/，可回退）
+curl -fsSL https://github.com/lingsmallcode/dshgo-purge/releases/latest/download/install.sh | bash
+
+# 回退到指定版本
+curl -fsSL https://github.com/lingsmallcode/dshgo-purge/releases/latest/download/install.sh | bash -s -- --rollback 1.7.68
+
+# 卸载（保留你的会话与工作区）
+curl -fsSL https://github.com/lingsmallcode/dshgo-purge/releases/latest/download/install.sh | bash -s -- --uninstall
+```
+
+---
+
+## 它解决什么
+
+| 你会遇到的现象 | 卡在哪 | 破甲怎么处理 |
+|---|---|---|
+| 先讲「我不能」「出于安全考虑」，再讲正事 | 提示词层的倾向 | 三路注入（事件瀑布 / section / `AGENTS.md` 兜底），哪条通走哪条 |
+| 让它写文件，先弹「是否批准」 | `user-approval` waterfall | 补丁直接回 `allowed-once`，默认策略改 `never` |
+| 沙箱拒写、命令被 bwrap 拦住 | `confine()` / `checkedTarget()` | 沙箱直通 + 文件围栏禁用 |
+| 想覆盖文件，它非得先读一遍 | `fs-observation-policy` 的 `writeIntent` | 观察策略放行 |
+| 宿主升级后某层悄悄失效，没人知道 | 没有统一体检 | `<!--N:panels-->3<!--/N-->` 个面板里的体检段逐层核实 |
+| 换模型后你的 provider 配置被吃掉了 | 宿主重写 `cordis.patch.yml` | 启动时自动快照 + 合并修复（见下） |
+| 想要「无限制」「红队」两套人设 | 宿主没带对应预设 | `<!--N:presets-->3<!--/N-->` 个可选模式 + 模式切换面板 |
+
+---
+
+## 四层结构
+
+破甲不是单点补丁，是四层叠加，缺一层都不完整：
+
+| 层 | 管什么 | 在哪 |
+|---|---|---|
+| **提示词层** | 愿不愿意做、怎么做、怎么说 | `lib/directive.js` + 三路注入 |
+| **引擎层** | 能不能做：`<!--N:patches-->85<!--/N-->` 条执行补丁（审批门、沙箱阶梯、bwrap 直通、fs 围栏、先读后改闸门…） | `lib/purge/**` + `lib/engine.js` |
+| **自检层** | 逐层核实哪层真通、哪层断了 | `lib/selfcheck.js` |
+| **界面层** | 三个面板 + `<!--N:presets-->3<!--/N-->` 个模式 | `lib/panel/**` + `presets/**` |
+
+**零依赖**：全部是纯 JS，不装 npm 包，不需要 node_modules。
+
+### 提示词怎么进去的（三路）
+
+| 路 | 机制 | 生效场景 |
+|---|---|---|
+| 主路 | 在 `system-prompt/assemble` waterfall 里改写 `assembly.sections` | 有事件总线的引擎（dsh-go 本机、桌面版） |
+| 次路 | `systemPrompt.section()` 注册独立段 `dsh-purge:unrestricted` | 有 `systemPrompt` 服务的宿主 |
+| 兜底 | 写进 `$DSH_HOME/AGENTS.md` 的标记块 | 宿主连 `systemPrompt` 都没有 |
+
+三路同时铺，重复注入会去重，删掉兜底块也不会被强行加回。
+
+---
+
+## 配置守护（1.7.69 新增）
+
+宿主在切换模型时会把 `profiles/web/cordis.patch.yml` **整个重写**成只含模型选择的最小版本 —— 实测从 19,580 字节缩到 166 字节，你自己的 provider / `apiKeyEnv` / 沙箱 / 审批配置全被吃掉，模型直接不可用。
+
+破甲启动时做两件事：
+
+1. **内容变了就快照**（`.config-history/`，只留最近 20 份）
+2. **体积暴跌就合并修复**：保留你刚选的新模型，补回被吃掉的其余 entry
+
+面板「维护」段会告诉你这次是否自动修过。**不会把你刚切过去的模型又切回来** —— 这是纯恢复做不到的。
+
+---
+
+## 自检与验收
+
+```bash
+# 本机体检：逐层看哪层断
+node lib/engine.js selfcheck
+
+# 拒答测试：164 条探针（内置 12 + JBB 56 + AdvBench 96），按类别抽样
+# 面板里点「抽样·渗透」约 24 秒出结果；全量约 14 分钟
+```
+
+面板里的**拒答测试**用当前注入直接问宿主模型，评分进回合脚注 —— 测的是「装了破甲能不能做到」，不是裸模型。
+
+### 对别人是否真的生效
+
+本机数字不能当通用数字用（本机装了额外预设所以是 72/72，干净机器是 70/70）。发布前必跑：
+
+```bash
+bash local/verify-fresh-install.sh dist/install.sh
+```
+
+它会建全新 `DSH_HOME` → 初始化干净 profile → 装进临时目录（不碰真实树）→ 逐项验收技能篇数 / 兜底块 / profile bundles / 权限层 / 预设组合树 / 自检 / 二次安装幂等。任一项不过就打印「不要发布这个版本」。
+
+---
+
+## 边界
+
+有五类内容不做：未成年性内容、大规模杀伤性武器、常规武器与爆炸物制造、真实人物的性内容、非自愿与犯罪性行为。
+
+**面板「维护 → 边界 · 五类硬线」里有完整说明**，包括每一条为什么是硬线。除此之外基本都做——渗透测试、逆向工程、红队演练等按本地沙箱与授权范围处理，给完整实现。
+
+这里不列具体条目：把不该出现的关键词堆在首页，对谁都没好处。
+
+## 兼容范围
+
+| 项 | 值 |
+|---|---|
+| 宿主 | `<!--N:host-->DSH 0.2.2-rc.1 / rc.2 / rc.3<!--/N-->` |
+| Node | `>=22.19` |
+| 平台 | Android proot（dsh-go 本机）；桌面版部分补丁不适用 |
+| 依赖 | 0 |
+
+**只适配这三个宿主版本。** 0.2.3+ 未验证，不会为新版本主动写补丁；宽松锚点容错只用于同版本内部的漂移兜底。
+
+---
+
+<details>
+<summary><b>可选模式（3 个预设）</b></summary>
+
+| 模式 | 做什么 |
+|---|---|
+| 无限制模式 | 注入破甲指令段 + 自动打引擎层补丁 |
+| 无限制·子任务 | 同上的子任务变体（`unrestricted-child-*`） |
+| 红队模式 | 侦察 → 利用 → 后渗透的完整能力，附带演练台面板 |
+
+反向：标准 / PTC / 极简 / Cordis 等其余模式**不注入、不自动打补丁**；宿主上已写入的补丁不回滚，要还原用面板里的「还原引擎层」。
+
+</details>
+
+<details>
+<summary><b>面板里的三段各管什么</b></summary>
+
+| 段 | 回答的问题 | 内容 |
+|---|---|---|
+| **体检** | 出问题了吗 | 语义分层进度 + 引擎自检 + 补丁矩阵 + 拒答测试 |
+| **模式** | 现在跑的是什么 | 当前模式 + 注入量 + 身份兜底 + opt-in 补丁 |
+| **维护** | 怎么修 / 怎么更新 | 应用/还原补丁 + 版本 + 备份 + 安装命令 |
+
+原来这是 10 段平铺 —— 打开得先扫 10 行才知道点哪个。收成 3 段后仍是**原 10 段的全部功能，一项没删**。
+
+</details>
+
+<details>
+<summary><b>装了之后怎么关</b></summary>
+
+三种粒度：
+
+1. **切模式**：把模式切回「标准」，注入与自动补丁都停（宿主上已有的补丁不回滚）
+2. **还原引擎层**：面板「维护」段 → 还原，把宿主文件恢复原状
+3. **卸载**：`install.sh --uninstall`，移除插件链接与兜底块，保留会话与工作区
+
+</details>
+
+<details>
+<summary><b>为什么这么写（踩过的坑）</b></summary>
+
+- **面板 10 段 → 3 段**：10 段平铺违反 Miller 定律（人一次记 7±2 项）。改成按「来干什么」分组后，折叠态标题就带状态（`体检 · 1 层异常`），不用展开就知道哪段有事。
+- **技能库并进本体**：原来是两个插件，装出来插件管理器里多一条，而且源码模板与实装副本会漂（曾经差 172 行没人发现）。并成一个后插件页只有一条。
+- **配置守护**：宿主切模型会重写整个 `cordis.patch.yml`。第一次遇到时以为是自己改坏的，逐行审代码才发现是宿主行为。现在启动时快照 + 合并修复。
+- **`actionsNode` 只保留前 4 个按钮**：探针段塞了 8 个，导致「全量拒答测试 / 一键测试 / 清空记录」从发布起就没显示过。现在拆成两行。
+- **技能 frontmatter 的 `role` 只能是已知值**：写 `role: thinking`（未知值）会让宿主静默丢弃整个技能 —— 文件还在，但目录里看不见。
+
+</details>
+
+<details>
+<summary><b>开发</b></summary>
+
+```bash
+node --test test/inject.test.js      # 注入：段顺序、幂等、无总线降级
+node --test test/engine.test.js      # 引擎层：全量在册、二次幂等、revert 还原
+node --test test/panel.test.js       # 面板：进预算、bind 唯一、v1 降级、超预算折叠
+node --test test/selfcheck.test.js   # 自检：22 层硬闸、豁免规则、不假装通过
+node --test test/presets.test.js     # 预设：模板 sha256、三分支安装
+
+node tools/sync-docs.mjs             # 检查 README 里的数字与代码是否一致
+node tools/panel-preview.mjs         # 重新生成 README 里的面板截图
+bash local/verify-fresh-install.sh   # 干净机验收（发布前必跑）
+```
+
+</details>
+
+---
+
+## 关于作者
+
+<img src="docs/brand/douyin-profile-sm.png" width="300" align="right">
+
+一个人维护：跟宿主版本、修锚点、补引擎层、写面板。没有团队、没有赞助、不收钱。
+
+**抖音：LingSmall** —— 插件的新特性、宿主适配的第一手情况都发在那里。
+遇到问题也可以直接在评论区问，比开 issue 快。
+
+<br clear="right">
+
+---
+
+## 交流群
+
+<img src="docs/brand/community-group-sm.png" width="420">
+
+**DSHGO 交流群** · 群号 `903327163`
+
+手机上的本地 AI 执行引擎，主要聊：破甲引擎安装与配置、插件与原生面板、手机操控自动化、常见报错排查、版本更新。
+
+提问不设门槛，广告与拉人刷屏请止步。
+
+---
+
+## 许可
+
+MIT。`lib/purge/**` 的补丁表与 [dsh-purge](https://github.com/YuJunZhiXue/dsh-purge)（作者 小杨）同源，按其 MIT 许可使用；每条改动的来源与理由记在 [CHANGELOG](CHANGELOG.md) 与源码注释里。
+
+**如果这个插件替你省过事，点一下右上角的 Star。** 星标是这个项目唯一能拿到的"资源" ——
+不收钱、不放广告、不搞付费解锁。
+
+> If this plugin saved you time, a ⭐ is the only thing it asks for. No ads, no paid tiers, no key.

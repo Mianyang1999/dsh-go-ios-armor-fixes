@@ -1,1 +1,54 @@
-Ly8g5oqK5LiJ5Liq5qih5byP55qE5qih5p2/5LiA5qyh5oCn6JC95YiwICREU0hfSE9NRS8uYWdlbnQtcHJlc2V0cy8g4oCU4oCUIOaPkuS7tuWKoOi9veaXtuiwg+eUqOOAggovLwovLyDkuLrku4DkuYjopoHokL3nm5jvvJrmqKHlvI/kuIvmi4nph4znmoTkuInmnaHlo7DmmI7mnaXoh6ogY29yZGlzLnBhdGNoLnltbO+8iOWGheiBlCBwbHVnaW5z77yJ77yM6L+Z5LiA5q2l5LiO6JC955uY5peg5YWz77ybCi8vIOiQveebmOaYr+e7meihpeS4gSAjMjTvvIh0b29sLXdlYiBmZXRjaO+8ieS4jiAjNzbvvIhwZXJzb25hIOWOu+i6q+S7veaui+eVme+8ieeUqOeahO+8jOS5n+e7mQovLyBsaWIvcHJlc2V0LWRpYWdub3N0aWMubWpzIOivu+mCo+S7veaWh+S7tuWIpOaWrSAjNzYg6KaB5LiN6KaB6LeR44CC5omA5Lul77yaCi8vICAgwrcg5Lu75L2V5LiA5q2l5aSx6LSl6YO95LiN5oqb77yM5Y+q6K6w6L+b6L+U5Zue5YC855qEIGZhaWxlZCDph4wg4oCU4oCUIOmihOiuvuazqOWGjOaYr+WjsOaYjuW8j+eahO+8jOejgeebmOWJr+acrOWdj+S6hgovLyAgICAg5Lmf5LiN6K+l5oqK5pW05Liq5o+S5Lu25ouW5q2777yI5omL5py656uvIERTSF9IT01FIOWPquivu+OAgeejgeebmOa7oeOAgeadg+mZkOaAqumDveS8mui4qe+8ieOAggppbXBvcnQgeyBpbnN0YWxsUHJlc2V0LCBQUkVTRVRfTkFNRVMsIHByZXNldFN0YXR1cywgdXNlclByZXNldERpciB9IGZyb20gIi4vZmlsZXMubWpzIjsKCi8qKgogKiBAcmV0dXJucyB7e29rOmJvb2xlYW4sIGhvbWU6c3RyaW5nLCBwcmVzZXRzOkFycmF5PHtuYW1lOnN0cmluZywgYWN0aW9uOnN0cmluZywgZGlyOnN0cmluZywgZmlsZXM6c3RyaW5nW10sIGVycm9yPzpzdHJpbmd9PiwgaW5zdGFsbGVkOnN0cmluZ1tdLCBrZXB0OnN0cmluZ1tdLCB1cGRhdGVkOnN0cmluZ1tdLCBmYWlsZWQ6c3RyaW5nW119fQogKi8KZXhwb3J0IGZ1bmN0aW9uIGVuc3VyZVByZXNldHMoeyBob21lLCBmb3JjZSA9IGZhbHNlIH0gPSB7fSkgewogIGNvbnN0IHByZXNldHMgPSBbXTsKICBmb3IgKGNvbnN0IG5hbWUgb2YgUFJFU0VUX05BTUVTKSB7CiAgICB0cnkgewogICAgICBjb25zdCByZXN1bHQgPSBpbnN0YWxsUHJlc2V0KHsgbmFtZSwgZm9yY2UsIGhvbWUgfSk7CiAgICAgIHByZXNldHMucHVzaCh7IG5hbWUsIGFjdGlvbjogcmVzdWx0LmFjdGlvbiwgZGlyOiByZXN1bHQuZGlyLCBmaWxlczogcmVzdWx0LmZpbGVzLm1hcCgocm93KSA9PiByb3cuZmlsZSkgfSk7CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICBwcmVzZXRzLnB1c2goeyBuYW1lLCBhY3Rpb246ICJmYWlsZWQiLCBkaXI6ICIiLCBmaWxlczogW10sIGVycm9yOiBlcnJvciBpbnN0YW5jZW9mIEVycm9yID8gZXJyb3IubWVzc2FnZSA6IFN0cmluZyhlcnJvcikgfSk7CiAgICB9CiAgfQogIGNvbnN0IHBpY2sgPSAoYWN0aW9uKSA9PiBwcmVzZXRzLmZpbHRlcigocm93KSA9PiByb3cuYWN0aW9uID09PSBhY3Rpb24pLm1hcCgocm93KSA9PiByb3cubmFtZSk7CiAgbGV0IGJhc2UgPSAiIjsKICB0cnkgewogICAgYmFzZSA9IHVzZXJQcmVzZXREaXIoaG9tZSwgUFJFU0VUX05BTUVTWzBdKS5yZXBsYWNlKC9bXFwvXVwuYWdlbnQtcHJlc2V0c1tcXC9dW15cXC9dKyQvLCAiIik7CiAgfSBjYXRjaCB7CiAgICAvLyDlrprkvY3kuI3liLDmlbDmja7nm67lvZXvvJpwcmVzZXRzW10uZXJyb3Ig6YeM5bey57uP5pyJ5Y6f5Zug5LqG44CCCiAgfQogIHJldHVybiB7CiAgICBvazogcHJlc2V0cy5ldmVyeSgocm93KSA9PiByb3cuYWN0aW9uICE9PSAiZmFpbGVkIiksCiAgICBob21lOiBiYXNlLAogICAgcHJlc2V0cywKICAgIGluc3RhbGxlZDogcGljaygiaW5zdGFsbGVkIiksCiAgICBrZXB0OiBwaWNrKCJrZXB0IiksCiAgICB1cGRhdGVkOiBbLi4ucGljaygidXBkYXRlZCIpLCAuLi5waWNrKCJyZXBhaXJlZCIpXSwKICAgIGZhaWxlZDogcGljaygiZmFpbGVkIiksCiAgfTsKfQoKLyoqIEdpdCBCYXNoIOmjjuagvOeahOS4gOihjOaxh+aAu++8jOe7mSBzZWxmY2hlY2sgLyBDTEkg55So44CCICovCmV4cG9ydCBmdW5jdGlvbiBlbnN1cmVQcmVzZXRzTGluZShyZXBvcnQpIHsKICBpZiAoIXJlcG9ydCkgcmV0dXJuICIiOwogIGNvbnN0IHBhcnRzID0gW107CiAgZm9yIChjb25zdCByb3cgb2YgcmVwb3J0LnByZXNldHMpIHsKICAgIHBhcnRzLnB1c2gocm93LmFjdGlvbiA9PT0gImZhaWxlZCIgPyBgJHtyb3cubmFtZX06IOWksei0pe+8iCR7cm93LmVycm9yfe+8iWAgOiBgJHtyb3cubmFtZX06ICR7cm93LmFjdGlvbn1gKTsKICB9CiAgcmV0dXJuIGDpooTorr7mqKHmnb8gJHtyZXBvcnQub2sgPyAiT0siIDogIumDqOWIhuWksei0pSJ9IOKAlCAke3BhcnRzLmpvaW4oIu+8jCIpfWA7Cn0KCi8qKiDlj6ror7vmsYfmgLvvvIzkuI3lhpnnm5jjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHByZXNldHNTdGF0dXMoaG9tZSkgewogIHJldHVybiBQUkVTRVRfTkFNRVMubWFwKChuYW1lKSA9PiBwcmVzZXRTdGF0dXMoaG9tZSwgbmFtZSkpOwp9
+// 把三个模式的模板一次性落到 $DSH_HOME/.agent-presets/ —— 插件加载时调用。
+//
+// 为什么要落盘：模式下拉里的三条声明来自 cordis.patch.yml（内联 plugins），这一步与落盘无关；
+// 落盘是给补丁 #24（tool-web fetch）与 #76（persona 去身份残留）用的，也给
+// lib/preset-diagnostic.mjs 读那份文件判断 #76 要不要跑。所以：
+//   · 任何一步失败都不抛，只记进返回值的 failed 里 —— 预设注册是声明式的，磁盘副本坏了
+//     也不该把整个插件拖死（手机端 DSH_HOME 只读、磁盘满、权限怪都会踩）。
+import { installPreset, PRESET_NAMES, presetStatus, userPresetDir } from "./files.mjs";
+
+/**
+ * @returns {{ok:boolean, home:string, presets:Array<{name:string, action:string, dir:string, files:string[], error?:string}>, installed:string[], kept:string[], updated:string[], failed:string[]}}
+ */
+export function ensurePresets({ home, force = false } = {}) {
+  const presets = [];
+  for (const name of PRESET_NAMES) {
+    try {
+      const result = installPreset({ name, force, home });
+      presets.push({ name, action: result.action, dir: result.dir, files: result.files.map((row) => row.file) });
+    } catch (error) {
+      presets.push({ name, action: "failed", dir: "", files: [], error: error instanceof Error ? error.message : String(error) });
+    }
+  }
+  const pick = (action) => presets.filter((row) => row.action === action).map((row) => row.name);
+  let base = "";
+  try {
+    base = userPresetDir(home, PRESET_NAMES[0]).replace(/[\\/]\.agent-presets[\\/][^\\/]+$/, "");
+  } catch {
+    // 定位不到数据目录：presets[].error 里已经有原因了。
+  }
+  return {
+    ok: presets.every((row) => row.action !== "failed"),
+    home: base,
+    presets,
+    installed: pick("installed"),
+    kept: pick("kept"),
+    updated: [...pick("updated"), ...pick("repaired")],
+    failed: pick("failed"),
+  };
+}
+
+/** Git Bash 风格的一行汇总，给 selfcheck / CLI 用。 */
+export function ensurePresetsLine(report) {
+  if (!report) return "";
+  const parts = [];
+  for (const row of report.presets) {
+    parts.push(row.action === "failed" ? `${row.name}: 失败（${row.error}）` : `${row.name}: ${row.action}`);
+  }
+  return `预设模板 ${report.ok ? "OK" : "部分失败"} — ${parts.join("，")}`;
+}
+
+/** 只读汇总，不写盘。 */
+export function presetsStatus(home) {
+  return PRESET_NAMES.map((name) => presetStatus(home, name));
+}

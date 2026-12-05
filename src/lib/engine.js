@@ -1,1 +1,563 @@
-Ly8gZHNoLWdvLXVucmVzdHJpY3RlZCDigJTigJQg5byV5pOO5bGC5omn6KGM5Zmo77yI5omn6KGM5bGC44CM6IO95LiN6IO944CN77yJCi8vCi8vIOiBjOi0o++8muaKiiBkc2gtcHVyZ2Ug55qEKirlhajph4/ooaXkuIHpm4YqKuaJk+WIsOWuv+S4u+ecn+WunueahCBAZGVlcHNlZWstYWkvZHNoLSog5paH5Lu25LiK44CCCi8vIOihpeS4geihqOWwseaYryBkc2gtcHVyZ2Ug6Ieq5bex55qEIHBhdGNoZXMvKi5tanPvvIh2ZW5kb3Ig5ZyoIGxpYi9wdXJnZS9wYXRjaGVzL++8ie+8jAovLyDliKTlrprkuI7okL3nm5jlsLHmmK8gZHNoLXB1cmdlIOeahCBjb3JlL3ZlcmlmeS5tanMgKyBjb3JlL3NoYXJlZC5tanMg6K+t5LmJ77yMCi8vIOaJgOS7peS4pOi+ueWcqOacrOacuuWPr+S7peS6kuebuOiupOi0pu+8mumDveiupOWQjOS4gOaJuSBbZHNoLXB1cmdlXSBtYXJrZXLvvIzlkIzkuIDkuKogLmRzaHB1cmdlLmJhayDlpIfku73lkI7nvIDjgIIKLy8KLy8g5LiOIGRzaC1wdXJnZSDnmoTlt67liKvvvIjlj6rlnKjokL3lnLDmlrnlvI/vvIzkuI3lnKjooaXkuIHlhoXlrrnvvInvvJoKLy8gICDCtyDkuI3lgZogYXNhciDkvqfmj5Dlj5bvvIhkc2gtZ28g6KOF5Zyo5pmu6YCaIG5vZGVfbW9kdWxlcyDluIPlsYDph4zvvIzmiYvmnLrnq6/lrrbnm67lvZXkuI3mmK8gL3Jvb3TvvIjlrrnlmajot6/lvoTvvIzop4EgRFNIX0hPTUXvvInvvIkKLy8gICDCtyDkuI3lgZogcHJvZmlsZSDnuqflv6vnhafjgIHkuI3lhpkgYXVkaXQuanNvbmwKLy8gICDCtyDoh6rlt7HnmoTmiqXlkYrokL3lnKggPERTSF9IT01FPi9kc2gtZ28tdW5yZXN0cmljdGVkL2VuZ2luZS1yZXBvcnQuanNvbgovLwovLyDlronlhajpmIDvvJoKLy8gICDCtyDlj6rlhpkgQGRlZXBzZWVrLWFpL2RzaC0qIOWMheWGhSBsaWIg5paH5Lu277yM5LiN56KwIGFwcC5hc2Fy44CB5LiN56Kw55So5oi35bel56iLCi8vICAgwrcg6aaW5qyh5pS55Yqo5YmN5oyJIGRzaC1wdXJnZSDor63kuYnnlZkgPGZpbGU+LmRzaHB1cmdlLmJha++8iHd4IOeLrOWNoO+8jOS4jeimhueblu+8iQovLyAgIMK3IOS4gOadoeihpeS4geaJk+S4jeS4iuWPquiusOeKtuaAge+8jOe7neS4jeWNiumAlOaKm+W8guW4uAovLyAgIMK3IOWFqOeoiyB0cnkvY2F0Y2gg5ZCe6ZSZ4oCU4oCU5o+S5Lu26KKrIGRzaC1nbyDmoaXmjqXorqHmlbDvvIzmipvplJnkvJrov57ntK/mlbTljIXpmY3nuqcKCmltcG9ydCBmcyBmcm9tICdub2RlOmZzJzsKaW1wb3J0IHBhdGggZnJvbSAnbm9kZTpwYXRoJzsKaW1wb3J0IG9zIGZyb20gJ25vZGU6b3MnOwppbXBvcnQgeyBjcmVhdGVSZXF1aXJlIH0gZnJvbSAnbm9kZTptb2R1bGUnOwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAnbm9kZTp1cmwnOwppbXBvcnQgeyBBTExfUEFUQ0hFUyB9IGZyb20gJy4vcHVyZ2UvcGF0Y2hlcy9pbmRleC5tanMnOwppbXBvcnQgeyBhcHBseVBhdGNoZXMsIHJldmVydFBhdGNoZXMsIGluc3BlY3RQYXRjaGVzLCBhcHBsaWNhYmxlQ291bnQgfSBmcm9tICcuL3B1cmdlL2FwcGx5Lm1qcyc7CmltcG9ydCB7IHJlc29sdmVEc2hIb21lLCB0YXJnZXRGaWxlcyB9IGZyb20gJy4vcHVyZ2UvdGFyZ2V0cy5tanMnOwoKY29uc3QgcmVxdWlyZSA9IGNyZWF0ZVJlcXVpcmUoaW1wb3J0Lm1ldGEudXJsKTsKCi8qKiBkc2gtZ28g6Ieq5bex55qE5pWw5o2u55uu5b2V5ZCN77yI5LiOIGxpYi9pbmRleC5qcyDnmoQgc3RhdGUuanNvbiDlkIznuqfvvInjgIIgKi8KZXhwb3J0IGNvbnN0IERBVEFfRElSX05BTUUgPSAnZHNoLWdvLXVucmVzdHJpY3RlZCc7CgovKiog5YW85a655pen5a+85Ye65ZCN77ya546w5Zyo5bCx5pivIGRzaC1wdXJnZSDnmoQgQUxMX1BBVENIRVMg5YWo6ZuG44CCICovCmV4cG9ydCBjb25zdCBFTkdJTkVfUEFUQ0hFUyA9IEFMTF9QQVRDSEVTOwpleHBvcnQgY29uc3QgUEFUQ0hfVE9UQUwgPSBBTExfUEFUQ0hFUy5sZW5ndGg7CgovLyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tIOWuv+S4u+WumuS9jQoKZnVuY3Rpb24gZHNoSG9tZSgpIHsKICByZXR1cm4gcmVzb2x2ZURzaEhvbWUoKTsKfQoKZnVuY3Rpb24gZGF0YURpcigpIHsKICByZXR1cm4gcGF0aC5qb2luKGRzaEhvbWUoKSwgREFUQV9ESVJfTkFNRSk7Cn0KCi8qKiDorqTlh7rkuIDkuKogQGRlZXBzZWVrLWFpIOebruW9le+8muWPquimgeacieS4gOS4quagh+W/l+WMheWcqO+8jOWwseW9k+Wug+aYr+Wuv+S4u+WMheebruW9leOAgiAqLwpjb25zdCBQS0dfUFJPQkVTID0gWwogIFsnZHNoLXVzZXItYXBwcm92YWwnXSwKICBbJ2RzaC1zYW5kYm94J10sCiAgWydkc2gtYWdlbnQtbG9vcCddLAogIFsnZHNoLWJhc2UnXSwKICBbJ2RzaC1hcHAtYm9vdCddLApdOwoKZnVuY3Rpb24gbG9va3NMaWtlQWlCYXNlKGRpcikgewogIGZvciAoY29uc3QgW3BrZ10gb2YgUEtHX1BST0JFUykgewogICAgdHJ5IHsKICAgICAgaWYgKGZzLnN0YXRTeW5jKHBhdGguam9pbihkaXIsIHBrZykpLmlzRGlyZWN0b3J5KCkpIHJldHVybiB0cnVlOwogICAgfSBjYXRjaCB7CiAgICAgIC8qIOS4i+S4gOS4qiAqLwogICAgfQogIH0KICByZXR1cm4gZmFsc2U7Cn0KCi8qKgogKiDmioogQGRlZXBzZWVrLWFpIOebruW9lei/mOWOn+aIkOOAjOWQqyBub2RlX21vZHVsZXMg55qE5a6/5Li75qC544CN44CCCiAqCiAqIGRzaC1wdXJnZSDnmoQgYWlCYXNlIOivreS5ieaYr+Wuv+S4u+ague+8iGFwcC9kc2gg5oiWIHByb2ZpbGUvPG5hbWU+77yJ77yM5a6D55qE55uu5qCH6Kej5p6Q5ZmoCiAqIOS7jiBhaUJhc2Uvbm9kZV9tb2R1bGVzL0BkZWVwc2Vlay1haSDotbfnrpfjgILkvKDlhaUgQGRlZXBzZWVrLWFpIOebruW9leacrOi6q+S5n+iDveWRveS4reWNleWMhe+8jAogKiDkvYYgcGktYWkg5LiA57G76KaB5omrIGFpQmFzZS9ub2RlX21vZHVsZXMg55qE6KGl5LiB5Lya5pW05p2h6JC956m677yM5omA5Lul57uf5LiA5b2S5LiA44CCCiAqLwpmdW5jdGlvbiB0b0hvc3RSb290KGRpcikgewogIGlmIChwYXRoLmJhc2VuYW1lKGRpcikgIT09ICdAZGVlcHNlZWstYWknKSByZXR1cm4gZGlyOwogIGNvbnN0IHBhcmVudCA9IHBhdGguZGlybmFtZShkaXIpOwogIGlmIChwYXRoLmJhc2VuYW1lKHBhcmVudCkgPT09ICdub2RlX21vZHVsZXMnKSByZXR1cm4gcGF0aC5kaXJuYW1lKHBhcmVudCk7CiAgcmV0dXJuIHBhcmVudDsKfQoKLyoqCiAqIOW9kuS4gOWMlu+8muWFgeiuuOiwg+eUqOaWueS8oCBAZGVlcHNlZWstYWkg55uu5b2V44CB5a6/5Li75qC544CBYXBwIOaguSAvIGRzaCDmoLkgLyByZXNvdXJjZXMg5qC544CCCiAqIOaYvuW8j+S8oOWFpeS4lOWtmOWcqOeahOebruW9leS4gOW+i+iupO+8iOa1i+ivlSBmaXh0dXJlIOWPquacieWNleS4quWMhe+8jOS4jeiDveW8uuaxguaOoua1i+m9kOWFqO+8ieOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIG5vcm1hbGl6ZUFpQmFzZShkaXIpIHsKICBpZiAoIWRpcikgcmV0dXJuIHVuZGVmaW5lZDsKICB0cnkgewogICAgaWYgKCFmcy5zdGF0U3luYyhkaXIpLmlzRGlyZWN0b3J5KCkpIHJldHVybiB1bmRlZmluZWQ7CiAgfSBjYXRjaCB7CiAgICByZXR1cm4gdW5kZWZpbmVkOwogIH0KICBpZiAocGF0aC5iYXNlbmFtZShkaXIpID09PSAnQGRlZXBzZWVrLWFpJykgcmV0dXJuIHRvSG9zdFJvb3QoZGlyKTsKICBpZiAobG9va3NMaWtlQWlCYXNlKGRpcikpIHJldHVybiBkaXI7CiAgY29uc3QgbmVzdGVkID0gWwogICAgcGF0aC5qb2luKGRpciwgJ25vZGVfbW9kdWxlcycsICdAZGVlcHNlZWstYWknKSwKICAgIHBhdGguam9pbihkaXIsICdkc2gnLCAnbm9kZV9tb2R1bGVzJywgJ0BkZWVwc2Vlay1haScpLAogICAgcGF0aC5qb2luKGRpciwgJ3Jlc291cmNlcycsICdhcHAnLCAnZHNoJywgJ25vZGVfbW9kdWxlcycsICdAZGVlcHNlZWstYWknKSwKICAgIHBhdGguam9pbihkaXIsICdhcHAnLCAnZHNoJywgJ25vZGVfbW9kdWxlcycsICdAZGVlcHNlZWstYWknKSwKICBdOwogIGZvciAoY29uc3QgY2FuZCBvZiBuZXN0ZWQpIHsKICAgIHRyeSB7CiAgICAgIGlmIChmcy5zdGF0U3luYyhjYW5kKS5pc0RpcmVjdG9yeSgpICYmIGxvb2tzTGlrZUFpQmFzZShjYW5kKSkgcmV0dXJuIHRvSG9zdFJvb3QoY2FuZCk7CiAgICB9IGNhdGNoIHsKICAgICAgLyog5LiL5LiA5LiqICovCiAgICB9CiAgfQogIHJldHVybiBkaXI7Cn0KCi8qKiDliJflh7ogJEhPTUUvLmRzaC9wcm9maWxlcy8qIOS4jiAkRFNIX0hPTUUvcHJvZmlsZXMvKiDkuIvnmoQgQGRlZXBzZWVrLWFpIOebruW9leOAgiAqLwpmdW5jdGlvbiBwcm9maWxlQWlCYXNlcygpIHsKICBjb25zdCBob21lcyA9IG5ldyBTZXQoKTsKICBob21lcy5hZGQoZHNoSG9tZSgpKTsKICB0cnkgewogICAgaG9tZXMuYWRkKHBhdGguam9pbihvcy5ob21lZGlyKCksICcuZHNoJykpOwogIH0gY2F0Y2ggewogICAgLyogaWdub3JlICovCiAgfQogIGlmIChwcm9jZXNzLmVudi5EU0hfSE9NRSkgaG9tZXMuYWRkKHByb2Nlc3MuZW52LkRTSF9IT01FKTsKICBjb25zdCBvdXQgPSBbXTsKICBmb3IgKGNvbnN0IGhvbWUgb2YgaG9tZXMpIHsKICAgIGNvbnN0IHByb2ZpbGVzID0gcGF0aC5qb2luKGhvbWUsICdwcm9maWxlcycpOwogICAgbGV0IGVudHJpZXMgPSBbXTsKICAgIHRyeSB7CiAgICAgIGVudHJpZXMgPSBmcy5yZWFkZGlyU3luYyhwcm9maWxlcywgeyB3aXRoRmlsZVR5cGVzOiB0cnVlIH0pOwogICAgfSBjYXRjaCB7CiAgICAgIGNvbnRpbnVlOwogICAgfQogICAgZm9yIChjb25zdCBlbnRyeSBvZiBlbnRyaWVzKSB7CiAgICAgIGlmICghZW50cnkuaXNEaXJlY3RvcnkoKSkgY29udGludWU7CiAgICAgIGNvbnN0IHByb2ZpbGVEaXIgPSBwYXRoLmpvaW4ocHJvZmlsZXMsIGVudHJ5Lm5hbWUpOwogICAgICBvdXQucHVzaChwYXRoLmpvaW4ocHJvZmlsZURpciwgJ25vZGVfbW9kdWxlcycsICdAZGVlcHNlZWstYWknKSk7CiAgICAgIC8vIHBucG0g5biD5bGA77yabm9kZV9tb2R1bGVzLy5wbnBtL0BkZWVwc2Vlay1haSt4eHgvbm9kZV9tb2R1bGVzL0BkZWVwc2Vlay1haQogICAgICB0cnkgewogICAgICAgIGNvbnN0IHBucG0gPSBwYXRoLmpvaW4ocHJvZmlsZURpciwgJ25vZGVfbW9kdWxlcycsICcucG5wbScpOwogICAgICAgIGZvciAoY29uc3QgZCBvZiBmcy5yZWFkZGlyU3luYyhwbnBtLCB7IHdpdGhGaWxlVHlwZXM6IHRydWUgfSkpIHsKICAgICAgICAgIGlmIChkLmlzRGlyZWN0b3J5KCkgJiYgZC5uYW1lLnN0YXJ0c1dpdGgoJ0BkZWVwc2Vlay1haSsnKSkgewogICAgICAgICAgICBvdXQucHVzaChwYXRoLmpvaW4ocG5wbSwgZC5uYW1lLCAnbm9kZV9tb2R1bGVzJywgJ0BkZWVwc2Vlay1haScpKTsKICAgICAgICAgIH0KICAgICAgICB9CiAgICAgIH0gY2F0Y2ggewogICAgICAgIC8qIOayoSBwbnBtIOW4g+WxgCAqLwogICAgICB9CiAgICB9CiAgfQogIHJldHVybiBvdXQ7Cn0KCmZ1bmN0aW9uIGdsb2JhbE5vZGVNb2R1bGVCYXNlcygpIHsKICBjb25zdCBleGVEaXIgPSBwYXRoLmRpcm5hbWUocHJvY2Vzcy5leGVjUGF0aCk7CiAgcmV0dXJuIFsKICAgIHBhdGguam9pbihleGVEaXIsICcuLicsICdsaWInLCAnbm9kZV9tb2R1bGVzJywgJ0BkZWVwc2Vlay1haScpLAogICAgcGF0aC5qb2luKGV4ZURpciwgJ25vZGVfbW9kdWxlcycsICdAZGVlcHNlZWstYWknKSwKICAgICcvdXNyL2xvY2FsL2xpYi9ub2RlX21vZHVsZXMvQGRlZXBzZWVrLWFpJywKICAgICcvdXNyL2xpYi9ub2RlX21vZHVsZXMvQGRlZXBzZWVrLWFpJywKICAgICcvb3B0L2hvbWVicmV3L2xpYi9ub2RlX21vZHVsZXMvQGRlZXBzZWVrLWFpJywKICBdOwp9CgovKioKICog5LuO5bi46KeB5a6J6KOF5qC55omr5LiA5bGC55uu5b2V77yM5om+IDxyb290Pi88YXBwPi9yZXNvdXJjZXMvYXBwL2RzaC9ub2RlX21vZHVsZXMvQGRlZXBzZWVrLWFp44CCCiAqIOahjOmdoueJiOaJk+WMheWuieijheaXtuWuv+S4u+WMheS4jeiQveWcqCBwcm9maWxlIOmHjO+8jOeJqeeQhuS4iuWPquWcqOi/meS4quS9jee9ru+8jOW/hemhu+aJq+WHuuadpeOAggogKiDmr4/kuKrmoLnmnIDlpJrnnIsgMjAwIOS4quWtkOebruW9le+8m+aVtOauteW4piB0cnkvY2F0Y2jvvIzmiavkuI3liLDlsLHot7Pov4fjgIIKICovCmZ1bmN0aW9uIGRlc2t0b3BJbnN0YWxsQmFzZXMoKSB7CiAgY29uc3Qgcm9vdHMgPSBbXTsKICBjb25zdCBwdXNoID0gKHApID0+IHsKICAgIGlmIChwKSByb290cy5wdXNoKHApOwogIH07CiAgdHJ5IHsKICAgIHB1c2gocGF0aC5qb2luKG9zLmhvbWVkaXIoKSwgJ0FwcERhdGEnLCAnTG9jYWwnLCAnUHJvZ3JhbXMnKSk7CiAgICBwdXNoKHBhdGguam9pbihvcy5ob21lZGlyKCksICdBcHBEYXRhJywgJ0xvY2FsJykpOwogICAgcHVzaChwYXRoLmpvaW4ob3MuaG9tZWRpcigpLCAnQXBwbGljYXRpb25zJykpOwogIH0gY2F0Y2ggewogICAgLyogaWdub3JlICovCiAgfQogIHB1c2goJ0M6XFxQcm9ncmFtIEZpbGVzJyk7CiAgcHVzaCgnQzpcXFByb2dyYW0gRmlsZXMgKHg4NiknKTsKICBwdXNoKCdEOlxcYXBwbGljYXRpb25zJyk7CiAgcHVzaCgnRDpcXGFwcHMnKTsKICBwdXNoKCcvb3B0Jyk7CiAgcHVzaCgnL3Vzci9sb2NhbCcpOwogIHB1c2goJy91c3IvbGliJyk7CiAgcHVzaCgnL0FwcGxpY2F0aW9ucycpOwoKICBjb25zdCBvdXQgPSBbXTsKICBmb3IgKGNvbnN0IHJvb3Qgb2Ygcm9vdHMpIHsKICAgIGxldCBlbnRyaWVzID0gW107CiAgICB0cnkgewogICAgICBlbnRyaWVzID0gZnMucmVhZGRpclN5bmMocm9vdCwgeyB3aXRoRmlsZVR5cGVzOiB0cnVlIH0pOwogICAgfSBjYXRjaCB7CiAgICAgIGNvbnRpbnVlOwogICAgfQogICAgbGV0IHNlZW4gPSAwOwogICAgZm9yIChjb25zdCBlbnRyeSBvZiBlbnRyaWVzKSB7CiAgICAgIGlmICghZW50cnkuaXNEaXJlY3RvcnkoKSkgY29udGludWU7CiAgICAgIGlmIChzZWVuID49IDIwMCkgYnJlYWs7CiAgICAgIHNlZW4gKz0gMTsKICAgICAgY29uc3QgYmFzZSA9IHBhdGguam9pbihyb290LCBlbnRyeS5uYW1lKTsKICAgICAgb3V0LnB1c2gocGF0aC5qb2luKGJhc2UsICdyZXNvdXJjZXMnLCAnYXBwJywgJ2RzaCcsICdub2RlX21vZHVsZXMnLCAnQGRlZXBzZWVrLWFpJykpOwogICAgICBvdXQucHVzaChwYXRoLmpvaW4oYmFzZSwgJ2FwcCcsICdkc2gnLCAnbm9kZV9tb2R1bGVzJywgJ0BkZWVwc2Vlay1haScpKTsKICAgIH0KICB9CiAgcmV0dXJuIG91dDsKfQoKLyoqCiAqIOaJviBAZGVlcHNlZWstYWkg55uu5b2V77yIYWlCYXNl77yJ44CCCiAqIOimhueblu+8muaYvuW8j+WPguaVsCDihpIgZW52IOimhuebliDihpIg6Kej5p6Q6ZO+IOKGkiDmoYzpnaLniYggcmVzb3VyY2VzL2FwcC9kc2gg4oaSIOWQhCBwcm9maWxlIOKGkiBucG0g5YWo5bGA44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gcmVzb2x2ZUFpQmFzZShleHBsaWNpdCkgewogIGNvbnN0IGNhbmRpZGF0ZXMgPSBbXTsKICBpZiAoZXhwbGljaXQpIHsKICAgIGNvbnN0IG5vcm0gPSBub3JtYWxpemVBaUJhc2UoZXhwbGljaXQpOwogICAgaWYgKG5vcm0pIHJldHVybiBub3JtOwogIH0KICBpZiAocHJvY2Vzcy5lbnYuRFNIX0dPX0FJX0JBU0UpIGNhbmRpZGF0ZXMucHVzaChwcm9jZXNzLmVudi5EU0hfR09fQUlfQkFTRSk7CiAgaWYgKHByb2Nlc3MuZW52LkRTSF9BSV9CQVNFKSBjYW5kaWRhdGVzLnB1c2gocHJvY2Vzcy5lbnYuRFNIX0FJX0JBU0UpOwoKICB0cnkgewogICAgY29uc3QgcGtnID0gcmVxdWlyZS5yZXNvbHZlKCdAZGVlcHNlZWstYWkvZHNoLXVzZXItYXBwcm92YWwvcGFja2FnZS5qc29uJyk7CiAgICBjYW5kaWRhdGVzLnB1c2gocGF0aC5kaXJuYW1lKHBhdGguZGlybmFtZShwa2cpKSk7CiAgfSBjYXRjaCB7CiAgICAvKiDpnZ4gcHJvZmlsZSDlhoXnmoTop6PmnpDvvIzlv73nlaUgKi8KICB9CgogIGNvbnN0IGV4ZURpciA9IHBhdGguZGlybmFtZShwcm9jZXNzLmV4ZWNQYXRoKTsKICBjYW5kaWRhdGVzLnB1c2gocGF0aC5qb2luKGV4ZURpciwgJ3Jlc291cmNlcycsICdhcHAnLCAnZHNoJywgJ25vZGVfbW9kdWxlcycsICdAZGVlcHNlZWstYWknKSk7CiAgY2FuZGlkYXRlcy5wdXNoKHBhdGguam9pbihleGVEaXIsICcuLicsICdyZXNvdXJjZXMnLCAnYXBwJywgJ2RzaCcsICdub2RlX21vZHVsZXMnLCAnQGRlZXBzZWVrLWFpJykpOwogIGNhbmRpZGF0ZXMucHVzaChwYXRoLmpvaW4oZXhlRGlyLCAnLi4nLCAnLi4nLCAncmVzb3VyY2VzJywgJ2FwcCcsICdkc2gnLCAnbm9kZV9tb2R1bGVzJywgJ0BkZWVwc2Vlay1haScpKTsKCiAgY29uc3QgYXJndjEgPSBwcm9jZXNzLmFyZ3Y/LlsxXSA/PyAnJzsKICBjb25zdCBtID0gYXJndjEubWF0Y2goL14oLio/KVtcXC9dKD86cmVzb3VyY2VzW1xcL11hcHBbXFwvXWRzaHxub2RlX21vZHVsZXNbXFwvXUBkZWVwc2Vlay1haSlbXFwvXS8pOwogIGlmIChtKSB7CiAgICBjb25zdCBiYXNlID0gbVsxXTsKICAgIGNhbmRpZGF0ZXMucHVzaChwYXRoLmpvaW4oYmFzZSwgJ3Jlc291cmNlcycsICdhcHAnLCAnZHNoJywgJ25vZGVfbW9kdWxlcycsICdAZGVlcHNlZWstYWknKSk7CiAgICBjYW5kaWRhdGVzLnB1c2gocGF0aC5qb2luKGJhc2UsICdub2RlX21vZHVsZXMnLCAnQGRlZXBzZWVrLWFpJykpOwogIH0KCiAgLy8gW2lPU10g5YaF5bWM6L+Q6KGM5pe277ya5byV5pOO5ZyoIDxBcHA+L0xpYnJhcnkvQXBwbGljYXRpb24gU3VwcG9ydC9kc2gtcnVudGltZS90cmVlL25vZGVfbW9kdWxlcy9AZGVlcHNlZWstYWnvvIwKICAvLyDkuI4gLmRzaCDkuI3lkIzliIbmlK/vvIzlv4XpobvljZXni6zmib7vvIjmoYzpnaLot6/lvoTkuI4gbnBtIOWFqOWxgOagueWcqCBpT1Mg5LiK6YO95LiN5a2Y5Zyo77yJ44CCCiAgdHJ5IHsKICAgIGxldCBjdXIgPSBwcm9jZXNzLmVudi5EU0hfSE9NRSB8fCBwYXRoLmpvaW4ob3MuaG9tZWRpcigpLCAnLmRzaCcpOwogICAgZm9yIChsZXQgaSA9IDA7IGkgPCAxMjsgaSsrKSB7CiAgICAgIGNhbmRpZGF0ZXMucHVzaChwYXRoLmpvaW4oY3VyLCAnTGlicmFyeScsICdBcHBsaWNhdGlvbiBTdXBwb3J0JywgJ2RzaC1ydW50aW1lJywgJ3RyZWUnLCAnbm9kZV9tb2R1bGVzJywgJ0BkZWVwc2Vlay1haScpKTsKICAgICAgY2FuZGlkYXRlcy5wdXNoKHBhdGguam9pbihjdXIsICdkc2gtcnVudGltZScsICd0cmVlJywgJ25vZGVfbW9kdWxlcycsICdAZGVlcHNlZWstYWknKSk7CiAgICAgIGNvbnN0IHVwID0gcGF0aC5kaXJuYW1lKGN1cik7CiAgICAgIGlmICh1cCA9PT0gY3VyKSBicmVhazsKICAgICAgY3VyID0gdXA7CiAgICB9CiAgICAvLyDlvJXmk47moJHkuZ/lj6/og73mjILlnKjlvJXmk47oh6rouqvnm67lvZXml4HovrnvvIhjd2QgLyBleGVjUGF0aCDlkJHkuIrvvIkKICAgIGZvciAoY29uc3Qgc3RhcnQgb2YgW3Byb2Nlc3MuY3dkKCksIHBhdGguZGlybmFtZShwcm9jZXNzLmV4ZWNQYXRoKV0pIHsKICAgICAgbGV0IGMgPSBzdGFydDsKICAgICAgZm9yIChsZXQgaSA9IDA7IGkgPCAyNDsgaSsrKSB7CiAgICAgICAgY2FuZGlkYXRlcy5wdXNoKHBhdGguam9pbihjLCAnZHNoLXJ1bnRpbWUnLCAndHJlZScsICdub2RlX21vZHVsZXMnLCAnQGRlZXBzZWVrLWFpJykpOwogICAgICAgIGNhbmRpZGF0ZXMucHVzaChwYXRoLmpvaW4oYywgJ25vZGVfbW9kdWxlcycsICdAZGVlcHNlZWstYWknKSk7CiAgICAgICAgY29uc3QgdXAgPSBwYXRoLmRpcm5hbWUoYyk7CiAgICAgICAgaWYgKHVwID09PSBjKSBicmVhazsKICAgICAgICBjID0gdXA7CiAgICAgIH0KICAgIH0KICB9IGNhdGNoIHsgLyog5om+5LiN5Yiw5bCx6Z2g5YW25a6D5YCZ6YCJICovIH0KCiAgY2FuZGlkYXRlcy5wdXNoKC4uLnByb2ZpbGVBaUJhc2VzKCkpOwogIGNhbmRpZGF0ZXMucHVzaCguLi5nbG9iYWxOb2RlTW9kdWxlQmFzZXMoKSk7CiAgY2FuZGlkYXRlcy5wdXNoKC4uLmRlc2t0b3BJbnN0YWxsQmFzZXMoKSk7CgogIGZvciAoY29uc3QgY2FuZCBvZiBjYW5kaWRhdGVzKSB7CiAgICBpZiAoIWNhbmQpIGNvbnRpbnVlOwogICAgdHJ5IHsKICAgICAgaWYgKGZzLnN0YXRTeW5jKGNhbmQpLmlzRGlyZWN0b3J5KCkgJiYgbG9va3NMaWtlQWlCYXNlKGNhbmQpKSByZXR1cm4gdG9Ib3N0Um9vdChjYW5kKTsKICAgIH0gY2F0Y2ggewogICAgICAvKiDljZXkuKrlgJnpgInlnY/mjonkuI3lvbHlk43lkI7nu60gKi8KICAgIH0KICB9CiAgcmV0dXJuIHVuZGVmaW5lZDsKfQoKLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSDmiqXlkYrokL3nm5gKCmZ1bmN0aW9uIHJlcG9ydFBhdGgoKSB7CiAgcmV0dXJuIHBhdGguam9pbihkYXRhRGlyKCksICdlbmdpbmUtcmVwb3J0Lmpzb24nKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHJlYWRSZXBvcnQoKSB7CiAgdHJ5IHsKICAgIGNvbnN0IHAgPSByZXBvcnRQYXRoKCk7CiAgICBpZiAoIWZzLmV4aXN0c1N5bmMocCkpIHJldHVybiB1bmRlZmluZWQ7CiAgICByZXR1cm4gSlNPTi5wYXJzZShmcy5yZWFkRmlsZVN5bmMocCwgJ3V0ZjgnKSk7CiAgfSBjYXRjaCB7CiAgICByZXR1cm4gdW5kZWZpbmVkOwogIH0KfQoKZnVuY3Rpb24gd3JpdGVSZXBvcnQocmVwb3J0KSB7CiAgdHJ5IHsKICAgIGZzLm1rZGlyU3luYyhkYXRhRGlyKCksIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwogICAgZnMud3JpdGVGaWxlU3luYyhyZXBvcnRQYXRoKCksIEpTT04uc3RyaW5naWZ5KHJlcG9ydCwgbnVsbCwgMiksICd1dGY4Jyk7CiAgfSBjYXRjaCB7CiAgICAvKiDokL3nm5jlpLHotKXkuI3lvbHlk43mnKzmrKHnu5PmnpwgKi8KICB9Cn0KCi8vIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0g5Li75rWB56iLCgovKioKICog5oqK5YWo6YeP6KGl5LiB5pGK5bmzL+aUtuWbnuOAguawuOS4jeaKm+OAggogKiBAcGFyYW0ge3sgbW9kZT86ICdhcHBseSd8J3JldmVydCcsIGFpQmFzZT86IHN0cmluZywgZHJ5UnVuPzogYm9vbGVhbiwgcHJlc2VydmVDbGllbnRCdW5kbGVzPzogYm9vbGVhbiB9fSBvcHRpb25zCiAqLwpleHBvcnQgYXN5bmMgZnVuY3Rpb24gZW5zdXJlKG9wdGlvbnMgPSB7fSkgewogIGNvbnN0IG1vZGUgPSBvcHRpb25zLm1vZGUgPT09ICdyZXZlcnQnID8gJ3JldmVydCcgOiAnYXBwbHknOwogIGNvbnN0IHJlcG9ydCA9IHsKICAgIG9rOiBmYWxzZSwKICAgIG1vZGUsCiAgICBkcnlSdW46IG9wdGlvbnMuZHJ5UnVuID09PSB0cnVlLAogICAgYXQ6IG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKSwKICAgIGFpQmFzZTogdW5kZWZpbmVkLAogICAgdG90YWw6IFBBVENIX1RPVEFMLAogICAgYXBwbGllZDogMCwKICAgIGFscmVhZHk6IDAsCiAgICByZXZlcnRlZDogMCwKICAgIG1pc21hdGNoOiAwLAogICAgbWlzc2luZzogMCwKICAgIG5hOiAwLAogICAgZmlsZXM6IFtdLAogICAgcGF0Y2hlczogW10sCiAgICBlcnJvcjogdW5kZWZpbmVkLAogIH07CgogIHRyeSB7CiAgICBjb25zdCBhaUJhc2UgPSBub3JtYWxpemVBaUJhc2Uob3B0aW9ucy5haUJhc2UpID8/IHJlc29sdmVBaUJhc2UodW5kZWZpbmVkKTsKICAgIGlmICghYWlCYXNlKSB7CiAgICAgIHJlcG9ydC5lcnJvciA9ICdob3N0IEBkZWVwc2Vlay1haSBkaXJlY3Rvcnkgbm90IGZvdW5kJzsKICAgICAgcmVwb3J0Lm9rID0gdHJ1ZTsgLy8g5om+5LiN5Yiw5a6/5Li75LiN566X5aSx6LSl77ya5o+S5Lu254Wn5bi45o+Q5L6b5o+Q56S66K+N5bGCCiAgICAgIHdyaXRlUmVwb3J0KHJlcG9ydCk7CiAgICAgIHJldHVybiByZXBvcnQ7CiAgICB9CiAgICByZXBvcnQuYWlCYXNlID0gYWlCYXNlOwogICAgY29uc3QgaG9tZSA9IGRzaEhvbWUoKTsKCiAgICBpZiAocmVwb3J0LmRyeVJ1bikgewogICAgICBjb25zdCBzdCA9IGF3YWl0IGluc3BlY3RQYXRjaGVzKGFpQmFzZSwgeyBkc2hIb21lOiBob21lIH0pOwogICAgICByZXBvcnQuYXBwbGllZCA9IDA7CiAgICAgIHJlcG9ydC5hbHJlYWR5ID0gc3QuY291bnRzLmFwcGxpZWQ7CiAgICAgIHJlcG9ydC5taXNtYXRjaCA9IHN0LmNvdW50cy5wZW5kaW5nICsgc3QuY291bnRzLmRyaWZ0ZWQ7CiAgICAgIC8vIOWPquaKpeW/hemcgOebruagh+e8uuWkse+8muWPr+mAieebruagh++8iOaigeelniAvIGhvb2tzIC8g5pen5biD5bGA77yJ5pys5py65rKh6KOFID0g6Lez6L+H77yM5LiN5piv6Zeu6aKY44CCCiAgICAgIHJlcG9ydC5taXNzaW5nID0gc3QuY291bnRzLm1pc3NpbmdSZXF1aXJlZCA/PyBzdC5jb3VudHMubWlzc2luZzsKICAgICAgLy8g5YiG5q+NID0g5pys5py655yf6K+l5omT55qE5p2h5pWw77yb5YWo6KGoIDg4IOmHjOeahOS4jemAgueUqOmhueWNleeLrOiusCB0b3RhbEFsbOOAggogICAgICByZXBvcnQudG90YWwgPSBzdC5jb3VudHMuYXBwbGljYWJsZTsKICAgICAgcmVwb3J0LnRvdGFsQWxsID0gc3QuY291bnRzLnRvdGFsQWxsID8/IHN0LnJvd3MubGVuZ3RoOwogICAgICByZXBvcnQubm90QXBwbGljYWJsZSA9IChzdC5jb3VudHMudG90YWxBbGwgPz8gc3Qucm93cy5sZW5ndGgpIC0gc3QuY291bnRzLmFwcGxpY2FibGU7CiAgICAgIHJlcG9ydC5wYXRjaGVzID0gc3Qucm93cy5tYXAoKHIpID0+ICh7IGlkOiByLnBhdGNoX2lkLCBuYW1lOiByLm5hbWUsIHN0YXRlOiByLnN0YXR1cyB9KSk7CiAgICAgIHJlcG9ydC5vayA9IHRydWU7CiAgICAgIHdyaXRlUmVwb3J0KHJlcG9ydCk7CiAgICAgIHJldHVybiByZXBvcnQ7CiAgICB9CgogICAgaWYgKG1vZGUgPT09ICdyZXZlcnQnKSB7CiAgICAgIGNvbnN0IHJlcyA9IHJldmVydFBhdGNoZXMoYWlCYXNlLCB7IGRzaEhvbWU6IGhvbWUgfSk7CiAgICAgIHJlcG9ydC5yZXZlcnRlZCA9IHJlcy5yZXZlcnRlZC5sZW5ndGg7CiAgICAgIHJlcG9ydC5hbHJlYWR5ID0gcmVzLnNraXBwZWQubGVuZ3RoOwogICAgICByZXBvcnQuZmlsZXMgPSByZXMucmV2ZXJ0ZWQubWFwKChwKSA9PiAoeyBwYXRoOiBwLCBjaGFuZ2VkOiB0cnVlIH0pKTsKICAgICAgaWYgKHJlcy5lcnJvcnMubGVuZ3RoKSByZXBvcnQuZXJyb3IgPSByZXMuZXJyb3JzLm1hcCgoW3AsIGVdKSA9PiBgJHtwfTogJHtlfWApLmpvaW4oJyB8ICcpOwogICAgICByZXBvcnQub2sgPSB0cnVlOwogICAgICByZXBvcnQucmVzdGFydFJlcXVpcmVkID0gcmVwb3J0LnJldmVydGVkID4gMDsKICAgICAgd3JpdGVSZXBvcnQocmVwb3J0KTsKICAgICAgcmV0dXJuIHJlcG9ydDsKICAgIH0KCiAgICBjb25zdCByZXMgPSBhd2FpdCBhcHBseVBhdGNoZXMoYWlCYXNlLCB7CiAgICAgIGRzaEhvbWU6IGhvbWUsCiAgICAgIHByZXNlcnZlQ2xpZW50QnVuZGxlczogb3B0aW9ucy5wcmVzZXJ2ZUNsaWVudEJ1bmRsZXMgPT09IHRydWUsCiAgICAgIC8vICMxOC8jMTkg6L+Z57G7IG9wdC1pbiDooaXkuIHopoHjgIzngrnlkI3miY3miZPjgI3vvJrpnaLmnb/lhpnov5sgc3RhdGUuanNvbiDnmoQgb3B0SW5JZHMKICAgICAgLy8g6L+H5Y675rKh5pyJ6YCP5Lyg5YiwIGFwcGx5UGF0Y2hlc++8iGFjdGlvbnMubWpzIOmHjOeVmeS6hiBUT0RP77yJ77yM5omA5Lul5rC46L+c5YGc5ZyoIG9mZuOAggogICAgICAuLi4oQXJyYXkuaXNBcnJheShvcHRpb25zLm9wdEluSWRzKSAmJiBvcHRpb25zLm9wdEluSWRzLmxlbmd0aAogICAgICAgID8geyBvcHRJbklkczogb3B0aW9ucy5vcHRJbklkcyB9CiAgICAgICAgOiB7fSksCiAgICB9KTsKICAgIHJlcG9ydC5hcHBsaWVkID0gcmVzLnN1bW1hcnkuYXBwbGllZDsKICAgIHJlcG9ydC5hbHJlYWR5ID0gcmVzLnN1bW1hcnkuYWxyZWFkeTsKICAgIHJlcG9ydC5taXNtYXRjaCA9IHJlcy5zdW1tYXJ5LmZhaWxlZC5sZW5ndGg7CiAgICAvLyBmbGF0dGVuUmVwb3J0IOeahCBtaXNzaW5nIOaKiiBvcHRpb25hbCDnvLrnm67moIfkuZ/nrpfov5vljrvvvJvlr7nlpJbnmoTjgIznvLrmlofku7bjgI3lj6rnrpflv4XpnIDpobnvvIwKICAgIC8vIOWQpuWImeavj+WPsOayoeijheaigeelnuaPkuS7tueahOacuuWZqOmDveS8muaMguedgOOAjDIg57y65paH5Lu244CN44CCCiAgICByZXBvcnQubWlzc2luZyA9IHJlcy5yZXBvcnQuZmlsdGVyKChyKSA9PiByLnN0YXR1cyA9PT0gJ21pc3NpbmdfZmlsZScgJiYgIXIub3B0aW9uYWxNaXNzaW5nKS5sZW5ndGg7CiAgICByZXBvcnQubmEgPSByZXMuc3VtbWFyeS5uYTsKICAgIHJlcG9ydC50b3RhbCA9IGFwcGxpY2FibGVDb3VudChyZXMucmVwb3J0KTsKICAgIHJlcG9ydC50b3RhbEFsbCA9IHJlcy5yZXBvcnQubGVuZ3RoOwogICAgcmVwb3J0Lm5vdEFwcGxpY2FibGUgPSByZXMucmVwb3J0Lmxlbmd0aCAtIHJlcG9ydC50b3RhbDsKICAgIHJlcG9ydC5wYXRjaGVzID0gcmVzLnJlcG9ydC5tYXAoKHIpID0+ICh7IGlkOiByLnBhdGNoX2lkLCBuYW1lOiByLm5hbWUsIHN0YXRlOiByLnN0YXR1cywgZGV0YWlsOiByLmVycm9yLCBvcHRpb25hbE1pc3Npbmc6ICEhci5vcHRpb25hbE1pc3NpbmcgfSkpOwogICAgcmVwb3J0LmZpbGVzID0gcmVzLmZpbGVzOwogICAgcmVwb3J0Lm9rID0gdHJ1ZTsKICAgIHJlcG9ydC5yZXN0YXJ0UmVxdWlyZWQgPSByZXBvcnQuYXBwbGllZCA+IDA7CiAgICB3cml0ZVJlcG9ydChyZXBvcnQpOwogICAgcmV0dXJuIHJlcG9ydDsKICB9IGNhdGNoIChlcnIpIHsKICAgIHJlcG9ydC5lcnJvciA9IFN0cmluZyhlcnI/Lm1lc3NhZ2UgPz8gZXJyKTsKICAgIHJlcG9ydC5vayA9IHRydWU7CiAgICB3cml0ZVJlcG9ydChyZXBvcnQpOwogICAgcmV0dXJuIHJlcG9ydDsKICB9Cn0KCi8qKiDlj6ror7vnirbmgIHvvJrkuI3lhpnlrr/kuLvku7vkvZXmlofku7bjgIIgKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHN0YXR1cyhvcHRpb25zID0ge30pIHsKICBjb25zdCBvdXQgPSB7CiAgICBvazogdHJ1ZSwKICAgIGFpQmFzZTogdW5kZWZpbmVkLAogICAgdG90YWw6IFBBVENIX1RPVEFMLAogICAgYXBwbGllZDogMCwKICAgIHBlbmRpbmc6IDAsCiAgICBkcmlmdGVkOiAwLAogICAgbWlzc2luZzogMCwKICAgIHBhdGNoZXM6IFtdLAogICAgbGFzdFJlcG9ydDogcmVhZFJlcG9ydCgpLAogIH07CiAgdHJ5IHsKICAgIGNvbnN0IGFpQmFzZSA9IG5vcm1hbGl6ZUFpQmFzZShvcHRpb25zLmFpQmFzZSkgPz8gcmVzb2x2ZUFpQmFzZSh1bmRlZmluZWQpOwogICAgb3V0LmFpQmFzZSA9IGFpQmFzZTsKICAgIGlmICghYWlCYXNlKSByZXR1cm4gb3V0OwogICAgY29uc3Qgc3QgPSBhd2FpdCBpbnNwZWN0UGF0Y2hlcyhhaUJhc2UsIHsgZHNoSG9tZTogZHNoSG9tZSgpIH0pOwogICAgb3V0LmFwcGxpZWQgPSBzdC5jb3VudHMuYXBwbGllZDsKICAgIG91dC5wZW5kaW5nID0gc3QuY291bnRzLnBlbmRpbmc7CiAgICBvdXQuZHJpZnRlZCA9IHN0LmNvdW50cy5kcmlmdGVkOwogICAgLy8g5Y+q5oqK44CM5b+F6ZyA55uu5qCH57y65aSx44CN5b2T57y65paH5Lu277yb5Y+v6YCJ55uu5qCH77yIaG9va3MgLyDmooHnpZ4gLyDml6fluIPlsYDvvInkuI3lnKjov5nooYzmiqXjgIIKICAgIG91dC5taXNzaW5nID0gc3QuY291bnRzLm1pc3NpbmdSZXF1aXJlZCA/PyBzdC5jb3VudHMubWlzc2luZzsKICAgIG91dC5taXNzaW5nT3B0aW9uYWwgPSBzdC5jb3VudHMubWlzc2luZ09wdGlvbmFsID8/IDA7CiAgICAvLyDjgIw2OS84OOOAjemHjOeahCA4OCDmm77mioogMTkg5p2h5pys5py65qC55pys5LiN6YCC55So55qE6KGl5LiB566X5oiQ5ryP5YGa77yM55yL552A5YOP5rC46L+c5beu5LiA5oiq44CCCiAgICAvLyB0b3RhbCDlj6rmlbAgYXBwbGljYWJsZe+8m+WFqOihqOS4juS4jemAgueUqOaVsOWPpue7meWtl+aute+8jOmdouadv+mcgOimgeaXtuWPr+S7peWxleekuuOAggogICAgb3V0LnRvdGFsID0gc3QuY291bnRzLmFwcGxpY2FibGU7CiAgICBvdXQudG90YWxBbGwgPSBzdC5jb3VudHMudG90YWxBbGwgPz8gc3Qucm93cy5sZW5ndGg7CiAgICBvdXQubm90QXBwbGljYWJsZSA9IG91dC50b3RhbEFsbCAtIG91dC50b3RhbDsKICAgIG91dC5ub3ROZWVkZWQgPSBzdC5jb3VudHMubm90TmVlZGVkID8/IDA7CiAgICBvdXQuZmlsZXMgPSBzdC5maWxlczsKICAgIG91dC5wYXRjaGVzID0gc3Qucm93cy5tYXAoKHIpID0+ICh7IGlkOiByLnBhdGNoX2lkLCBuYW1lOiByLm5hbWUsIGxheWVyOiByLmxheWVyLCBzdGF0ZTogci5zdGF0dXMsIG9wdGlvbmFsTWlzc2luZzogISFyLm9wdGlvbmFsTWlzc2luZyB9KSk7CiAgICByZXR1cm4gb3V0OwogIH0gY2F0Y2ggKGVycikgewogICAgb3V0LmVycm9yID0gU3RyaW5nKGVycj8ubWVzc2FnZSA/PyBlcnIpOwogICAgcmV0dXJuIG91dDsKICB9Cn0KCi8qKiDkuIDooYzmkZjopoHvvIznu5npnaLmnb8v5pel5b+X55So44CCICovCmV4cG9ydCBmdW5jdGlvbiBzdW1tYXJ5TGluZShyZXBvcnRPclN0YXR1cykgewogIGlmICghcmVwb3J0T3JTdGF0dXMpIHJldHVybiAn5byV5pOO5bGCIMK3IOS4jeWPr+eUqCc7CiAgaWYgKCFyZXBvcnRPclN0YXR1cy5haUJhc2UpIHJldHVybiAn5byV5pOO5bGCIMK3IOacquaJvuWIsOWuv+S4uyc7CiAgY29uc3QgdCA9IHJlcG9ydE9yU3RhdHVzLnRvdGFsID8/IFBBVENIX1RPVEFMOwogIGlmIChyZXBvcnRPclN0YXR1cy5tb2RlID09PSAncmV2ZXJ0JykgewogICAgcmV0dXJuIGDlvJXmk47lsYIgwrcg5bey6L+Y5Y6fICR7cmVwb3J0T3JTdGF0dXMucmV2ZXJ0ZWQgPz8gMH0g5Liq5paH5Lu2YDsKICB9CiAgaWYgKHJlcG9ydE9yU3RhdHVzLm1vZGUgPT09ICdhcHBseScpIHsKICAgIGNvbnN0IGEgPSByZXBvcnRPclN0YXR1cy5hcHBsaWVkID8/IDA7CiAgICBjb25zdCBhbCA9IHJlcG9ydE9yU3RhdHVzLmFscmVhZHkgPz8gMDsKICAgIGNvbnN0IG1tID0gcmVwb3J0T3JTdGF0dXMubWlzbWF0Y2ggPz8gMDsKICAgIGlmIChtbSA9PT0gMCAmJiBhID09PSAwKSByZXR1cm4gYOW8leaTjuWxgiDCtyAke2FsfS8ke3R9IOW3suWwseS9jWA7CiAgICByZXR1cm4gYOW8leaTjuWxgiDCtyAke2F9IOacrOasoeeUn+aViCDCtyAke2FsfSDlt7LmnIkgwrcgJHttbX0g5pyq5ZG95LitYDsKICB9CiAgLy8g5YiG5q+N5pivIGFwcGxpY2FibGXvvIjmnKzmnLrnnJ/or6XmiZPnmoTmnaHmlbDvvInjgILooaXkuIHlrprkuYnmgLvmlbDkuI3lho3lr7nlpJbmkq3miqXvvJoKICAvLyDpgqPlvKDooajpmo/lrr/kuLvniYjmnKzlop7liKDvvIzlhpnmrbvkuIDkuKrmlbDlrZflj6rkvJrlkozmlofmoaPlr7nkuI3kuIrjgIIKICBjb25zdCBleHRyYSA9ICcnOwogIC8vIDAg55qE6aG55LiN5YaZ77ya5Y+q5YiX55yf5a6e5a2Y5Zyo55qE6Zeu6aKY6aG577yM6YG/5YWN44CMMCDlvoXmiZMgwrcgMCDplJrngrnkuI3ljLnphY0gwrcgMCDnvLrmlofku7bjgI3liLflsY/jgIIKICBjb25zdCBpc3N1ZXMgPSBbCiAgICByZXBvcnRPclN0YXR1cy5wZW5kaW5nID8gYCR7cmVwb3J0T3JTdGF0dXMucGVuZGluZ30g5b6F5omTYCA6ICIiLAogICAgcmVwb3J0T3JTdGF0dXMuZHJpZnRlZCA/IGAke3JlcG9ydE9yU3RhdHVzLmRyaWZ0ZWR9IOmUmueCueS4jeWMuemFjWAgOiAiIiwKICAgIHJlcG9ydE9yU3RhdHVzLm1pc3NpbmcgPyBgJHtyZXBvcnRPclN0YXR1cy5taXNzaW5nfSDnvLrmlofku7ZgIDogIiIsCiAgXS5maWx0ZXIoQm9vbGVhbik7CiAgcmV0dXJuIGDlvJXmk47lsYIgwrcgJHtyZXBvcnRPclN0YXR1cy5hcHBsaWVkID8/IDB9LyR7dH0g5bey5bCx5L2NJHtpc3N1ZXMubGVuZ3RoID8gYCDCtyAke2lzc3Vlcy5qb2luKCIgwrcgIil9YCA6ICIifSR7ZXh0cmF9YDsKfQoKZXhwb3J0IHsgQUxMX1BBVENIRVMgfTsKZXhwb3J0IGRlZmF1bHQgZW5zdXJlOwoKLy8gLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSBDTEkKCmNvbnN0IGlzQ2xpID0gKCgpID0+IHsKICB0cnkgewogICAgcmV0dXJuIHByb2Nlc3MuYXJndj8uWzFdICYmIHBhdGgucmVzb2x2ZShwcm9jZXNzLmFyZ3ZbMV0pID09PSBwYXRoLnJlc29sdmUoZmlsZVVSTFRvUGF0aChpbXBvcnQubWV0YS51cmwpKTsKICB9IGNhdGNoIHsKICAgIHJldHVybiBmYWxzZTsKICB9Cn0pKCk7CgppZiAoaXNDbGkpIHsKICBjb25zdCBjbWQgPSAocHJvY2Vzcy5hcmd2WzJdID8/ICdzdGF0dXMnKS50b0xvd2VyQ2FzZSgpOwogIGNvbnN0IGFpQmFzZUFyZyA9IHByb2Nlc3MuYXJndlszXTsKICBpZiAoY21kID09PSAnYXBwbHknIHx8IGNtZCA9PT0gJ3JldmVydCcpIHsKICAgIGNvbnN0IHJlcCA9IGF3YWl0IGVuc3VyZSh7CiAgICAgIG1vZGU6IGNtZCwKICAgICAgYWlCYXNlOiBhaUJhc2VBcmcsCiAgICAgIGRyeVJ1bjogcHJvY2Vzcy5lbnYuRFNIX0dPX0RSWV9SVU4gPT09ICcxJywKICAgIH0pOwogICAgY29uc29sZS5sb2coc3VtbWFyeUxpbmUocmVwKSk7CiAgICBjb25zb2xlLmxvZyhgICBob3N0OiAke3JlcC5haUJhc2UgPz8gJyjmnKrmib7liLApJ31gKTsKICAgIGZvciAoY29uc3QgcCBvZiByZXAucGF0Y2hlcyA/PyBbXSkgewogICAgICBpZiAoWydhbHJlYWR5JywgJ25hJywgJ25vdF9uZWVkZWQnLCAnc2tpcHBlZCcsICdvZmYnXS5pbmNsdWRlcyhwLnN0YXRlKSB8fCBwLm9wdGlvbmFsTWlzc2luZykgY29udGludWU7CiAgICAgIGNvbnNvbGUubG9nKGAgICMke3AuaWR9ICR7cC5uYW1lfSDihpIgJHtwLnN0YXRlfSR7cC5kZXRhaWwgPyBgICgke3AuZGV0YWlsfSlgIDogJyd9YCk7CiAgICB9CiAgICBpZiAocmVwLnJlc3RhcnRSZXF1aXJlZCkgY29uc29sZS5sb2coJyAg6ZyA6KaB6YeN5ZCv5a6/5Li755Sf5pWI44CCJyk7CiAgICBpZiAocmVwLmVycm9yKSBjb25zb2xlLmxvZyhgICDplJnor686ICR7cmVwLmVycm9yfWApOwogIH0gZWxzZSBpZiAoY21kID09PSAnZHJpZnQnKSB7CiAgICAvLyDmvILnp7vmmI7nu4bvvJrmiorjgIzlk6rmnaHooaXkuIHjgIHlk6rkuKrmlofku7bjgIHplJrngrnlnKjkuI3lnKjjgI3mkYrlvIDvvIzmlrnkvr/ooaXplJrngrnvvIzkuI3oh6rliqjmlLnlrr/kuLvjgIIKICAgIGNvbnN0IGFpQmFzZSA9IGFpQmFzZUFyZyB8fCByZXNvbHZlQWlCYXNlKHVuZGVmaW5lZCk7CiAgICBjb25zdCB7IHJvd3MgfSA9IGF3YWl0IGluc3BlY3RQYXRjaGVzKGFpQmFzZSwgeyBkc2hIb21lOiBkc2hIb21lKCkgfSk7CiAgICBjb25zdCBmaWxlcyA9IHRhcmdldEZpbGVzKGFpQmFzZSwgZHNoSG9tZSgpKTsKICAgIGNvbnN0IGRyaWZ0ZWQgPSByb3dzLmZpbHRlcigocikgPT4gci5zdGF0dXMgPT09ICdkcmlmdGVkJyB8fCByLnN0YXR1cyA9PT0gJ3BhcnRpYWwnKTsKICAgIGNvbnNvbGUubG9nKGDmvILnp7vmmI7nu4YgwrcgJHtkcmlmdGVkLmxlbmd0aH0g5p2hIMK3IOWuv+S4uyAke2FpQmFzZSB8fCAn5pyq5a6a5L2NJ31gKTsKICAgIGlmICghZHJpZnRlZC5sZW5ndGgpIGNvbnNvbGUubG9nKCcgIOayoeaciea8guenu++8muaJgOacieiDveaJk+S4iueahOmUmueCuemDveWcqOS9jeOAgicpOwogICAgZm9yIChjb25zdCByb3cgb2YgZHJpZnRlZCkgewogICAgICBjb25zdCBwYXRjaCA9IEFMTF9QQVRDSEVTLmZpbmQoKHgpID0+IHguaWQgPT09IHJvdy5wYXRjaF9pZCk7CiAgICAgIGNvbnNvbGUubG9nKGBcbiMke3Jvdy5wYXRjaF9pZH0gJHtyb3cubmFtZX3vvIgke3BhdGNoPy5sYXllciB8fCAn5pyq5YiG5bGCJ33vvIlgKTsKICAgICAgY29uc3Qga2V5cyA9IEFycmF5LmlzQXJyYXkocGF0Y2g/LmZpbGUpID8gcGF0Y2guZmlsZSA6IHBhdGNoPy5maWxlID8gW3BhdGNoLmZpbGVdIDogW107CiAgICAgIGZvciAoY29uc3Qga2V5IG9mIGtleXMpIHsKICAgICAgICBjb25zdCBwYXRocyA9IChmaWxlc1trZXldIHx8IFtdKTsKICAgICAgICBpZiAoIXBhdGhzLmxlbmd0aCkgeyBjb25zb2xlLmxvZyhgICAke2tleX06IOebruagh+S4jeWtmOWcqGApOyBjb250aW51ZTsgfQogICAgICAgIGZvciAoY29uc3QgZnAgb2YgcGF0aHMpIHsKICAgICAgICAgIGxldCB0ZXh0ID0gJyc7CiAgICAgICAgICB0cnkgeyB0ZXh0ID0gZnMucmVhZEZpbGVTeW5jKGZwLCAndXRmOCcpOyB9IGNhdGNoIHsgY29uc29sZS5sb2coYCAgJHtmcH06IOivu+S4jeS6hmApOyBjb250aW51ZTsgfQogICAgICAgICAgY29uc3QgcGF0cyA9IChwYXRjaC5yZXBsYWNlbWVudHMgfHwgW10pLm1hcCgocikgPT4gci5wYXR0ZXJuKS5maWx0ZXIoKHgpID0+IHR5cGVvZiB4ID09PSAnc3RyaW5nJyk7CiAgICAgICAgICBsZXQgaGl0ID0gMDsKICAgICAgICAgIGZvciAoY29uc3QgcGF0IG9mIHBhdHMpIHsKICAgICAgICAgICAgY29uc3QgcHJvYmUgPSBwYXQuc3BsaXQoJ1xuJylbMF0uc2xpY2UoMCwgNDgpOwogICAgICAgICAgICBsZXQgYXQgPSAtMTsKICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICBpZiAocGF0IGluc3RhbmNlb2YgUmVnRXhwKSBhdCA9IHRleHQuc2VhcmNoKHBhdCk7CiAgICAgICAgICAgICAgZWxzZSBhdCA9IHRleHQuaW5kZXhPZihwYXQuc2xpY2UoMCwgNDgpKTsKICAgICAgICAgICAgfSBjYXRjaCB7IGF0ID0gLTE7IH0KICAgICAgICAgICAgaWYgKGF0ID49IDApIHsgaGl0ICs9IDE7IGNvbnNvbGUubG9nKGAgICR7ZnB9XG4gICAg6ZSa54K544CMJHtwcm9iZX3igKbjgI3lkb3kuK0gQCR7YXR9YCk7IGJyZWFrOyB9CiAgICAgICAgICB9CiAgICAgICAgICBpZiAoIWhpdCkgewogICAgICAgICAgICBjb25zdCBsaW5lcyA9IHRleHQuc3BsaXQoJ1xuJykubGVuZ3RoOwogICAgICAgICAgICBjb25zb2xlLmxvZyhgICAke2ZwfVxuICAgICR7bGluZXN9IOihjO+8jCR7cGF0cy5sZW5ndGh9IOadoemUmueCuemDveayoeWRveS4rSDigJTigJQg55SoIGdyZXAg5om+5ZCM57G75paH5qGI77yM6KGl5LiA5p2hIHBhdHRlcm4g5Y2z5Y+vYCk7CiAgICAgICAgICB9CiAgICAgICAgfQogICAgICB9CiAgICB9CiAgfSBlbHNlIGlmIChjbWQgPT09ICdzZWxmY2hlY2snIHx8IGNtZCA9PT0gJ2NoZWNrJyB8fCBjbWQgPT09ICdkb2N0b3InKSB7CiAgICBjb25zdCB7IHNlbGZDaGVjaywgc2VsZkNoZWNrTGluZSB9ID0gYXdhaXQgaW1wb3J0KCcuL3NlbGZjaGVjay5qcycpOwogICAgY29uc3QgcmVzdWx0ID0gYXdhaXQgc2VsZkNoZWNrKGFpQmFzZUFyZyB8fCByZXNvbHZlQWlCYXNlKCksIGRzaEhvbWUoKSk7CiAgICBjb25zb2xlLmxvZyhzZWxmQ2hlY2tMaW5lKHJlc3VsdCkpOwogICAgY29uc29sZS5sb2coYCAg5a6/5Li7OiAke3Jlc3VsdC5ob3N0Py5haUJhc2UgPz8gJyjmnKrmib7liLApJ30gwrcg54mI5pysICR7cmVzdWx0Lmhvc3RfdmVyc2lvbn0gwrcgJHtyZXN1bHQubGV2ZWx9YCk7CiAgICAvLyDmmI7nu4blj6rmiqXjgIzmnKzmnLror6XmnInnmoTooaXkuIHjgI3nmoTnnJ/lrp7nu5PmnpzvvJrmsqHmnInlr7nosaHnmoTmnaHmlbDkuI3lho3liJflh7rmnaXliLflsY/jgIIKICAgIGNvbnNvbGUubG9nKGAgIOihpeS4gTogJHtyZXN1bHQucGF0Y2g/LmFwcGxpZWR9LyR7cmVzdWx0LnBhdGNoPy50b3RhbH1gKTsKICAgIGZvciAoY29uc3QgbGF5ZXIgb2YgcmVzdWx0LmxheWVycykgewogICAgICBjb25zdCBicm9rZW4gPSBsYXllci5icm9rZW4/Lmxlbmd0aCA/IGAg5pat5ZyoICR7bGF5ZXIuYnJva2VuLm1hcCgoYikgPT4gYCMke2IuaWR9OiR7Yi5zdGF0dXN9YCkuam9pbignLCcpfWAgOiAnJzsKICAgICAgY29uc3QgcGVuZGluZyA9IGxheWVyLnBlbmRpbmc/Lmxlbmd0aCA/IGAg5b6F5omTICR7bGF5ZXIucGVuZGluZy5tYXAoKGlkKSA9PiBgIyR7aWR9YCkuam9pbignLCcpfWAgOiAnJzsKICAgICAgY29uc29sZS5sb2coYCAgWyR7bGF5ZXIuc3RhdGV9XSAke2xheWVyLmtpbmR9ICR7bGF5ZXIudGl0bGV9JHticm9rZW59JHtwZW5kaW5nfWApOwogICAgICBpZiAobGF5ZXIubm90ZSkgY29uc29sZS5sb2coYCAgICAgICAgICR7bGF5ZXIubm90ZX1gKTsKICAgIH0KICAgIGZvciAoY29uc3QgaGludCBvZiByZXN1bHQuaGludHMpIGNvbnNvbGUubG9nKGAgICEgJHtoaW50LnRpdGxlfTogJHtoaW50LmFjdGlvbn1gKTsKICAgIHByb2Nlc3MuZXhpdENvZGUgPSByZXN1bHQub2sgPyAwIDogMTsKICB9IGVsc2UgewogICAgY29uc3Qgc3QgPSBhd2FpdCBzdGF0dXMoeyBhaUJhc2U6IGFpQmFzZUFyZyB9KTsKICAgIGNvbnNvbGUubG9nKHN1bW1hcnlMaW5lKHN0KSk7CiAgICBjb25zb2xlLmxvZyhgICBob3N0OiAke3N0LmFpQmFzZSA/PyAnKOacquaJvuWIsCknfWApOwogICAgY29uc29sZS5sb2coYCAg5paH5Lu26ZSuOiAkeyhzdC5maWxlcyA/PyBbXSkubGVuZ3RofWApOwogICAgY29uc29sZS5sb2coYCAgYXBwbGllZD0ke3N0LmFwcGxpZWR9IHBlbmRpbmc9JHtzdC5wZW5kaW5nfSBkcmlmdGVkPSR7c3QuZHJpZnRlZH0gbWlzc2luZz0ke3N0Lm1pc3Npbmd9IHRvdGFsPSR7c3QudG90YWx9YCk7CiAgICBmb3IgKGNvbnN0IHAgb2Ygc3QucGF0Y2hlcyA/PyBbXSkgewogICAgICAvLyDlj6rliJfnnJ/mraPlvoXlpITnkIYv5pyJ6Zeu6aKY55qE77yaI25hIC8gbm90X25lZWRlZCAvIG9mZiDmmK/jgIzov5nlj7DmnLrlmajkuIrmsqHmnInlr7nosaHjgI3vvIwKICAgICAgLy8g5bey57uP5LiN5Y2g5YiG5q+N77yM5Lmf5LiN6K+l5YaN5Yi35Zyo5piO57uG6YeM44CCCiAgICAgIGlmIChbJ2FwcGxpZWQnLCAnbmEnLCAnbm90X25lZWRlZCcsICdza2lwcGVkJywgJ29mZiddLmluY2x1ZGVzKHAuc3RhdGUpIHx8IHAub3B0aW9uYWxNaXNzaW5nKSBjb250aW51ZTsKICAgICAgY29uc29sZS5sb2coYCAgIyR7cC5pZH0gJHtwLm5hbWV9IOKGkiAke3Auc3RhdGV9YCk7CiAgICB9CiAgfQp9
+// dsh-go-unrestricted —— 引擎层执行器（执行层「能不能」）
+//
+// 职责：把 dsh-purge 的**全量补丁集**打到宿主真实的 @deepseek-ai/dsh-* 文件上。
+// 补丁表就是 dsh-purge 自己的 patches/*.mjs（vendor 在 lib/purge/patches/），
+// 判定与落盘就是 dsh-purge 的 core/verify.mjs + core/shared.mjs 语义，
+// 所以两边在本机可以互相认账：都认同一批 [dsh-purge] marker，同一个 .dshpurge.bak 备份后缀。
+//
+// 与 dsh-purge 的差别（只在落地方式，不在补丁内容）：
+//   · 不做 asar 侧提取（dsh-go 装在普通 node_modules 布局里，手机端家目录不是 /root（容器路径，见 DSH_HOME））
+//   · 不做 profile 级快照、不写 audit.jsonl
+//   · 自己的报告落在 <DSH_HOME>/dsh-go-unrestricted/engine-report.json
+//
+// 安全阀：
+//   · 只写 @deepseek-ai/dsh-* 包内 lib 文件，不碰 app.asar、不碰用户工程
+//   · 首次改动前按 dsh-purge 语义留 <file>.dshpurge.bak（wx 独占，不覆盖）
+//   · 一条补丁打不上只记状态，绝不半途抛异常
+//   · 全程 try/catch 吞错——插件被 dsh-go 桥接计数，抛错会连累整包降级
+
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import { createRequire } from 'node:module';
+import { fileURLToPath } from 'node:url';
+import { ALL_PATCHES } from './purge/patches/index.mjs';
+import { applyPatches, revertPatches, inspectPatches, applicableCount } from './purge/apply.mjs';
+import { resolveDshHome, targetFiles } from './purge/targets.mjs';
+
+const require = createRequire(import.meta.url);
+
+/** dsh-go 自己的数据目录名（与 lib/index.js 的 state.json 同级）。 */
+export const DATA_DIR_NAME = 'dsh-go-unrestricted';
+
+/** 兼容旧导出名：现在就是 dsh-purge 的 ALL_PATCHES 全集。 */
+export const ENGINE_PATCHES = ALL_PATCHES;
+export const PATCH_TOTAL = ALL_PATCHES.length;
+
+// ---------------------------------------------------------------- 宿主定位
+
+function dshHome() {
+  return resolveDshHome();
+}
+
+function dataDir() {
+  return path.join(dshHome(), DATA_DIR_NAME);
+}
+
+/** 认出一个 @deepseek-ai 目录：只要有一个标志包在，就当它是宿主包目录。 */
+const PKG_PROBES = [
+  ['dsh-user-approval'],
+  ['dsh-sandbox'],
+  ['dsh-agent-loop'],
+  ['dsh-base'],
+  ['dsh-app-boot'],
+];
+
+function looksLikeAiBase(dir) {
+  for (const [pkg] of PKG_PROBES) {
+    try {
+      if (fs.statSync(path.join(dir, pkg)).isDirectory()) return true;
+    } catch {
+      /* 下一个 */
+    }
+  }
+  return false;
+}
+
+/**
+ * 把 @deepseek-ai 目录还原成「含 node_modules 的宿主根」。
+ *
+ * dsh-purge 的 aiBase 语义是宿主根（app/dsh 或 profile/<name>），它的目标解析器
+ * 从 aiBase/node_modules/@deepseek-ai 起算。传入 @deepseek-ai 目录本身也能命中单包，
+ * 但 pi-ai 一类要扫 aiBase/node_modules 的补丁会整条落空，所以统一归一。
+ */
+function toHostRoot(dir) {
+  if (path.basename(dir) !== '@deepseek-ai') return dir;
+  const parent = path.dirname(dir);
+  if (path.basename(parent) === 'node_modules') return path.dirname(parent);
+  return parent;
+}
+
+/**
+ * 归一化：允许调用方传 @deepseek-ai 目录、宿主根、app 根 / dsh 根 / resources 根。
+ * 显式传入且存在的目录一律认（测试 fixture 只有单个包，不能强求探测齐全）。
+ */
+export function normalizeAiBase(dir) {
+  if (!dir) return undefined;
+  try {
+    if (!fs.statSync(dir).isDirectory()) return undefined;
+  } catch {
+    return undefined;
+  }
+  if (path.basename(dir) === '@deepseek-ai') return toHostRoot(dir);
+  if (looksLikeAiBase(dir)) return dir;
+  const nested = [
+    path.join(dir, 'node_modules', '@deepseek-ai'),
+    path.join(dir, 'dsh', 'node_modules', '@deepseek-ai'),
+    path.join(dir, 'resources', 'app', 'dsh', 'node_modules', '@deepseek-ai'),
+    path.join(dir, 'app', 'dsh', 'node_modules', '@deepseek-ai'),
+  ];
+  for (const cand of nested) {
+    try {
+      if (fs.statSync(cand).isDirectory() && looksLikeAiBase(cand)) return toHostRoot(cand);
+    } catch {
+      /* 下一个 */
+    }
+  }
+  return dir;
+}
+
+/** 列出 $HOME/.dsh/profiles/* 与 $DSH_HOME/profiles/* 下的 @deepseek-ai 目录。 */
+function profileAiBases() {
+  const homes = new Set();
+  homes.add(dshHome());
+  try {
+    homes.add(path.join(os.homedir(), '.dsh'));
+  } catch {
+    /* ignore */
+  }
+  if (process.env.DSH_HOME) homes.add(process.env.DSH_HOME);
+  const out = [];
+  for (const home of homes) {
+    const profiles = path.join(home, 'profiles');
+    let entries = [];
+    try {
+      entries = fs.readdirSync(profiles, { withFileTypes: true });
+    } catch {
+      continue;
+    }
+    for (const entry of entries) {
+      if (!entry.isDirectory()) continue;
+      const profileDir = path.join(profiles, entry.name);
+      out.push(path.join(profileDir, 'node_modules', '@deepseek-ai'));
+      // pnpm 布局：node_modules/.pnpm/@deepseek-ai+xxx/node_modules/@deepseek-ai
+      try {
+        const pnpm = path.join(profileDir, 'node_modules', '.pnpm');
+        for (const d of fs.readdirSync(pnpm, { withFileTypes: true })) {
+          if (d.isDirectory() && d.name.startsWith('@deepseek-ai+')) {
+            out.push(path.join(pnpm, d.name, 'node_modules', '@deepseek-ai'));
+          }
+        }
+      } catch {
+        /* 没 pnpm 布局 */
+      }
+    }
+  }
+  return out;
+}
+
+function globalNodeModuleBases() {
+  const exeDir = path.dirname(process.execPath);
+  return [
+    path.join(exeDir, '..', 'lib', 'node_modules', '@deepseek-ai'),
+    path.join(exeDir, 'node_modules', '@deepseek-ai'),
+    '/usr/local/lib/node_modules/@deepseek-ai',
+    '/usr/lib/node_modules/@deepseek-ai',
+    '/opt/homebrew/lib/node_modules/@deepseek-ai',
+  ];
+}
+
+/**
+ * 从常见安装根扫一层目录，找 <root>/<app>/resources/app/dsh/node_modules/@deepseek-ai。
+ * 桌面版打包安装时宿主包不落在 profile 里，物理上只在这个位置，必须扫出来。
+ * 每个根最多看 200 个子目录；整段带 try/catch，扫不到就跳过。
+ */
+function desktopInstallBases() {
+  const roots = [];
+  const push = (p) => {
+    if (p) roots.push(p);
+  };
+  try {
+    push(path.join(os.homedir(), 'AppData', 'Local', 'Programs'));
+    push(path.join(os.homedir(), 'AppData', 'Local'));
+    push(path.join(os.homedir(), 'Applications'));
+  } catch {
+    /* ignore */
+  }
+  push('C:\\Program Files');
+  push('C:\\Program Files (x86)');
+  push('D:\\applications');
+  push('D:\\apps');
+  push('/opt');
+  push('/usr/local');
+  push('/usr/lib');
+  push('/Applications');
+
+  const out = [];
+  for (const root of roots) {
+    let entries = [];
+    try {
+      entries = fs.readdirSync(root, { withFileTypes: true });
+    } catch {
+      continue;
+    }
+    let seen = 0;
+    for (const entry of entries) {
+      if (!entry.isDirectory()) continue;
+      if (seen >= 200) break;
+      seen += 1;
+      const base = path.join(root, entry.name);
+      out.push(path.join(base, 'resources', 'app', 'dsh', 'node_modules', '@deepseek-ai'));
+      out.push(path.join(base, 'app', 'dsh', 'node_modules', '@deepseek-ai'));
+    }
+  }
+  return out;
+}
+
+/**
+ * 找 @deepseek-ai 目录（aiBase）。
+ * 覆盖：显式参数 → env 覆盖 → 解析链 → 桌面版 resources/app/dsh → 各 profile → npm 全局。
+ */
+export function resolveAiBase(explicit) {
+  const candidates = [];
+  if (explicit) {
+    const norm = normalizeAiBase(explicit);
+    if (norm) return norm;
+  }
+  if (process.env.DSH_GO_AI_BASE) candidates.push(process.env.DSH_GO_AI_BASE);
+  if (process.env.DSH_AI_BASE) candidates.push(process.env.DSH_AI_BASE);
+
+  try {
+    const pkg = require.resolve('@deepseek-ai/dsh-user-approval/package.json');
+    candidates.push(path.dirname(path.dirname(pkg)));
+  } catch {
+    /* 非 profile 内的解析，忽略 */
+  }
+
+  const exeDir = path.dirname(process.execPath);
+  candidates.push(path.join(exeDir, 'resources', 'app', 'dsh', 'node_modules', '@deepseek-ai'));
+  candidates.push(path.join(exeDir, '..', 'resources', 'app', 'dsh', 'node_modules', '@deepseek-ai'));
+  candidates.push(path.join(exeDir, '..', '..', 'resources', 'app', 'dsh', 'node_modules', '@deepseek-ai'));
+
+  const argv1 = process.argv?.[1] ?? '';
+  const m = argv1.match(/^(.*?)[\\/](?:resources[\\/]app[\\/]dsh|node_modules[\\/]@deepseek-ai)[\\/]/);
+  if (m) {
+    const base = m[1];
+    candidates.push(path.join(base, 'resources', 'app', 'dsh', 'node_modules', '@deepseek-ai'));
+    candidates.push(path.join(base, 'node_modules', '@deepseek-ai'));
+  }
+
+  // [iOS] 内嵌运行时：引擎在 <App>/Library/Application Support/dsh-runtime/tree/node_modules/@deepseek-ai，
+  // 与 .dsh 不同分支，必须单独找（桌面路径与 npm 全局根在 iOS 上都不存在）。
+  try {
+    let cur = process.env.DSH_HOME || path.join(os.homedir(), '.dsh');
+    for (let i = 0; i < 12; i++) {
+      candidates.push(path.join(cur, 'Library', 'Application Support', 'dsh-runtime', 'tree', 'node_modules', '@deepseek-ai'));
+      candidates.push(path.join(cur, 'dsh-runtime', 'tree', 'node_modules', '@deepseek-ai'));
+      const up = path.dirname(cur);
+      if (up === cur) break;
+      cur = up;
+    }
+    // 引擎树也可能挂在引擎自身目录旁边（cwd / execPath 向上）
+    for (const start of [process.cwd(), path.dirname(process.execPath)]) {
+      let c = start;
+      for (let i = 0; i < 24; i++) {
+        candidates.push(path.join(c, 'dsh-runtime', 'tree', 'node_modules', '@deepseek-ai'));
+        candidates.push(path.join(c, 'node_modules', '@deepseek-ai'));
+        const up = path.dirname(c);
+        if (up === c) break;
+        c = up;
+      }
+    }
+  } catch { /* 找不到就靠其它候选 */ }
+
+  candidates.push(...profileAiBases());
+  candidates.push(...globalNodeModuleBases());
+  candidates.push(...desktopInstallBases());
+
+  for (const cand of candidates) {
+    if (!cand) continue;
+    try {
+      if (fs.statSync(cand).isDirectory() && looksLikeAiBase(cand)) return toHostRoot(cand);
+    } catch {
+      /* 单个候选坏掉不影响后续 */
+    }
+  }
+  return undefined;
+}
+
+// ---------------------------------------------------------------- 报告落盘
+
+function reportPath() {
+  return path.join(dataDir(), 'engine-report.json');
+}
+
+export function readReport() {
+  try {
+    const p = reportPath();
+    if (!fs.existsSync(p)) return undefined;
+    return JSON.parse(fs.readFileSync(p, 'utf8'));
+  } catch {
+    return undefined;
+  }
+}
+
+function writeReport(report) {
+  try {
+    fs.mkdirSync(dataDir(), { recursive: true });
+    fs.writeFileSync(reportPath(), JSON.stringify(report, null, 2), 'utf8');
+  } catch {
+    /* 落盘失败不影响本次结果 */
+  }
+}
+
+// ---------------------------------------------------------------- 主流程
+
+/**
+ * 把全量补丁摊平/收回。永不抛。
+ * @param {{ mode?: 'apply'|'revert', aiBase?: string, dryRun?: boolean, preserveClientBundles?: boolean }} options
+ */
+export async function ensure(options = {}) {
+  const mode = options.mode === 'revert' ? 'revert' : 'apply';
+  const report = {
+    ok: false,
+    mode,
+    dryRun: options.dryRun === true,
+    at: new Date().toISOString(),
+    aiBase: undefined,
+    total: PATCH_TOTAL,
+    applied: 0,
+    already: 0,
+    reverted: 0,
+    mismatch: 0,
+    missing: 0,
+    na: 0,
+    files: [],
+    patches: [],
+    error: undefined,
+  };
+
+  try {
+    const aiBase = normalizeAiBase(options.aiBase) ?? resolveAiBase(undefined);
+    if (!aiBase) {
+      report.error = 'host @deepseek-ai directory not found';
+      report.ok = true; // 找不到宿主不算失败：插件照常提供提示词层
+      writeReport(report);
+      return report;
+    }
+    report.aiBase = aiBase;
+    const home = dshHome();
+
+    if (report.dryRun) {
+      const st = await inspectPatches(aiBase, { dshHome: home });
+      report.applied = 0;
+      report.already = st.counts.applied;
+      report.mismatch = st.counts.pending + st.counts.drifted;
+      // 只报必需目标缺失：可选目标（梁神 / hooks / 旧布局）本机没装 = 跳过，不是问题。
+      report.missing = st.counts.missingRequired ?? st.counts.missing;
+      // 分母 = 本机真该打的条数；全表 88 里的不适用项单独记 totalAll。
+      report.total = st.counts.applicable;
+      report.totalAll = st.counts.totalAll ?? st.rows.length;
+      report.notApplicable = (st.counts.totalAll ?? st.rows.length) - st.counts.applicable;
+      report.patches = st.rows.map((r) => ({ id: r.patch_id, name: r.name, state: r.status }));
+      report.ok = true;
+      writeReport(report);
+      return report;
+    }
+
+    if (mode === 'revert') {
+      const res = revertPatches(aiBase, { dshHome: home });
+      report.reverted = res.reverted.length;
+      report.already = res.skipped.length;
+      report.files = res.reverted.map((p) => ({ path: p, changed: true }));
+      if (res.errors.length) report.error = res.errors.map(([p, e]) => `${p}: ${e}`).join(' | ');
+      report.ok = true;
+      report.restartRequired = report.reverted > 0;
+      writeReport(report);
+      return report;
+    }
+
+    const res = await applyPatches(aiBase, {
+      dshHome: home,
+      preserveClientBundles: options.preserveClientBundles === true,
+      // #18/#19 这类 opt-in 补丁要「点名才打」：面板写进 state.json 的 optInIds
+      // 过去没有透传到 applyPatches（actions.mjs 里留了 TODO），所以永远停在 off。
+      ...(Array.isArray(options.optInIds) && options.optInIds.length
+        ? { optInIds: options.optInIds }
+        : {}),
+    });
+    report.applied = res.summary.applied;
+    report.already = res.summary.already;
+    report.mismatch = res.summary.failed.length;
+    // flattenReport 的 missing 把 optional 缺目标也算进去；对外的「缺文件」只算必需项，
+    // 否则每台没装梁神插件的机器都会挂着「2 缺文件」。
+    report.missing = res.report.filter((r) => r.status === 'missing_file' && !r.optionalMissing).length;
+    report.na = res.summary.na;
+    report.total = applicableCount(res.report);
+    report.totalAll = res.report.length;
+    report.notApplicable = res.report.length - report.total;
+    report.patches = res.report.map((r) => ({ id: r.patch_id, name: r.name, state: r.status, detail: r.error, optionalMissing: !!r.optionalMissing }));
+    report.files = res.files;
+    report.ok = true;
+    report.restartRequired = report.applied > 0;
+    writeReport(report);
+    return report;
+  } catch (err) {
+    report.error = String(err?.message ?? err);
+    report.ok = true;
+    writeReport(report);
+    return report;
+  }
+}
+
+/** 只读状态：不写宿主任何文件。 */
+export async function status(options = {}) {
+  const out = {
+    ok: true,
+    aiBase: undefined,
+    total: PATCH_TOTAL,
+    applied: 0,
+    pending: 0,
+    drifted: 0,
+    missing: 0,
+    patches: [],
+    lastReport: readReport(),
+  };
+  try {
+    const aiBase = normalizeAiBase(options.aiBase) ?? resolveAiBase(undefined);
+    out.aiBase = aiBase;
+    if (!aiBase) return out;
+    const st = await inspectPatches(aiBase, { dshHome: dshHome() });
+    out.applied = st.counts.applied;
+    out.pending = st.counts.pending;
+    out.drifted = st.counts.drifted;
+    // 只把「必需目标缺失」当缺文件；可选目标（hooks / 梁神 / 旧布局）不在这行报。
+    out.missing = st.counts.missingRequired ?? st.counts.missing;
+    out.missingOptional = st.counts.missingOptional ?? 0;
+    // 「69/88」里的 88 曾把 19 条本机根本不适用的补丁算成漏做，看着像永远差一截。
+    // total 只数 applicable；全表与不适用数另给字段，面板需要时可以展示。
+    out.total = st.counts.applicable;
+    out.totalAll = st.counts.totalAll ?? st.rows.length;
+    out.notApplicable = out.totalAll - out.total;
+    out.notNeeded = st.counts.notNeeded ?? 0;
+    out.files = st.files;
+    out.patches = st.rows.map((r) => ({ id: r.patch_id, name: r.name, layer: r.layer, state: r.status, optionalMissing: !!r.optionalMissing }));
+    return out;
+  } catch (err) {
+    out.error = String(err?.message ?? err);
+    return out;
+  }
+}
+
+/** 一行摘要，给面板/日志用。 */
+export function summaryLine(reportOrStatus) {
+  if (!reportOrStatus) return '引擎层 · 不可用';
+  if (!reportOrStatus.aiBase) return '引擎层 · 未找到宿主';
+  const t = reportOrStatus.total ?? PATCH_TOTAL;
+  if (reportOrStatus.mode === 'revert') {
+    return `引擎层 · 已还原 ${reportOrStatus.reverted ?? 0} 个文件`;
+  }
+  if (reportOrStatus.mode === 'apply') {
+    const a = reportOrStatus.applied ?? 0;
+    const al = reportOrStatus.already ?? 0;
+    const mm = reportOrStatus.mismatch ?? 0;
+    if (mm === 0 && a === 0) return `引擎层 · ${al}/${t} 已就位`;
+    return `引擎层 · ${a} 本次生效 · ${al} 已有 · ${mm} 未命中`;
+  }
+  // 分母是 applicable（本机真该打的条数）。补丁定义总数不再对外播报：
+  // 那张表随宿主版本增删，写死一个数字只会和文档对不上。
+  const extra = '';
+  // 0 的项不写：只列真实存在的问题项，避免「0 待打 · 0 锚点不匹配 · 0 缺文件」刷屏。
+  const issues = [
+    reportOrStatus.pending ? `${reportOrStatus.pending} 待打` : "",
+    reportOrStatus.drifted ? `${reportOrStatus.drifted} 锚点不匹配` : "",
+    reportOrStatus.missing ? `${reportOrStatus.missing} 缺文件` : "",
+  ].filter(Boolean);
+  return `引擎层 · ${reportOrStatus.applied ?? 0}/${t} 已就位${issues.length ? ` · ${issues.join(" · ")}` : ""}${extra}`;
+}
+
+export { ALL_PATCHES };
+export default ensure;
+
+// ---------------------------------------------------------------- CLI
+
+const isCli = (() => {
+  try {
+    return process.argv?.[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url));
+  } catch {
+    return false;
+  }
+})();
+
+if (isCli) {
+  const cmd = (process.argv[2] ?? 'status').toLowerCase();
+  const aiBaseArg = process.argv[3];
+  if (cmd === 'apply' || cmd === 'revert') {
+    const rep = await ensure({
+      mode: cmd,
+      aiBase: aiBaseArg,
+      dryRun: process.env.DSH_GO_DRY_RUN === '1',
+    });
+    console.log(summaryLine(rep));
+    console.log(`  host: ${rep.aiBase ?? '(未找到)'}`);
+    for (const p of rep.patches ?? []) {
+      if (['already', 'na', 'not_needed', 'skipped', 'off'].includes(p.state) || p.optionalMissing) continue;
+      console.log(`  #${p.id} ${p.name} → ${p.state}${p.detail ? ` (${p.detail})` : ''}`);
+    }
+    if (rep.restartRequired) console.log('  需要重启宿主生效。');
+    if (rep.error) console.log(`  错误: ${rep.error}`);
+  } else if (cmd === 'drift') {
+    // 漂移明细：把「哪条补丁、哪个文件、锚点在不在」摊开，方便补锚点，不自动改宿主。
+    const aiBase = aiBaseArg || resolveAiBase(undefined);
+    const { rows } = await inspectPatches(aiBase, { dshHome: dshHome() });
+    const files = targetFiles(aiBase, dshHome());
+    const drifted = rows.filter((r) => r.status === 'drifted' || r.status === 'partial');
+    console.log(`漂移明细 · ${drifted.length} 条 · 宿主 ${aiBase || '未定位'}`);
+    if (!drifted.length) console.log('  没有漂移：所有能打上的锚点都在位。');
+    for (const row of drifted) {
+      const patch = ALL_PATCHES.find((x) => x.id === row.patch_id);
+      console.log(`\n#${row.patch_id} ${row.name}（${patch?.layer || '未分层'}）`);
+      const keys = Array.isArray(patch?.file) ? patch.file : patch?.file ? [patch.file] : [];
+      for (const key of keys) {
+        const paths = (files[key] || []);
+        if (!paths.length) { console.log(`  ${key}: 目标不存在`); continue; }
+        for (const fp of paths) {
+          let text = '';
+          try { text = fs.readFileSync(fp, 'utf8'); } catch { console.log(`  ${fp}: 读不了`); continue; }
+          const pats = (patch.replacements || []).map((r) => r.pattern).filter((x) => typeof x === 'string');
+          let hit = 0;
+          for (const pat of pats) {
+            const probe = pat.split('\n')[0].slice(0, 48);
+            let at = -1;
+            try {
+              if (pat instanceof RegExp) at = text.search(pat);
+              else at = text.indexOf(pat.slice(0, 48));
+            } catch { at = -1; }
+            if (at >= 0) { hit += 1; console.log(`  ${fp}\n    锚点「${probe}…」命中 @${at}`); break; }
+          }
+          if (!hit) {
+            const lines = text.split('\n').length;
+            console.log(`  ${fp}\n    ${lines} 行，${pats.length} 条锚点都没命中 —— 用 grep 找同类文案，补一条 pattern 即可`);
+          }
+        }
+      }
+    }
+  } else if (cmd === 'selfcheck' || cmd === 'check' || cmd === 'doctor') {
+    const { selfCheck, selfCheckLine } = await import('./selfcheck.js');
+    const result = await selfCheck(aiBaseArg || resolveAiBase(), dshHome());
+    console.log(selfCheckLine(result));
+    console.log(`  宿主: ${result.host?.aiBase ?? '(未找到)'} · 版本 ${result.host_version} · ${result.level}`);
+    // 明细只报「本机该有的补丁」的真实结果：没有对象的条数不再列出来刷屏。
+    console.log(`  补丁: ${result.patch?.applied}/${result.patch?.total}`);
+    for (const layer of result.layers) {
+      const broken = layer.broken?.length ? ` 断在 ${layer.broken.map((b) => `#${b.id}:${b.status}`).join(',')}` : '';
+      const pending = layer.pending?.length ? ` 待打 ${layer.pending.map((id) => `#${id}`).join(',')}` : '';
+      console.log(`  [${layer.state}] ${layer.kind} ${layer.title}${broken}${pending}`);
+      if (layer.note) console.log(`         ${layer.note}`);
+    }
+    for (const hint of result.hints) console.log(`  ! ${hint.title}: ${hint.action}`);
+    process.exitCode = result.ok ? 0 : 1;
+  } else {
+    const st = await status({ aiBase: aiBaseArg });
+    console.log(summaryLine(st));
+    console.log(`  host: ${st.aiBase ?? '(未找到)'}`);
+    console.log(`  文件键: ${(st.files ?? []).length}`);
+    console.log(`  applied=${st.applied} pending=${st.pending} drifted=${st.drifted} missing=${st.missing} total=${st.total}`);
+    for (const p of st.patches ?? []) {
+      // 只列真正待处理/有问题的：#na / not_needed / off 是「这台机器上没有对象」，
+      // 已经不占分母，也不该再刷在明细里。
+      if (['applied', 'na', 'not_needed', 'skipped', 'off'].includes(p.state) || p.optionalMissing) continue;
+      console.log(`  #${p.id} ${p.name} → ${p.state}`);
+    }
+  }
+}

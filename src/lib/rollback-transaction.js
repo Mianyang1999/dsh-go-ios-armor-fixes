@@ -1,1 +1,94 @@
-aW1wb3J0IHsgcmVtb3ZlVHJlZU5vRm9sbG93U3luYyB9IGZyb20gIi4vcmVtb3ZlLXRyZWUuanMiOwovLyBNYWludGVuYW5jZS1vbmx5IHJlY292ZXJ5LiBOZXZlciB3cml0ZXMgdXNlciBzZXR0aW5ncyBvciBzdGFydHMgdGhlIGhvc3QuCmltcG9ydCBmcyBmcm9tICdub2RlOmZzJzsKaW1wb3J0IHBhdGggZnJvbSAnbm9kZTpwYXRoJzsKaW1wb3J0IHsgZXhlY0ZpbGUgfSBmcm9tICdub2RlOmNoaWxkX3Byb2Nlc3MnOwppbXBvcnQgeyBwcm9taXNpZnkgfSBmcm9tICdub2RlOnV0aWwnOwppbXBvcnQgeyBwYXRoVG9GaWxlVVJMIH0gZnJvbSAnbm9kZTp1cmwnOwpjb25zdCBleGVjID0gcHJvbWlzaWZ5KGV4ZWNGaWxlKTsKY29uc3QgdGFyID0gKCkgPT4gcHJvY2Vzcy5wbGF0Zm9ybSA9PT0gJ3dpbjMyJyA/IHBhdGguam9pbihwcm9jZXNzLmVudi5TeXN0ZW1Sb290IHx8ICdDOlxcV2luZG93cycsICdTeXN0ZW0zMicsICd0YXIuZXhlJykgOiAndGFyJzsKCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBwYWNrUmVzdG9yZWRQYWNrYWdlKHNvdXJjZSwgb3V0cHV0KSB7CiAgLy8gUGFjayB0aGUgY29tcGxldGUgdmVyaWZpZWQgc25hcHNob3QsIG5vdCBucG0ncyBmaWxlcy9pZ25vcmUgcnVsZXMuIFRoaXMgYWxzbwogIC8vIHN1cHBvcnRzIG9sZCBzbmFwc2hvdHMgd2hvc2UgbWFuaWZlc3RzIHByZWRhdGUgb3VyIGN1cnJlbnQgcGFja2FnZSBsYXlvdXQuCiAgYXdhaXQgZXhlYyh0YXIoKSwgWyctY3pmJywgcGF0aC5iYXNlbmFtZShvdXRwdXQpLCAnLUMnLCBwYXRoLmRpcm5hbWUoc291cmNlKSwgJ3BhY2thZ2UnXSwgewogICAgY3dkOiBwYXRoLmRpcm5hbWUob3V0cHV0KSwgdGltZW91dDogNjAwMDAsIG1heEJ1ZmZlcjogMTAyNCAqIDEwMjQsCiAgfSk7Cn0KCmV4cG9ydCBhc3luYyBmdW5jdGlvbiB2ZXJpZnlJbnN0YWxsZWRQYWNrYWdlKHByb2ZpbGUsIGV4cGVjdGVkKSB7CiAgY29uc3QgZGVwZW5kZW5jeU5hbWUgPSBleHBlY3RlZC5kZXBlbmRlbmN5TmFtZSB8fCBleHBlY3RlZC5uYW1lOwogIGlmICghWydkc2gtcHVyZ2UtY29tbXVuaXR5JywnZHNoLXB1cmdlJywnZHNoLXB1cmdlLXBhbmVsJ10uaW5jbHVkZXMoZGVwZW5kZW5jeU5hbWUpKSB0aHJvdyBFcnJvcign5a6J6KOF5L6d6LWW5ZCN5peg5pWIJyk7CiAgY29uc3QgZGlyID0gZnMucmVhbHBhdGhTeW5jKHBhdGguam9pbihwcm9maWxlLCAnbm9kZV9tb2R1bGVzJywgZGVwZW5kZW5jeU5hbWUpKTsKICBjb25zdCBtZXRhID0gSlNPTi5wYXJzZShmcy5yZWFkRmlsZVN5bmMocGF0aC5qb2luKGRpciwgJ3BhY2thZ2UuanNvbicpLCAndXRmOCcpKTsKICBpZiAobWV0YS5uYW1lICE9PSBleHBlY3RlZC5uYW1lIHx8IG1ldGEudmVyc2lvbiAhPT0gZXhwZWN0ZWQudmVyc2lvbikgdGhyb3cgRXJyb3IoJ+Wbnua7muWQjuWMheWQjeaIlueJiOacrOS4jeWMuemFjScpOwogIGNvbnN0IGVudHJ5ID0gcGF0aC5yZXNvbHZlKGRpciwgbWV0YS5tYWluIHx8ICdpbmRleC5qcycpOwogIGlmICghZW50cnkuc3RhcnRzV2l0aChkaXIgKyBwYXRoLnNlcCkpIHRocm93IEVycm9yKCfmj5Lku7blhaXlj6Potorlh7rljIXnm67lvZUnKTsKICAvLyBBIGZyZXNoIHByb2Nlc3MgYXZvaWRzIHRoZSBydW5uaW5nIGhvc3QncyBtb2R1bGUgY2FjaGUuIEltcG9ydCBvbmx5OiBkbyBub3QKICAvLyBpbnZva2UgYXBwbHkoKSwgcmVnaXN0ZXIgdG9vbHMsIHBhdGNoIGhvc3QgZmlsZXMsIG9yIHJlc3RhcnQgYW55IGFwcGxpY2F0aW9uLgogIGNvbnN0IGNvZGUgPSBgaW1wb3J0IHtjcmVhdGVSZXF1aXJlfSBmcm9tICdub2RlOm1vZHVsZSc7IGNvbnN0IHI9Y3JlYXRlUmVxdWlyZSgke0pTT04uc3RyaW5naWZ5KHBhdGhUb0ZpbGVVUkwocGF0aC5qb2luKGRpciwgJ3BhY2thZ2UuanNvbicpKS5ocmVmKX0pOyBmb3IoY29uc3QgbmFtZSBvZiAke0pTT04uc3RyaW5naWZ5KE9iamVjdC5rZXlzKG1ldGEuZGVwZW5kZW5jaWVzIHx8IHt9KSl9KSByLnJlc29sdmUobmFtZSk7IGF3YWl0IGltcG9ydCgke0pTT04uc3RyaW5naWZ5KHBhdGhUb0ZpbGVVUkwoZW50cnkpLmhyZWYpfSk7YDsKICBhd2FpdCBleGVjKHByb2Nlc3MuZXhlY1BhdGgsIFsnLS1pbnB1dC10eXBlPW1vZHVsZScsICctZScsIGNvZGVdLCB7CiAgICBjd2Q6IHByb2ZpbGUsIHRpbWVvdXQ6IDMwMDAwLCBtYXhCdWZmZXI6IDEwMjQgKiAxMDI0LCB3aW5kb3dzSGlkZTogdHJ1ZSwKICAgIGVudjogeyAuLi5wcm9jZXNzLmVudiwgRUxFQ1RST05fUlVOX0FTX05PREU6ICcxJyB9LAogIH0pOwp9CgpmdW5jdGlvbiBjb3B5RGVwZW5kZW5jeVRyZWUoc291cmNlLCBkZXN0KSB7CiAgY29uc3Qgc3RhdCA9IGZzLmxzdGF0U3luYyhzb3VyY2UpOwogIGlmIChzdGF0LmlzU3ltYm9saWNMaW5rKCkpIHsKICAgIGNvbnN0IHRhcmdldCA9IGZzLnJlYWRsaW5rU3luYyhzb3VyY2UpOwogICAgLy8gZnMuY3BTeW5jKHJlY3Vyc2l2ZSkgY2FuIGFib3J0IE5vZGUgMjIgb24gV2luZG93cyBqdW5jdGlvbiB0cmVlcy4gV2FsawogICAgLy8gZXhwbGljaXRseSBhbmQgcmV0YWluIGxpbmsgdGFyZ2V0cyB3aXRob3V0IHJlY3Vyc2l2ZWx5IGZvbGxvd2luZyB0aGVtLgogICAgaWYgKHByb2Nlc3MucGxhdGZvcm0gPT09ICd3aW4zMicpIHsKICAgICAgY29uc3QgYWJzb2x1dGUgPSBwYXRoLnJlc29sdmUocGF0aC5kaXJuYW1lKHNvdXJjZSksdGFyZ2V0KTsKICAgICAgZnMuc3ltbGlua1N5bmMoYWJzb2x1dGUsZGVzdCxmcy5zdGF0U3luYyhzb3VyY2UpLmlzRGlyZWN0b3J5KCkgPyAnanVuY3Rpb24nIDogJ2ZpbGUnKTsKICAgIH0gZWxzZSBmcy5zeW1saW5rU3luYyh0YXJnZXQsZGVzdCk7CiAgfSBlbHNlIGlmIChzdGF0LmlzRGlyZWN0b3J5KCkpIHsKICAgIGZzLm1rZGlyU3luYyhkZXN0LHtyZWN1cnNpdmU6dHJ1ZSxtb2RlOnN0YXQubW9kZSAmIDBvNzc3fSk7CiAgICBmb3IoY29uc3QgbmFtZSBvZiBmcy5yZWFkZGlyU3luYyhzb3VyY2UpKSBjb3B5RGVwZW5kZW5jeVRyZWUocGF0aC5qb2luKHNvdXJjZSxuYW1lKSxwYXRoLmpvaW4oZGVzdCxuYW1lKSk7CiAgfSBlbHNlIGlmIChzdGF0LmlzRmlsZSgpKSB7CiAgICBmcy5jb3B5RmlsZVN5bmMoc291cmNlLGRlc3QpOwogICAgZnMuY2htb2RTeW5jKGRlc3Qsc3RhdC5tb2RlICYgMG83NzcpOwogIH0gZWxzZSB0aHJvdyBFcnJvcign5L6d6LWW55uu5b2V5ZCr5LiN5pSv5oyB55qE54m55q6K5paH5Lu2Jyk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBjaGVja3BvaW50UHJvZmlsZShwcm9maWxlLCBmb2xkZXIpIHsKICBmcy5ta2RpclN5bmMoZm9sZGVyLCB7IHJlY3Vyc2l2ZTogdHJ1ZSwgbW9kZTogMG83MDAgfSk7CiAgY29uc3QgZmlsZXMgPSBbJ3BhY2thZ2UuanNvbicsICdwbnBtLWxvY2sueWFtbCddOwogIGNvbnN0IHNhdmVkID0gZmlsZXMubWFwKG5hbWUgPT4gKHtuYW1lLCBieXRlczogZnMuZXhpc3RzU3luYyhwYXRoLmpvaW4ocHJvZmlsZSwgbmFtZSkpID8gZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihwcm9maWxlLCBuYW1lKSkgOiBudWxsfSkpOwogIGNvbnN0IG1vZHVsZXMgPSBwYXRoLmpvaW4ocHJvZmlsZSwgJ25vZGVfbW9kdWxlcycpOwogIGNvbnN0IGV4aXN0ZWQgPSBmcy5leGlzdHNTeW5jKG1vZHVsZXMpOwogIC8vIFByZXNlcnZlIHRoZSBkZXBlbmRlbmN5IGdyYXBoIGJlZm9yZSBwbnBtIHRvdWNoZXMgaXQuIExpbmtzIHJldGFpbiB0aGVpcgogIC8vIG9yaWdpbmFsIHRhcmdldHM7IHBhY2thZ2UtbWFuYWdlciBzdG9yZSBjb250ZW50cyBhcmUgaW1tdXRhYmxlLgogIGlmIChleGlzdGVkKSBjb3B5RGVwZW5kZW5jeVRyZWUobW9kdWxlcywgcGF0aC5qb2luKGZvbGRlciwgJ25vZGVfbW9kdWxlcycpKTsKICBmb3IgKGNvbnN0IHtuYW1lLCBieXRlc30gb2Ygc2F2ZWQpIGlmIChieXRlcykgZnMud3JpdGVGaWxlU3luYyhwYXRoLmpvaW4oZm9sZGVyLCBuYW1lKSwgYnl0ZXMsIHttb2RlOiAwbzYwMH0pOwogIHJldHVybiB7CiAgICBmaW5pc2goKSB7IHJlbW92ZVRyZWVOb0ZvbGxvd1N5bmMoZm9sZGVyKTsgfSwKICAgIHJlc3RvcmUoKSB7CiAgICAgIC8vIERvIG5vdCBlcmFzZSBhbm90aGVyIHBsdWdpbidzIGNvbmN1cnJlbnQgZGVwZW5kZW5jeSBjaGFuZ2VzLgogICAgICBjb25zdCB1bnJlbGF0ZWQgPSByYXcgPT4gewogICAgICAgIGNvbnN0IHAgPSBKU09OLnBhcnNlKHJhdyk7CiAgICAgICAgZm9yIChjb25zdCBzZWN0aW9uIG9mIFsnZGVwZW5kZW5jaWVzJywgJ2RldkRlcGVuZGVuY2llcycsICdvcHRpb25hbERlcGVuZGVuY2llcyddKSB7CiAgICAgICAgICBmb3IgKGNvbnN0IG5hbWUgb2YgWydkc2gtcHVyZ2UtY29tbXVuaXR5JywnZHNoLXB1cmdlJywnZHNoLXB1cmdlLXBhbmVsJ10pIGRlbGV0ZSBwW3NlY3Rpb25dPy5bbmFtZV07CiAgICAgICAgfQogICAgICAgIGlmIChwLmRzaD8ucHJvZmlsZT8uYnVuZGxlcykgcC5kc2gucHJvZmlsZS5idW5kbGVzID0gcC5kc2gucHJvZmlsZS5idW5kbGVzLmZpbHRlcihuID0+ICFbJ2RzaC1wdXJnZS1jb21tdW5pdHknLCdkc2gtcHVyZ2UnLCdkc2gtcHVyZ2UtcGFuZWwnXS5pbmNsdWRlcyhuKSk7CiAgICAgICAgcmV0dXJuIEpTT04uc3RyaW5naWZ5KHApOwogICAgICB9OwogICAgICBjb25zdCBiZWZvcmUgPSBzYXZlZC5maW5kKGYgPT4gZi5uYW1lID09PSAncGFja2FnZS5qc29uJykuYnl0ZXM7CiAgICAgIGlmICh1bnJlbGF0ZWQoZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihwcm9maWxlLCdwYWNrYWdlLmpzb24nKSkpICE9PSB1bnJlbGF0ZWQoYmVmb3JlKSkgdGhyb3cgRXJyb3IoJ+ajgOa1i+WIsOW5tuWPkemFjee9ruWPmOWMlu+8jOacquimhueblu+8m+aBouWkjeW/q+eFp+S/neeVmeS6jiAnICsgZm9sZGVyKTsKICAgICAgY29uc3QgZmFpbGVkID0gcGF0aC5qb2luKGZvbGRlciwgJ2ZhaWxlZC1ub2RlX21vZHVsZXMnKTsKICAgICAgaWYgKGZzLmV4aXN0c1N5bmMobW9kdWxlcykpIGZzLnJlbmFtZVN5bmMobW9kdWxlcywgZmFpbGVkKTsKICAgICAgdHJ5IHsKICAgICAgICBpZiAoZXhpc3RlZCkgZnMucmVuYW1lU3luYyhwYXRoLmpvaW4oZm9sZGVyLCdub2RlX21vZHVsZXMnKSwgbW9kdWxlcyk7CiAgICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgICBpZiAoZnMuZXhpc3RzU3luYyhmYWlsZWQpKSBmcy5yZW5hbWVTeW5jKGZhaWxlZCwgbW9kdWxlcyk7CiAgICAgICAgdGhyb3cgZTsKICAgICAgfQogICAgICBmb3IgKGNvbnN0IHtuYW1lLGJ5dGVzfSBvZiBzYXZlZCkgewogICAgICAgIGNvbnN0IHRhcmdldCA9IHBhdGguam9pbihwcm9maWxlLG5hbWUpOwogICAgICAgIGlmIChieXRlcykgZnMud3JpdGVGaWxlU3luYyh0YXJnZXQsYnl0ZXMpOwogICAgICAgIGVsc2UgZnMucm1TeW5jKHRhcmdldCx7Zm9yY2U6dHJ1ZX0pOwogICAgICB9CiAgICB9LAogIH07Cn0=
+import { removeTreeNoFollowSync } from "./remove-tree.js";
+// Maintenance-only recovery. Never writes user settings or starts the host.
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+import { pathToFileURL } from 'node:url';
+const exec = promisify(execFile);
+const tar = () => process.platform === 'win32' ? path.join(process.env.SystemRoot || 'C:\\Windows', 'System32', 'tar.exe') : 'tar';
+
+export async function packRestoredPackage(source, output) {
+  // Pack the complete verified snapshot, not npm's files/ignore rules. This also
+  // supports old snapshots whose manifests predate our current package layout.
+  await exec(tar(), ['-czf', path.basename(output), '-C', path.dirname(source), 'package'], {
+    cwd: path.dirname(output), timeout: 60000, maxBuffer: 1024 * 1024,
+  });
+}
+
+export async function verifyInstalledPackage(profile, expected) {
+  const dependencyName = expected.dependencyName || expected.name;
+  if (!['dsh-purge-community','dsh-purge','dsh-purge-panel'].includes(dependencyName)) throw Error('安装依赖名无效');
+  const dir = fs.realpathSync(path.join(profile, 'node_modules', dependencyName));
+  const meta = JSON.parse(fs.readFileSync(path.join(dir, 'package.json'), 'utf8'));
+  if (meta.name !== expected.name || meta.version !== expected.version) throw Error('回滚后包名或版本不匹配');
+  const entry = path.resolve(dir, meta.main || 'index.js');
+  if (!entry.startsWith(dir + path.sep)) throw Error('插件入口越出包目录');
+  // A fresh process avoids the running host's module cache. Import only: do not
+  // invoke apply(), register tools, patch host files, or restart any application.
+  const code = `import {createRequire} from 'node:module'; const r=createRequire(${JSON.stringify(pathToFileURL(path.join(dir, 'package.json')).href)}); for(const name of ${JSON.stringify(Object.keys(meta.dependencies || {}))}) r.resolve(name); await import(${JSON.stringify(pathToFileURL(entry).href)});`;
+  await exec(process.execPath, ['--input-type=module', '-e', code], {
+    cwd: profile, timeout: 30000, maxBuffer: 1024 * 1024, windowsHide: true,
+    env: { ...process.env, ELECTRON_RUN_AS_NODE: '1' },
+  });
+}
+
+function copyDependencyTree(source, dest) {
+  const stat = fs.lstatSync(source);
+  if (stat.isSymbolicLink()) {
+    const target = fs.readlinkSync(source);
+    // fs.cpSync(recursive) can abort Node 22 on Windows junction trees. Walk
+    // explicitly and retain link targets without recursively following them.
+    if (process.platform === 'win32') {
+      const absolute = path.resolve(path.dirname(source),target);
+      fs.symlinkSync(absolute,dest,fs.statSync(source).isDirectory() ? 'junction' : 'file');
+    } else fs.symlinkSync(target,dest);
+  } else if (stat.isDirectory()) {
+    fs.mkdirSync(dest,{recursive:true,mode:stat.mode & 0o777});
+    for(const name of fs.readdirSync(source)) copyDependencyTree(path.join(source,name),path.join(dest,name));
+  } else if (stat.isFile()) {
+    fs.copyFileSync(source,dest);
+    fs.chmodSync(dest,stat.mode & 0o777);
+  } else throw Error('依赖目录含不支持的特殊文件');
+}
+
+export function checkpointProfile(profile, folder) {
+  fs.mkdirSync(folder, { recursive: true, mode: 0o700 });
+  const files = ['package.json', 'pnpm-lock.yaml'];
+  const saved = files.map(name => ({name, bytes: fs.existsSync(path.join(profile, name)) ? fs.readFileSync(path.join(profile, name)) : null}));
+  const modules = path.join(profile, 'node_modules');
+  const existed = fs.existsSync(modules);
+  // Preserve the dependency graph before pnpm touches it. Links retain their
+  // original targets; package-manager store contents are immutable.
+  if (existed) copyDependencyTree(modules, path.join(folder, 'node_modules'));
+  for (const {name, bytes} of saved) if (bytes) fs.writeFileSync(path.join(folder, name), bytes, {mode: 0o600});
+  return {
+    finish() { removeTreeNoFollowSync(folder); },
+    restore() {
+      // Do not erase another plugin's concurrent dependency changes.
+      const unrelated = raw => {
+        const p = JSON.parse(raw);
+        for (const section of ['dependencies', 'devDependencies', 'optionalDependencies']) {
+          for (const name of ['dsh-purge-community','dsh-purge','dsh-purge-panel']) delete p[section]?.[name];
+        }
+        if (p.dsh?.profile?.bundles) p.dsh.profile.bundles = p.dsh.profile.bundles.filter(n => !['dsh-purge-community','dsh-purge','dsh-purge-panel'].includes(n));
+        return JSON.stringify(p);
+      };
+      const before = saved.find(f => f.name === 'package.json').bytes;
+      if (unrelated(fs.readFileSync(path.join(profile,'package.json'))) !== unrelated(before)) throw Error('检测到并发配置变化，未覆盖；恢复快照保留于 ' + folder);
+      const failed = path.join(folder, 'failed-node_modules');
+      if (fs.existsSync(modules)) fs.renameSync(modules, failed);
+      try {
+        if (existed) fs.renameSync(path.join(folder,'node_modules'), modules);
+      } catch (e) {
+        if (fs.existsSync(failed)) fs.renameSync(failed, modules);
+        throw e;
+      }
+      for (const {name,bytes} of saved) {
+        const target = path.join(profile,name);
+        if (bytes) fs.writeFileSync(target,bytes);
+        else fs.rmSync(target,{force:true});
+      }
+    },
+  };
+}

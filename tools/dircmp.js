@@ -1,1 +1,25 @@
-Ly8g5q+U6L6D5Lik5Liq55uu5b2V77yM5YiX5Ye65YaF5a655LiN5ZCM55qE5paH5Lu277yIbWFjT1Mg55qEIGRpZmYg5rKh5pyJIC1y77yJ44CCCmltcG9ydCBmcyBmcm9tICdub2RlOmZzJwppbXBvcnQgcGF0aCBmcm9tICdub2RlOnBhdGgnCgpjb25zdCBbYSwgYl0gPSBwcm9jZXNzLmFyZ3Yuc2xpY2UoMikKCmZ1bmN0aW9uIHdhbGsoZGlyLCByZWwgPSAnJywgb3V0ID0gbmV3IE1hcCgpKSB7CiAgZm9yIChjb25zdCBpdGVtIG9mIGZzLnJlYWRkaXJTeW5jKHBhdGguam9pbihkaXIsIHJlbCksIHsgd2l0aEZpbGVUeXBlczogdHJ1ZSB9KSkgewogICAgY29uc3QgciA9IHJlbCA/IGAke3JlbH0vJHtpdGVtLm5hbWV9YCA6IGl0ZW0ubmFtZQogICAgaWYgKGl0ZW0uaXNEaXJlY3RvcnkoKSkgd2FsayhkaXIsIHIsIG91dCkKICAgIGVsc2Ugb3V0LnNldChyLCBpdGVtLm5hbWUpCiAgfQogIHJldHVybiBvdXQKfQoKY29uc3QgbGVmdCA9IHdhbGsoYSkKY29uc3QgcmlnaHQgPSB3YWxrKGIpCmNvbnN0IG9ubHlBID0gWy4uLmxlZnQua2V5cygpXS5maWx0ZXIoKGspID0+ICFyaWdodC5oYXMoaykpCmNvbnN0IG9ubHlCID0gWy4uLnJpZ2h0LmtleXMoKV0uZmlsdGVyKChrKSA9PiAhbGVmdC5oYXMoaykpCmNvbnN0IGNoYW5nZWQgPSBbLi4ubGVmdC5rZXlzKCldLmZpbHRlcigoaykgPT4gcmlnaHQuaGFzKGspICYmICFmcy5yZWFkRmlsZVN5bmMocGF0aC5qb2luKGEsIGspKS5lcXVhbHMoZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihiLCBrKSkpKQoKaWYgKG9ubHlBLmxlbmd0aCkgY29uc29sZS5sb2coJ+WPquWcqOWOn+eJiDonLCBvbmx5QS5qb2luKCcsICcpKQppZiAob25seUIubGVuZ3RoKSBjb25zb2xlLmxvZygn5Y+q5Zyo5L+u5aW954mIOicsIG9ubHlCLmpvaW4oJywgJykpCmlmIChjaGFuZ2VkLmxlbmd0aCkgY29uc29sZS5sb2coJ+WGheWuueS4jeWQjDpcbiAgJyArIGNoYW5nZWQuam9pbignXG4gICcpKQpjb25zb2xlLmxvZyhgXG7nu5/orqHvvJrljp/niYggJHtsZWZ0LnNpemV9IOS4quaWh+S7tu+8jOS/ruWlveeJiCAke3JpZ2h0LnNpemV9IOS4quaWh+S7tu+8jOW3ruW8giAke2NoYW5nZWQubGVuZ3RofSDkuKpgKQo=
+// 比较两个目录，列出内容不同的文件（macOS 的 diff 没有 -r）。
+import fs from 'node:fs'
+import path from 'node:path'
+
+const [a, b] = process.argv.slice(2)
+
+function walk(dir, rel = '', out = new Map()) {
+  for (const item of fs.readdirSync(path.join(dir, rel), { withFileTypes: true })) {
+    const r = rel ? `${rel}/${item.name}` : item.name
+    if (item.isDirectory()) walk(dir, r, out)
+    else out.set(r, item.name)
+  }
+  return out
+}
+
+const left = walk(a)
+const right = walk(b)
+const onlyA = [...left.keys()].filter((k) => !right.has(k))
+const onlyB = [...right.keys()].filter((k) => !left.has(k))
+const changed = [...left.keys()].filter((k) => right.has(k) && !fs.readFileSync(path.join(a, k)).equals(fs.readFileSync(path.join(b, k))))
+
+if (onlyA.length) console.log('只在原版:', onlyA.join(', '))
+if (onlyB.length) console.log('只在修好版:', onlyB.join(', '))
+if (changed.length) console.log('内容不同:\n  ' + changed.join('\n  '))
+console.log(`\n统计：原版 ${left.size} 个文件，修好版 ${right.size} 个文件，差异 ${changed.length} 个`)

@@ -1,1 +1,64 @@
-Ly8g6Kej5byAIGxpYi9hc3NldC10YWJsZS5qc29uIOmHjOeahOato+aWh+OAguino+S4jeW8gOWwsei/lOWbnuepuuS4su+8jOiwg+eUqOaWueiHquW3semAgOWbnuaYjuaWh+aWh+S7tuOAggovLwovLyDor7sganNvbiDogIzkuI3mmK8gaW1wb3J0IGpzIOaooeWdl++8muaWh+S7tue8uuWksSAvIOagvOW8j+Wdj+aOieWPquaYr+i/lOWbniAnJ++8jOS4jeS8muiuqeaVtOS4quaPkuS7tuWKoOi9veWksei0peOAggppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgY3JlYXRlRGVjaXBoZXJpdiB9IGZyb20gJ25vZGU6Y3J5cHRvJwppbXBvcnQgeyBpbmZsYXRlU3luYyB9IGZyb20gJ25vZGU6emxpYicKaW1wb3J0IHsgYXBwZW5kRGlhZyB9IGZyb20gJy4vaG9tZS5qcycKaW1wb3J0IHsgbWl4S2V5IH0gZnJvbSAnLi90YWJsZS1rZXkuanMnCgpjb25zdCBUQUJMRV9VUkwgPSBuZXcgVVJMKCcuL2Fzc2V0LXRhYmxlLmpzb24nLCBpbXBvcnQubWV0YS51cmwpCgovLyDmjInmlofku7bot6/lvoTnvJPlrZjvvJrnjrDlnKjmnInkuKTku73lr4blsIHmlofku7bvvIjkuLvmraPmlofjgIHpopjmnZDliIbnsbvvvInvvIwKLy8g55So5ZCM5LiA5Liq5Y+Y6YeP57yT5a2Y5Lya5Liy5ZGz4oCU4oCU56ys5LqM5qyh6LCD55So5Lya5ou/5Yiw5LiK5LiA5Liq5paH5Lu255qE5YaF5a6544CCCmNvbnN0IGNhY2hlID0gbmV3IE1hcCgpCi8vIOiviuaWreWOu+mHje+8muWQjOS4gOS4quaWh+S7tuino+S4jeW8gOWPquiusOS4gOasoe+8jOmBv+WFjemdouadv+WIt+aWsOaKiuWug+WGmeaIkOWHoOWNgSBLQgpjb25zdCBESUFHX1NFRU4gPSBuZXcgU2V0KCkKCi8qKgogKiDop6PlvIDku7vkuIDlr4blsIHmlofku7bvvIzov5Tlm57ljp/mlofvvJvop6PkuI3lvIDov5Tlm54gJyfvvIzkuI3mipvjgIIKICog57uT5p6c5oyJIHVybCDnvJPlrZjvvIzkuIDkuKrov5vnqIvlj6rop6PkuIDmrKHjgIIKICogQHBhcmFtIHtVUkx9IHVybCDlvaLlpoIgbmV3IFVSTCgnLi94eHgtdGFibGUuanNvbicsIGltcG9ydC5tZXRhLnVybCkKICovCmV4cG9ydCBmdW5jdGlvbiBvcGVuQm94KHVybCkgewogIGNvbnN0IGtleSA9IFN0cmluZyh1cmwpCiAgaWYgKGNhY2hlLmhhcyhrZXkpKSByZXR1cm4gY2FjaGUuZ2V0KGtleSkKICBsZXQgdGV4dCA9ICcnCiAgbGV0IHdoeSA9ICcnCiAgdHJ5IHsKICAgIGNvbnN0IHsgU0xPVCwgTUFTSywgVEFHLCBJViB9ID0gSlNPTi5wYXJzZShmcy5yZWFkRmlsZVN5bmModXJsLCAndXRmOCcpKQogICAgY29uc3QgZGVjaXBoZXIgPSBjcmVhdGVEZWNpcGhlcml2KCdhZXMtMjU2LWdjbScsIG1peEtleShNQVNLKSwgQnVmZmVyLmZyb20oSVYsICdiYXNlNjQnKSkKICAgIGRlY2lwaGVyLnNldEF1dGhUYWcoQnVmZmVyLmZyb20oVEFHLCAnYmFzZTY0JykpCiAgICBjb25zdCByYXcgPSBCdWZmZXIuY29uY2F0KFsKICAgICAgZGVjaXBoZXIudXBkYXRlKEJ1ZmZlci5mcm9tKFNMT1QsICdiYXNlNjQnKSksCiAgICAgIGRlY2lwaGVyLmZpbmFsKCksCiAgICBdKQogICAgdGV4dCA9IGluZmxhdGVTeW5jKHJhdykudG9TdHJpbmcoJ3V0ZjgnKQogIH0gY2F0Y2ggKGVycm9yKSB7CiAgICB3aHkgPSBTdHJpbmcoKGVycm9yICYmIGVycm9yLm1lc3NhZ2UpIHx8IGVycm9yKS5zbGljZSgwLCAxMjApCiAgICB0ZXh0ID0gJycKICB9CiAgLy8g6Kej5LiN5byA6KaB55WZ55eV77ya5q2j5paH5ZKM5YiG57G75pW05bGC5Y+Y56m65piv44CM6Z2Z6buY5aSx5pWI44CN4oCU4oCU6Z2i5p2/5pi+56S6IDAg5a2X6IqC44CB5rOo5YWl5LuA5LmI6YO95LiN5Y+R55Sf77yMCiAgLy8g55So5oi35Lul5Li65piv6Ieq5bex5YWz5LqG77yM5oql6Zeu6aKY5pe25oiR5Lus5omL5LiK5LuA5LmI57q/57Si6YO95rKh5pyJ44CCCiAgLy8g5Zue6YCA5YiwIGFzc2V0cy8g5piO5paH6L+Z5p2h6Lev5Zyo5Lqn5ZOB5YyF6YeM5LiN5a2Y5Zyo77yI5piO5paH5LiN6L+bIGdpdCDkuZ/kuI3ov5sgbnBtIOWMhe+8ie+8jAogIC8vIOaJgOS7pei/memHjOS4jeaYr+OAjOaciemAgOi3r+aJgOS7peS4jeeUqOeuoeOAje+8jOiAjOaYr+OAjOayoemAgOi3r+abtOimgeivtOOAjeOAggogIGlmICghdGV4dCkgewogICAgLy8g5ZCM5LiA5Liq5paH5Lu25Y+q6K6w5LiA5qyh77ya6L+Z5Liq5Ye95pWw5Zyo6Z2i5p2/5Yi35paw77yIMzAg56eS5LiA5qyh77yJ5ZKM5q+P5qyh5rOo5YWl5pe26YO95Lya6LWw77yMCiAgICAvLyDmr4/mrKHpg70gYXBwZW5kIOeahOivneaXpeW/l+WHoOWwj+aXtuWwsea2qOWIsOWHoOWNgSBLQu+8jOaKiuecn+ato+acieeUqOeahOe6v+e0ouWGsuaOieOAggogICAgLy8g6ICM5LiU5aSx6LSl57uT5p6c546w5Zyo5LiN57yT5a2Y77yI6KeB5LiL77yJ77yM5omA5Lul6LCD55So6aKR546H5q+U5Lul5YmN5pu06auY44CCCiAgICBpZiAoIURJQUdfU0VFTi5oYXMoa2V5KSkgewogICAgICBESUFHX1NFRU4uYWRkKGtleSkKICAgICAgYXBwZW5kRGlhZyhwcm9jZXNzLmVudi5EU0hfSE9NRSB8fCAnJywgeyBzdGFnZTogJ29wZW5Cb3gnLCBmaWxlOiBTdHJpbmcodXJsKSwgZXJyb3I6IHdoeSB9KQogICAgfQogIH0KICAvLyDlj6rnvJPlrZjmiJDlip/op6Plh7rmnaXnmoTjgILop6PkuI3lvIDvvIjmlofku7bmjZ/lnY8gLyDov5jmsqHlhpnlrozvvInkuI3ov5vnvJPlrZjigJTigJQKICAvLyDlkKbliJnlkIzkuIDkuKrov5vnqIvph4zkuYvlkI7mlofku7bkv67lpb3kuobkuZ/kuIDnm7Tov5Tlm57nqbrkuLLvvIzlj6rog73ph43lkK/lvJXmk47jgIIKICAvLyDlj43ov4fmnaXvvIznqbrnu5PmnpzkuI3nvJPlrZjkuZ/mhI/lkbPnnYDjgIzmr4/mrKHpg73ph43or5Xor7vkuIDpgY3jgI3vvIzku6Pku7flj6rmmK/or7vkuIDkuKrlsI8ganNvbuOAggogIGlmICh0ZXh0KSBjYWNoZS5zZXQoa2V5LCB0ZXh0KQogIHJldHVybiB0ZXh0Cn0KCi8qKiDop6Plh7rljIXlhoXkuLvmraPmlofvvJvlpLHotKXov5Tlm54gJyfjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIG9wZW5TbG90KCkgewogIHJldHVybiBvcGVuQm94KFRBQkxFX1VSTCkKfQ==
+// 解开 lib/asset-table.json 里的正文。解不开就返回空串，调用方自己退回明文文件。
+//
+// 读 json 而不是 import js 模块：文件缺失 / 格式坏掉只是返回 ''，不会让整个插件加载失败。
+import fs from 'node:fs'
+import { createDecipheriv } from 'node:crypto'
+import { inflateSync } from 'node:zlib'
+import { appendDiag } from './home.js'
+import { mixKey } from './table-key.js'
+
+const TABLE_URL = new URL('./asset-table.json', import.meta.url)
+
+// 按文件路径缓存：现在有两份密封文件（主正文、题材分类），
+// 用同一个变量缓存会串味——第二次调用会拿到上一个文件的内容。
+const cache = new Map()
+// 诊断去重：同一个文件解不开只记一次，避免面板刷新把它写成几十 KB
+const DIAG_SEEN = new Set()
+
+/**
+ * 解开任一密封文件，返回原文；解不开返回 ''，不抛。
+ * 结果按 url 缓存，一个进程只解一次。
+ * @param {URL} url 形如 new URL('./xxx-table.json', import.meta.url)
+ */
+export function openBox(url) {
+  const key = String(url)
+  if (cache.has(key)) return cache.get(key)
+  let text = ''
+  let why = ''
+  try {
+    const { SLOT, MASK, TAG, IV } = JSON.parse(fs.readFileSync(url, 'utf8'))
+    const decipher = createDecipheriv('aes-256-gcm', mixKey(MASK), Buffer.from(IV, 'base64'))
+    decipher.setAuthTag(Buffer.from(TAG, 'base64'))
+    const raw = Buffer.concat([
+      decipher.update(Buffer.from(SLOT, 'base64')),
+      decipher.final(),
+    ])
+    text = inflateSync(raw).toString('utf8')
+  } catch (error) {
+    why = String((error && error.message) || error).slice(0, 120)
+    text = ''
+  }
+  // 解不开要留痕：正文和分类整层变空是「静默失效」——面板显示 0 字节、注入什么都不发生，
+  // 用户以为是自己关了，报问题时我们手上什么线索都没有。
+  // 回退到 assets/ 明文这条路在产品包里不存在（明文不进 git 也不进 npm 包），
+  // 所以这里不是「有退路所以不用管」，而是「没退路更要说」。
+  if (!text) {
+    // 同一个文件只记一次：这个函数在面板刷新（30 秒一次）和每次注入时都会走，
+    // 每次都 append 的话日志几小时就涨到几十 KB，把真正有用的线索冲掉。
+    // 而且失败结果现在不缓存（见下），所以调用频率比以前更高。
+    if (!DIAG_SEEN.has(key)) {
+      DIAG_SEEN.add(key)
+      appendDiag(process.env.DSH_HOME || '', { stage: 'openBox', file: String(url), error: why })
+    }
+  }
+  // 只缓存成功解出来的。解不开（文件损坏 / 还没写完）不进缓存——
+  // 否则同一个进程里之后文件修好了也一直返回空串，只能重启引擎。
+  // 反过来，空结果不缓存也意味着「每次都重试读一遍」，代价只是读一个小 json。
+  if (text) cache.set(key, text)
+  return text
+}
+
+/** 解出包内主正文；失败返回 ''。 */
+export function openSlot() {
+  return openBox(TABLE_URL)
+}

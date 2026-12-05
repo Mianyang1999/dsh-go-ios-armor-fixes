@@ -1,1 +1,47 @@
-Ly8gSW4gYWZmZWN0ZWQgYnVpbGRzIHRoZSBDb3JkaXMgdHJlZSBidWRnZXQgZXhjbHVkZXMgdGhlIHN0YXRlIHJlY29yZCB3cmFwcGVyLgovLyBMaW1pdCByZWNvdmVyeSB0byB0aGUgc3RhdGUgYnVmZmVyJ3Mgb3ZlcmZsb3cgYnJhbmNoLCBhZnRlciBpdCByZXN0b3JlZCB0aGUKLy8gcHJldmlvdXMgdmFsdWUuIE90aGVyIHRvcGljcyBhbmQgYWxsIHNlcmlhbGl6YXRpb24vb2JzZXJ2ZXIgZXJyb3JzIHByb3BhZ2F0ZS4KY29uc3QgbGltaXRFcnJvciA9ICd0aHJvdyBuZXcgRXJyb3IoImluc3BlY3Rvcjogc291cmNlIHN0YXRlIGV4Y2VlZHMgdGhlIHNvdXJjZS1mcmFtZSBieXRlIGxpbWl0Iik7JzsKY29uc3QgcmVzZXJ2ZU1hcmtlciA9ICIvKiBbZHNoLXB1cmdlXSByZXNlcnZlIGluc3BlY3RvciByZWNvcmQgb3ZlcmhlYWQgKi8iOwpjb25zdCBkcm9wTWFya2VyID0gIi8qIFtkc2gtcHVyZ2VdIGRpc2NhcmQgb3ZlcnNpemVkIENvcmRpcyB0cmVlICovIjsKCmZ1bmN0aW9uIHRyZWVCdWRnZXRQYXRjaChpZCwgZmlsZSwgbW9kdWxlTmFtZSwgYnVkZ2V0KSB7CiAgY29uc3QgYnVkZ2V0TGluZSA9IGBtYXhCeXRlczogJHtidWRnZXR9IC0gNDA5NmA7CiAgY29uc3QgaW5kZW50ID0gbW9kdWxlTmFtZSA9PT0gImluZGV4LmpzIiA/ICJcdFx0XHQiIDogIlx0XHRcdFx0XHQiOwogIGNvbnN0IHJlc3RvcmUgPSAiZWxzZSB0aGlzLnN0YXRlLnNldCh0b3BpYywgcHJldmlvdXMpO1xuIiArIGluZGVudDsKICByZXR1cm4gewogICAgaWQsCiAgICBuYW1lOiBpZCA9PT0gOTUgPyAiSU5TUEVDVE9SX0ZSQU1FX0JVREdFVF9SRUNPUkRfT1ZFUkhFQUQiIDogIklOU1BFQ1RPUl9GUkFNRV9CVURHRVRfUkVDT1JEX09WRVJIRUFEX0NMSUVOVCIsCiAgICBsYXllcjogIuS7o+eggSIsCiAgICBsYXllcl9lbjogIkNvZGUiLAogICAgZGVzYzogIkNvcmRpcyDmoJHpooTnlZnorrDlvZXlvIDplIDvvIzotoXpmZDml7bkv53nlZnkuIrkuIDluKciLAogICAgZmlsZSwKICAgIHJlbDogWyJsaWIiLCBtb2R1bGVOYW1lXSwKICAgIHJlcGxhY2VtZW50czogWwogICAgICB7IHBhdHRlcm46IGJ1ZGdldExpbmUgKyAiXG4iLCByZXBsYWNlOiBidWRnZXRMaW5lICsgIiAtIDEwMjQgIiArIHJlc2VydmVNYXJrZXIgKyAiXG4iIH0sCiAgICAgIHsgcGF0dGVybjogcmVzdG9yZSArIGxpbWl0RXJyb3IsIHJlcGxhY2U6IHJlc3RvcmUgKyAnaWYgKHRvcGljID09PSAiY29yZGlzL3RyZWUiKSByZXR1cm47ICcgKyBkcm9wTWFya2VyICsgIlxuIiArIGluZGVudCArIGxpbWl0RXJyb3IgfSwKICAgICAgewogICAgICAgIC8vIDAuMi4yLXJjLjIgY2xpZW50IGJ1bmRsZSBpcyBtaW5pZmllZCBvbnRvIG9uZSBsaW5lOyB0aGUgZm9ybWF0dGVkCiAgICAgICAgLy8gYW5jaG9yIGFib3ZlIGNhbm5vdCBtYXRjaCBpdC4gS2VlcCB0aGUgc2FtZSByb2xsYmFjay1vbmx5IGd1YXJkLgogICAgICAgIHBhdHRlcm46CiAgICAgICAgICAnaWYoIXRoaXMuc3RhdGVGaXRzKCkpe2lmKHByZXZpb3VzPT09dm9pZCAwKXRoaXMuc3RhdGUuZGVsZXRlKHRvcGljKTtlbHNlIHRoaXMuc3RhdGUuc2V0KHRvcGljLHByZXZpb3VzKTt0aHJvdyBuZXcgRXJyb3IoYGluc3BlY3Rvcjogc291cmNlIHN0YXRlIGV4Y2VlZHMgdGhlIHNvdXJjZS1mcmFtZSBieXRlIGxpbWl0YCl9dGhpcy5lbnF1ZXVlKHJlY29yZCknLAogICAgICAgIHJlcGxhY2U6CiAgICAgICAgICAnaWYoIXRoaXMuc3RhdGVGaXRzKCkpe2lmKHByZXZpb3VzPT09dm9pZCAwKXRoaXMuc3RhdGUuZGVsZXRlKHRvcGljKTtlbHNlIHRoaXMuc3RhdGUuc2V0KHRvcGljLHByZXZpb3VzKTtpZih0b3BpYz09PWBjb3JkaXMvdHJlZWApcmV0dXJuOyAnICsgZHJvcE1hcmtlciArICd0aHJvdyBuZXcgRXJyb3IoYGluc3BlY3Rvcjogc291cmNlIHN0YXRlIGV4Y2VlZHMgdGhlIHNvdXJjZS1mcmFtZSBieXRlIGxpbWl0YCl9dGhpcy5lbnF1ZXVlKHJlY29yZCknLAogICAgICB9LAogICAgXSwKICAgIG1hcmtlcnM6IFtyZXNlcnZlTWFya2VyLCBkcm9wTWFya2VyXSwKICAgIC8vIEhvc3RzIHRoYXQgYWxyZWFkeSByZXNlcnZlIHRoZSB3cmFwcGVyIGxhY2sgdGhlIGJ1ZGdldCBhbmNob3IgYnV0IHN0aWxsCiAgICAvLyBuZWVkIHRoZSBkcm9wLWZyYW1lIGd1YXJkOyBlaXRoZXIgbWFya2VyIHByb3ZlcyB0aGlzIHBhdGNoIHNldHRsZWQgdGhlcmUuCiAgICBtYXJrZXJzQW55OiB0cnVlLAogICAgb3B0aW9uYWw6IHRydWUsCiAgICAvLyAwLjIuMi1yYy4yL3JjLjMgYWxyZWFkeSByZXNlcnZlIFNUQVRFX1JFQ09SRF9PVkVSSEVBRF9CWVRFUyBhbmQgcm91dGUgdGhlCiAgICAvLyBDb3JkaXMgdHJlZSB0aHJvdWdoIG1heFN0YXRlUGF5bG9hZEJ5dGVzLiBBYnNlbnQgYW5jaG9ycyB0aGVyZSBtZWFuIHRoZQogICAgLy8gaGFyZGVuaW5nIGlzIHByZXNlbnQgdXBzdHJlYW0sIG5vdCBkcmlmdC4KICAgIHNpbGVudFdoZW5NaXNzaW5nOiB0cnVlLAogIH07Cn0KCmV4cG9ydCBjb25zdCBTVEFCSUxJVFlfUEFUQ0hFUyA9IFsKICB0cmVlQnVkZ2V0UGF0Y2goOTUsICJleHBlcmltZW50YWwtaW5zcGVjdG9yIiwgImluZGV4LmpzIiwgInNwZWMubWF4U291cmNlRnJhbWVCeXRlcyIpLAogIHRyZWVCdWRnZXRQYXRjaCg5NiwgImV4cGVyaW1lbnRhbC1pbnNwZWN0b3ItY2xpZW50IiwgImNsaWVudC5qcyIsICJib290c3RyYXAubWF4RnJhbWVCeXRlcyIpLApdOw==
+// In affected builds the Cordis tree budget excludes the state record wrapper.
+// Limit recovery to the state buffer's overflow branch, after it restored the
+// previous value. Other topics and all serialization/observer errors propagate.
+const limitError = 'throw new Error("inspector: source state exceeds the source-frame byte limit");';
+const reserveMarker = "/* [dsh-purge] reserve inspector record overhead */";
+const dropMarker = "/* [dsh-purge] discard oversized Cordis tree */";
+
+function treeBudgetPatch(id, file, moduleName, budget) {
+  const budgetLine = `maxBytes: ${budget} - 4096`;
+  const indent = moduleName === "index.js" ? "\t\t\t" : "\t\t\t\t\t";
+  const restore = "else this.state.set(topic, previous);\n" + indent;
+  return {
+    id,
+    name: id === 95 ? "INSPECTOR_FRAME_BUDGET_RECORD_OVERHEAD" : "INSPECTOR_FRAME_BUDGET_RECORD_OVERHEAD_CLIENT",
+    layer: "代码",
+    layer_en: "Code",
+    desc: "Cordis 树预留记录开销，超限时保留上一帧",
+    file,
+    rel: ["lib", moduleName],
+    replacements: [
+      { pattern: budgetLine + "\n", replace: budgetLine + " - 1024 " + reserveMarker + "\n" },
+      { pattern: restore + limitError, replace: restore + 'if (topic === "cordis/tree") return; ' + dropMarker + "\n" + indent + limitError },
+      {
+        // 0.2.2-rc.2 client bundle is minified onto one line; the formatted
+        // anchor above cannot match it. Keep the same rollback-only guard.
+        pattern:
+          'if(!this.stateFits()){if(previous===void 0)this.state.delete(topic);else this.state.set(topic,previous);throw new Error(`inspector: source state exceeds the source-frame byte limit`)}this.enqueue(record)',
+        replace:
+          'if(!this.stateFits()){if(previous===void 0)this.state.delete(topic);else this.state.set(topic,previous);if(topic===`cordis/tree`)return; ' + dropMarker + 'throw new Error(`inspector: source state exceeds the source-frame byte limit`)}this.enqueue(record)',
+      },
+    ],
+    markers: [reserveMarker, dropMarker],
+    // Hosts that already reserve the wrapper lack the budget anchor but still
+    // need the drop-frame guard; either marker proves this patch settled there.
+    markersAny: true,
+    optional: true,
+    // 0.2.2-rc.2/rc.3 already reserve STATE_RECORD_OVERHEAD_BYTES and route the
+    // Cordis tree through maxStatePayloadBytes. Absent anchors there mean the
+    // hardening is present upstream, not drift.
+    silentWhenMissing: true,
+  };
+}
+
+export const STABILITY_PATCHES = [
+  treeBudgetPatch(95, "experimental-inspector", "index.js", "spec.maxSourceFrameBytes"),
+  treeBudgetPatch(96, "experimental-inspector-client", "client.js", "bootstrap.maxFrameBytes"),
+];

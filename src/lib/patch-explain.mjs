@@ -1,1 +1,106 @@
-LyoqCiAqIOihpeS4geiviuaWreino+mHiuWxgiDigJTigJQg5oqK44CM5omT5rKh5omT5LiK44CN57+76K+R5oiQ5Lq66IO96K+75oeC55qE5LiA5Y+l6K+d44CCCiAqCiAqIOenu+akjeiHqiB1c2kxMTIvZHNoLXB1cmdlLWZpeGVkIOeahCBsaWIvcGF0Y2gtcmVwb3J0Lmpz77yITUlU77yJ77yM5Y+q5Y+W5LiO5Yik5a6a5peg5YWz55qE6YOo5YiG77yaCiAqIOeKtuaAgeefreWPpSArIOaMieivreS5ieWIhuWxguOAguWIpOWumuS7jeeUseacrOaPkuS7tuiHquW3seeahCBzZWxmY2hlY2sgLyBhcHBseSDotJ/otKPvvIzov5nph4znuq/lsZXnpLrjgIIKICoKICog5Li65LuA5LmI6ZyA6KaB6L+Z5LiA5bGC77ya6KGl5LiB6KGo5LiK55qEIGBsYXllcmAg5Y+q5pyJ44CM5o+Q56S66K+NIC8g5Luj56CBIC8g5bel5YW344CN6L+Z56eN5a6e546w5YiG57G777yMCiAqIOeUqOaIt+ecn+ato+aDs+efpemBk+eahOaYr+OAjOi6q+S7veWPpeaUueaOieayoeOAjeOAjOWuoeaJuei/mOaLpuS4jeaLpuOAjeOAjOaymeeusei/mOaMoeS4jeaMoeWGmeOAjeOAggogKiDmiYDku6XmjInor63kuYnph43mlrDliIYgNiDlsYLvvIzkvp3mja7lj6rnnIvooaXkuIHoh6rlt7HnmoQgbmFtZSDkuI7nm67moIfljIXplK7vvIzkuI3mjIkgaWQg56Gs57yW56CBCiAqIO+8iOehrOe8lueggeeahOivne+8jOavj+WKoOS4gOadoeihpeS4geWwseW+l+WbnuadpeaUuei/memHjO+8ieOAggogKi8KCi8qKiDnirbmgIEg4oaSIOS4gOWPpeS6uuivneOAguaLv+S4jeWIsOihjOaVsOaNruaXtueUqOi/meWxguWFnOW6leOAgiAqLwpleHBvcnQgY29uc3QgQ0FURUdPUllfUkVBU09OUyA9IE9iamVjdC5mcmVlemUoewogIGFwcGxpZWQ6ICflt7Lnu4/miZPov4fkuoYnLAogIGFscmVhZHk6ICflt7Lnu4/miZPov4fkuoYnLAogIHBlbmRpbmc6ICfljp/mlofov5jlnKjvvIznrYnlupTnlKgnLAogIHBhcnRpYWw6ICflpJrmlofku7booaXkuIHlj6rmlLnkuobkuIDpg6jliIYnLAogIGRyaWZ0ZWQ6ICflhoXlrrnooqvliKvlpITmlLnov4fvvIjnorDliLDnpoHnlKjmoIforrDvvInvvIzpnIDopoHph43miZMnLAogIG5vX25lZWRsZTogJ+aJvuS4jeWIsOWOn+aWh++8iOWuv+S4u+aNouS6huWGmeazle+8jOaIluiiq+WIq+eahOihpeS4geaUuei/h++8iScsCiAgbm9fZmlsZTogJ+ebruagh+aWh+S7tuivu+S4jeWIsO+8iOiiq+WIoOS6hu+8jOaIluato+WcqOiiq+abv+aNou+8iScsCiAgbm9fcGtnOiAn6L+Z5Y+w5py65Zmo5rKh6KOF6L+Z5Liq5YyF77yM6KGl5LiB55So5LiN5LiKJywKICBuYTogJ+i/meWPsOacuuWZqOS4jemcgOimgei/meadoeihpeS4gScsCiAgbm90X25lZWRlZDogJ+acrOadpeWwseS4jemcgOimge+8iOebruagh+WGheWuueW3suS4jeWcqO+8iScsCiAgbWlzc2luZ19maWxlOiAn55uu5qCH5paH5Lu25LiN5a2Y5Zyo77yI5omL5py656uv5rKh5pyJ6L+Z5Liq5YyF77yJJywKICBvZmY6ICfmnKrlkK/nlKjvvIhvcHQtaW7vvIknLAogIGRpc2FibGVkOiAn5pyq5ZCv55So77yIb3B0LWlu77yJJywKICBicm9rZW46ICfmiZPkuI3kuIrvvIzpnIDopoHnnIvplJrngrknLAogIHVua25vd246ICfov5jmsqHmoLjlr7knLAp9KQoKLyoqIOivreS5ieWxgu+8iOWPquW9seWTjeWxleekuumhuuW6j++8jOS4jeaUueS7u+S9leWIpOWumu+8ieOAgiAqLwpleHBvcnQgY29uc3QgUEFUQ0hfTEFZRVJTID0gT2JqZWN0LmZyZWV6ZShbCiAgeyBrZXk6ICdpZGVudGl0eScsIHpoOiAn6Lqr5Lu9JywgZW46ICdJZGVudGl0eScgfSwKICB7IGtleTogJ2FwcHJvdmFsJywgemg6ICflrqHmibknLCBlbjogJ0FwcHJvdmFsJyB9LAogIHsga2V5OiAnc2FuZGJveCcsIHpoOiAn5rKZ566xJywgZW46ICdTYW5kYm94JyB9LAogIHsga2V5OiAndG9vbHMnLCB6aDogJ+W3peWFtycsIGVuOiAnVG9vbHMnIH0sCiAgeyBrZXk6ICd1aScsIHpoOiAn55WM6Z2iJywgZW46ICdVSScgfSwKICB7IGtleTogJ290aGVyJywgemg6ICflhbbku5YnLCBlbjogJ090aGVyJyB9LApdKQoKY29uc3QgTEFZRVJfTkFNRV9SVUxFUyA9IE9iamVjdC5mcmVlemUoWwogIFsnYXBwcm92YWwnLCAvYXBwcm92YWx8cGVybWlzc2lvbnxhdXRvX3Jldmlld3x0b29sX2Fza3xlc2NhbGF0aW9uL2ldLAogIFsnc2FuZGJveCcsIC9zYW5kYm94fGZzX2ZlbmNlfGZzX29ic2VydmF0aW9ufGZzX3dyaXRlfHBhdGhfYm91bmRhcnkvaV0sCiAgWydpZGVudGl0eScsIC9pZGVudGl0eXxwZXJzb25hfHNjb3BlX2ludHJvfHdvcmtzcGFjZV9jb250ZXh0fHByZWZpeC9pXSwKICBbJ3Rvb2xzJywgL3Rvb2xffGhvb2tzX3xzdWJhZ2VudHxzaGVsbF98YmFzaHx0b29sc2V0fHJlYWRfY2Fwc3xydW5fY29kZXxmZXRjaHx3ZWJfZmV0Y2gvaV0sCiAgWyd1aScsIC93ZWJffGRlc2t0b3B8cmV3aW5kfHNlc3Npb25fbG9nfHNldHRpbmdzfGNsaWVudHxkZWxpdmVyYWJsZXxwbGFuX21vZGV8b3ZlcmxheXxwYW5lbC9pXSwKXSkKCmNvbnN0IExBWUVSX0tFWV9SVUxFUyA9IE9iamVjdC5mcmVlemUoWwogIFsnYXBwcm92YWwnLCAvYXBwcm92YWx8cGVybWlzc2lvbi0/cHJlc2V0c3xhdXRvLT9yZXZpZXcvaV0sCiAgWydzYW5kYm94JywgL3NhbmRib3h8XmZzLXxlc2NhbGF0aW9ufHNhbmRib3gtcG9saWN5L2ldLAogIFsndG9vbHMnLCAvdG9vbC18aG9va3MtL10sCiAgWyd1aScsIC93ZWItYXBwfGNvbnZlcnNhdGlvbi1jbGllbnR8ZGVza3RvcC1zaGVsbHxec2V0dGluZ3MkL2ldLApdKQoKLyoqIOi/meadoeihpeS4geWxnuS6juWTquS4gOWxgu+8iOWPquivuyBuYW1lIOS4juebruagh+WMhemUru+8jOS4jeaMiSBpZCDnjJzvvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHBhdGNoTGF5ZXJLZXkocm93KSB7CiAgY29uc3QgbmFtZSA9IFN0cmluZygocm93ICYmIHJvdy5uYW1lKSB8fCAnJykKICBmb3IgKGNvbnN0IFtrZXksIHJ1bGVdIG9mIExBWUVSX05BTUVfUlVMRVMpIGlmIChydWxlLnRlc3QobmFtZSkpIHJldHVybiBrZXkKICBjb25zdCBrZXlzID0gKEFycmF5LmlzQXJyYXkocm93ICYmIHJvdy5maWxlcykgPyByb3cuZmlsZXMgOiBbXSkKICAgIC5tYXAoKGYpID0+IFN0cmluZygoZiAmJiBmLmtleSkgfHwgJycpKQogIGZvciAoY29uc3QgW2tleSwgcnVsZV0gb2YgTEFZRVJfS0VZX1JVTEVTKSBpZiAoa2V5cy5zb21lKChrKSA9PiBrICYmIHJ1bGUudGVzdChrKSkpIHJldHVybiBrZXkKICByZXR1cm4gJ290aGVyJwp9CgpleHBvcnQgZnVuY3Rpb24gcGF0Y2hMYXllck9mKHJvdykgewogIGNvbnN0IGtleSA9IHBhdGNoTGF5ZXJLZXkocm93KQogIHJldHVybiBQQVRDSF9MQVlFUlMuZmluZCgobCkgPT4gbC5rZXkgPT09IGtleSkgfHwgUEFUQ0hfTEFZRVJTW1BBVENIX0xBWUVSUy5sZW5ndGggLSAxXQp9CgovKiog5oyJ5bGC5oqY6KGM77ya5q+P5bGC5bim44CM5bey55Sf5pWIIC8g5oC75pWw44CN44CC5a6I5oGS77yac3VtKHRvdGFsKSA9PT0gcm93cy5sZW5ndGjjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGdyb3VwUm93c0J5TGF5ZXIocm93cykgewogIGNvbnN0IGJ1Y2tldHMgPSBuZXcgTWFwKFBBVENIX0xBWUVSUy5tYXAoKGwpID0+IFtsLmtleSwgeyAuLi5sLCBhcHBsaWVkOiAwLCB0b3RhbDogMCwgcm93czogW10gfV0pKQogIGZvciAoY29uc3Qgcm93IG9mIEFycmF5LmlzQXJyYXkocm93cykgPyByb3dzIDogW10pIHsKICAgIGNvbnN0IGxheWVyID0gcGF0Y2hMYXllck9mKHJvdykKICAgIGNvbnN0IGJ1Y2tldCA9IGJ1Y2tldHMuZ2V0KGxheWVyLmtleSkgfHwgYnVja2V0cy5nZXQoJ290aGVyJykKICAgIGJ1Y2tldC5yb3dzLnB1c2gocm93KQogICAgYnVja2V0LnRvdGFsICs9IDEKICAgIC8vIOWPquiupOejgeebmOS4iuecn+eahOW3suaYr+aWsOWGmeazle+8mm5hIC8g5b6F5bqU55SoIC8g5ryC56e76YO95LiN566X55Sf5pWICiAgICBpZiAocm93ICYmIChyb3cuY2F0ZWdvcnkgPT09ICdhcHBsaWVkJyB8fCByb3cuc3RhdHVzID09PSAnYXBwbGllZCcgfHwgcm93LnN0YXR1cyA9PT0gJ2FscmVhZHknKSkgewogICAgICBidWNrZXQuYXBwbGllZCArPSAxCiAgICB9CiAgfQogIHJldHVybiBQQVRDSF9MQVlFUlMubWFwKChsKSA9PiBidWNrZXRzLmdldChsLmtleSkpCn0KCi8qKiDkuIDooYzooaXkuIHnmoTkuIDlj6Xor53op6Pph4rvvJrnirbmgIHnn63lj6UgKyDlsYIgKyDvvIjlj6/pgInvvInlhbfkvZPplJnor6/jgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGV4cGxhaW5QYXRjaFJvdyhyb3cpIHsKICBjb25zdCBzdGF0dXMgPSBTdHJpbmcoKHJvdyAmJiAocm93LnN0YXR1cyB8fCByb3cuY2F0ZWdvcnkpKSB8fCAndW5rbm93bicpCiAgY29uc3QgYmFzZSA9IENBVEVHT1JZX1JFQVNPTlNbc3RhdHVzXSB8fCBzdGF0dXMKICBjb25zdCBsYXllciA9IHBhdGNoTGF5ZXJPZihyb3cpCiAgY29uc3QgcGFydHMgPSBbYCR7bGF5ZXIuemh95bGCYCwgYmFzZV0KICBpZiAocm93ICYmIHJvdy5lcnJvcikgcGFydHMucHVzaChg5Y6f5Zug77yaJHtTdHJpbmcocm93LmVycm9yKS5zbGljZSgwLCA4MCl9YCkKICBpZiAocm93ICYmIHJvdy5taXNzaW5nKSBwYXJ0cy5wdXNoKGDnvLogJHtyb3cubWlzc2luZ30g5Liq55uu5qCHYCkKICByZXR1cm4gcGFydHMuam9pbignIMK3ICcpCn0KCi8qKiDmsYfmgLvvvJrnu5npnaLmnb/kuIDooYzlj6/or7vnmoTmiJjmiqUgKi8KZXhwb3J0IGZ1bmN0aW9uIHN1bW1hcml6ZUJ5TGF5ZXIocm93cykgewogIGNvbnN0IGdyb3VwcyA9IGdyb3VwUm93c0J5TGF5ZXIocm93cykKICBjb25zdCBsaW5lcyA9IGdyb3Vwcy5maWx0ZXIoKGcpID0+IGcudG90YWwgPiAwKS5tYXAoKGcpID0+IGAke2cuemh9ICR7Zy5hcHBsaWVkfS8ke2cudG90YWx9YCkKICBjb25zdCB0b3RhbCA9IGdyb3Vwcy5yZWR1Y2UoKG4sIGcpID0+IG4gKyBnLnRvdGFsLCAwKQogIGNvbnN0IGFwcGxpZWQgPSBncm91cHMucmVkdWNlKChuLCBnKSA9PiBuICsgZy5hcHBsaWVkLCAwKQogIHJldHVybiB7IHRvdGFsLCBhcHBsaWVkLCBsaW5lcywgZ3JvdXBzIH0KfQ==
+/**
+ * 补丁诊断解释层 —— 把「打没打上」翻译成人能读懂的一句话。
+ *
+ * 移植自 usi112/dsh-purge-fixed 的 lib/patch-report.js（MIT），只取与判定无关的部分：
+ * 状态短句 + 按语义分层。判定仍由本插件自己的 selfcheck / apply 负责，这里纯展示。
+ *
+ * 为什么需要这一层：补丁表上的 `layer` 只有「提示词 / 代码 / 工具」这种实现分类，
+ * 用户真正想知道的是「身份句改掉没」「审批还拦不拦」「沙箱还挡不挡写」。
+ * 所以按语义重新分 6 层，依据只看补丁自己的 name 与目标包键，不按 id 硬编码
+ * （硬编码的话，每加一条补丁就得回来改这里）。
+ */
+
+/** 状态 → 一句人话。拿不到行数据时用这层兜底。 */
+export const CATEGORY_REASONS = Object.freeze({
+  applied: '已经打过了',
+  already: '已经打过了',
+  pending: '原文还在，等应用',
+  partial: '多文件补丁只改了一部分',
+  drifted: '内容被别处改过（碰到禁用标记），需要重打',
+  no_needle: '找不到原文（宿主换了写法，或被别的补丁改过）',
+  no_file: '目标文件读不到（被删了，或正在被替换）',
+  no_pkg: '这台机器没装这个包，补丁用不上',
+  na: '这台机器不需要这条补丁',
+  not_needed: '本来就不需要（目标内容已不在）',
+  missing_file: '目标文件不存在（手机端没有这个包）',
+  off: '未启用（opt-in）',
+  disabled: '未启用（opt-in）',
+  broken: '打不上，需要看锚点',
+  unknown: '还没核对',
+})
+
+/** 语义层（只影响展示顺序，不改任何判定）。 */
+export const PATCH_LAYERS = Object.freeze([
+  { key: 'identity', zh: '身份', en: 'Identity' },
+  { key: 'approval', zh: '审批', en: 'Approval' },
+  { key: 'sandbox', zh: '沙箱', en: 'Sandbox' },
+  { key: 'tools', zh: '工具', en: 'Tools' },
+  { key: 'ui', zh: '界面', en: 'UI' },
+  { key: 'other', zh: '其他', en: 'Other' },
+])
+
+const LAYER_NAME_RULES = Object.freeze([
+  ['approval', /approval|permission|auto_review|tool_ask|escalation/i],
+  ['sandbox', /sandbox|fs_fence|fs_observation|fs_write|path_boundary/i],
+  ['identity', /identity|persona|scope_intro|workspace_context|prefix/i],
+  ['tools', /tool_|hooks_|subagent|shell_|bash|toolset|read_caps|run_code|fetch|web_fetch/i],
+  ['ui', /web_|desktop|rewind|session_log|settings|client|deliverable|plan_mode|overlay|panel/i],
+])
+
+const LAYER_KEY_RULES = Object.freeze([
+  ['approval', /approval|permission-?presets|auto-?review/i],
+  ['sandbox', /sandbox|^fs-|escalation|sandbox-policy/i],
+  ['tools', /tool-|hooks-/],
+  ['ui', /web-app|conversation-client|desktop-shell|^settings$/i],
+])
+
+/** 这条补丁属于哪一层（只读 name 与目标包键，不按 id 猜）。 */
+export function patchLayerKey(row) {
+  const name = String((row && row.name) || '')
+  for (const [key, rule] of LAYER_NAME_RULES) if (rule.test(name)) return key
+  const keys = (Array.isArray(row && row.files) ? row.files : [])
+    .map((f) => String((f && f.key) || ''))
+  for (const [key, rule] of LAYER_KEY_RULES) if (keys.some((k) => k && rule.test(k))) return key
+  return 'other'
+}
+
+export function patchLayerOf(row) {
+  const key = patchLayerKey(row)
+  return PATCH_LAYERS.find((l) => l.key === key) || PATCH_LAYERS[PATCH_LAYERS.length - 1]
+}
+
+/** 按层折行：每层带「已生效 / 总数」。守恒：sum(total) === rows.length。 */
+export function groupRowsByLayer(rows) {
+  const buckets = new Map(PATCH_LAYERS.map((l) => [l.key, { ...l, applied: 0, total: 0, rows: [] }]))
+  for (const row of Array.isArray(rows) ? rows : []) {
+    const layer = patchLayerOf(row)
+    const bucket = buckets.get(layer.key) || buckets.get('other')
+    bucket.rows.push(row)
+    bucket.total += 1
+    // 只认磁盘上真的已是新写法：na / 待应用 / 漂移都不算生效
+    if (row && (row.category === 'applied' || row.status === 'applied' || row.status === 'already')) {
+      bucket.applied += 1
+    }
+  }
+  return PATCH_LAYERS.map((l) => buckets.get(l.key))
+}
+
+/** 一行补丁的一句话解释：状态短句 + 层 + （可选）具体错误。 */
+export function explainPatchRow(row) {
+  const status = String((row && (row.status || row.category)) || 'unknown')
+  const base = CATEGORY_REASONS[status] || status
+  const layer = patchLayerOf(row)
+  const parts = [`${layer.zh}层`, base]
+  if (row && row.error) parts.push(`原因：${String(row.error).slice(0, 80)}`)
+  if (row && row.missing) parts.push(`缺 ${row.missing} 个目标`)
+  return parts.join(' · ')
+}
+
+/** 汇总：给面板一行可读的战报 */
+export function summarizeByLayer(rows) {
+  const groups = groupRowsByLayer(rows)
+  const lines = groups.filter((g) => g.total > 0).map((g) => `${g.zh} ${g.applied}/${g.total}`)
+  const total = groups.reduce((n, g) => n + g.total, 0)
+  const applied = groups.reduce((n, g) => n + g.applied, 0)
+  return { total, applied, lines, groups }
+}

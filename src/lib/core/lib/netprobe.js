@@ -1,1 +1,43 @@
-Ly8g5o6i5LiA5LiLIGdpdGh1Yi5jb20g6YCa5LiN6YCa44CCCi8vCi8vIOS4uuS7gOS5iOS4jeeUqCBjdXJs77ya5a6e5rWL5pyJ5LiA5Y+w5bmz5p2/77yIZHNoLWdvIOijheWcqOW5s+adv+S4iu+8ieagueacrOayoeijhSBjdXJs77yMCi8vIOi/niB3Z2V0IOmDveayoeacieOAgumCo+enjeacuuWZqOS4iuWPquimgeS7o+eggemHjOWGmSBjdXJs77yM5o6i5rWL5rC46L+c5aSx6LSl4oCU4oCU5LqO5piv5q+P5qyh5pu05pawCi8vIOmDvei3s+i/hyBnaXQgcHVsbOOAgeeZvei1sOS4gOmBjeS4i+i9veW9kuaho+eahOaFoui3r++8jOeci+i1t+adpeWDj+OAjOabtOaWsOW+iOaFouOAjeOAggovLyDlvJXmk47mnKzouqvlsLHot5HlnKggbm9kZSDkuIrvvIznlKggbm9kZSDnmoQgaHR0cHMg5o6i5pyA5L+d6Zmp44CCCmltcG9ydCBodHRwcyBmcm9tICdub2RlOmh0dHBzJwoKLyoqCiAqIEBwYXJhbSB7bnVtYmVyfSBbdGltZW91dE1zXSDotoXml7bvvIzpu5jorqQgNCDnp5IKICogQHJldHVybnMge1Byb21pc2U8Ym9vbGVhbj59IOiDveW7uueri+i/nuaOpe+8iDJ4eC8zeHgvNHh4IOmDveeul+mAmu+8jOWPquaciei/nuS4jeS4iuaJjeeul+S4jemAmu+8iQogKi8KZXhwb3J0IGZ1bmN0aW9uIHByb2JlR2l0aHViKHRpbWVvdXRNcyA9IDQwMDApIHsKICByZXR1cm4gbmV3IFByb21pc2UoKHJlc29sdmUpID0+IHsKICAgIGxldCBkb25lID0gZmFsc2UKICAgIGNvbnN0IGZpbmlzaCA9IChvaykgPT4gewogICAgICBpZiAoZG9uZSkgcmV0dXJuCiAgICAgIGRvbmUgPSB0cnVlCiAgICAgIHJlc29sdmUob2spCiAgICB9CiAgICB0cnkgewogICAgICBjb25zdCByZXEgPSBodHRwcy5yZXF1ZXN0KAogICAgICAgIHsgaG9zdDogJ2dpdGh1Yi5jb20nLCBwb3J0OiA0NDMsIHBhdGg6ICcvJywgbWV0aG9kOiAnSEVBRCcsIHRpbWVvdXQ6IHRpbWVvdXRNcyB9LAogICAgICAgIChyZXMpID0+IHsKICAgICAgICAgIHJlcy5yZXN1bWUoKQogICAgICAgICAgLy8g5Y+q6K6k44CM55yf55qE6L+e5YiwIEdpdEh1YuOAjeeahOWTjeW6lOOAggogICAgICAgICAgLy8KICAgICAgICAgIC8vIOS7peWJjeWPquimgeWbnuS6hueKtuaAgeeggeWwseeul+mAmuKAlOKAlOS9huiiq+i/kOiQpeWVhuWKq+aMgeOAgeiiq+WFrOWPuOe9keWFs+aLpuOAgeiiqyBETlMg5rGh5p+T5pe2CiAgICAgICAgICAvLyDlr7nmlrnkuZ/kvJrlm57kuIDkuKogMjAw77yI5oyC552A5bm/5ZGK6aG15oiW5oum5oiq5o+Q56S677yJ77yM5LqO5piv5o6i5rWL6K+044CM6YCa44CN77yMCiAgICAgICAgICAvLyDmjqXnnYDnmb3nrYkgMjUg56eSIGdpdCBwdWxsIOi2heaXtu+8jOacgOWQjuaKpeeahOi/mOaYr+OAjOi/nuS4jeS4iuOAjeOAggogICAgICAgICAgLy8gNDAxLzQwNCDmmK8gR2l0SHViIOiHquW3seeahOWTjeW6lO+8jOeul+mAmu+8mzIwMC8zMDEvMzAyIOS5n+ihjOOAgjV4eCDlkozliqvmjIHpobXkuI3nrpfjgIIKICAgICAgICAgIGNvbnN0IGNvZGUgPSBOdW1iZXIocmVzLnN0YXR1c0NvZGUpIHx8IDAKICAgICAgICAgIGZpbmlzaChjb2RlID4gMCAmJiBjb2RlIDwgNTAwKQogICAgICAgIH0sCiAgICAgICkKICAgICAgcmVxLm9uKCd0aW1lb3V0JywgKCkgPT4geyByZXEuZGVzdHJveSgpOyBmaW5pc2goZmFsc2UpIH0pCiAgICAgIHJlcS5vbignZXJyb3InLCAoKSA9PiBmaW5pc2goZmFsc2UpKQogICAgICByZXEuZW5kKCkKICAgIH0gY2F0Y2ggewogICAgICBmaW5pc2goZmFsc2UpCiAgICB9CiAgfSkKfQo=
+// 探一下 github.com 通不通。
+//
+// 为什么不用 curl：实测有一台平板（dsh-go 装在平板上）根本没装 curl，
+// 连 wget 都没有。那种机器上只要代码里写 curl，探测永远失败——于是每次更新
+// 都跳过 git pull、白走一遍下载归档的慢路，看起来像「更新很慢」。
+// 引擎本身就跑在 node 上，用 node 的 https 探最保险。
+import https from 'node:https'
+
+/**
+ * @param {number} [timeoutMs] 超时，默认 4 秒
+ * @returns {Promise<boolean>} 能建立连接（2xx/3xx/4xx 都算通，只有连不上才算不通）
+ */
+export function probeGithub(timeoutMs = 4000) {
+  return new Promise((resolve) => {
+    let done = false
+    const finish = (ok) => {
+      if (done) return
+      done = true
+      resolve(ok)
+    }
+    try {
+      const req = https.request(
+        { host: 'github.com', port: 443, path: '/', method: 'HEAD', timeout: timeoutMs },
+        (res) => {
+          res.resume()
+          // 只认「真的连到 GitHub」的响应。
+          //
+          // 以前只要回了状态码就算通——但被运营商劫持、被公司网关拦、被 DNS 污染时
+          // 对方也会回一个 200（挂着广告页或拦截提示），于是探测说「通」，
+          // 接着白等 25 秒 git pull 超时，最后报的还是「连不上」。
+          // 401/404 是 GitHub 自己的响应，算通；200/301/302 也行。5xx 和劫持页不算。
+          const code = Number(res.statusCode) || 0
+          finish(code > 0 && code < 500)
+        },
+      )
+      req.on('timeout', () => { req.destroy(); finish(false) })
+      req.on('error', () => finish(false))
+      req.end()
+    } catch {
+      finish(false)
+    }
+  })
+}

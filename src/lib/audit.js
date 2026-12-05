@@ -1,1 +1,144 @@
-Ly8g5a6h6K6h5pel5b+X77ya5o+S5Lu26Ieq5bex5YGa55qE5q+P5LiA5qyhIuaUueWPmOWuv+S4uy/pooTorr4v5byA5YWzIueahOWKqOS9nOmDveeVmeS4gOadoeiusOW9leOAggovLwovLyDms6jmhI/ovrnnlYzvvJrlrr/kuLvooaXkuIHmmK8qKuWGmei/myBEU0gg5rqQ56CBKirnmoTvvIzmj5Lku7bov5DooYzml7bnnIvkuI3liLAi5p+Q5qyh5bel5YW36LCD55So6KKr5ZOq5p2h6KGl5LiB5pS+6KGMIuOAggovLyDov5nph4zorrDlvZXnmoTmmK/lj6/op4LmtYvnmoTpg6jliIbigJTigJTosIHlnKjku4DkuYjml7blgJnmlLnkuobku4DkuYjjgIHnu5PmnpzlpoLkvZXigJTigJTmjpLmn6Xml7botrPlpJ/lrprkvY0KLy8gIuaYr+S4jeaYr+i/measoeW6lOeUqOayoeeUn+aViCLjgIEi5piv5LiN5piv5pyJ5Lq65oqKIGJvb3N0IOWFs+S6hiLjgIIKaW1wb3J0IGZzIGZyb20gIm5vZGU6ZnMiOwppbXBvcnQgb3MgZnJvbSAibm9kZTpvcyI7CmltcG9ydCBwYXRoIGZyb20gIm5vZGU6cGF0aCI7CgpleHBvcnQgY29uc3QgQVVESVRfRklMRSA9ICJhdWRpdC5qc29ubCI7CmV4cG9ydCBjb25zdCBBVURJVF9NQVhfQllURVMgPSAxMDI0ICogMTAyNDsKZXhwb3J0IGNvbnN0IEFVRElUX0tFRVAgPSAyOwoKZnVuY3Rpb24gZHNoSG9tZShleHBsaWNpdCkgewogIGNvbnN0IGVudiA9IFN0cmluZyhwcm9jZXNzLmVudi5EU0hfSE9NRSB8fCAiIikudHJpbSgpOwogIGlmIChlbnYpIHJldHVybiBlbnY7CiAgcmV0dXJuIHBhdGguam9pbihvcy5ob21lZGlyKCksICIuZHNoIik7Cn0KCmZ1bmN0aW9uIGF1ZGl0UGF0aChob21lKSB7CiAgcmV0dXJuIHBhdGguam9pbihob21lIHx8IGRzaEhvbWUoKSwgImRzaC1wdXJnZS1jb21tdW5pdHkiLCBBVURJVF9GSUxFKTsKfQoKLy8gT3BlcmF0ZSBvbmx5IG9uIGtub3duIGF1ZGl0IGZpbGVzLCBuZXZlciByZWN1cnNpdmVseSBvbiBiYWNrdXAvY29uZmlnIGRpcmVjdG9yaWVzLgpmdW5jdGlvbiBmaWxlSGFuZGxlKGZpbGUsIGZsYWdzLCBvd25lcikgewogIHRyeSB7IGlmIChmcy5sc3RhdFN5bmMoZmlsZSkuaXNTeW1ib2xpY0xpbmsoKSkgdGhyb3cgRXJyb3IoJ+WuoeiuoeaWh+S7tuS4jeiDveaYr+espuWPt+mTvuaOpScpOyB9CiAgY2F0Y2ggKGUpIHsgaWYgKGUuY29kZSAhPT0gJ0VOT0VOVCcpIHRocm93IGU7IH0KICBjb25zdCBmZCA9IGZzLm9wZW5TeW5jKGZpbGUsIGZsYWdzIHwgKGZzLmNvbnN0YW50cy5PX05PRk9MTE9XIHx8IDApIHwgKGZzLmNvbnN0YW50cy5PX05PTkJMT0NLIHx8IDApLCAwbzYwMCk7CiAgdHJ5IHsKICAgIGNvbnN0IHN0ID0gZnMuZnN0YXRTeW5jKGZkKTsKICAgIGlmICghc3QuaXNGaWxlKCkgfHwgc3QubmxpbmsgIT09IDEpIHRocm93IEVycm9yKCflrqHorqHmlofku7blv4XpobvmmK/mma7pgJrmlofku7bkuJTkuI3og73mmK/noazpk77mjqUnKTsKICAgIGlmIChvd25lciAmJiBzdC51aWQgIT09IG93bmVyLnVpZCkgewogICAgICBpZiAoc3QudWlkICE9PSAwKSB0aHJvdyBFcnJvcign5a6h6K6h5paH5Lu25bGe5Li75LiN5Yy56YWN77yM5pyq6Ieq5Yqo5L+u5pS5Jyk7CiAgICAgIGZzLmZjaG93blN5bmMoZmQsIG93bmVyLnVpZCwgb3duZXIuZ2lkKTsKICAgIH0KICAgIHJldHVybiBmZDsKICB9IGNhdGNoIChlKSB7IGZzLmNsb3NlU3luYyhmZCk7IHRocm93IGU7IH0KfQpmdW5jdGlvbiBjaGVja0V4aXN0aW5nKGZpbGUsIG93bmVyKSB7CiAgdHJ5IHsgZnMuY2xvc2VTeW5jKGZpbGVIYW5kbGUoZmlsZSwgZnMuY29uc3RhbnRzLk9fUkRPTkxZLCBvd25lcikpOyB9CiAgY2F0Y2ggKGUpIHsgaWYgKGUuY29kZSAhPT0gJ0VOT0VOVCcpIHRocm93IGU7IH0KfQpmdW5jdGlvbiByb3RhdGUoZmlsZSkgewogIGxldCBzdDsKICB0cnkgeyBzdCA9IGZzLnN0YXRTeW5jKGZpbGUpOyB9IGNhdGNoIChlKSB7IGlmIChlLmNvZGUgPT09ICdFTk9FTlQnKSByZXR1cm47IHRocm93IGU7IH0KICBpZiAoc3Quc2l6ZSA8IEFVRElUX01BWF9CWVRFUykgcmV0dXJuOwogIGZvciAobGV0IGkgPSBBVURJVF9LRUVQOyBpID49IDE7IGkgLT0gMSkgewogICAgY29uc3QgZnJvbSA9IGkgPT09IDEgPyBmaWxlIDogYCR7ZmlsZX0uJHtpIC0gMX1gOwogICAgdHJ5IHsgZnMucmVuYW1lU3luYyhmcm9tLCBgJHtmaWxlfS4ke2l9YCk7IH0KICAgIGNhdGNoIChlKSB7IGlmIChlLmNvZGUgIT09ICdFTk9FTlQnKSB0aHJvdyBlOyB9CiAgfQp9Ci8qKgogKiDov73liqDkuIDmnaHlrqHorqHorrDlvZXjgILlhpnlhaXlpLHotKXnu53kuI3miZPmlq3kuLvmtYHnqIvvvIjlrqHorqHkuI3og73lj5jmiJDlj6/nlKjmgKfpo47pmanvvInjgIIKICogQHBhcmFtIGV2ZW50IC0g5LqL5Lu25ZCN77yM5aaCIGFwcGx5L3JldmVydC91bmluc3RhbGwvYm9vc3QvcHJvYmUvcHJlc2V0L3JlYW5jaG9yCiAqIEBwYXJhbSBkYXRhIC0g6ZmE5Yqg5a2X5q6177yI5Lya5Y6f5qC35YWl5bqT77yM5Yir5pS+5a+G6ZKl77yJCiAqLwpsZXQgd2FybmVkQXVkaXRGYWlsdXJlID0gZmFsc2U7CgpmdW5jdGlvbiBhdWRpdE93bmVyKGhvbWUpIHsKICBpZiAodHlwZW9mIHByb2Nlc3MuZ2V0dWlkICE9PSAnZnVuY3Rpb24nIHx8IHByb2Nlc3MuZ2V0dWlkKCkgIT09IDApIHJldHVybiBudWxsOwogIGNvbnN0IHN0ID0gZnMuc3RhdFN5bmMoaG9tZSk7CiAgY29uc3QgdWlkVGV4dCA9IHByb2Nlc3MuZW52LlBVUkdFX0FVRElUX1VJRCwgZ2lkVGV4dCA9IHByb2Nlc3MuZW52LlBVUkdFX0FVRElUX0dJRDsKICBpZiAodWlkVGV4dCAhPT0gdW5kZWZpbmVkIHx8IGdpZFRleHQgIT09IHVuZGVmaW5lZCkgewogICAgaWYgKCFbdWlkVGV4dCwgZ2lkVGV4dF0uZXZlcnkodiA9PiAvXlxkKyQvLnRlc3QodiB8fCAnJykgJiYgTnVtYmVyKHYpID4gMCAmJiBOdW1iZXIodikgPCAyICoqIDMyIC0gMSkpCiAgICAgIHRocm93IEVycm9yKCdQVVJHRV9BVURJVF9VSUQgLyBQVVJHRV9BVURJVF9HSUQg5b+F6aG75ZCM5pe25oyH5a6a5pyJ5pWI55qE6Z2eIHJvb3Qg5pWw5a2XIElEJyk7CiAgICBpZiAoc3QudWlkICE9PSAwICYmIHN0LnVpZCAhPT0gTnVtYmVyKHVpZFRleHQpKSB0aHJvdyBFcnJvcign5a6h6K6h6L+Q6KGM55So5oi35LiOIERTSF9IT01FIOWxnuS4u+S4jeS4gOiHtCcpOwogICAgcmV0dXJuIHsgdWlkOiBOdW1iZXIodWlkVGV4dCksIGdpZDogTnVtYmVyKGdpZFRleHQpIH07CiAgfQogIC8vIEEgcm9vdC1vd25lZCBjb250YWluZXIgbW91bnQgaXMgYW1iaWd1b3VzOiBrZWVwIG93bmVyc2hpcCwgZG8gbm90IGd1ZXNzIGEgdXNlci4KICByZXR1cm4geyB1aWQ6IHN0LnVpZCwgZ2lkOiBzdC5naWQgfTsKfQpmdW5jdGlvbiBvcGVuQXVkaXREaXIoZmlsZSkgewogIGNvbnN0IGhvbWUgPSBmcy5yZWFscGF0aFN5bmMocGF0aC5kaXJuYW1lKHBhdGguZGlybmFtZShmaWxlKSkpOwogIGNvbnN0IGRpciA9IHBhdGguam9pbihob21lLCAnZHNoLXB1cmdlLWNvbW11bml0eScpOwogIGNvbnN0IG93bmVyID0gYXVkaXRPd25lcihob21lKTsKICBpZiAob3duZXIgJiYgb3duZXIudWlkICE9PSAwICYmIHByb2Nlc3MucGxhdGZvcm0gIT09ICdsaW51eCcpCiAgICB0aHJvdyBFcnJvcign6Leo55So5oi35a6h6K6h5L+u5aSN55uu5YmN5LuF5pSv5oyBIExpbnV477yM6K+355Sx6L+Q6KGM55So5oi3566h55CG55uu5b2V5ZKM5pel5b+XJyk7CiAgZnMubWtkaXJTeW5jKGRpciwgeyByZWN1cnNpdmU6IHRydWUsIG1vZGU6IDBvNzAwIH0pOwogIGlmIChmcy5sc3RhdFN5bmMoZGlyKS5pc1N5bWJvbGljTGluaygpKSB0aHJvdyBFcnJvcign5a6h6K6h55uu5b2V5LiN6IO95piv56ym5Y+36ZO+5o6lJyk7CiAgaWYgKHByb2Nlc3MucGxhdGZvcm0gPT09ICd3aW4zMicpIHJldHVybiB7IGZkOiBudWxsLCBmaWxlOiBwYXRoLmpvaW4oZGlyLCBBVURJVF9GSUxFKSwgb3duZXI6IG51bGwgfTsKICBjb25zdCBmZCA9IGZzLm9wZW5TeW5jKGRpciwgZnMuY29uc3RhbnRzLk9fUkRPTkxZIHwgKGZzLmNvbnN0YW50cy5PX0RJUkVDVE9SWSB8fCAwKSB8IChmcy5jb25zdGFudHMuT19OT0ZPTExPVyB8fCAwKSk7CiAgdHJ5IHsKICAgIGNvbnN0IHN0ID0gZnMuZnN0YXRTeW5jKGZkKTsKICAgIGlmICghc3QuaXNEaXJlY3RvcnkoKSkgdGhyb3cgRXJyb3IoJ+Wuoeiuoei3r+W+hOS4jeaYr+ebruW9lScpOwogICAgaWYgKG93bmVyICYmIHN0LnVpZCAhPT0gb3duZXIudWlkKSB7CiAgICAgIGlmIChwcm9jZXNzLnBsYXRmb3JtICE9PSAnbGludXgnKSB0aHJvdyBFcnJvcign6Leo55So5oi35a6h6K6h55uu5b2V5L+u5aSN55uu5YmN5LuF5pSv5oyBIExpbnV477yM6K+355Sx6L+Q6KGM55So5oi3566h55CG55uu5b2VJyk7CiAgICAgIGlmIChzdC51aWQgIT09IDApIHRocm93IEVycm9yKCflrqHorqHnm67lvZXlsZ7kuLvkuI3ljLnphY3vvIzmnKroh6rliqjkv67mlLknKTsKICAgICAgZnMuZmNob3duU3luYyhmZCwgb3duZXIudWlkLCBvd25lci5naWQpOwogICAgfQogICAgLy8gUGluIExpbnV4IG9wZXJhdGlvbnMgdG8gdGhlIG9wZW5lZCBkaXJlY3RvcnkgZXZlbiBpZiBpdHMgcGF0aG5hbWUgaXMgcmVwbGFjZWQuCiAgICBjb25zdCBiYXNlID0gcHJvY2Vzcy5wbGF0Zm9ybSA9PT0gJ2xpbnV4JyA/IGAvcHJvYy9zZWxmL2ZkLyR7ZmR9YCA6IGRpcjsKICAgIHJldHVybiB7IGZkLCBmaWxlOiBwYXRoLmpvaW4oYmFzZSwgQVVESVRfRklMRSksIG93bmVyIH07CiAgfSBjYXRjaCAoZSkgeyBmcy5jbG9zZVN5bmMoZmQpOyB0aHJvdyBlOyB9Cn0KCmV4cG9ydCBmdW5jdGlvbiBsb2dBdWRpdChldmVudCwgZGF0YSA9IHt9LCBob21lKSB7CiAgdHJ5IHsKICAgIGNvbnN0IHN0b3JlID0gb3BlbkF1ZGl0RGlyKGF1ZGl0UGF0aChob21lKSk7CiAgICB0cnkgewogICAgICBmb3IgKGxldCBpID0gMDsgaSA8PSBBVURJVF9LRUVQOyBpKyspIGNoZWNrRXhpc3Rpbmcoc3RvcmUuZmlsZSArIChpID8gYC4ke2l9YCA6ICcnKSwgc3RvcmUub3duZXIpOwogICAgICByb3RhdGUoc3RvcmUuZmlsZSk7CiAgICAgIGNvbnN0IGZkID0gZmlsZUhhbmRsZShzdG9yZS5maWxlLCBmcy5jb25zdGFudHMuT19XUk9OTFkgfCBmcy5jb25zdGFudHMuT19BUFBFTkQgfCBmcy5jb25zdGFudHMuT19DUkVBVCwgc3RvcmUub3duZXIpOwogICAgICB0cnkgewogICAgICAgIGNvbnN0IHJvdyA9IHsgYXQ6IG5ldyBEYXRlKCkudG9JU09TdHJpbmcoKSwgZXZlbnQsIHBpZDogcHJvY2Vzcy5waWQsIC4uLmRhdGEgfTsKICAgICAgICBmcy53cml0ZUZpbGVTeW5jKGZkLCBKU09OLnN0cmluZ2lmeShyb3cpICsgIlxuIik7CiAgICAgIH0gZmluYWxseSB7IGZzLmNsb3NlU3luYyhmZCk7IH0KICAgIH0gZmluYWxseSB7IGlmIChzdG9yZS5mZCAhPT0gbnVsbCkgZnMuY2xvc2VTeW5jKHN0b3JlLmZkKTsgfQogICAgcmV0dXJuIHRydWU7CiAgfSBjYXRjaCAoZSkgewogICAgLy8g5a6h6K6h5YaZ5LiN6L+b5Y675LiN6Ie05ZG977yM5L2G5LiN6IO95peg5aOw77ya6LCD55So5pa555yL5YiwIGZhbHNlIOaJjeWPkeeOsCLmnIDov5HliqjkvZwi5piv56m655qE44CCCiAgICBpZiAoIXdhcm5lZEF1ZGl0RmFpbHVyZSkgewogICAgICB3YXJuZWRBdWRpdEZhaWx1cmUgPSB0cnVlOwogICAgICB0cnkgewogICAgICAgIGNvbnNvbGUuZXJyb3IoYFtkc2gtcHVyZ2VdIOWuoeiuoeWGmeWFpeWksei0pe+8miR7ZSAmJiBlLm1lc3NhZ2UgPyBlLm1lc3NhZ2UgOiBlfWApOwogICAgICB9IGNhdGNoIHsKICAgICAgICAvKiBzdGRlcnIg6YO95LiN5Y+v55So5pe25Y+q6IO95pS+5byDICovCiAgICAgIH0KICAgIH0KICAgIHJldHVybiBmYWxzZTsKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiByZWFkQXVkaXQoeyBsaW1pdCA9IDUwLCBob21lIH0gPSB7fSkgewogIGNvbnN0IGZpbGUgPSBhdWRpdFBhdGgoaG9tZSk7CiAgbGV0IHRleHQgPSAiIjsKICB0cnkgewogICAgdGV4dCA9IGZzLnJlYWRGaWxlU3luYyhmaWxlLCAidXRmOCIpOwogIH0gY2F0Y2ggKGUpIHsKICAgIGlmIChlLmNvZGUgPT09ICdFTk9FTlQnKSByZXR1cm4gW107CiAgICB0aHJvdyBFcnJvcihg5a6h6K6h5pel5b+X6K+75Y+W5aSx6LSl77yIJHtlLmNvZGUgfHwgJ3Vua25vd24nfe+8ie+8m+ivt+aguOWvuSBEU0gg6L+Q6KGM55So5oi35LiO5a6h6K6h5paH5Lu25bGe5Li7YCk7CiAgfQogIGNvbnN0IHJvd3MgPSBbXTsKICBmb3IgKGNvbnN0IGxpbmUgb2YgdGV4dC5zcGxpdCgiXG4iKSkgewogICAgaWYgKCFsaW5lLnRyaW0oKSkgY29udGludWU7CiAgICB0cnkgewogICAgICByb3dzLnB1c2goSlNPTi5wYXJzZShsaW5lKSk7CiAgICB9IGNhdGNoIHsKICAgICAgLyog5Y2K6KGM77yI5YaZ5YWl5Lit5pat77yJ55u05o6l6Lez6L+HICovCiAgICB9CiAgfQogIGNvbnN0IG4gPSBOdW1iZXIuaXNGaW5pdGUobGltaXQpICYmIGxpbWl0ID4gMCA/IE1hdGgubWluKE1hdGguZmxvb3IobGltaXQpLCA1MDApIDogNTA7CiAgcmV0dXJuIHJvd3Muc2xpY2UoLW4pLnJldmVyc2UoKTsKfQ==
+// 审计日志：插件自己做的每一次"改变宿主/预设/开关"的动作都留一条记录。
+//
+// 注意边界：宿主补丁是**写进 DSH 源码**的，插件运行时看不到"某次工具调用被哪条补丁放行"。
+// 这里记录的是可观测的部分——谁在什么时候改了什么、结果如何——排查时足够定位
+// "是不是这次应用没生效"、"是不是有人把 boost 关了"。
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+
+export const AUDIT_FILE = "audit.jsonl";
+export const AUDIT_MAX_BYTES = 1024 * 1024;
+export const AUDIT_KEEP = 2;
+
+function dshHome(explicit) {
+  const env = String(process.env.DSH_HOME || "").trim();
+  if (env) return env;
+  return path.join(os.homedir(), ".dsh");
+}
+
+function auditPath(home) {
+  return path.join(home || dshHome(), "dsh-purge-community", AUDIT_FILE);
+}
+
+// Operate only on known audit files, never recursively on backup/config directories.
+function fileHandle(file, flags, owner) {
+  try { if (fs.lstatSync(file).isSymbolicLink()) throw Error('审计文件不能是符号链接'); }
+  catch (e) { if (e.code !== 'ENOENT') throw e; }
+  const fd = fs.openSync(file, flags | (fs.constants.O_NOFOLLOW || 0) | (fs.constants.O_NONBLOCK || 0), 0o600);
+  try {
+    const st = fs.fstatSync(fd);
+    if (!st.isFile() || st.nlink !== 1) throw Error('审计文件必须是普通文件且不能是硬链接');
+    if (owner && st.uid !== owner.uid) {
+      if (st.uid !== 0) throw Error('审计文件属主不匹配，未自动修改');
+      fs.fchownSync(fd, owner.uid, owner.gid);
+    }
+    return fd;
+  } catch (e) { fs.closeSync(fd); throw e; }
+}
+function checkExisting(file, owner) {
+  try { fs.closeSync(fileHandle(file, fs.constants.O_RDONLY, owner)); }
+  catch (e) { if (e.code !== 'ENOENT') throw e; }
+}
+function rotate(file) {
+  let st;
+  try { st = fs.statSync(file); } catch (e) { if (e.code === 'ENOENT') return; throw e; }
+  if (st.size < AUDIT_MAX_BYTES) return;
+  for (let i = AUDIT_KEEP; i >= 1; i -= 1) {
+    const from = i === 1 ? file : `${file}.${i - 1}`;
+    try { fs.renameSync(from, `${file}.${i}`); }
+    catch (e) { if (e.code !== 'ENOENT') throw e; }
+  }
+}
+/**
+ * 追加一条审计记录。写入失败绝不打断主流程（审计不能变成可用性风险）。
+ * @param event - 事件名，如 apply/revert/uninstall/boost/probe/preset/reanchor
+ * @param data - 附加字段（会原样入库，别放密钥）
+ */
+let warnedAuditFailure = false;
+
+function auditOwner(home) {
+  if (typeof process.getuid !== 'function' || process.getuid() !== 0) return null;
+  const st = fs.statSync(home);
+  const uidText = process.env.PURGE_AUDIT_UID, gidText = process.env.PURGE_AUDIT_GID;
+  if (uidText !== undefined || gidText !== undefined) {
+    if (![uidText, gidText].every(v => /^\d+$/.test(v || '') && Number(v) > 0 && Number(v) < 2 ** 32 - 1))
+      throw Error('PURGE_AUDIT_UID / PURGE_AUDIT_GID 必须同时指定有效的非 root 数字 ID');
+    if (st.uid !== 0 && st.uid !== Number(uidText)) throw Error('审计运行用户与 DSH_HOME 属主不一致');
+    return { uid: Number(uidText), gid: Number(gidText) };
+  }
+  // A root-owned container mount is ambiguous: keep ownership, do not guess a user.
+  return { uid: st.uid, gid: st.gid };
+}
+function openAuditDir(file) {
+  const home = fs.realpathSync(path.dirname(path.dirname(file)));
+  const dir = path.join(home, 'dsh-purge-community');
+  const owner = auditOwner(home);
+  if (owner && owner.uid !== 0 && process.platform !== 'linux')
+    throw Error('跨用户审计修复目前仅支持 Linux，请由运行用户管理目录和日志');
+  fs.mkdirSync(dir, { recursive: true, mode: 0o700 });
+  if (fs.lstatSync(dir).isSymbolicLink()) throw Error('审计目录不能是符号链接');
+  if (process.platform === 'win32') return { fd: null, file: path.join(dir, AUDIT_FILE), owner: null };
+  const fd = fs.openSync(dir, fs.constants.O_RDONLY | (fs.constants.O_DIRECTORY || 0) | (fs.constants.O_NOFOLLOW || 0));
+  try {
+    const st = fs.fstatSync(fd);
+    if (!st.isDirectory()) throw Error('审计路径不是目录');
+    if (owner && st.uid !== owner.uid) {
+      if (process.platform !== 'linux') throw Error('跨用户审计目录修复目前仅支持 Linux，请由运行用户管理目录');
+      if (st.uid !== 0) throw Error('审计目录属主不匹配，未自动修改');
+      fs.fchownSync(fd, owner.uid, owner.gid);
+    }
+    // Pin Linux operations to the opened directory even if its pathname is replaced.
+    const base = process.platform === 'linux' ? `/proc/self/fd/${fd}` : dir;
+    return { fd, file: path.join(base, AUDIT_FILE), owner };
+  } catch (e) { fs.closeSync(fd); throw e; }
+}
+
+export function logAudit(event, data = {}, home) {
+  try {
+    const store = openAuditDir(auditPath(home));
+    try {
+      for (let i = 0; i <= AUDIT_KEEP; i++) checkExisting(store.file + (i ? `.${i}` : ''), store.owner);
+      rotate(store.file);
+      const fd = fileHandle(store.file, fs.constants.O_WRONLY | fs.constants.O_APPEND | fs.constants.O_CREAT, store.owner);
+      try {
+        const row = { at: new Date().toISOString(), event, pid: process.pid, ...data };
+        fs.writeFileSync(fd, JSON.stringify(row) + "\n");
+      } finally { fs.closeSync(fd); }
+    } finally { if (store.fd !== null) fs.closeSync(store.fd); }
+    return true;
+  } catch (e) {
+    // 审计写不进去不致命，但不能无声：调用方看到 false 才发现"最近动作"是空的。
+    if (!warnedAuditFailure) {
+      warnedAuditFailure = true;
+      try {
+        console.error(`[dsh-purge] 审计写入失败：${e && e.message ? e.message : e}`);
+      } catch {
+        /* stderr 都不可用时只能放弃 */
+      }
+    }
+    return false;
+  }
+}
+
+export function readAudit({ limit = 50, home } = {}) {
+  const file = auditPath(home);
+  let text = "";
+  try {
+    text = fs.readFileSync(file, "utf8");
+  } catch (e) {
+    if (e.code === 'ENOENT') return [];
+    throw Error(`审计日志读取失败（${e.code || 'unknown'}）；请核对 DSH 运行用户与审计文件属主`);
+  }
+  const rows = [];
+  for (const line of text.split("\n")) {
+    if (!line.trim()) continue;
+    try {
+      rows.push(JSON.parse(line));
+    } catch {
+      /* 半行（写入中断）直接跳过 */
+    }
+  }
+  const n = Number.isFinite(limit) && limit > 0 ? Math.min(Math.floor(limit), 500) : 50;
+  return rows.slice(-n).reverse();
+}

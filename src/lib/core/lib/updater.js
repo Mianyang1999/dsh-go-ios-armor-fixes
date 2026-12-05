@@ -1,1 +1,104 @@
-Ly8g5ZCv5Yqo5ZCO5Y+w5pu05paw6L+b56iL4oCU4oCU5oyJ6ZKu5Y+q6LCD6L+Z6YeM77yM54S25ZCO56uL5Yi75Zue6K+d44CCCi8vCi8vIOS4uuS7gOS5iOWNleeLrOS4gOS4quaWh+S7tu+8mnVwZGF0ZSDpgqPmrrXpgLvovpHlpLnlnKggZHNoZ28uanMg6YeM77yI6YKj5piv5Liq5YWr55m+5aSa6KGM55qE54Ot54K55paH5Lu277yJ77yMCi8vIOWkp+auteabv+aNoui/h+S4ieasoe+8jOavj+asoemDveiiq+WQjue7reeahCBnaXQg5pON5L2c5pCe5Lii44CC54us56uL5oiQ5paH5Lu25ZCO77yM5pS55a6D5LiN55So56KwIGRzaGdvLmpz77yMCi8vIOS4gOecvOS5n+iDveeci+WHuuWcqOS4jeWcqOOAggppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcycKaW1wb3J0IHBhdGggZnJvbSAnbm9kZTpwYXRoJwppbXBvcnQgeyBzcGF3biB9IGZyb20gJ25vZGU6Y2hpbGRfcHJvY2VzcycKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgeyBhcHBlbmREaWFnIH0gZnJvbSAnLi9ob21lLmpzJwoKLyoqIOeKtuaAgeaWh+S7tu+8mumdouadv+ivu+Wug+aYvuekuuOAjOato+WcqOWQjuWPsOabtOaWsOKApuOAjeOAgiAqLwpmdW5jdGlvbiBzdGF0ZVBhdGgoaG9tZSkgewogIHJldHVybiBwYXRoLmpvaW4oU3RyaW5nKGhvbWUgfHwgJycpLCAnZHNoLXB1cmdlJywgJ3VwZGF0ZS1zdGF0ZS5qc29uJykKfQoKLyoqIOaXpeW/l++8muWSjOaUtuWwvuWFseeUqOS4gOS7ve+8jOWNoeS9j+S6huiDveeci+WHuuWBnOWcqOWTquS4gOatpeOAgiAqLwpmdW5jdGlvbiBsb2dQYXRoKGhvbWUpIHsKICByZXR1cm4gcGF0aC5qb2luKFN0cmluZyhob21lIHx8ICcnKSwgJ2RzaC1wdXJnZScsICdzZXR0bGUubG9nJykKfQoKLy8g5ZKMIGRzaGdvLmpzIC8gdXBkYXRlLXdvcmtlciDkuIDmoLfotbAgYXBwZW5kRGlhZ++8mumCo+S4quWHveaVsOeuoSA2NCBLQiDkuIrpmZDlkozmjInooYzmiKrmlq3jgIIKLy8g6L+Z6YeM5Y6f5p2l6Ieq5bexIGFwcGVuZO+8jHNldHRsZS5sb2cg5LuO5p2l5rKh5pyJ5LiK6ZmQ4oCU4oCU6Z2i5p2/5q+PIDMwIOenkuWPr+iDveinpuS4gOasoSBzcGF3bu+8jAovLyDplb/mnJ/ot5HkuIvmnaXkvJrmtqjliLDlh6Dnmb4gS0LjgIIKZnVuY3Rpb24gbm90ZShob21lLCBkZXRhaWwsIGV4dHJhKSB7CiAgYXBwZW5kRGlhZyhob21lLCB7IHN0ZXA6ICdzcGF3bicsIGRldGFpbCwgLi4uZXh0cmEgfSwgJ3NldHRsZS5sb2cnKQp9CgovKioKICog6LW35LiA5Liq5ZCO5Y+w6L+b56iL5Y675YGa5pW05Liq5pu05paw77yI5ouJ5Y+WL+S4i+i9vS/opobnm5Yv6L+Y5Y6f6KGl5LiBL+mHjeaJky/lkIzmraXljp/nlJ/nm67lvZXvvInjgIIKICoKICog55SoIHNoIOeahCBub2h1cCArICYg6ICM5LiN5pivIE5vZGUg55qEIGRldGFjaGVk77yacHJvb3Qg5LiLIGRldGFjaGVkIOi1t+W+l+adpeOAgea0u+S4jeS4i+adpQogKiDvvIjlrp7mtYvml6Xlv5fph4zlj6rmnIkgc3Bhd24gc3RhcnRlZO+8jOWtkOi/m+eoi+S4gOadoeiHquW3seeahOiusOW9lemDveayoeWGme+8ieOAggogKgogKiBAcGFyYW0ge3N0cmluZ30gaG9tZSBEU0hfSE9NRQogKiBAcGFyYW0ge3N0cmluZ30gcmVwbyDmj5Lku7bku5PlupPnm67lvZUKICogQHBhcmFtIHt7IGxhYmVsPzogc3RyaW5nIH19IFtvcHRzXQogKiBAcmV0dXJucyB7e29rOiBib29sZWFuLCBwaWQ/OiBudW1iZXIsIHdoeT86IHN0cmluZ319CiAqLwpleHBvcnQgZnVuY3Rpb24gc3RhcnRVcGRhdGUoaG9tZSwgcmVwbywgb3B0cyA9IHt9KSB7CiAgdHJ5IHsKICAgIGNvbnN0IGhlcmUgPSBwYXRoLmRpcm5hbWUoZmlsZVVSTFRvUGF0aChpbXBvcnQubWV0YS51cmwpKQogICAgY29uc3Qgc2NyaXB0ID0gcGF0aC5qb2luKGhlcmUsICcuLicsICdwYXRjaGVzJywgJ3VwZGF0ZS13b3JrZXIubWpzJykKICAgIGlmICghZnMuZXhpc3RzU3luYyhzY3JpcHQpKSB7CiAgICAgIG5vdGUoaG9tZSwgJ3NjcmlwdC1taXNzaW5nJywgeyBzY3JpcHQgfSkKICAgICAgcmV0dXJuIHsgb2s6IGZhbHNlLCB3aHk6ICfnvLogdXBkYXRlLXdvcmtlci5tanMnIH0KICAgIH0KCiAgICAvLyDlhYjokL3nirbmgIHvvJrpnaLmnb/pnaDlroPmmL7npLrov5vluqbvvIzkuZ/pnaDlroPljLrliIbjgIzov5jlnKjot5HjgI3lkozjgIzml6nlpLHotKXkuobjgI0KICAgIHRyeSB7CiAgICAgIGZzLm1rZGlyU3luYyhwYXRoLmRpcm5hbWUoc3RhdGVQYXRoKGhvbWUpKSwgeyByZWN1cnNpdmU6IHRydWUgfSkKICAgICAgZnMud3JpdGVGaWxlU3luYygKICAgICAgICBzdGF0ZVBhdGgoaG9tZSksCiAgICAgICAgSlNPTi5zdHJpbmdpZnkoeyBzdGF0dXM6ICdydW5uaW5nJywgZnJvbTogb3B0cy5sYWJlbCB8fCAnJywgdG86ICcnLCBhdDogbmV3IERhdGUoKS50b0lTT1N0cmluZygpIH0pLAogICAgICApCiAgICB9IGNhdGNoIHsKICAgICAgLyog54q25oCB5paH5Lu25YaZ5LiN6L+b5LiN5b2x5ZON5ZCv5YqoICovCiAgICB9CgogICAgY29uc3QgY21kID0KICAgICAgJ25vaHVwICcgKyBKU09OLnN0cmluZ2lmeShwcm9jZXNzLmV4ZWNQYXRoKSArCiAgICAgICcgJyArIEpTT04uc3RyaW5naWZ5KHNjcmlwdCkgKwogICAgICAnICcgKyBKU09OLnN0cmluZ2lmeShob21lKSArCiAgICAgICcgJyArIEpTT04uc3RyaW5naWZ5KHJlcG8pICsKICAgICAgJyA+PiAnICsgSlNPTi5zdHJpbmdpZnkobG9nUGF0aChob21lKSkgKyAnIDI+JjEgJicKCiAgICBjb25zdCBjaGlsZCA9IHNwYXduKCdzaCcsIFsnLWMnLCBjbWRdLCB7IGRldGFjaGVkOiB0cnVlLCBzdGRpbzogJ2lnbm9yZScsIGN3ZDogaGVyZSB9KQogICAgY2hpbGQub24oJ2Vycm9yJywgKGVycm9yKSA9PiBub3RlKGhvbWUsICdzcGF3bi1lcnJvcicsIHsgZXJyb3I6IFN0cmluZyhlcnJvciAmJiBlcnJvci5tZXNzYWdlKSB9KSkKICAgIGNoaWxkLnVucmVmKCkKICAgIG5vdGUoaG9tZSwgJ3N0YXJ0ZWQnLCB7IHBpZDogY2hpbGQucGlkLCBzY3JpcHQsIHZpYTogJ3NoLW5vaHVwJyB9KQogICAgcmV0dXJuIHsgb2s6IHRydWUsIHBpZDogY2hpbGQucGlkIH0KICB9IGNhdGNoIChlcnJvcikgewogICAgbm90ZShob21lLCAnc3Bhd24tdGhyZXcnLCB7IGVycm9yOiBTdHJpbmcoZXJyb3IgJiYgZXJyb3IubWVzc2FnZSkgfSkKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgd2h5OiBTdHJpbmcoKGVycm9yICYmIGVycm9yLm1lc3NhZ2UpIHx8IGVycm9yKSB9CiAgfQp9CgovKiog6K+75ZCO5Y+w5pu05paw54q25oCB77yb5rKh6LeR6L+H5bCx5pivIG51bGzjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHJlYWRVcGRhdGVTdGF0ZShob21lKSB7CiAgdHJ5IHsKICAgIGNvbnN0IHJhdyA9IGZzLnJlYWRGaWxlU3luYyhzdGF0ZVBhdGgoaG9tZSksICd1dGY4JykKICAgIGNvbnN0IGogPSBKU09OLnBhcnNlKHJhdykKICAgIHJldHVybiBqICYmIHR5cGVvZiBqID09PSAnb2JqZWN0JyA/IGogOiBudWxsCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gbnVsbAogIH0KfQoKLyoqIOeKtuaAgeaYr+S4jeaYr+OAjOi/mOWcqOi3keOAjeOAgiAqLwovLyDnirbmgIHljaHlnKggcnVubmluZyDlpJrkuYXnrpfjgIzlt7Lnu4/mrbvkuobjgI3jgIIKLy8g5Li65LuA5LmI5b+F6aG75pyJ77yad29ya2VyIOWPr+iDveiiqyBBbmRyb2lkIOadgOaOieOAgW5vaHVwIOS4jeWtmOWcqOOAgeWPguaVsOS4uuepuuOAgWRldGVjdFJvb3Qg5aSx6LSl4oCU4oCUCi8vIOi/meS6m+aDheWGteS4i+Wug+adpeS4jeWPiuWGmSBmYWlsZWQg5bCx6YCA5Ye65LqG77yM54q25oCB5paH5Lu25rC46L+c5YGc5ZyoIHJ1bm5pbmfjgIIKLy8g6ICM6Z2i5p2/55qE44CM5pu05paw44CN5oyJ6ZKu5Y+q5ZyoICFpc1VwZGF0aW5nIOaXtuWHuueOsO+8jOS6juaYr+aMiemSruawuOi/nOWPmOS4jeWbnuadpe+8jOmHjeWQryBBcHAg5Lmf5rKh55SoCi8vIO+8iOeKtuaAgeaWh+S7tuaYr+aMgeS5heeahO+8ieOAggpjb25zdCBTVEFMRV9NUyA9IDEwICogNjAgKiAxMDAwCgpleHBvcnQgZnVuY3Rpb24gaXNVcGRhdGluZyhob21lKSB7CiAgY29uc3QgcyA9IHJlYWRVcGRhdGVTdGF0ZShob21lKQogIGlmICghcyB8fCBzLnN0YXR1cyAhPT0gJ3J1bm5pbmcnKSByZXR1cm4gZmFsc2UKICAvLyDmsqHmnInml7bpl7TmiLPnmoTogIHnirbmgIHvvJrmjInjgIzliJrlkK/liqjjgI3lpITnkIbvvIzkuI3og73lm6DkuLrnvLrlrZfmrrXlsLHmsLjov5zljaHkvY8KICBjb25zdCBhdCA9IERhdGUucGFyc2UoU3RyaW5nKHMuYXQgfHwgJycpKQogIGlmICghTnVtYmVyLmlzRmluaXRlKGF0KSkgcmV0dXJuIGZhbHNlCiAgcmV0dXJuIERhdGUubm93KCkgLSBhdCA8IFNUQUxFX01TCn0K
+// 启动后台更新进程——按钮只调这里，然后立刻回话。
+//
+// 为什么单独一个文件：update 那段逻辑夹在 dshgo.js 里（那是个八百多行的热点文件），
+// 大段替换过三次，每次都被后续的 git 操作搞丢。独立成文件后，改它不用碰 dshgo.js，
+// 一眼也能看出在不在。
+import fs from 'node:fs'
+import path from 'node:path'
+import { spawn } from 'node:child_process'
+import { fileURLToPath } from 'node:url'
+import { appendDiag } from './home.js'
+
+/** 状态文件：面板读它显示「正在后台更新…」。 */
+function statePath(home) {
+  return path.join(String(home || ''), 'dsh-purge', 'update-state.json')
+}
+
+/** 日志：和收尾共用一份，卡住了能看出停在哪一步。 */
+function logPath(home) {
+  return path.join(String(home || ''), 'dsh-purge', 'settle.log')
+}
+
+// 和 dshgo.js / update-worker 一样走 appendDiag：那个函数管 64 KB 上限和按行截断。
+// 这里原来自己 append，settle.log 从来没有上限——面板每 30 秒可能触一次 spawn，
+// 长期跑下来会涨到几百 KB。
+function note(home, detail, extra) {
+  appendDiag(home, { step: 'spawn', detail, ...extra }, 'settle.log')
+}
+
+/**
+ * 起一个后台进程去做整个更新（拉取/下载/覆盖/还原补丁/重打/同步原生目录）。
+ *
+ * 用 sh 的 nohup + & 而不是 Node 的 detached：proot 下 detached 起得来、活不下来
+ * （实测日志里只有 spawn started，子进程一条自己的记录都没写）。
+ *
+ * @param {string} home DSH_HOME
+ * @param {string} repo 插件仓库目录
+ * @param {{ label?: string }} [opts]
+ * @returns {{ok: boolean, pid?: number, why?: string}}
+ */
+export function startUpdate(home, repo, opts = {}) {
+  try {
+    const here = path.dirname(fileURLToPath(import.meta.url))
+    const script = path.join(here, '..', 'patches', 'update-worker.mjs')
+    if (!fs.existsSync(script)) {
+      note(home, 'script-missing', { script })
+      return { ok: false, why: '缺 update-worker.mjs' }
+    }
+
+    // 先落状态：面板靠它显示进度，也靠它区分「还在跑」和「早失败了」
+    try {
+      fs.mkdirSync(path.dirname(statePath(home)), { recursive: true })
+      fs.writeFileSync(
+        statePath(home),
+        JSON.stringify({ status: 'running', from: opts.label || '', to: '', at: new Date().toISOString() }),
+      )
+    } catch {
+      /* 状态文件写不进不影响启动 */
+    }
+
+    const cmd =
+      'nohup ' + JSON.stringify(process.execPath) +
+      ' ' + JSON.stringify(script) +
+      ' ' + JSON.stringify(home) +
+      ' ' + JSON.stringify(repo) +
+      ' >> ' + JSON.stringify(logPath(home)) + ' 2>&1 &'
+
+    const child = spawn('sh', ['-c', cmd], { detached: true, stdio: 'ignore', cwd: here })
+    child.on('error', (error) => note(home, 'spawn-error', { error: String(error && error.message) }))
+    child.unref()
+    note(home, 'started', { pid: child.pid, script, via: 'sh-nohup' })
+    return { ok: true, pid: child.pid }
+  } catch (error) {
+    note(home, 'spawn-threw', { error: String(error && error.message) })
+    return { ok: false, why: String((error && error.message) || error) }
+  }
+}
+
+/** 读后台更新状态；没跑过就是 null。 */
+export function readUpdateState(home) {
+  try {
+    const raw = fs.readFileSync(statePath(home), 'utf8')
+    const j = JSON.parse(raw)
+    return j && typeof j === 'object' ? j : null
+  } catch {
+    return null
+  }
+}
+
+/** 状态是不是「还在跑」。 */
+// 状态卡在 running 多久算「已经死了」。
+// 为什么必须有：worker 可能被 Android 杀掉、nohup 不存在、参数为空、detectRoot 失败——
+// 这些情况下它来不及写 failed 就退出了，状态文件永远停在 running。
+// 而面板的「更新」按钮只在 !isUpdating 时出现，于是按钮永远变不回来，重启 App 也没用
+// （状态文件是持久的）。
+const STALE_MS = 10 * 60 * 1000
+
+export function isUpdating(home) {
+  const s = readUpdateState(home)
+  if (!s || s.status !== 'running') return false
+  // 没有时间戳的老状态：按「刚启动」处理，不能因为缺字段就永远卡住
+  const at = Date.parse(String(s.at || ''))
+  if (!Number.isFinite(at)) return false
+  return Date.now() - at < STALE_MS
+}

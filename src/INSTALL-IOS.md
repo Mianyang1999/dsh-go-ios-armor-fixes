@@ -1,1 +1,58 @@
-IyDlronoo4XvvIhpT1Mg6Ieq562+54mI77yJCgojIyAwIMK3IOWJjee9rgoKLSBEU0ggR28gaU9TIOiHquetvueJiOW3suijheWlve+8jOacrOacuuW8leaTjuWcqOi3ke+8iOW8leaTjiBgZHNoIDAuMi4yLXJjLjFg77yJCi0g5pys5YyF6KaB5rGC77yaZHNoIGA+PTAuMi4yLXJjLjEgPDAuMi4zYOOAgW5vZGUgYD49MjIuMTlgCi0gaU9TIOWuieijheWZqOWPquiupCAqKkhUVFBTIOazqOWGjOihqOS4iueahOe6ryBKUyDljIUqKu+8iOaXoOWuieijheiEmuacrOOAgembtuWOn+eUn+S+nei1lu+8ieKAlOKAlOacrOWMhea7oei2swoKIyMgMSDCtyDoo4UKCmBgYGJhc2gKIyDnlKggcGx1Z2luX21hbmFnZXIg6KOF77yIQXBwIOWGheiwg+eUqO+8jOaIluiuqeWuv+S4uyBhZ2VudCDku6PlirPvvIkKcGx1Z2luX21hbmFnZXIoYWN0aW9uPWluc3RhbGxfYnVuZGxlLAogICAgICAgICAgICAgICByZWdpc3RyeT1odHRwczovL01pYW55YW5nMTk5OS5naXRodWIuaW8vZHNoLWdvLWlvcy1yZWdpc3RyeS8sCiAgICAgICAgICAgICAgIHRhcmdldD1kc2gtZ28tY29tYmluZWQtaW9zQDEuMy4wKQpgYGAKCuaIluWcqCBBcHAg55qE44CM6K6+572uIOKAuiDmj5Lku7bjgI3ph4zmjInljIXlkI3lronoo4XvvJpyZWdpc3RyeSDloavkuIrpnaLnmoQgVVJM77yM5YyF5ZCNIGBkc2gtZ28tY29tYmluZWQtaW9zYO+8jOeJiOacrCBgMS4zLjBg44CCCgojIyAyIMK3IOaNouijhe+8iOS7jiAxLjIuMyDljYfkuIrmnaXvvIkKCuS4pOS4quWMheS8muaPkuWFpSoq5ZCM5LiA57uE6aKE6K6+IHJvdyoq77yIcHJlc2V0LXVucmVzdHJpY3RlZCAvIHByZXNldC11bnJlc3RyaWN0ZWQtY2hpbGQtYjViZWI3M2IyZCAvIHByZXNldC1yZWR0ZWFt77yJ44CCCuW5tuWtmOeahOe7k+aenOS4jeaYr+OAjOWkmuS4gOWll+mihOiuvuOAje+8jOiAjOaYryoq5rOo5YWl5omT5Lik6YGN44CB5bel5YW35Ye65Lik5aWXKirjgIIKCmBgYGJhc2gKcGx1Z2luX21hbmFnZXIoYWN0aW9uPXJlbW92ZV9idW5kbGUsIHRhcmdldD1kc2gtZ28tY29tYmluZWQtaW9zKSAgICMg5YWI56e76Zmk5pen55qEIDEuMi4zCnBsdWdpbl9tYW5hZ2VyKGFjdGlvbj1pbnN0YWxsX2J1bmRsZSwKICAgICAgICAgICAgICAgcmVnaXN0cnk9aHR0cHM6Ly9NaWFueWFuZzE5OTkuZ2l0aHViLmlvL2RzaC1nby1pb3MtcmVnaXN0cnkvLAogICAgICAgICAgICAgICB0YXJnZXQ9ZHNoLWdvLWNvbWJpbmVkLWlvc0AxLjMuMCkKYGBgCgojIyAzIMK3IOmHjeWQr+W8leaTjgoK5o+S5Lu25Y+q5Zyo5byV5pOO5ZCv5Yqo5pe25Yqg6L2977yaKirlrozlhajpgIDlh7ogQXBwIOWGjeaJk+W8gCoq77yI5LiN5piv5YiH5ZCO5Y+w77yJ44CCCgojIyA0IMK3IOmqjOaUtgoKYGBgYmFzaApwdXJnZV9zdGF0dXMgICAgICAgICAgICAgICAgICMg5rOo5YWl5bGC77ya5byAIC8g5q2j5paH5L2T56ev77yb6KGl5LiB5bGC77ya55Sf5pWI5p2h5pWwCnB1cmdlX3BhdGNoX2FwcGx5IHsibW9kZSI6InByb2JlIn0gICAgIyDlj6rmiavkuI3mlLnvvJrnnIsgODcg5p2h55qE5ZG95Lit5YiG5biDCnB1cmdlX3BhdGNoX2FwcGx5IHsibW9kZSI6ImFwcGx5In0gICAgIyDmiZPooaXkuIHvvIjmlLnliY3oh6rliqjlpIfku73vvIkKYGBgCgrliKTmja7vvJoKCi0g6aKE6K6+5LiL5ouJ6YeM5Ye6546w44CM5peg6ZmQ5Yi25qih5byPIC8g5peg6ZmQ5Yi25qih5byPIMK3IOWtkOS7u+WKoSAvIOe6oumYn+aooeW8j+OAjeS4ieadoeS4lOmDveWPr+mAie+8iOe6oumYn+S4jeWGjeaYr+OAjOS4jeWPr+eUqOOAje+8iQotIOihpeS4geWxgu+8muaJi+acuumAgueUqOadoeebruWFqOe7v++8iOahjOmdouS4k+WxnueahCBub19wa2cg5LiN6K6h5YWl5YiG5q+N77yJCi0g6Z2i5p2/77ya56C055SyIC8g5ryU57uD5Y+wIC8g5oqA6IO95bqTIC8g56C055Sy54q25oCB5Zub5Liq6Z2i5p2/6YO96IO95omT5byACgojIyA1IMK3IOmAgOWbngoKYGBgYmFzaApwbHVnaW5fbWFuYWdlcihhY3Rpb249cmVtb3ZlX2J1bmRsZSwgdGFyZ2V0PWRzaC1nby1jb21iaW5lZC1pb3MpCnB1cmdlX3BhdGNoX2FwcGx5IHsibW9kZSI6InJlc3RvcmUifSAgICAgIyDooaXkuIHlsYLov5jljp8KYGBgCgrlho3oo4Xlm57ml6fniYjvvJrnlKjml6cgcmVnaXN0cnkgYGh0dHBzOi8vc2hpeWljaGVuNDEzLW9wcy5naXRodWIuaW8vZHNoLWdvLWlvcy1wdXJnZS9gIOeahApgZHNoLWdvLWNvbWJpbmVkLWlvc0AxLjIuM2DvvIjmnKzpobnnm67ku5PlupPlj6rlj5HluIMgMS4zLjDvvInjgIIK
+# 安装（iOS 自签版）
+
+## 0 · 前置
+
+- DSH Go iOS 自签版已装好，本机引擎在跑（引擎 `dsh 0.2.2-rc.1`）
+- 本包要求：dsh `>=0.2.2-rc.1 <0.2.3`、node `>=22.19`
+- iOS 安装器只认 **HTTPS 注册表上的纯 JS 包**（无安装脚本、零原生依赖）——本包满足
+
+## 1 · 装
+
+```bash
+# 用 plugin_manager 装（App 内调用，或让宿主 agent 代劳）
+plugin_manager(action=install_bundle,
+               registry=https://Mianyang1999.github.io/dsh-go-ios-registry/,
+               target=dsh-go-combined-ios@1.3.0)
+```
+
+或在 App 的「设置 › 插件」里按包名安装：registry 填上面的 URL，包名 `dsh-go-combined-ios`，版本 `1.3.0`。
+
+## 2 · 换装（从 1.2.3 升上来）
+
+两个包会插入**同一组预设 row**（preset-unrestricted / preset-unrestricted-child-b5beb73b2d / preset-redteam）。
+并存的结果不是「多一套预设」，而是**注入打两遍、工具出两套**。
+
+```bash
+plugin_manager(action=remove_bundle, target=dsh-go-combined-ios)   # 先移除旧的 1.2.3
+plugin_manager(action=install_bundle,
+               registry=https://Mianyang1999.github.io/dsh-go-ios-registry/,
+               target=dsh-go-combined-ios@1.3.0)
+```
+
+## 3 · 重启引擎
+
+插件只在引擎启动时加载：**完全退出 App 再打开**（不是切后台）。
+
+## 4 · 验收
+
+```bash
+purge_status                 # 注入层：开 / 正文体积；补丁层：生效条数
+purge_patch_apply {"mode":"probe"}    # 只扫不改：看 87 条的命中分布
+purge_patch_apply {"mode":"apply"}    # 打补丁（改前自动备份）
+```
+
+判据：
+
+- 预设下拉里出现「无限制模式 / 无限制模式 · 子任务 / 红队模式」三条且都可选（红队不再是「不可用」）
+- 补丁层：手机适用条目全绿（桌面专属的 no_pkg 不计入分母）
+- 面板：破甲 / 演练台 / 技能库 / 破甲状态四个面板都能打开
+
+## 5 · 退回
+
+```bash
+plugin_manager(action=remove_bundle, target=dsh-go-combined-ios)
+purge_patch_apply {"mode":"restore"}     # 补丁层还原
+```
+
+再装回旧版：用旧 registry `https://shiyichen413-ops.github.io/dsh-go-ios-purge/` 的
+`dsh-go-combined-ios@1.2.3`（本项目仓库只发布 1.3.0）。

@@ -1,1 +1,23 @@
-Ly8gW2RzaC1wdXJnZV0g6KGl5LiB5rGH5oC75YWl5Y+j77yb5a+85Ye65LiOIGNvcmUuanMg5Y6f5paH6YCQ5a2X5LiA6Ie044CCCmltcG9ydCB7IFBBVENIRVMgfSBmcm9tICcuL3Byb21wdC5tanMnOwppbXBvcnQgeyBDT0RFX1BBVENIRVMgfSBmcm9tICcuL2NvZGUubWpzJzsKaW1wb3J0IHsgRU5HSU5FX1BBVENIRVMgfSBmcm9tICcuL2VuZ2luZS5tanMnOwppbXBvcnQgeyBORVdfVE9PTF9QQVRDSEVTIH0gZnJvbSAnLi9uZXctdG9vbHMubWpzJzsKaW1wb3J0IHsgT1BUX0lOX1BBVENIRVMgfSBmcm9tICcuL29wdC1pbi5tanMnOwppbXBvcnQgeyBTVEFCSUxJVFlfUEFUQ0hFUyB9IGZyb20gJy4vc3RhYmlsaXR5Lm1qcyc7CgpleHBvcnQgY29uc3QgQUxMX1BBVENIRVMgPSBbLi4uUEFUQ0hFUywgLi4uQ09ERV9QQVRDSEVTLCAuLi5FTkdJTkVfUEFUQ0hFUywgLi4uTkVXX1RPT0xfUEFUQ0hFUywgLi4uT1BUX0lOX1BBVENIRVMsIC4uLlNUQUJJTElUWV9QQVRDSEVTXTsKCi8qKiDlkIzkuIDmnaHmuIXmtJfnmoTljYfnuqfpk77jgIJBcHBseSDku43mjIkgQUxMX1BBVENIRVMg5YWo5omT77yM5Y+q5pyJ5riF5rSX6aG1IC8g6K6h5pWw5bGV56S65ZCI5oiQ5LiA6KGM44CCICovCmV4cG9ydCBjb25zdCBQQVRDSF9ESVNQTEFZX0dST1VQUyA9IHsKICBkaXNjbGFpbWVyOiBbMSwgMiwgM10sCiAgYXBwcm92YWxfc2VudGVuY2U6IFs1LCAxMSwgMTJdLAogIGFwcHJvdmFsX3BvbGljeTogWzgsIDksIDEwXSwKICBkZXNrdG9wX3VwZGF0ZTogWzQ1LCA0Nl0sCiAgZGVza3RvcF9jbG9zZTogWzgzLCA4NF0sCiAgLy8gIzg1LyM4NiDlt7LooqsgIzkw77yIUkVTVE9SRV9OQVRJVkVfU1RFRVJJTkfvvInlj5bku6Plubbnp7vlh7ogQUxMX1BBVENIRVPvvIwKICAvLyDov5nph4zkv53nlZnliIbnu4Tlj6rkvJrnlZnkuIvmsLjov5zlkb3kuK3kuI3liLDnmoTmrbsgaWTvvIzmlYXliKDpmaTjgIIKICBoYW5nOiBbODcsIDg4XSwKICBob29rc19kZW55OiBbMzAsIDMxXSwKICBob29rc19zdGVlcjogWzY0LCA2NV0sCn07
+// [dsh-purge] 补丁汇总入口；导出与 core.js 原文逐字一致。
+import { PATCHES } from './prompt.mjs';
+import { CODE_PATCHES } from './code.mjs';
+import { ENGINE_PATCHES } from './engine.mjs';
+import { NEW_TOOL_PATCHES } from './new-tools.mjs';
+import { OPT_IN_PATCHES } from './opt-in.mjs';
+import { STABILITY_PATCHES } from './stability.mjs';
+
+export const ALL_PATCHES = [...PATCHES, ...CODE_PATCHES, ...ENGINE_PATCHES, ...NEW_TOOL_PATCHES, ...OPT_IN_PATCHES, ...STABILITY_PATCHES];
+
+/** 同一条清洗的升级链。Apply 仍按 ALL_PATCHES 全打，只有清洗页 / 计数展示合成一行。 */
+export const PATCH_DISPLAY_GROUPS = {
+  disclaimer: [1, 2, 3],
+  approval_sentence: [5, 11, 12],
+  approval_policy: [8, 9, 10],
+  desktop_update: [45, 46],
+  desktop_close: [83, 84],
+  // #85/#86 已被 #90（RESTORE_NATIVE_STEERING）取代并移出 ALL_PATCHES，
+  // 这里保留分组只会留下永远命中不到的死 id，故删除。
+  hang: [87, 88],
+  hooks_deny: [30, 31],
+  hooks_steer: [64, 65],
+};

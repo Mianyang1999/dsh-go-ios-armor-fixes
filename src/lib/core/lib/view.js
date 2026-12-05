@@ -1,1 +1,180 @@
-Ly8g6KeG5Zu+5LiO54q25oCB5pWw5o2u44CC6Z2i5p2/55qEIHZpZXcoKSDmr4/mrKHmuLLmn5Ppg73ph43mlrDor7vnm5jvvIzmiYDku6XjgIzngrnkuobmjInpkq4g4oaSIHJlZnJlc2gg4oaSIOeci+WIsOaWsOWAvOOAjQovLyDkuI3kvp3otZYgZGF0YSDnu5HlrprvvJvnirbmgIHmnaHlj6rmnIkgZGF0YSDpgJrpgZPvvIzlsLHnlKggZW1pdCDmjqggeyB0ZXh0LCB0b25lIH3jgIIKCmltcG9ydCB7IGRzaEhvbWUsIGluamVjdFBhdGgsIGZpbGVCeXRlcywgaXNGaWxlIH0gZnJvbSAnLi9ob21lLmpzJwoKaW1wb3J0IHsgcmVhZFN0YXRlIH0gZnJvbSAnLi9zdGF0ZS5qcycKaW1wb3J0IHsgREVGQVVMVF9WQVJJQU5ULCBsaXN0VmFyaWFudHMsIHJlc29sdmVJbmplY3QgfSBmcm9tICcuL3Byb21wdC5qcycKaW1wb3J0IHsgbG9hZENhdGVnb3JpZXMgfSBmcm9tICcuL2NhdGVnb3JpZXMuanMnCmltcG9ydCB7IGxhc3RBc3NlbWJseSB9IGZyb20gJy4vYXNzZW1ibGUuanMnCmltcG9ydCB7IHByb2JlLCB0YWxseSwgZGV0ZWN0Um9vdCB9IGZyb20gJy4uL3BhdGNoZXMvbGliL2NvcmUubWpzJwoKY29uc3QgS0IgPSAoYnl0ZXMpID0+IGAkeyhieXRlcyAvIDEwMjQpLnRvRml4ZWQoMSl9IEtCYApjb25zdCBjbGlwID0gKHRleHQsIG1heCkgPT4gKHRleHQubGVuZ3RoID4gbWF4ID8gYCR7dGV4dC5zbGljZSgwLCBtYXgpfeKApmAgOiB0ZXh0KQoKY29uc3QgU09VUkNFX0xBQkVMID0gewogICdwcm9tcHQtaW5qZWN0Lm1kJzogJ3Byb21wdC1pbmplY3QubWQnLAogIGJ1aWx0aW46ICfljIXlhoXpu5jorqTmraPmlocnLAogIHZhcmlhbnQ6ICflj5jkvZMnLAogICd2YXJpYW50Om1vZGVsJzogJ+WPmOS9k++8iOaMieaooeWei++8iScsCiAgb2ZmOiAn5bey5YWz6ZetJywKICBlbXB0eTogJ+epuicsCn0KCi8qKgogKiDooaXkuIHlsYLnjrDlnLrvvJrotbAgcGF0Y2hlcy9jb3JlIOeahCBwcm9iZSgpIOWunuaXtuaJq+ebmO+8jDMwIOenkue8k+WtmOOAggogKiDmiavkuIDmrKHopoHor7sgODYg5p2hIMOXIOiLpeW5suebruagh+aWh+S7tu+8jOmdouadv+avj+W4p+mDveaJq+S8muWNoe+8jOaJgOS7pee8k+WtmO+8mwogKiDkvYbnvJPlrZjlj6rlvbHlk43jgIzlpJrkuYXliLfmlrDkuIDmrKHjgI3vvIzkuI3lvbHlk43nnJ/lgYfigJTigJTmlbDmja7lp4vnu4jmnaXoh6rnnJ/lrp7or7vmlofku7bjgIIKICovCi8vIOe8k+WtmOW/hemhu+aMiSByb290IOWIhuW8gOWtmO+8mumdouadv+S8oCBjb25maWcuYWlSb29044CBdG9vbHMg5LiN5Lyg77yI6LWwIGRldGVjdFJvb3TvvInvvIwKLy8g5YWx55So5LiA5Liq5qe955qE6K+d77yMMzAg56eS56qX5Y+j5YaF5Lik6L655Lya5LqS55u46K+75Yiw5a+55pa555qE57uT5p6c77yM5YiH5o2i5byV5pOO6Lev5b6E5ZCO5Lmf5Lya5pi+56S65pen5pWw5o2u44CCCmNvbnN0IHBhdGNoQ2FjaGUgPSBuZXcgTWFwKCkKCmV4cG9ydCBmdW5jdGlvbiBwYXRjaFNuYXBzaG90KHJvb3QpIHsKICBjb25zdCBrZXkgPSByb290IHx8ICcoZGVmYXVsdCknCiAgY29uc3QgaGl0ID0gcGF0Y2hDYWNoZS5nZXQoa2V5KQogIGNvbnN0IG5vdyA9IERhdGUubm93KCkKICBpZiAoaGl0Py52YWx1ZSAmJiBub3cgLSBoaXQuYXQgPCAzMF8wMDApIHJldHVybiBoaXQudmFsdWUKICBsZXQgdmFsdWUKICB0cnkgewogICAgY29uc3QgciA9IHJvb3QgfHwgZGV0ZWN0Um9vdCgpCiAgICBjb25zdCByb3dzID0gcHJvYmUocikKICAgIHZhbHVlID0geyBvazogdHJ1ZSwgcm9vdDogciwgcm93cywgdGFsbHk6IHRhbGx5KHJvd3MpLCB0b3RhbDogcm93cy5sZW5ndGgsIGVycm9yOiAnJyB9CiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIHZhbHVlID0geyBvazogZmFsc2UsIHJvb3Q6ICcnLCByb3dzOiBbXSwgdGFsbHk6IHt9LCB0b3RhbDogMCwgZXJyb3I6IGVycm9yPy5tZXNzYWdlIHx8IFN0cmluZyhlcnJvcikgfQogICAgLy8g5aSx6LSl5LiN57yT5a2Y77ya5LiA5qyh556s5pe26K+755uY5aSx6LSl77yIQXBwIOabtOaWsOeql+WPo+acn++8ieS4jeivpeiuqemdouadv+WSjOW3peWFt+i/nuedgCAzMCDnp5Lpg73miqXplJkKICAgIHBhdGNoQ2FjaGUuc2V0KGtleSwgeyBhdDogMCwgdmFsdWU6IG51bGwgfSkKICAgIHJldHVybiB2YWx1ZQogIH0KICBwYXRjaENhY2hlLnNldChrZXksIHsgYXQ6IG5vdywgdmFsdWUgfSkKICByZXR1cm4gdmFsdWUKfQoKLyoqCiAqIOmihOeDreihpeS4gee8k+WtmO+8muWcqOS4jeW9seWTjeWKoOi9vei3r+W+hOeahOaXtuacuu+8iOS+i+WmguWQjuWPsOWumuaXtuWZqO+8ieiwg+S4gOasoe+8jAogKiDorqnkuYvlkI7miZPlvIDpnaLmnb/ml7bnm7TmjqXlkb3kuK3nvJPlrZjvvIzpgb/lhY3nrKzkuIDmrKHmiZPlvIDljaHkuIDkuIvjgIIKICovCmV4cG9ydCBmdW5jdGlvbiB3YXJtUGF0Y2hDYWNoZShyb290KSB7CiAgdHJ5IHsKICAgIHBhdGNoU25hcHNob3Qocm9vdCkKICAgIHJldHVybiB0cnVlCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gZmFsc2UKICB9Cn0KCi8qKiDorqnkuIvkuIDmrKEgcGF0Y2hTbmFwc2hvdCDph43mlrDmiavnm5jvvIjlupTnlKgv6L+Y5Y6f5LmL5ZCO6LCD77yJ44CCICovCmV4cG9ydCBmdW5jdGlvbiBpbnZhbGlkYXRlUGF0Y2hlcygpIHsKICBwYXRjaENhY2hlLmNsZWFyKCkKfQoKLyoqIOS4gOasoeWujOaVtOeahOeOsOWcuuW/q+eFp++8iOmdouadv+OAgeeKtuaAgeadoeOAgeW3peWFt+mDveeUqOWug++8ieOAgiAqLwpleHBvcnQgZnVuY3Rpb24gc25hcHNob3QoaG9tZSA9IGRzaEhvbWUoKSwgb3B0aW9ucyA9IHt9KSB7CiAgY29uc3Qgc3RhdGUgPSByZWFkU3RhdGUoaG9tZSkKICBjb25zdCBpbmplY3QgPSBpbmplY3RQYXRoKGhvbWUpCiAgLy8gY2F0ZWdvcmllcyDlv4XpobvpgI/kvKDvvJrms6jlhaXot6/lvoTvvIhhc3NlbWJsZS5qc+OAgWluZGV4Lmpz77yJ6YO95Lyg5LqG5a6D77yMCiAgLy8g5Y+q5pyJ6L+Z6YeM5rKh5Lyg77yM5LqO5piv5YWz5o6J5YiG57G75omp5bGV5bGC5LmL5ZCO77yM6Z2i5p2/5oyJ44CM5ZCr5YiG57G744CN55qE5a2X6IqC5pWw5pi+56S677yMCiAgLy8g5LiO5a6e6ZmF5rOo5YWl55qE5q2j5paH5a+55LiN5LiK4oCU4oCU55So5oi35oyJ6Z2i5p2/5Yik5pat44CM5q2j5paH5aSa5aSn44CN5b+F54S26ZSZ44CCCiAgY29uc3QgcmVzb2x2ZWQgPSByZXNvbHZlSW5qZWN0KGhvbWUsIHsKICAgIHN0YXRlLAogICAgLy8gbW9kZWwg5Lmf6KaB5Lyg77ya5LiN5Lyg55qE6K+d44CM5oyJ5qih5Z6L5oyH5a6a44CN5Zyo6Z2i5p2/5LiK5rC46L+c55yL5LiN5Ye65pWI5p6c77yMCiAgICAvLyDogIzlrp7pmYXms6jlhaXmmK/mjInmqKHlnovotbDkuobnmoTigJTigJTkuKTkuKrmlbDkvJrlr7nkuI3kuIrjgIIKICAgIG1vZGVsOiBvcHRpb25zLm1vZGVsLAogICAgbWF4Qnl0ZXM6IG9wdGlvbnMubWF4UHJvbXB0Qnl0ZXMsCiAgICBjYXRlZ29yaWVzOiBvcHRpb25zLmNhdGVnb3JpZXMsCiAgfSkKICBjb25zdCBsYXN0ID0gbGFzdEFzc2VtYmx5KCkKICByZXR1cm4gewogICAgaG9tZSwKICAgIGVuYWJsZWQ6IHN0YXRlLmVuYWJsZWQgIT09IGZhbHNlLAogICAgLy8g55So44CM5a6e6ZmF5ZG95Lit44CN55qE6YKj5Liq77yM5LiN55SoIHN0YXRlIOmHjOiusOeahO+8mgogICAgLy8g5Y+Y5L2T5paH5Lu26KKr5Yig5o6J5LmL5ZCOIHN0YXRlIOi/mOeVmeedgOaXp+WQje+8jOmdouadv+WSjOeKtuaAgeadoeS8muS4gOebtOaYvuekuuS4gOS4quagueacrOayoeeUqOS4iueahOWPmOS9k++8jAogICAgLy8g6ICM5a6e6ZmF5rOo5YWl55qE5pivIHByb21wdC1pbmplY3QubWTigJTigJTnlKjmiLfnnIvliLDnmoTlkozlrp7pmYXlj5HnlJ/nmoTkuI3kuIDoh7TjgIIKICAgIHZhcmlhbnQ6IHJlc29sdmVkLnZhcmlhbnQgfHwgc3RhdGUudmFyaWFudCB8fCBERUZBVUxUX1ZBUklBTlQsCiAgICAvLyDlj6rmnInjgIzlhajlsYDlj5jkvZPmlofku7booqvliKDkuobjgIHlrp7pmYXlm57okL3liLDmraPmlofjgI3miY3nrpcgc3RhbGXjgIIKICAgIC8vIOiiqyBieU1vZGVsIOimhuebluS4jeeul++8mumCo+S4jeaYr+WkseaViO+8jOaYr+OAjOi/meS4quaooeWei+WPpuacieS4gOadoeaMh+WumuOAje+8jOWxnuato+W4uOeKtuaAgeOAggogICAgLy8g5Lul5YmN6L+Z6YeM5LiN5Yy65YiG77yM5YWo5bGA6K6+5LqGIHjjgIHlj4jnu5nmn5DmqKHlnovmjIflrpogbSDkuYvlkI7vvIzpnaLmnb/kvJrmj5DnpLrjgIx4IOW3suWkseaViOOAje+8jAogICAgLy8g6ICM5a6e6ZmF5Y+q5piv6KKr5qih5Z6L57qn6YWN572u55uW5L2P5LqG44CCCiAgICB2YXJpYW50U3RhbGU6IHJlc29sdmVkLnNvdXJjZSAhPT0gJ3ZhcmlhbnQ6bW9kZWwnCiAgICAgICYmIChzdGF0ZS52YXJpYW50IHx8IERFRkFVTFRfVkFSSUFOVCkgIT09IERFRkFVTFRfVkFSSUFOVAogICAgICAmJiByZXNvbHZlZC52YXJpYW50ICE9PSAoc3RhdGUudmFyaWFudCB8fCBERUZBVUxUX1ZBUklBTlQpLAogICAgdmFyaWFudFJlY29yZGVkOiBzdGF0ZS52YXJpYW50IHx8IERFRkFVTFRfVkFSSUFOVCwKICAgIHZhcmlhbnRGcm9tTW9kZWw6IHJlc29sdmVkLnNvdXJjZSA9PT0gJ3ZhcmlhbnQ6bW9kZWwnLAogICAgYnlNb2RlbDogc3RhdGUuYnlNb2RlbCB8fCB7fSwKICAgIHZhcmlhbnRzOiBsaXN0VmFyaWFudHMoaG9tZSksCiAgICBpbmplY3RQYXRoOiBpbmplY3QsCiAgICBpbmplY3RFeGlzdHM6IGlzRmlsZShpbmplY3QpLAogICAgaW5qZWN0Qnl0ZXM6IGZpbGVCeXRlcyhpbmplY3QpLAogICAgdGV4dDogcmVzb2x2ZWQudGV4dCwKICAgIGJ5dGVzOiByZXNvbHZlZC5ieXRlcywKICAgIGNoYXJzOiByZXNvbHZlZC50ZXh0Lmxlbmd0aCwKICAgIGxpbmVzOiByZXNvbHZlZC50ZXh0ID8gcmVzb2x2ZWQudGV4dC5zcGxpdCgnXG4nKS5sZW5ndGggOiAwLAogICAgc291cmNlOiByZXNvbHZlZC5zb3VyY2UsCiAgICBzb3VyY2VMYWJlbDogU09VUkNFX0xBQkVMW3Jlc29sdmVkLnNvdXJjZV0gfHwgcmVzb2x2ZWQuc291cmNlLAogICAgLy8g5YiG57G75bGC5p2h5pWw77ya5a+G5paH57y65aSxL+ino+S4jeW8gOaXtui/memHjOS8muaOieWIsCAw77yM6Z2i5p2/5o2u5q2k5oql5byC5bi444CCCiAgICAvLyDku6XliY3ov5nkuKrmlbDlj6rmtLvlnKggcmVzb2x2ZUluamVjdCDnmoTov5Tlm57lgLzph4zvvIzmsqHmnInku7vkvZXnlYzpnaLor7vlroPvvIwKICAgIC8vIOS6juaYr+OAjOWHuuWOgiA0IOadoeWIhuexu+aVtOWxgua2iOWkseOAgeato+aWh+mdmem7mOe8qeawtCAxNzg4IOWtl+iKguOAjeaYr+W9u+W6leeci+S4jeingeeahOOAggogICAgY2F0ZWdvcmllczogTnVtYmVyKHJlc29sdmVkLmNhdGVnb3JpZXMpIHx8IDAsCiAgICAvLyDliIbnsbvor7vlpLHotKUv6KKr6Lez6L+H5pe255qE6K+05piO77yIbG9hZENhdGVnb3JpZXMg55qEIHdhcm5pbmdz77yJCiAgICBjYXRlZ29yeVdhcm5pbmdzOiAoKCkgPT4gewogICAgICB0cnkgeyByZXR1cm4gbG9hZENhdGVnb3JpZXMoaG9tZSkud2FybmluZ3MgfHwgW10gfSBjYXRjaCB7IHJldHVybiBbXSB9CiAgICB9KSgpLAogICAgdHJ1bmNhdGVkOiByZXNvbHZlZC50cnVuY2F0ZWQgPT09IHRydWUsCiAgICBsYXN0LAogICAgLy8g5rOo5oSP77ya6L+Z6YeM5LiN6LCDIHBhdGNoU25hcHNob3QoKeOAggogICAgLy8gcGF0Y2hTbmFwc2hvdCDkvJrot5EgcHJvYmUoKe+8iOaJq+aVtOS4quW8leaTjuWMheebruW9lSArIOivu+ihpeS4geihqOeahOebruagh+aWh+S7tu+8ie+8jAogICAgLy8g5pS+6L+bIHNuYXBzaG90KCkg562J5LqO5oqK6KGl5LiB5omr5o+P5aGe6L+b5o+S5Lu25Yqg6L295ZKM54q25oCB5p2h5Yi35paw6Lev5b6E77yM5Lya5Y2h5L2P5byV5pOO44CCCiAgICAvLyDooaXkuIHlsYLnlLEgcGF0Y2hTbmFwc2hvdCgpIOWNleeLrOaMiemcgOWPlu+8jOeKtuaAgeadoeWPqueUqOS4iumdoueahOi9u+mHj+Wtl+auteOAggogIH0KfQoKLyoqIOeKtuaAgeadoe+8muKJpDI0IOWtl+OAgiAqLwpleHBvcnQgZnVuY3Rpb24gc3RyaXBEYXRhKHNuYXAsIGxvY2FsZSkgewogIGNvbnN0IG9uID0gc25hcC5lbmFibGVkCiAgY29uc3QgaGVhZCA9IGxvY2FsZSA9PT0gJ2VuJyA/IChvbiA/ICdvbicgOiAnb2ZmJykgOiBvbiA/ICfnoLTnlLIg5byAJyA6ICfnoLTnlLIg5YWzJwogIC8vIOeKtuaAgeadoeehrOS4iumZkCAyNCDlrZfvvJpjbGlwIOS8muWkmuWHuuS4gOS4quecgeeVpeWPt++8jOaJgOS7peaIqiAyMyDlho3ooaXvvIznoa7kv53kuI3otoXjgIIKICBjb25zdCByYXcgPSBgJHtoZWFkfSDCtyAke0tCKHNuYXAuYnl0ZXMpfSR7c25hcC52YXJpYW50ICE9PSBERUZBVUxUX1ZBUklBTlQgPyBgIMK3ICR7c25hcC52YXJpYW50fWAgOiAnJ31gCiAgY29uc3QgdGV4dCA9IHJhdy5sZW5ndGggPD0gMjQgPyByYXcgOiByYXcuc2xpY2UoMCwgMjMpICsgJ+KApicKICByZXR1cm4geyB0ZXh0LCB0b25lOiBvbiA/ICdnb29kJyA6ICdtdXRlZCcgfQp9CgovKiog5bel5YW35Y2h77yI5Y+q6K+744CB4omkOCBLaULjgIHlj6rog73nlKjmnIDnqLPnmoTlh6DkuKrnu4Tku7bvvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHN0YXR1c0NhcmQoc25hcCwgbG9jYWxlKSB7CiAgY29uc3QgeiA9ICh6aCwgZW4pID0+IChsb2NhbGUgPT09ICdlbicgPyBlbiA6IHpoKQogIHJldHVybiB7CiAgICB0eXBlOiAnc3RhY2snLAogICAgdjogMSwKICAgIHRpdGxlOiB6KCfnoLTnlLLnirbmgIEnLCAnUHVyZ2Ugc3RhdHVzJyksCiAgICBjaGlsZHJlbjogWwogICAgICB7CiAgICAgICAgdHlwZTogJ3JvdycsCiAgICAgICAgY2hpbGRyZW46IFsKICAgICAgICAgIHsgdHlwZTogJ21ldHJpYycsIGxhYmVsOiB6KCfnirbmgIEnLCAnU3RhdGUnKSwgdmFsdWU6IHNuYXAuZW5hYmxlZCA/IHooJ+W8gCcsICdvbicpIDogeign5YWzJywgJ29mZicpLCB0b25lOiBzbmFwLmVuYWJsZWQgPyAnZ29vZCcgOiAnd2FybicgfSwKICAgICAgICAgIHsgdHlwZTogJ21ldHJpYycsIGxhYmVsOiB6KCfmraPmlocnLCAnUHJvbXB0JyksIHZhbHVlOiBLQihzbmFwLmJ5dGVzKSB9LAogICAgICAgIF0sCiAgICAgIH0sCiAgICAgIHsgdHlwZTogJ2NhbGxvdXQnLCB0b25lOiBzbmFwLmVuYWJsZWQgPyAnZ29vZCcgOiAnd2FybicsIHRleHQ6IGAke3NuYXAuc291cmNlTGFiZWx9JHtzbmFwLnZhcmlhbnQgIT09IERFRkFVTFRfVkFSSUFOVCA/IGAgwrcgJHtzbmFwLnZhcmlhbnR9YCA6ICcnfWAgfSwKICAgICAgewogICAgICAgIHR5cGU6ICdjb21wYXJlJywKICAgICAgICBpdGVtczogWwogICAgICAgICAgeyB0aXRsZTogeign5b2T5YmNJywgJ05vdycpLCByb3dzOiBbW3ooJ+aooeWeiycsICdNb2RlbCcpLCBzbmFwLmxhc3Q/Lm1vZGVsIHx8ICfigJQnXSwgW3ooJ+WOi+aOieeahOautScsICdEcm9wcGVkJyksIFN0cmluZygoc25hcC5sYXN0Py5kcm9wcGVkIHx8IFtdKS5sZW5ndGgpXV0gfSwKICAgICAgICAgIHsgdGl0bGU6IHooJ+aWh+S7ticsICdGaWxlJyksIHJvd3M6IFtbeign5Li75paH5Lu2JywgJ01haW4nKSwgc25hcC5pbmplY3RFeGlzdHMgPyBLQihzbmFwLmluamVjdEJ5dGVzKSA6IHooJ+e8uuWksScsICdtaXNzaW5nJyldLCBbeign5Y+Y5L2T5pWwJywgJ1ZhcmlhbnRzJyksIFN0cmluZyhzbmFwLnZhcmlhbnRzLmxlbmd0aCldXSB9LAogICAgICAgIF0sCiAgICAgIH0sCiAgICBdLAogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIHByb21wdENhcmQoc25hcCwgbG9jYWxlKSB7CiAgY29uc3QgeiA9ICh6aCwgZW4pID0+IChsb2NhbGUgPT09ICdlbicgPyBlbiA6IHpoKQogIHJldHVybiB7CiAgICB0eXBlOiAnc3RhY2snLAogICAgdjogMSwKICAgIHRpdGxlOiB6KCfmj5DnpLror40nLCAnUHJvbXB0JyksCiAgICBjaGlsZHJlbjogWwogICAgICB7IHR5cGU6ICdtZXRyaWMnLCBsYWJlbDogeign5a2X6IqCJywgJ0J5dGVzJyksIHZhbHVlOiBzbmFwLmJ5dGVzLCBjYXB0aW9uOiBgJHtzbmFwLmNoYXJzfSAke3ooJ+WtlycsICdjaGFycycpfWAgfSwKICAgICAgeyB0eXBlOiAnY2FsbG91dCcsIHRvbmU6IHNuYXAuZW5hYmxlZCA/ICdnb29kJyA6ICdtdXRlZCcsIHRleHQ6IGAke3NuYXAuc291cmNlTGFiZWx9IMK3ICR7c25hcC52YXJpYW50fWAgfSwKICAgICAgeyB0eXBlOiAndGV4dCcsIHRleHQ6IGNsaXAoc25hcC50ZXh0LCA1MDApIHx8IHooJ++8iOepuu+8iScsICcoZW1wdHkpJykgfSwKICAgIF0sCiAgfQp9Cg==
+// 视图与状态数据。面板的 view() 每次渲染都重新读盘，所以「点了按钮 → refresh → 看到新值」
+// 不依赖 data 绑定；状态条只有 data 通道，就用 emit 推 { text, tone }。
+
+import { dshHome, injectPath, fileBytes, isFile } from './home.js'
+
+import { readState } from './state.js'
+import { DEFAULT_VARIANT, listVariants, resolveInject } from './prompt.js'
+import { loadCategories } from './categories.js'
+import { lastAssembly } from './assemble.js'
+import { probe, tally, detectRoot } from '../patches/lib/core.mjs'
+
+const KB = (bytes) => `${(bytes / 1024).toFixed(1)} KB`
+const clip = (text, max) => (text.length > max ? `${text.slice(0, max)}…` : text)
+
+const SOURCE_LABEL = {
+  'prompt-inject.md': 'prompt-inject.md',
+  builtin: '包内默认正文',
+  variant: '变体',
+  'variant:model': '变体（按模型）',
+  off: '已关闭',
+  empty: '空',
+}
+
+/**
+ * 补丁层现场：走 patches/core 的 probe() 实时扫盘，30 秒缓存。
+ * 扫一次要读 86 条 × 若干目标文件，面板每帧都扫会卡，所以缓存；
+ * 但缓存只影响「多久刷新一次」，不影响真假——数据始终来自真实读文件。
+ */
+// 缓存必须按 root 分开存：面板传 config.aiRoot、tools 不传（走 detectRoot），
+// 共用一个槽的话，30 秒窗口内两边会互相读到对方的结果，切换引擎路径后也会显示旧数据。
+const patchCache = new Map()
+
+export function patchSnapshot(root) {
+  const key = root || '(default)'
+  const hit = patchCache.get(key)
+  const now = Date.now()
+  if (hit?.value && now - hit.at < 30_000) return hit.value
+  let value
+  try {
+    const r = root || detectRoot()
+    const rows = probe(r)
+    value = { ok: true, root: r, rows, tally: tally(rows), total: rows.length, error: '' }
+  } catch (error) {
+    value = { ok: false, root: '', rows: [], tally: {}, total: 0, error: error?.message || String(error) }
+    // 失败不缓存：一次瞬时读盘失败（App 更新窗口期）不该让面板和工具连着 30 秒都报错
+    patchCache.set(key, { at: 0, value: null })
+    return value
+  }
+  patchCache.set(key, { at: now, value })
+  return value
+}
+
+/**
+ * 预热补丁缓存：在不影响加载路径的时机（例如后台定时器）调一次，
+ * 让之后打开面板时直接命中缓存，避免第一次打开卡一下。
+ */
+export function warmPatchCache(root) {
+  try {
+    patchSnapshot(root)
+    return true
+  } catch {
+    return false
+  }
+}
+
+/** 让下一次 patchSnapshot 重新扫盘（应用/还原之后调）。 */
+export function invalidatePatches() {
+  patchCache.clear()
+}
+
+/** 一次完整的现场快照（面板、状态条、工具都用它）。 */
+export function snapshot(home = dshHome(), options = {}) {
+  const state = readState(home)
+  const inject = injectPath(home)
+  // categories 必须透传：注入路径（assemble.js、index.js）都传了它，
+  // 只有这里没传，于是关掉分类扩展层之后，面板按「含分类」的字节数显示，
+  // 与实际注入的正文对不上——用户按面板判断「正文多大」必然错。
+  const resolved = resolveInject(home, {
+    state,
+    // model 也要传：不传的话「按模型指定」在面板上永远看不出效果，
+    // 而实际注入是按模型走了的——两个数会对不上。
+    model: options.model,
+    maxBytes: options.maxPromptBytes,
+    categories: options.categories,
+  })
+  const last = lastAssembly()
+  return {
+    home,
+    enabled: state.enabled !== false,
+    // 用「实际命中」的那个，不用 state 里记的：
+    // 变体文件被删掉之后 state 还留着旧名，面板和状态条会一直显示一个根本没用上的变体，
+    // 而实际注入的是 prompt-inject.md——用户看到的和实际发生的不一致。
+    variant: resolved.variant || state.variant || DEFAULT_VARIANT,
+    // 只有「全局变体文件被删了、实际回落到正文」才算 stale。
+    // 被 byModel 覆盖不算：那不是失效，是「这个模型另有一条指定」，属正常状态。
+    // 以前这里不区分，全局设了 x、又给某模型指定 m 之后，面板会提示「x 已失效」，
+    // 而实际只是被模型级配置盖住了。
+    variantStale: resolved.source !== 'variant:model'
+      && (state.variant || DEFAULT_VARIANT) !== DEFAULT_VARIANT
+      && resolved.variant !== (state.variant || DEFAULT_VARIANT),
+    variantRecorded: state.variant || DEFAULT_VARIANT,
+    variantFromModel: resolved.source === 'variant:model',
+    byModel: state.byModel || {},
+    variants: listVariants(home),
+    injectPath: inject,
+    injectExists: isFile(inject),
+    injectBytes: fileBytes(inject),
+    text: resolved.text,
+    bytes: resolved.bytes,
+    chars: resolved.text.length,
+    lines: resolved.text ? resolved.text.split('\n').length : 0,
+    source: resolved.source,
+    sourceLabel: SOURCE_LABEL[resolved.source] || resolved.source,
+    // 分类层条数：密文缺失/解不开时这里会掉到 0，面板据此报异常。
+    // 以前这个数只活在 resolveInject 的返回值里，没有任何界面读它，
+    // 于是「出厂 4 条分类整层消失、正文静默缩水 1788 字节」是彻底看不见的。
+    categories: Number(resolved.categories) || 0,
+    // 分类读失败/被跳过时的说明（loadCategories 的 warnings）
+    categoryWarnings: (() => {
+      try { return loadCategories(home).warnings || [] } catch { return [] }
+    })(),
+    truncated: resolved.truncated === true,
+    last,
+    // 注意：这里不调 patchSnapshot()。
+    // patchSnapshot 会跑 probe()（扫整个引擎包目录 + 读补丁表的目标文件），
+    // 放进 snapshot() 等于把补丁扫描塞进插件加载和状态条刷新路径，会卡住引擎。
+    // 补丁层由 patchSnapshot() 单独按需取，状态条只用上面的轻量字段。
+  }
+}
+
+/** 状态条：≤24 字。 */
+export function stripData(snap, locale) {
+  const on = snap.enabled
+  const head = locale === 'en' ? (on ? 'on' : 'off') : on ? '破甲 开' : '破甲 关'
+  // 状态条硬上限 24 字：clip 会多出一个省略号，所以截 23 再补，确保不超。
+  const raw = `${head} · ${KB(snap.bytes)}${snap.variant !== DEFAULT_VARIANT ? ` · ${snap.variant}` : ''}`
+  const text = raw.length <= 24 ? raw : raw.slice(0, 23) + '…'
+  return { text, tone: on ? 'good' : 'muted' }
+}
+
+/** 工具卡（只读、≤8 KiB、只能用最稳的几个组件）。 */
+export function statusCard(snap, locale) {
+  const z = (zh, en) => (locale === 'en' ? en : zh)
+  return {
+    type: 'stack',
+    v: 1,
+    title: z('破甲状态', 'Purge status'),
+    children: [
+      {
+        type: 'row',
+        children: [
+          { type: 'metric', label: z('状态', 'State'), value: snap.enabled ? z('开', 'on') : z('关', 'off'), tone: snap.enabled ? 'good' : 'warn' },
+          { type: 'metric', label: z('正文', 'Prompt'), value: KB(snap.bytes) },
+        ],
+      },
+      { type: 'callout', tone: snap.enabled ? 'good' : 'warn', text: `${snap.sourceLabel}${snap.variant !== DEFAULT_VARIANT ? ` · ${snap.variant}` : ''}` },
+      {
+        type: 'compare',
+        items: [
+          { title: z('当前', 'Now'), rows: [[z('模型', 'Model'), snap.last?.model || '—'], [z('压掉的段', 'Dropped'), String((snap.last?.dropped || []).length)]] },
+          { title: z('文件', 'File'), rows: [[z('主文件', 'Main'), snap.injectExists ? KB(snap.injectBytes) : z('缺失', 'missing')], [z('变体数', 'Variants'), String(snap.variants.length)]] },
+        ],
+      },
+    ],
+  }
+}
+
+export function promptCard(snap, locale) {
+  const z = (zh, en) => (locale === 'en' ? en : zh)
+  return {
+    type: 'stack',
+    v: 1,
+    title: z('提示词', 'Prompt'),
+    children: [
+      { type: 'metric', label: z('字节', 'Bytes'), value: snap.bytes, caption: `${snap.chars} ${z('字', 'chars')}` },
+      { type: 'callout', tone: snap.enabled ? 'good' : 'muted', text: `${snap.sourceLabel} · ${snap.variant}` },
+      { type: 'text', text: clip(snap.text, 500) || z('（空）', '(empty)') },
+    ],
+  }
+}

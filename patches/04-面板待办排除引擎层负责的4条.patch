@@ -1,1 +1,36 @@
-LS0tIGEvbGliL2NvcmUvbGliL3Rvb2xzLmpzCisrKyBiL2xpYi9jb3JlL2xpYi90b29scy5qcwpAQCAtMzA5LDYgKzMwOSwyMCBAQAogICA3NzogJ+aJi+acuuS4iuS4jeinpuWPkeOAgui/meadoeaUueeahOaYr+ahjOmdouerr+OAjOWbnumAgOagh+iusOWIsOi+vuaXtueri+WIu+aSpOaOieW3suWPkemAgea2iOaBr+OAjeeahOihjOS4uu+8jOaJi+acuiBBcHAg55qE5a+56K+d55WM6Z2i5pivIEZsdXR0ZXIg5Y6f55Sf5a6e546w77yM5LiN6LWw6YKj5p2h5Luj56CB6Lev5b6E4oCU4oCU5LiN5omT5YyF5Lmf6IO95q2j5bi455So44CCJywKIH0KIAorLyoqCisgKiDov5nlh6DmnaHnlLHlvJXmk47lsYLvvIh1bnJlc3RyaWN0ZWQg5Y2K6L6577yJ6LSf6LSj77yMY29yZSDljYrovrnmiZPkuI3kuobvvIzkuZ/kuI3or6XmiqXmiJDlvoXlip7jgIIKKyAqCisgKiDlvJXmk47lsYLlnKggaU9TIOS4iueahOWunua1i+eKtuaAge+8iHNlbGZjaGVjayAvIHN0YXR1cyDpgJDmnaHmoLjlr7nov4fvvInvvJoKKyAqICAgIzE4IFJFUEVBVF9UT09MX1JFTUlOREVSX0RJU0FCTEVEIOKGkiBvZmbvvIhvcHQtaW4g6KGl5LiB77yM6K6+6K6h5LiK6buY6K6k5LiN5ZCv55So77yJCisgKiAgICMxOSBUT09MX1JFU1VMVF9QUlVORVJfRElTQUJMRUQgIOKGkiBvZmbvvIjlkIzkuIrvvIkKKyAqICAgIzQwIENPTVBMRVRFX1BST01QVF9LRUVQX0lOSkVDVCAgIOKGkiBhcHBsaWVk77yI5byV5pOO5bGC5bey57uP5omT5LiK5LqG77yJCisgKiAgICM5MSBCUk9XU0VSX0NPT0tJRV9OQU1FX0lHTk9SRV9QT1JUIOKGkiBuYe+8iOacrOacuiBzdXJmYWNlIOS4jemAgueUqO+8mmlPUyDljp/nlJ/nlYzpnaLmsqHmnInmtY/op4jlmaggY29va2ll77yJCisgKgorICog5LiN5oqK5a6D5Lus5o6S6Zmk77yM6Z2i5p2/5Lya5LiA55u05Yik44CM6L+Y5pyJIE4g5p2h6KaB5aSE55CG44CN77yM54q25oCB5p2h5LiA55u05oyC44CM56C055Sy5byC5bi4IMK3IOeCueW8gOWkhOeQhuOAje+8jAorICog6ICM5a6e6ZmF5Yqf6IO95YWo57u/IOKAlOKAlCDkuKTlpZfooaXkuIHooajmlLnlkIzkuIDmibnmlofku7bvvIxjb3JlIOWNiui+ueeci+S4jeWIsOW8leaTjuWxguW3sue7j+aJk+i/h+S7gOS5iOOAggorICovCitjb25zdCBFTkdJTkVfTEFZRVJfT1dORUQgPSBuZXcgU2V0KFsxOCwgMTksIDQwLCA5MV0pCisKIC8qKiDooaXkuIHlsYLmmK/kuI3mmK/ooqvopobnm5bkuobvvIjms6jlhaXlsYLlhbPnnYDkuI3nrpfigJTigJTpgqPmmK/nlKjmiLfoh6rlt7HlhbPnmoTvvInjgIIgKi8KIGZ1bmN0aW9uIHBhdGNoZXNCcm9rZW4oc25hcCkgewogICBjb25zdCBwID0gc25hcC5wYXRjaGVzIHx8IHt9CkBAIC01MDIsNiArNTE2LDEyIEBACiAgKi8KIGV4cG9ydCBmdW5jdGlvbiBwYXRjaEFkdmljZShyb3cpIHsKICAgY29uc3QgaGFzTm90ZSA9IEJvb2xlYW4oUEFUQ0hfTk9URVNbcm93LmlkXSkKKyAgLy8g5byV5pOO5bGC6LSf6LSj55qE5p2h77yI6KeBIEVOR0lORV9MQVlFUl9PV05FRO+8ie+8muS4jeaYr+W+heWKnu+8jOivtOa4healmuS4uuS7gOS5iO+8jOWFjeW+l+mdouadv+S4gOebtOaKpeitpuOAggorICBpZiAoRU5HSU5FX0xBWUVSX09XTkVELmhhcyhyb3cuaWQpKSB7CisgICAgcmV0dXJuIHJvdy5pZCA9PT0gNDAKKyAgICAgID8gJ+S4jeeUqOeuoe+8iOW8leaTjuWxguW3sue7j+aJk+S4iui/meadoe+8iScKKyAgICAgIDogJ+S4jeeUqOeuoe+8iOi/meadoeW9kuW8leaTjuWxgueuoe+8muaJi+acuuerr+m7mOiupOS4jeWQr+eUqOaIluacrOadpeWwseS4jemAgueUqO+8iScKKyAgfQogICBzd2l0Y2ggKHJvdy5zdGF0dXMpIHsKICAgICBjYXNlICdhcHBsaWVkJzoKICAgICAgIHJldHVybiAn5bey55Sf5pWI77yM5LiN55So566hJwo=
+--- a/lib/core/lib/tools.js
++++ b/lib/core/lib/tools.js
+@@ -309,6 +309,20 @@
+   77: '手机上不触发。这条改的是桌面端「回退标记到达时立刻撤掉已发送消息」的行为，手机 App 的对话界面是 Flutter 原生实现，不走那条代码路径——不打包也能正常用。',
+ }
+ 
++/**
++ * 这几条由引擎层（unrestricted 半边）负责，core 半边打不了，也不该报成待办。
++ *
++ * 引擎层在 iOS 上的实测状态（selfcheck / status 逐条核对过）：
++ *   #18 REPEAT_TOOL_REMINDER_DISABLED → off（opt-in 补丁，设计上默认不启用）
++ *   #19 TOOL_RESULT_PRUNER_DISABLED  → off（同上）
++ *   #40 COMPLETE_PROMPT_KEEP_INJECT   → applied（引擎层已经打上了）
++ *   #91 BROWSER_COOKIE_NAME_IGNORE_PORT → na（本机 surface 不适用：iOS 原生界面没有浏览器 cookie）
++ *
++ * 不把它们排除，面板会一直判「还有 N 条要处理」，状态条一直挂「破甲异常 · 点开处理」，
++ * 而实际功能全绿 —— 两套补丁表改同一批文件，core 半边看不到引擎层已经打过什么。
++ */
++const ENGINE_LAYER_OWNED = new Set([18, 19, 40, 91])
++
+ /** 补丁层是不是被覆盖了（注入层关着不算——那是用户自己关的）。 */
+ function patchesBroken(snap) {
+   const p = snap.patches || {}
+@@ -502,6 +516,12 @@
+  */
+ export function patchAdvice(row) {
+   const hasNote = Boolean(PATCH_NOTES[row.id])
++  // 引擎层负责的条（见 ENGINE_LAYER_OWNED）：不是待办，说清楚为什么，免得面板一直报警。
++  if (ENGINE_LAYER_OWNED.has(row.id)) {
++    return row.id === 40
++      ? '不用管（引擎层已经打上这条）'
++      : '不用管（这条归引擎层管：手机端默认不启用或本来就不适用）'
++  }
+   switch (row.status) {
+     case 'applied':
+       return '已生效，不用管'

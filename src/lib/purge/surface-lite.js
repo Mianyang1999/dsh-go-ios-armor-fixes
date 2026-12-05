@@ -1,1 +1,23 @@
-Ly8gZHNoLXB1cmdlIOeahCBzdXJmYWNlLmpzIOimgeivu+ahjOmdouWuieijhei6q+S7ve+8iGRlc2t0b3AtaWRlbnRpdHkuanPvvIzlkKsgcmVzb3VyY2VzL2FwcCDmjqLmtYvvvInjgIIKLy8gZHNoLWdvIOWPquaciSB3ZWIg6Z2i77yI5omL5py6L+WuueWZqOWGhei3kSBEU0gg5a6/5Li777yJ77yMYWRhcHRlciDmgZLkuLogd2Vi77yMZGVza3RvcCDlj6rlnKjmmL7lvI/lo7DmmI7ml7bkv53nlZnjgIIKZXhwb3J0IGNvbnN0IFNVUkZBQ0VTID0gT2JqZWN0LmZyZWV6ZShbIndlYiIsICJkZXNrdG9wIiwgImd1aSIsICJ0dWkiXSk7CgpmdW5jdGlvbiBub3JtKHZhbHVlKSB7CiAgcmV0dXJuIFN0cmluZyh2YWx1ZSB8fCAiIikudHJpbSgpLnRvTG93ZXJDYXNlKCk7Cn0KCmV4cG9ydCBmdW5jdGlvbiBkZXRlY3RTdXJmYWNlKGlucHV0ID0ge30pIHsKICBjb25zdCBlbnYgPSBpbnB1dC5lbnYgPz8gcHJvY2Vzcy5lbnY7CiAgY29uc3QgZm9yY2VkID0gbm9ybShlbnYuRFNIX1NVUkZBQ0UpOwogIGlmIChTVVJGQUNFUy5pbmNsdWRlcyhmb3JjZWQpKSByZXR1cm4gZm9yY2VkOwogIGlmIChub3JtKGVudi5EU0hfR09fU1VSRkFDRSkgPT09ICJkZXNrdG9wIikgcmV0dXJuICJkZXNrdG9wIjsKICByZXR1cm4gIndlYiI7Cn0KCmV4cG9ydCBmdW5jdGlvbiBhZGFwdGVyRm9yKGtpbmQpIHsKICByZXR1cm4ga2luZCA9PT0gImRlc2t0b3AiID8gImRlc2t0b3AiIDogIndlYiI7Cn0KCmV4cG9ydCBmdW5jdGlvbiBpc0Rlc2t0b3BTdXJmYWNlKGlucHV0ID0ge30pIHsKICByZXR1cm4gZGV0ZWN0U3VyZmFjZShpbnB1dCkgPT09ICJkZXNrdG9wIjsKfQ==
+// dsh-purge 的 surface.js 要读桌面安装身份（desktop-identity.js，含 resources/app 探测）。
+// dsh-go 只有 web 面（手机/容器内跑 DSH 宿主），adapter 恒为 web，desktop 只在显式声明时保留。
+export const SURFACES = Object.freeze(["web", "desktop", "gui", "tui"]);
+
+function norm(value) {
+  return String(value || "").trim().toLowerCase();
+}
+
+export function detectSurface(input = {}) {
+  const env = input.env ?? process.env;
+  const forced = norm(env.DSH_SURFACE);
+  if (SURFACES.includes(forced)) return forced;
+  if (norm(env.DSH_GO_SURFACE) === "desktop") return "desktop";
+  return "web";
+}
+
+export function adapterFor(kind) {
+  return kind === "desktop" ? "desktop" : "web";
+}
+
+export function isDesktopSurface(input = {}) {
+  return detectSurface(input) === "desktop";
+}

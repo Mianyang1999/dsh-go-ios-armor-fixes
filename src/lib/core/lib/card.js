@@ -1,1 +1,47 @@
-Ly8g5bel5YW35Y2h77ya5oqK5LiA5qO16KeG5Zu+5oyC5Yiw5bel5YW355qEIG91dHB1dC5wcmVzZW50YXRpb25NZXRhIOS4iu+8iGRzaC1nbyDor7sgdG9vbC9yZXN1bHQubWV0Ye+8ieOAggovLyDov5nph4zmmK/ku44gQGRzaC1nby9wbHVnaW4ta2l0IOaKhOeahOmbtuS+nei1luWunueOsO+8muS7u+S9leW8guW4uOOAgei2hemihOeul+OAgemdnuaXoOaNnyBKU09OIOS4gOW+i+mAgOWMluaIkOOAjOayoeacieWNoeOAje+8jAovLyDnu53kuI3orqnkuIDmrKHlt6XlhbfosIPnlKjlm6DkuLrnlLvlm77lpLHotKXogIzmlbTkvZPmiqXplJnjgIIKZXhwb3J0IGNvbnN0IFZJRVdfS0VZID0gJ2RzaC1nby92aWV3JwpleHBvcnQgY29uc3QgQ0FSRF9NQVhfQllURVMgPSA4ICogMTAyNAoKZXhwb3J0IGZ1bmN0aW9uIHRvTG9zc2xlc3NKc29uKHZhbHVlKSB7CiAgbGV0IHRleHQKICB0cnkgewogICAgdGV4dCA9IEpTT04uc3RyaW5naWZ5KHZhbHVlKQogIH0gY2F0Y2ggewogICAgcmV0dXJuIHVuZGVmaW5lZAogIH0KICByZXR1cm4gdGV4dCA9PT0gdW5kZWZpbmVkID8gdW5kZWZpbmVkIDogSlNPTi5wYXJzZSh0ZXh0KQp9CgpleHBvcnQgZnVuY3Rpb24ganNvbkJ5dGVzKHZhbHVlKSB7CiAgY29uc3QgdGV4dCA9IEpTT04uc3RyaW5naWZ5KHZhbHVlKQogIHJldHVybiB0ZXh0ID09PSB1bmRlZmluZWQgPyAwIDogQnVmZmVyLmJ5dGVMZW5ndGgodGV4dCwgJ3V0ZjgnKQp9CgovKioKICogQHBhcmFtIHsoYXJnczogYW55LCB2YWx1ZTogYW55KSA9PiBhbnl9IGJ1aWxkCiAqIEBwYXJhbSB7eyBtYXhCeXRlcz86IG51bWJlciwgb25FcnJvcj86IChlcnJvcjogdW5rbm93bikgPT4gdm9pZCB9fSBbb3B0aW9uc10KICovCmV4cG9ydCBmdW5jdGlvbiB0b29sQ2FyZChidWlsZCwgb3B0aW9ucyA9IHt9KSB7CiAgY29uc3QgbWF4Qnl0ZXMgPSBvcHRpb25zLm1heEJ5dGVzID8/IENBUkRfTUFYX0JZVEVTCiAgcmV0dXJuIChhcmdzLCB2YWx1ZSkgPT4gewogICAgdHJ5IHsKICAgICAgY29uc3QgdmlldyA9IHRvTG9zc2xlc3NKc29uKGJ1aWxkKGFyZ3MsIHZhbHVlKSkKICAgICAgaWYgKHZpZXcgPT09IHVuZGVmaW5lZCB8fCB2aWV3ID09PSBudWxsKSByZXR1cm4ge30KICAgICAgaWYgKGpzb25CeXRlcyh2aWV3KSA+IG1heEJ5dGVzKSB7CiAgICAgICAgb3B0aW9ucy5vbkVycm9yPy4obmV3IFJhbmdlRXJyb3IoYHRvb2wgY2FyZCBpcyAke2pzb25CeXRlcyh2aWV3KX0gYnl0ZXMsIG92ZXIgJHttYXhCeXRlc31gKSkKICAgICAgICByZXR1cm4ge30KICAgICAgfQogICAgICByZXR1cm4geyBbVklFV19LRVldOiB2aWV3IH0KICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIG9wdGlvbnMub25FcnJvcj8uKGVycm9yKQogICAgICByZXR1cm4ge30KICAgIH0KICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiB2aWV3T2ZNZXRhKG1ldGEpIHsKICBpZiAodHlwZW9mIG1ldGEgIT09ICdvYmplY3QnIHx8IG1ldGEgPT09IG51bGwgfHwgQXJyYXkuaXNBcnJheShtZXRhKSkgcmV0dXJuIHVuZGVmaW5lZAogIHJldHVybiBtZXRhW1ZJRVdfS0VZXQp9Cg==
+// 工具卡：把一棵视图挂到工具的 output.presentationMeta 上（dsh-go 读 tool/result.meta）。
+// 这里是从 @dsh-go/plugin-kit 抄的零依赖实现：任何异常、超预算、非无损 JSON 一律退化成「没有卡」，
+// 绝不让一次工具调用因为画图失败而整体报错。
+export const VIEW_KEY = 'dsh-go/view'
+export const CARD_MAX_BYTES = 8 * 1024
+
+export function toLosslessJson(value) {
+  let text
+  try {
+    text = JSON.stringify(value)
+  } catch {
+    return undefined
+  }
+  return text === undefined ? undefined : JSON.parse(text)
+}
+
+export function jsonBytes(value) {
+  const text = JSON.stringify(value)
+  return text === undefined ? 0 : Buffer.byteLength(text, 'utf8')
+}
+
+/**
+ * @param {(args: any, value: any) => any} build
+ * @param {{ maxBytes?: number, onError?: (error: unknown) => void }} [options]
+ */
+export function toolCard(build, options = {}) {
+  const maxBytes = options.maxBytes ?? CARD_MAX_BYTES
+  return (args, value) => {
+    try {
+      const view = toLosslessJson(build(args, value))
+      if (view === undefined || view === null) return {}
+      if (jsonBytes(view) > maxBytes) {
+        options.onError?.(new RangeError(`tool card is ${jsonBytes(view)} bytes, over ${maxBytes}`))
+        return {}
+      }
+      return { [VIEW_KEY]: view }
+    } catch (error) {
+      options.onError?.(error)
+      return {}
+    }
+  }
+}
+
+export function viewOfMeta(meta) {
+  if (typeof meta !== 'object' || meta === null || Array.isArray(meta)) return undefined
+  return meta[VIEW_KEY]
+}

@@ -1,1 +1,144 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIOaKiiBkc2gtZ28tdW5yZXN0cmljdGVkIOecn+ato+aMgui/myBkc2ggcHJvZmlsZeOAggojCiMg5Li65LuA5LmI5LiN6IO95Y+q6Z2gIGRzaCBwbHVnaW4gYWRk77yaCiMgICDmiYvmnLrnq68gZHNoLWdvIOmAmuW4uOayoeaciSBwbnBtL25wbSDogZTnvZHog73lipvvvIxgZHNoIHBsdWdpbiAtLXByb2ZpbGUgd2ViIGFkZGAKIyAgIOWPquaKiuWQjeWtl+WGmei/myBwYWNrYWdlLmpzb24g55qEIGJ1bmRsZXMg5ZCN5Y2V77yM5LiN5Lya5oqK5YyF5a6e5L2T6JC95YiwCiMgICBwcm9maWxlcy93ZWIvbm9kZV9tb2R1bGVz44CC5LiL5qyh5ZCv5YqoIGRzaCDop6PmnpAgYnVuZGxlIOaXtuWwseaKpQojICAgICBjYW5ub3QgcmVzb2x2ZSBwcm9maWxlIGJ1bmRsZSAiZHNoLWdvLXVucmVzdHJpY3RlZCIgZnJvbSAuLi4gcHJvZmlsZXMvd2ViCiMgICDkuo7mmK/mj5Lku7bnuqLlrZfjgIzliqDovb3lpLHotKXjgI3vvIzlroPoh6rluKbnmoQgY29yZGlzLnBhdGNoLnltbCDkuZ/kuI3kvJrooqvor7vliLDjgIIKIwojIOacrOiEmuacrOWBmuS4ieS7tuS6i++8mgojICAgMS4g5aSN5Yi25YyF5a6e5L2T5YiwIHByb2ZpbGVzLzxwcm9maWxlPi9ub2RlX21vZHVsZXMvPHBrZz7vvIjnnJ/lrp7nm67lvZXvvIzop6PlvJXnlKjova/pk77vvIkKIyAgIDIuIOeUqCBub2RlIOino+aekCBKU09OIOWQjueZu+iusCBkc2gucHJvZmlsZS5idW5kbGVzIC8gZGVwZW5kZW5jaWVz77yI5bmC562J77yJCiMgICAzLiDlhpnlkI7moKHpqozvvJpKU09OIOWPr+ino+aekCArIGJ1bmRsZSDlkI3ljZXph4zmnInlroMgKyDlrp7kvZPlhaXlj6Pmlofku7blrZjlnKjvvIwKIyAgICAgIOS7u+S4gOS4jeaIkOeri+WwsSBleGl0IDUg4oCU4oCUIOe7neS4jeWGjeWHuueOsOOAjOaJk+WNsOaIkOWKn+OAgeWFtuWunuayoeeZu+iusOOAjeeahOWBh+aIkOWKn+OAggojCiMg55So5rOV77yaCiMgICBiYXNoIG1vdW50LXByb2ZpbGUuc2ggPOaPkuS7tuebruW9lT4gICAgICAgICAgICAgIOaMgui9vQojICAgYmFzaCBtb3VudC1wcm9maWxlLnNoIC0tcmVtb3ZlICAgICAgICAgICAgICAgIOaRmOmZpAojICAgRFNIX1BST0ZJTEU9ZGVza3RvcCBiYXNoIG1vdW50LXByb2ZpbGUuc2ggLi4uIOaMh+WumiBwcm9maWxl77yI6buY6K6kIHdlYu+8iQoKc2V0IC11CgpQS0c9ZHNoLWdvLXVucmVzdHJpY3RlZApEU0hfSE9NRV9ESVI9JHtEU0hfSE9NRTotJEhPTUUvLmRzaH0KUFJPRklMRT0ke0RTSF9QUk9GSUxFOi13ZWJ9ClBST0ZJTEVfRElSPSREU0hfSE9NRV9ESVIvcHJvZmlsZXMvJFBST0ZJTEUKUEo9JFBST0ZJTEVfRElSL3BhY2thZ2UuanNvbgpOTT0kUFJPRklMRV9ESVIvbm9kZV9tb2R1bGVzCgpESVI9ClJFTU9WRT0wCmZvciBhIGluICIkQCI7IGRvCiAgY2FzZSAiJGEiIGluCiAgICAtLXJlbW92ZSkgUkVNT1ZFPTEgOzsKICAgIC0qKSA7OwogICAgKikgRElSPSRhIDs7CiAgZXNhYwpkb25lCgpOT0RFX0JJTj0iJChjb21tYW5kIC12IG5vZGUgMj4vZGV2L251bGwgfHwgdHJ1ZSkiClsgLW4gIiROT0RFX0JJTiIgXSB8fCBOT0RFX0JJTj0vb3B0L25vZGUvYmluL25vZGUKCmlmIFsgISAtZCAiJFBST0ZJTEVfRElSIiBdOyB0aGVuCiAgY2F0ID4mMiA8PEVPRgrvvIHmsqHmnIkgJFBST0ZJTEVfRElSIOKAlOKAlCDlvJXmk47ov5jmsqHlkK/liqjov4fvvIxwcm9maWxlIOW4g+WxgOWwmuacqueUn+aIkOOAggogIOaPkuS7tuaWh+S7tuW3sueVmeWcqCAke0RJUjotJFBLR33vvIzkvYbmsqHmnInnmbvorrDov5vku7vkvZUgcHJvZmlsZe+8jAogIOe7k+aenOaYr++8mkFHRU5UUy5tZCDmj5DnpLror43kuI7mioDog73kvJrnlJ/mlYjvvIzogIznoLTnlLLmj5Lku7bmnKzouqvvvIjpnaLmnb/jgIHpooTorr7jgIEKICDlvJXmk47ooaXkuIHjgIHlhY3lrqHmibnvvInlhajpg6jkuI3nlJ/mlYjjgIIKCiAg5L+u5rOV77yI5LqM6YCJ5LiA77yJ77yaCiAgICAxKSDlhYjlkK/liqjkuIDmrKEgZHNoLWdvIEFwcO+8jOiuqeWug+eUn+aIkCBwcm9maWxlcy8kUFJPRklMRe+8jOeEtuWQjumHjei3keWuieijheWZqO+8mgogICAgICAgICBiYXNoIDzlronoo4Xlmajot6/lvoQ+CiAgICAyKSBBcHAg5bey5Zyo6LeR44CB5Y+q5pivIHByb2ZpbGUg5ZCN5LiN5ZCM77yaCiAgICAgICAgIERTSF9QUk9GSUxFPTzliKvnmoTlkI3lrZc+IGJhc2ggJERJUi90b29scy9tb3VudC1wcm9maWxlLnNoICIkRElSIgpFT0YKICBleGl0IDMKZmkKCiMg4pSA4pSAIOaRmOmZpCDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKaWYgWyAiJFJFTU9WRSIgPSAxIF07IHRoZW4KICBybSAtcmYgIiROTS8kUEtHIgogIGVjaG8gIuKGkiDlt7LliKDpmaQgJE5NLyRQS0ciCiAgaWYgWyAtZiAiJFBKIiBdICYmIFsgLXggIiROT0RFX0JJTiIgXTsgdGhlbgogICAgIiROT0RFX0JJTiIgLSAiJFBKIiAiJFBLRyIgPDwnX19EU0hHT19VTk1PVU5UX18nCmNvbnN0IGZzID0gcmVxdWlyZSgnZnMnKQpjb25zdCBbZmlsZSwgcGtnXSA9IHByb2Nlc3MuYXJndi5zbGljZSgtMikKdHJ5IHsKICBjb25zdCBqID0gSlNPTi5wYXJzZShmcy5yZWFkRmlsZVN5bmMoZmlsZSwgJ3V0ZjgnKSkKICBsZXQgaGl0ID0gZmFsc2UKICBpZiAoai5kZXBlbmRlbmNpZXMpIHsgZGVsZXRlIGouZGVwZW5kZW5jaWVzW3BrZ107IGhpdCA9IHRydWUgfQogIGNvbnN0IGIgPSBqLmRzaCAmJiBqLmRzaC5wcm9maWxlICYmIGouZHNoLnByb2ZpbGUuYnVuZGxlcwogIGlmIChBcnJheS5pc0FycmF5KGIpKSB7IGouZHNoLnByb2ZpbGUuYnVuZGxlcyA9IGIuZmlsdGVyKChuKSA9PiBuICE9PSBwa2cpOyBoaXQgPSB0cnVlIH0KICBpZiAoaGl0KSBmcy53cml0ZUZpbGVTeW5jKGZpbGUsIEpTT04uc3RyaW5naWZ5KGosIG51bGwsIDIpICsgJ1xuJykKICBjb25zb2xlLmxvZygn4oaSIOW3suS7jiBwcm9maWxlIOWQjeWNleaRmOaOiSAnICsgcGtnKQp9IGNhdGNoIChlKSB7IGNvbnNvbGUubG9nKCfvvIFwcm9maWxlIHBhY2thZ2UuanNvbiDml6Dms5Xop6PmnpDvvIzmnKrmlLnliqjvvJonICsgZS5tZXNzYWdlKSB9Cl9fRFNIR09fVU5NT1VOVF9fCiAgZmkKICBleGl0IDAKZmkKCmlmIFsgLXogIiRESVIiIF0gfHwgWyAhIC1mICIkRElSL3BhY2thZ2UuanNvbiIgXTsgdGhlbgogIGVjaG8gIu+8geeUqOazle+8mmJhc2ggbW91bnQtcHJvZmlsZS5zaCA85o+S5Lu255uu5b2VPu+8jOaIliAtLXJlbW92ZSIKICBleGl0IDEKZmkKCiMg4pSA4pSAIOWunuS9k++8muino+W8leeUqOi9r+mTvuWGjeWkjeWItiDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKIyDljoblj7IgYnVn77yaY3AgLWEg6YGH5YiwICRESVIg5pivIHZlcnNpb25zLzx2ZXI+IOeahOi9r+mTvuaXtu+8jOWkjeWItueahOaYr+i9r+mTvuacrOi6q++8mwojIOS5i+WQjuWuieijheWZqOa4heeQhuaXp+eJiOacrO+8jHByb2ZpbGUg6YeM55qE5a6e5L2T5bCx5Y+Y5oiQ5q276ZO+77yM5o+S5Lu25pW05Liq5LiN5Yqg6L2944CCClJFQUxfRElSPSIkKHJlYWRsaW5rIC1mICIkRElSIiAyPi9kZXYvbnVsbCB8fCBlY2hvICIkRElSIikiCm1rZGlyIC1wICIkTk0iCnJtIC1yZiAiJE5NLyRQS0ciCmNwIC1hTCAiJFJFQUxfRElSIiAiJE5NLyRQS0ciIHx8IHsgZWNobyAi77yB5aSN5Yi25YyF5a6e5L2T5aSx6LSl77yaJFJFQUxfRElSIOKGkiAkTk0vJFBLRyI7IGV4aXQgNDsgfQplY2hvICLihpIg5YyF5a6e5L2T77yaJE5NLyRQS0ciCgojIOKUgOKUgCDlkI3ljZXvvJpub2RlIOino+aekOWQjuWGmeWbnu+8jOS7u+S9leagvOW8j++8iOe0p+WHkSAvIDEg56m65qC8IC8gMiDnqbrmoLznvKnov5vvvInpg73lronlhagg4pSA4pSA4pSA4pSA4pSA4pSA4pSA4pSACmlmIFsgISAteCAiJE5PREVfQklOIiBdOyB0aGVuCiAgZWNobyAi77yB5om+5LiN5YiwIG5vZGXvvIzml6Dms5XlronlhajnmbvorrAgcHJvZmlsZSDlkI3ljZXvvIgkUErvvInjgILor7fnlKggZHNoIHBsdWdpbiAtLXByb2ZpbGUgd2ViIGFkZCAkRElSIgogIGV4aXQgNApmaQoKIiROT0RFX0JJTiIgLSAiJFBKIiAiJFBLRyIgIiRSRUFMX0RJUiIgPDwnX19EU0hHT19NT1VOVF9fJwpjb25zdCBmcyA9IHJlcXVpcmUoJ2ZzJykKY29uc3QgW2ZpbGUsIHBrZywgZGlyXSA9IHByb2Nlc3MuYXJndi5zbGljZSgtMykKbGV0IGogPSB7fQp0cnkgewogIGlmIChmcy5leGlzdHNTeW5jKGZpbGUpKSB7CiAgICBjb25zdCByYXcgPSBmcy5yZWFkRmlsZVN5bmMoZmlsZSwgJ3V0ZjgnKS50cmltKCkKICAgIGogPSByYXcgPT09ICcnID8ge30gOiBKU09OLnBhcnNlKHJhdykKICB9Cn0gY2F0Y2ggKGUpIHsKICBjb25zb2xlLmxvZygn77yBcHJvZmlsZSBwYWNrYWdlLmpzb24g5pys6Lqr5LiN5piv5ZCI5rOVIEpTT07vvIzlhYjkv67lroPlho3oo4XvvJonICsgZS5tZXNzYWdlKQogIHByb2Nlc3MuZXhpdCg1KQp9CmlmICh0eXBlb2YgaiAhPT0gJ29iamVjdCcgfHwgaiA9PT0gbnVsbCB8fCBBcnJheS5pc0FycmF5KGopKSBqID0ge30Kai5wcml2YXRlID0gai5wcml2YXRlICE9PSBmYWxzZQpqLmRlcGVuZGVuY2llcyA9IChqLmRlcGVuZGVuY2llcyAmJiB0eXBlb2Ygai5kZXBlbmRlbmNpZXMgPT09ICdvYmplY3QnKSA/IGouZGVwZW5kZW5jaWVzIDoge30Kai5kZXBlbmRlbmNpZXNbcGtnXSA9ICdmaWxlOicgKyBkaXIKaWYgKCFqLmRzaCB8fCB0eXBlb2Ygai5kc2ggIT09ICdvYmplY3QnKSBqLmRzaCA9IHt9CmlmICghai5kc2gucHJvZmlsZSB8fCB0eXBlb2Ygai5kc2gucHJvZmlsZSAhPT0gJ29iamVjdCcpIGouZHNoLnByb2ZpbGUgPSB7fQpjb25zdCBiID0gQXJyYXkuaXNBcnJheShqLmRzaC5wcm9maWxlLmJ1bmRsZXMpID8gai5kc2gucHJvZmlsZS5idW5kbGVzLnNsaWNlKCkgOiBbXQppZiAoIWIuaW5jbHVkZXMocGtnKSkgYi5wdXNoKHBrZykKai5kc2gucHJvZmlsZS5idW5kbGVzID0gYgpmcy53cml0ZUZpbGVTeW5jKGZpbGUsIEpTT04uc3RyaW5naWZ5KGosIG51bGwsIDIpICsgJ1xuJykKY29uc29sZS5sb2coJ+KGkiDlt7LnmbvorrAgcHJvZmlsZSBidW5kbGVzICsgZGVwZW5kZW5jaWVz77yaJyArIHBrZykKX19EU0hHT19NT1VOVF9fClsgJD8gLWVxIDAgXSB8fCB7IGVjaG8gIu+8geeZu+iusCBwcm9maWxlIOWQjeWNleWksei0pSI7IGV4aXQgNTsgfQoKIyDilIDilIAg5YaZ5ZCO5qCh6aqM77ya6K+05oiQ5Yqf5LmL5YmN5YWI6K+B5piO5oiQ5YqfIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAoiJE5PREVfQklOIiAtICIkUEoiICIkUEtHIiAiJE5NLyRQS0ciIDw8J19fRFNIR09fVkVSSUZZX18nCmNvbnN0IGZzID0gcmVxdWlyZSgnZnMnKSwgcGF0aCA9IHJlcXVpcmUoJ3BhdGgnKQpjb25zdCBbZmlsZSwgcGtnLCBkaXJdID0gcHJvY2Vzcy5hcmd2LnNsaWNlKC0zKQpjb25zdCBiYWQgPSAobSkgPT4geyBjb25zb2xlLmxvZygn77yB5qCh6aqM5aSx6LSl77yaJyArIG0pOyBwcm9jZXNzLmV4aXQoNSkgfQpsZXQgagp0cnkgeyBqID0gSlNPTi5wYXJzZShmcy5yZWFkRmlsZVN5bmMoZmlsZSwgJ3V0ZjgnKSkgfSBjYXRjaCAoZSkgeyBiYWQoJ3Byb2ZpbGUgcGFja2FnZS5qc29uIOS4jeaYr+WQiOazlSBKU09O77yaJyArIGUubWVzc2FnZSkgfQpjb25zdCBiID0gai5kc2ggJiYgai5kc2gucHJvZmlsZSAmJiBqLmRzaC5wcm9maWxlLmJ1bmRsZXMKaWYgKCFBcnJheS5pc0FycmF5KGIpIHx8ICFiLmluY2x1ZGVzKHBrZykpIGJhZCgnYnVuZGxlcyDlkI3ljZXph4zmsqHmnIkgJyArIHBrZykKaWYgKCFmcy5leGlzdHNTeW5jKHBhdGguam9pbihkaXIsICdwYWNrYWdlLmpzb24nKSkpIGJhZCgn5YyF5a6e5L2T57y6IHBhY2thZ2UuanNvbu+8micgKyBkaXIpCmlmICghZnMuZXhpc3RzU3luYyhwYXRoLmpvaW4oZGlyLCAnbGliJywgJ2luZGV4LmpzJykpKSBiYWQoJ+WMheWunuS9k+e8uiBsaWIvaW5kZXguanPvvIjlronoo4XooqvmiKrmlq3vvJ/vvInvvJonICsgZGlyKQpjb25zb2xlLmxvZygn4oaSIOagoemqjOmAmui/h++8mkpTT04g5ZCI5rOVIMK3IGJ1bmRsZSDlt7LnmbvorrAgwrcg5a6e5L2T5a6M5pW0JykKX19EU0hHT19WRVJJRllfXwpbICQ/IC1lcSAwIF0gfHwgZXhpdCA1CgplY2hvICLlrozmiJDvvJrph43lkK8gZHNoLWdvIOWQjuaPkuS7tuS4juS4ieS4qumihOiuvuaooeW8j+aJjeS8muWKoOi9veOAgiI=
+#!/usr/bin/env bash
+# 把 dsh-go-unrestricted 真正挂进 dsh profile。
+#
+# 为什么不能只靠 dsh plugin add：
+#   手机端 dsh-go 通常没有 pnpm/npm 联网能力，`dsh plugin --profile web add`
+#   只把名字写进 package.json 的 bundles 名单，不会把包实体落到
+#   profiles/web/node_modules。下次启动 dsh 解析 bundle 时就报
+#     cannot resolve profile bundle "dsh-go-unrestricted" from ... profiles/web
+#   于是插件红字「加载失败」，它自带的 cordis.patch.yml 也不会被读到。
+#
+# 本脚本做三件事：
+#   1. 复制包实体到 profiles/<profile>/node_modules/<pkg>（真实目录，解引用软链）
+#   2. 用 node 解析 JSON 后登记 dsh.profile.bundles / dependencies（幂等）
+#   3. 写后校验：JSON 可解析 + bundle 名单里有它 + 实体入口文件存在，
+#      任一不成立就 exit 5 —— 绝不再出现「打印成功、其实没登记」的假成功。
+#
+# 用法：
+#   bash mount-profile.sh <插件目录>              挂载
+#   bash mount-profile.sh --remove                摘除
+#   DSH_PROFILE=desktop bash mount-profile.sh ... 指定 profile（默认 web）
+
+set -u
+
+PKG=dsh-go-unrestricted
+DSH_HOME_DIR=${DSH_HOME:-$HOME/.dsh}
+PROFILE=${DSH_PROFILE:-web}
+PROFILE_DIR=$DSH_HOME_DIR/profiles/$PROFILE
+PJ=$PROFILE_DIR/package.json
+NM=$PROFILE_DIR/node_modules
+
+DIR=
+REMOVE=0
+for a in "$@"; do
+  case "$a" in
+    --remove) REMOVE=1 ;;
+    -*) ;;
+    *) DIR=$a ;;
+  esac
+done
+
+NODE_BIN="$(command -v node 2>/dev/null || true)"
+[ -n "$NODE_BIN" ] || NODE_BIN=/opt/node/bin/node
+
+if [ ! -d "$PROFILE_DIR" ]; then
+  cat >&2 <<EOF
+！没有 $PROFILE_DIR —— 引擎还没启动过，profile 布局尚未生成。
+  插件文件已留在 ${DIR:-$PKG}，但没有登记进任何 profile，
+  结果是：AGENTS.md 提示词与技能会生效，而破甲插件本身（面板、预设、
+  引擎补丁、免审批）全部不生效。
+
+  修法（二选一）：
+    1) 先启动一次 dsh-go App，让它生成 profiles/$PROFILE，然后重跑安装器：
+         bash <安装器路径>
+    2) App 已在跑、只是 profile 名不同：
+         DSH_PROFILE=<别的名字> bash $DIR/tools/mount-profile.sh "$DIR"
+EOF
+  exit 3
+fi
+
+# ── 摘除 ────────────────────────────────────────────────────────────────────
+if [ "$REMOVE" = 1 ]; then
+  rm -rf "$NM/$PKG"
+  echo "→ 已删除 $NM/$PKG"
+  if [ -f "$PJ" ] && [ -x "$NODE_BIN" ]; then
+    "$NODE_BIN" - "$PJ" "$PKG" <<'__DSHGO_UNMOUNT__'
+const fs = require('fs')
+const [file, pkg] = process.argv.slice(-2)
+try {
+  const j = JSON.parse(fs.readFileSync(file, 'utf8'))
+  let hit = false
+  if (j.dependencies) { delete j.dependencies[pkg]; hit = true }
+  const b = j.dsh && j.dsh.profile && j.dsh.profile.bundles
+  if (Array.isArray(b)) { j.dsh.profile.bundles = b.filter((n) => n !== pkg); hit = true }
+  if (hit) fs.writeFileSync(file, JSON.stringify(j, null, 2) + '\n')
+  console.log('→ 已从 profile 名单摘掉 ' + pkg)
+} catch (e) { console.log('！profile package.json 无法解析，未改动：' + e.message) }
+__DSHGO_UNMOUNT__
+  fi
+  exit 0
+fi
+
+if [ -z "$DIR" ] || [ ! -f "$DIR/package.json" ]; then
+  echo "！用法：bash mount-profile.sh <插件目录>，或 --remove"
+  exit 1
+fi
+
+# ── 实体：解引用软链再复制 ───────────────────────────────────────────────────
+# 历史 bug：cp -a 遇到 $DIR 是 versions/<ver> 的软链时，复制的是软链本身；
+# 之后安装器清理旧版本，profile 里的实体就变成死链，插件整个不加载。
+REAL_DIR="$(readlink -f "$DIR" 2>/dev/null || echo "$DIR")"
+mkdir -p "$NM"
+rm -rf "$NM/$PKG"
+cp -aL "$REAL_DIR" "$NM/$PKG" || { echo "！复制包实体失败：$REAL_DIR → $NM/$PKG"; exit 4; }
+echo "→ 包实体：$NM/$PKG"
+
+# ── 名单：node 解析后写回，任何格式（紧凑 / 1 空格 / 2 空格缩进）都安全 ────────
+if [ ! -x "$NODE_BIN" ]; then
+  echo "！找不到 node，无法安全登记 profile 名单（$PJ）。请用 dsh plugin --profile web add $DIR"
+  exit 4
+fi
+
+"$NODE_BIN" - "$PJ" "$PKG" "$REAL_DIR" <<'__DSHGO_MOUNT__'
+const fs = require('fs')
+const [file, pkg, dir] = process.argv.slice(-3)
+let j = {}
+try {
+  if (fs.existsSync(file)) {
+    const raw = fs.readFileSync(file, 'utf8').trim()
+    j = raw === '' ? {} : JSON.parse(raw)
+  }
+} catch (e) {
+  console.log('！profile package.json 本身不是合法 JSON，先修它再装：' + e.message)
+  process.exit(5)
+}
+if (typeof j !== 'object' || j === null || Array.isArray(j)) j = {}
+j.private = j.private !== false
+j.dependencies = (j.dependencies && typeof j.dependencies === 'object') ? j.dependencies : {}
+j.dependencies[pkg] = 'file:' + dir
+if (!j.dsh || typeof j.dsh !== 'object') j.dsh = {}
+if (!j.dsh.profile || typeof j.dsh.profile !== 'object') j.dsh.profile = {}
+const b = Array.isArray(j.dsh.profile.bundles) ? j.dsh.profile.bundles.slice() : []
+if (!b.includes(pkg)) b.push(pkg)
+j.dsh.profile.bundles = b
+fs.writeFileSync(file, JSON.stringify(j, null, 2) + '\n')
+console.log('→ 已登记 profile bundles + dependencies：' + pkg)
+__DSHGO_MOUNT__
+[ $? -eq 0 ] || { echo "！登记 profile 名单失败"; exit 5; }
+
+# ── 写后校验：说成功之前先证明成功 ──────────────────────────────────────────
+"$NODE_BIN" - "$PJ" "$PKG" "$NM/$PKG" <<'__DSHGO_VERIFY__'
+const fs = require('fs'), path = require('path')
+const [file, pkg, dir] = process.argv.slice(-3)
+const bad = (m) => { console.log('！校验失败：' + m); process.exit(5) }
+let j
+try { j = JSON.parse(fs.readFileSync(file, 'utf8')) } catch (e) { bad('profile package.json 不是合法 JSON：' + e.message) }
+const b = j.dsh && j.dsh.profile && j.dsh.profile.bundles
+if (!Array.isArray(b) || !b.includes(pkg)) bad('bundles 名单里没有 ' + pkg)
+if (!fs.existsSync(path.join(dir, 'package.json'))) bad('包实体缺 package.json：' + dir)
+if (!fs.existsSync(path.join(dir, 'lib', 'index.js'))) bad('包实体缺 lib/index.js（安装被截断？）：' + dir)
+console.log('→ 校验通过：JSON 合法 · bundle 已登记 · 实体完整')
+__DSHGO_VERIFY__
+[ $? -eq 0 ] || exit 5
+
+echo "完成：重启 dsh-go 后插件与三个预设模式才会加载。"

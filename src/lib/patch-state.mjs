@@ -1,1 +1,37 @@
-Ly8gU2hhcmVkIGJ5IGRpYWdub3N0aWMgYmFja2VuZHMgYW5kIHRoZSBicm93c2VyIGJ1bmRsZS4gTm8gZmlsZXN5c3RlbSBvciBob3N0IGltcG9ydHMuCmV4cG9ydCBmdW5jdGlvbiBwYXRjaE5vdEFwcGxpY2FibGUocGF0Y2gsIHN0YXR1cykgewogIHJldHVybiBzdGF0dXMgPT09ICJuYSIgfHwgc3RhdHVzID09PSAib2ZmIiB8fCBzdGF0dXMgPT09ICJkaXNhYmxlZCIgfHwKICAgIChzdGF0dXMgPT09ICJub3RfbmVlZGVkIiAmJiBwYXRjaD8uaWQgPT09IDc2KSB8fAogICAgKHN0YXR1cyA9PT0gIm1pc3NpbmdfZmlsZSIgJiYgcGF0Y2g/Lm9wdGlvbmFsID09PSB0cnVlKSB8fAogICAgKHN0YXR1cyA9PT0gInNraXBwZWQiICYmIHBhdGNoPy5zZXR0bGVXaGVuQWJzZW50ID09PSB0cnVlKTsKfQoKZXhwb3J0IGZ1bmN0aW9uIHBhdGNoU3RhdGVDYXRlZ29yeShwYXRjaCwgc3RhdHVzKSB7CiAgaWYgKHBhdGNoTm90QXBwbGljYWJsZShwYXRjaCwgc3RhdHVzKSkgcmV0dXJuICJpbmFjdGl2ZSI7CiAgaWYgKHN0YXR1cyA9PT0gImFwcGxpZWQiIHx8IHN0YXR1cyA9PT0gImFscmVhZHkiKSByZXR1cm4gImFwcGxpZWQiOwogIGlmIChzdGF0dXMgPT09ICJwZW5kaW5nIikgcmV0dXJuICJwZW5kaW5nIjsKICBpZiAoIXN0YXR1cyB8fCBbInVua25vd24iLCAidW5yZWFkYWJsZSIsICJ1bmxvY2F0ZWQiXS5pbmNsdWRlcyhzdGF0dXMpKSByZXR1cm4gInVua25vd24iOwogIHJldHVybiAiYnJva2VuIjsKfQoKLy8gdG90YWwgY291bnRzIGFwcGxpY2FibGUgcGF0Y2hlczsgYWxsIGFsc28gaW5jbHVkZXMgZXhwbGljaXQgaW5hY3RpdmUgZW50cmllcy4KZXhwb3J0IGZ1bmN0aW9uIHN1bW1hcml6ZVBhdGNoUm93cyhyb3dzKSB7CiAgY29uc3Qgb3V0ID0gewogICAgYWxsOiAwLCB0b3RhbDogMCwgYXBwbGllZDogMCwgcGVuZGluZzogMCwgYnJva2VuOiAwLCB1bmtub3duOiAwLAogICAgbm90X2FwcGxpY2FibGU6IDAsIHBhcnRpYWw6IDAsIG1pc3NpbmdfZmlsZTogMCwgc2tpcHBlZDogMCwKICAgIG5hOiAwLCBvZmY6IDAsIGRpc2FibGVkOiAwLCB1bm1hdGNoZWQ6IDAsIGRyaWZ0ZWQ6IDAsCiAgfTsKICBmb3IgKGNvbnN0IHJvdyBvZiByb3dzIHx8IFtdKSB7CiAgICBjb25zdCBzdGF0dXMgPSByb3cuc3RhdHVzID8/IHJvdy5zdDsKICAgIGNvbnN0IGNhdGVnb3J5ID0gcGF0Y2hTdGF0ZUNhdGVnb3J5KHJvdywgc3RhdHVzKTsKICAgIG91dC5hbGwrKzsKICAgIGlmIChbInBhcnRpYWwiLCAibWlzc2luZ19maWxlIiwgInNraXBwZWQiLCAibmEiLCAib2ZmIiwgImRpc2FibGVkIiwgInVubWF0Y2hlZCIsICJkcmlmdGVkIl0uaW5jbHVkZXMoc3RhdHVzKSkKICAgICAgb3V0W3N0YXR1c10rKzsKICAgIGlmIChjYXRlZ29yeSA9PT0gImluYWN0aXZlIikgb3V0Lm5vdF9hcHBsaWNhYmxlKys7CiAgICBlbHNlIHsKICAgICAgb3V0LnRvdGFsKys7CiAgICAgIG91dFtjYXRlZ29yeV0rKzsKICAgIH0KICB9CiAgcmV0dXJuIG91dDsKfQ==
+// Shared by diagnostic backends and the browser bundle. No filesystem or host imports.
+export function patchNotApplicable(patch, status) {
+  return status === "na" || status === "off" || status === "disabled" ||
+    (status === "not_needed" && patch?.id === 76) ||
+    (status === "missing_file" && patch?.optional === true) ||
+    (status === "skipped" && patch?.settleWhenAbsent === true);
+}
+
+export function patchStateCategory(patch, status) {
+  if (patchNotApplicable(patch, status)) return "inactive";
+  if (status === "applied" || status === "already") return "applied";
+  if (status === "pending") return "pending";
+  if (!status || ["unknown", "unreadable", "unlocated"].includes(status)) return "unknown";
+  return "broken";
+}
+
+// total counts applicable patches; all also includes explicit inactive entries.
+export function summarizePatchRows(rows) {
+  const out = {
+    all: 0, total: 0, applied: 0, pending: 0, broken: 0, unknown: 0,
+    not_applicable: 0, partial: 0, missing_file: 0, skipped: 0,
+    na: 0, off: 0, disabled: 0, unmatched: 0, drifted: 0,
+  };
+  for (const row of rows || []) {
+    const status = row.status ?? row.st;
+    const category = patchStateCategory(row, status);
+    out.all++;
+    if (["partial", "missing_file", "skipped", "na", "off", "disabled", "unmatched", "drifted"].includes(status))
+      out[status]++;
+    if (category === "inactive") out.not_applicable++;
+    else {
+      out.total++;
+      out[category]++;
+    }
+  }
+  return out;
+}

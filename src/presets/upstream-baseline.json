@@ -1,1 +1,26 @@
-ewogICJzb3VyY2UiOiAiZHNoLXB1cmdlLWNvbW11bml0eUAxLjcuMTQiLAogICJwdXJnZWQiOiB0cnVlLAogICJmaWxlcyI6IHsKICAgICJ1bnJlc3RyaWN0ZWQvcHJlc2V0LnltbCI6IHsKICAgICAgImJ5dGVzIjogMjUyLAogICAgICAic2hhMjU2IjogIjI0YmViMzI0MDg2YTEwNzQxNGJkMzc1YThhMjhkZjMyYjQ5YmVhZjU1NDQxODk1Yjg3ZjU2NDgwYTUyNjJjM2IiCiAgICB9LAogICAgInVucmVzdHJpY3RlZC9hZ2VudC5jb3JkaXMueW1sIjogewogICAgICAiYnl0ZXMiOiAxNTE5MCwKICAgICAgInNoYTI1NiI6ICIyNGExZDFkNzQ0MWMyOWIzNDViYWJiYmQ2MGJjZTY3ZjU5Zjc2NGJmYTZiNWRkZWZkNjUyN2Y4NjYwZTZlNmI2IgogICAgfSwKICAgICJyZWR0ZWFtL3ByZXNldC55bWwiOiB7CiAgICAgICJieXRlcyI6IDMxNiwKICAgICAgInNoYTI1NiI6ICJmMjU0MGUyMGRlOWFiMTUyYjQ3NWI2ZGEwN2JiZDNkMGRiZjQ3Y2IwMzIyMTEwN2M2YzUzYjYwMTMxYWRhMTg3IgogICAgfSwKICAgICJyZWR0ZWFtL2FnZW50LmNvcmRpcy55bWwiOiB7CiAgICAgICJieXRlcyI6IDI3MzAwLAogICAgICAic2hhMjU2IjogIjZlZjg0ZTZlYTc2YWZhYWRkNTcyYjRjYjc2YjlkNTVjOWIyZjc0MjhiOThiZThjNmIwYWFhYzBlMTZkYTI4MjUiCiAgICB9LAogICAgInJlZHRlYW0vYW5jaG9yLWdhdGUubWpzIjogewogICAgICAiYnl0ZXMiOiA3Nzg3LAogICAgICAic2hhMjU2IjogIjBjOTlhMGRhZmMwNzJhNjQxNzlmOWU5ODk4YWVkZTU0NmRiYjZlNzAxYzJiNDUzYjQxNjRhMjRmMDVmZTRkMTYiCiAgICB9CiAgfQp9
+{
+  "source": "dsh-purge-community@1.7.14",
+  "purged": true,
+  "files": {
+    "unrestricted/preset.yml": {
+      "bytes": 252,
+      "sha256": "24beb324086a107414bd375a8a28df32b49beaf55441895b87f56480a5262c3b"
+    },
+    "unrestricted/agent.cordis.yml": {
+      "bytes": 15190,
+      "sha256": "24a1d1d7441c29b345babbbd60bce67f59f764bfa6b5ddefd6527f8660e6e6b6"
+    },
+    "redteam/preset.yml": {
+      "bytes": 316,
+      "sha256": "f2540e20de9ab152b475b6da07bbd3d0dbf47cb03221107c6c53b60131ada187"
+    },
+    "redteam/agent.cordis.yml": {
+      "bytes": 27300,
+      "sha256": "6ef84e6ea76afaadd572b4cb76b9d55c9b2f7428b98be8c6b0aaac0e16da2825"
+    },
+    "redteam/anchor-gate.mjs": {
+      "bytes": 7787,
+      "sha256": "0c99a0dafc072a64179f9e9898aede546dbb6e701c2b453b4164a24f05fe4d16"
+    }
+  }
+}

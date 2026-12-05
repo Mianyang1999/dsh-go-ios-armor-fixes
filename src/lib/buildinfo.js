@@ -1,1 +1,52 @@
-LyoqCiAqIOaehOW7uuaMh+e6ueS4juagkeS4gOiHtOaAp+OAggogKgogKiDlronoo4XlmajkvJrlnKjmj5Lku7bmoLnlhpnkuIDku70gQlVJTERJTkZPLmpzb27vvIjniYjmnKwgLyDmnoTlu7rml7bpl7QgLyBpbnN0YWxsLnNoIOeahCBzaGEyNTbvvInvvJsKICog5byV5pOO5ZCv5Yqo5pe25oqK6L+Z5Lu95oyH57q55ZKM5b2T5YmNIHBhY2thZ2UuanNvbiDnmoTniYjmnKzlr7nkuIDkuIvvvJrlpoLmnpzmlbTmo7XmoJHooqvkurrmlbTkvZPmm7/mjaLov4cKICog77yI6YeN6KOF44CB5Zue5rua44CB5Yir55qE6ISa5pys6KaG55uW77yJ77yM54mI5pys5bCx5Lya5a+55LiN5LiK77yM6Z2i5p2/5LiO54q25oCB5p2h5Lya5piO56Gu5o+Q56S677yMCiAqIOiAjOS4jeaYr+iuqeeUqOaIt+WvueedgOS4gOWghiLkuLrku4DkuYjooYzkuLrlkowgUkVBRE1FIOS4jeespiLnjJzjgIIKICoKICog6K+75LiN5Yiw5bCx6L+U5ZueIG9rOnRydWUg4oCU4oCUIOi/meS4quaWh+S7tuaYr+WPr+mAieeahO+8jOe8uuS6huS4jeeul+W8guW4uOOAggogKi8KaW1wb3J0IHsgZXhpc3RzU3luYywgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgZGlybmFtZSwgam9pbiwgcmVzb2x2ZSB9IGZyb20gJ25vZGU6cGF0aCcKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJwoKLyoqIOWMheague+8iEJVSUxESU5GTy5qc29uIOWwseWcqOWug+S4i+mdou+8ieOAguacrOaWh+S7tuWcqCA85YyF5qC5Pi9saWIv44CCICovCmV4cG9ydCBjb25zdCBST09UID0gcmVzb2x2ZShkaXJuYW1lKGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSksICcuLicpCgpmdW5jdGlvbiByZWFkSnNvbihmaWxlKSB7CiAgdHJ5IHsKICAgIHJldHVybiBKU09OLnBhcnNlKHJlYWRGaWxlU3luYyhmaWxlLCAndXRmOCcpKQogIH0gY2F0Y2ggewogICAgcmV0dXJuIG51bGwKICB9Cn0KCi8qKiDlvZPliY3moJHph4znmoQgcGFja2FnZS5qc29uIOeJiOacrOOAgiAqLwpleHBvcnQgZnVuY3Rpb24gY3VycmVudFZlcnNpb24oKSB7CiAgY29uc3QgcGtnID0gcmVhZEpzb24oam9pbihST09ULCAncGFja2FnZS5qc29uJykpCiAgcmV0dXJuIHBrZyAmJiB0eXBlb2YgcGtnLnZlcnNpb24gPT09ICdzdHJpbmcnID8gcGtnLnZlcnNpb24gOiAnJwp9CgovKioKICogQHJldHVybnMge3tvazpib29sZWFuLCBidWlsdDpzdHJpbmcsIGN1cnJlbnQ6c3RyaW5nLCBidWlsdEF0OnN0cmluZywgaW5zdGFsbGVyU2hhMjU2OnN0cmluZywgcmVhc29uPzpzdHJpbmd9fQogKiAgIG9rPWZhbHNlIOihqOekuiLlronoo4XmjIfnurnkuI7lvZPliY3ku6PnoIHniYjmnKzkuI3kuIDoh7Qi77yMcmVhc29uIOivtOaYjuaYr+WTquS4gOi+uee8uuWksS/lhrLnqoHjgIIKICovCmV4cG9ydCBmdW5jdGlvbiByZWFkQnVpbGRJbmZvKCkgewogIGNvbnN0IGN1cnJlbnQgPSBjdXJyZW50VmVyc2lvbigpCiAgY29uc3QgZmlsZSA9IGpvaW4oUk9PVCwgJ0JVSUxESU5GTy5qc29uJykKICBpZiAoIWV4aXN0c1N5bmMoZmlsZSkpIHJldHVybiB7IG9rOiB0cnVlLCBidWlsdDogJycsIGN1cnJlbnQsIGJ1aWx0QXQ6ICcnLCBpbnN0YWxsZXJTaGEyNTY6ICcnLCByZWFzb246ICduby1idWlsZGluZm8nIH0KICBjb25zdCBpbmZvID0gcmVhZEpzb24oZmlsZSkKICBpZiAoIWluZm8gfHwgdHlwZW9mIGluZm8gIT09ICdvYmplY3QnKSByZXR1cm4geyBvazogdHJ1ZSwgYnVpbHQ6ICcnLCBjdXJyZW50LCBidWlsdEF0OiAnJywgaW5zdGFsbGVyU2hhMjU2OiAnJywgcmVhc29uOiAndW5yZWFkYWJsZS1idWlsZGluZm8nIH0KICBjb25zdCBidWlsdCA9IHR5cGVvZiBpbmZvLnZlcnNpb24gPT09ICdzdHJpbmcnID8gaW5mby52ZXJzaW9uIDogJycKICBjb25zdCBzYW1lID0gYnVpbHQgPT09ICcnIHx8IGN1cnJlbnQgPT09ICcnIHx8IGJ1aWx0ID09PSBjdXJyZW50CiAgcmV0dXJuIHsKICAgIG9rOiBzYW1lLAogICAgYnVpbHQsCiAgICBjdXJyZW50LAogICAgYnVpbHRBdDogdHlwZW9mIGluZm8uYnVpbHRBdCA9PT0gJ3N0cmluZycgPyBpbmZvLmJ1aWx0QXQgOiAnJywKICAgIGluc3RhbGxlclNoYTI1NjogdHlwZW9mIGluZm8uaW5zdGFsbGVyU2hhMjU2ID09PSAnc3RyaW5nJyA/IGluZm8uaW5zdGFsbGVyU2hhMjU2IDogJycsCiAgICByZWFzb246IHNhbWUgPyAnJyA6ICd2ZXJzaW9uLW1pc21hdGNoJywKICB9Cn0=
+/**
+ * 构建指纹与树一致性。
+ *
+ * 安装器会在插件根写一份 BUILDINFO.json（版本 / 构建时间 / install.sh 的 sha256）；
+ * 引擎启动时把这份指纹和当前 package.json 的版本对一下：如果整棵树被人整体替换过
+ * （重装、回滚、别的脚本覆盖），版本就会对不上，面板与状态条会明确提示，
+ * 而不是让用户对着一堆"为什么行为和 README 不符"猜。
+ *
+ * 读不到就返回 ok:true —— 这个文件是可选的，缺了不算异常。
+ */
+import { existsSync, readFileSync } from 'node:fs'
+import { dirname, join, resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+/** 包根（BUILDINFO.json 就在它下面）。本文件在 <包根>/lib/。 */
+export const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..')
+
+function readJson(file) {
+  try {
+    return JSON.parse(readFileSync(file, 'utf8'))
+  } catch {
+    return null
+  }
+}
+
+/** 当前树里的 package.json 版本。 */
+export function currentVersion() {
+  const pkg = readJson(join(ROOT, 'package.json'))
+  return pkg && typeof pkg.version === 'string' ? pkg.version : ''
+}
+
+/**
+ * @returns {{ok:boolean, built:string, current:string, builtAt:string, installerSha256:string, reason?:string}}
+ *   ok=false 表示"安装指纹与当前代码版本不一致"，reason 说明是哪一边缺失/冲突。
+ */
+export function readBuildInfo() {
+  const current = currentVersion()
+  const file = join(ROOT, 'BUILDINFO.json')
+  if (!existsSync(file)) return { ok: true, built: '', current, builtAt: '', installerSha256: '', reason: 'no-buildinfo' }
+  const info = readJson(file)
+  if (!info || typeof info !== 'object') return { ok: true, built: '', current, builtAt: '', installerSha256: '', reason: 'unreadable-buildinfo' }
+  const built = typeof info.version === 'string' ? info.version : ''
+  const same = built === '' || current === '' || built === current
+  return {
+    ok: same,
+    built,
+    current,
+    builtAt: typeof info.builtAt === 'string' ? info.builtAt : '',
+    installerSha256: typeof info.installerSha256 === 'string' ? info.installerSha256 : '',
+    reason: same ? '' : 'version-mismatch',
+  }
+}

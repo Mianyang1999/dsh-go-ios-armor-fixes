@@ -1,1 +1,38 @@
-Ly8g54mI5pys5Y+377ya5LiA5aSE6K+777yM5Lik6L6555So44CCCi8vCi8vIOS4uuS7gOS5iOimgeWNleeLrOeri+S4gOS4quaWh+S7tu+8mmluZGV4LmpzIOS8miBpbXBvcnQgdG9vbHMuanPvvIx0b29scy5qcyDlho3lm57lpLQgaW1wb3J0IGluZGV4LmpzCi8vIOWwseaIkOS6huW+queOr+S+nei1luOAgueJiOacrOS/oeaBr+S4pOi+uemDveimge+8jOaJgOS7peaKveWHuuadpeOAggovLwovLyDkuLrku4DkuYjpnIDopoHljLrliIbjgIzov5DooYzkuK3jgI3lkozjgIzno4Hnm5jjgI3vvJoKLy8gICDpnaLmnb/jgIzmm7TmlrDjgI3lj6rmjaLno4Hnm5jku6PnoIHjgIHkuI3ph43lkK/lvJXmk47ov5vnqIvjgILmraPlnKjot5HnmoTmqKHlnZfov5jmmK/ml6fnmoTvvIwKLy8gICDkvYbniYjmnKzlj7for7vnmoTmmK/no4Hnm5ggcGFja2FnZS5qc29uIOKAlOKAlCDkuo7mmK/nlYzpnaLmmL7npLrmlrDniYjmnKzjgIHooYzkuLrov5jmmK/ml6fmqKHlnZfjgIIKLy8gICDlubPmnb/lrp7mtYvov4fkuIDmrKHvvJrmm7TmlrDliLAgMC43LjUg5ZCO44CB6YeN5ZCv5YmN77yMcmVjb3ZlciDku43mjInml6fpgLvovpHmiorjgIzlvJXnlKjjgI3liKTmiJDmi5Lnu53vvIwKLy8gICDogIznlYzpnaLlhpnnnYAgMC43LjXvvIznlKjmiLfku6XkuLrlt7Lnu4/kv67lpb3kuobjgIIKLy8KLy8gUlVOTklOR19WRVJTSU9OIOWcqOaooeWdl+iiqyBpbXBvcnQg5pe25rGC5YC85LiA5qyh77yM5LmL5ZCO5LiN5YaN5Y+YIOKAlOKAlCDlroPku6PooajjgIznjrDlnKjnnJ/mraPlnKjot5HnmoTpgqPku73ku6PnoIHjgI3jgIIKLy8gZGlza1ZlcnNpb24oKSDmr4/mrKHnjrDor7sg4oCU4oCUIOWug+S7o+ihqOOAjOS4i+asoemHjeWQr+S8muWKoOi9veeahOmCo+S7veOAjeOAggppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcycKCmZ1bmN0aW9uIHJlYWREaXNrKCkgewogIHRyeSB7CiAgICBjb25zdCByYXcgPSBmcy5yZWFkRmlsZVN5bmMobmV3IFVSTCgnLi4vcGFja2FnZS5qc29uJywgaW1wb3J0Lm1ldGEudXJsKSwgJ3V0ZjgnKQogICAgcmV0dXJuIFN0cmluZyhKU09OLnBhcnNlKHJhdykudmVyc2lvbiB8fCAnJykKICB9IGNhdGNoIHsgcmV0dXJuICcnIH0KfQoKLyoqIOacrOaooeWdl+iiq+WKoOi9veaXtueahOejgeebmOeJiOacrOOAguWKoOi9veS5i+WQjuWNs+S9v+ejgeebmOWPmOS6hu+8jOi/meS4quWAvOS5n+S4jeWKqOOAgiAqLwpleHBvcnQgY29uc3QgUlVOTklOR19WRVJTSU9OID0gcmVhZERpc2soKQoKLyoqIOejgeebmOS4iueahOW9k+WJjeeJiOacrO+8iOavj+asoeeOsOivu++8jOS8mumaj+abtOaWsOWPmOWMlu+8ieOAgiAqLwpleHBvcnQgZnVuY3Rpb24gZGlza1ZlcnNpb24oKSB7CiAgcmV0dXJuIHJlYWREaXNrKCkKfQoKLyoqCiAqIOi/kOihjOaAgeWSjOejgeebmOaYr+WQpuS4gOiHtOOAgmZhbHNlIOivtOaYjuOAjOabtOaWsOS6huS9huayoemHjeWQr+OAje+8jOeVjOmdouS4iueahOeJiOacrOWPt+S4jeWPr+S/oeOAggogKi8KZXhwb3J0IGZ1bmN0aW9uIHZlcnNpb25NaXNtYXRjaCgpIHsKICBjb25zdCBkaXNrID0gZGlza1ZlcnNpb24oKQogIGlmICghZGlzayB8fCAhUlVOTklOR19WRVJTSU9OKSByZXR1cm4gZmFsc2UKICByZXR1cm4gZGlzayAhPT0gUlVOTklOR19WRVJTSU9OCn0K
+// 版本号：一处读，两边用。
+//
+// 为什么要单独立一个文件：index.js 会 import tools.js，tools.js 再回头 import index.js
+// 就成了循环依赖。版本信息两边都要，所以抽出来。
+//
+// 为什么需要区分「运行中」和「磁盘」：
+//   面板「更新」只换磁盘代码、不重启引擎进程。正在跑的模块还是旧的，
+//   但版本号读的是磁盘 package.json —— 于是界面显示新版本、行为还是旧模块。
+//   平板实测过一次：更新到 0.7.5 后、重启前，recover 仍按旧逻辑把「引用」判成拒绝，
+//   而界面写着 0.7.5，用户以为已经修好了。
+//
+// RUNNING_VERSION 在模块被 import 时求值一次，之后不再变 —— 它代表「现在真正在跑的那份代码」。
+// diskVersion() 每次现读 —— 它代表「下次重启会加载的那份」。
+import fs from 'node:fs'
+
+function readDisk() {
+  try {
+    const raw = fs.readFileSync(new URL('../package.json', import.meta.url), 'utf8')
+    return String(JSON.parse(raw).version || '')
+  } catch { return '' }
+}
+
+/** 本模块被加载时的磁盘版本。加载之后即使磁盘变了，这个值也不动。 */
+export const RUNNING_VERSION = readDisk()
+
+/** 磁盘上的当前版本（每次现读，会随更新变化）。 */
+export function diskVersion() {
+  return readDisk()
+}
+
+/**
+ * 运行态和磁盘是否一致。false 说明「更新了但没重启」，界面上的版本号不可信。
+ */
+export function versionMismatch() {
+  const disk = diskVersion()
+  if (!disk || !RUNNING_VERSION) return false
+  return disk !== RUNNING_VERSION
+}

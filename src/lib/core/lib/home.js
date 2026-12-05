@@ -1,1 +1,158 @@
-Ly8g6Lev5b6E5LiO5Y6f5a2Q6JC955uY44CC5qGM6Z2i54mI6LWwIGFzYXIgLyDmjaLljIUgLyBQb3dlclNoZWxs77yM6L+Z6YeM5Y+q6K6k44CM5LiA5Liq5Y+v5YaZ55qEIERTSF9IT01F44CN77yMCi8vIOaJgOS7peWcqCBBbmRyb2lk77yIUFJvb3QgLyBUZXJtdXggLyBBcHAg56eB5pyJ55uu5b2V77yJ5LiOIExpbnV4L21hY09TIOS4iui1sOWQjOS4gOWll+S7o+eggeOAggppbXBvcnQgb3MgZnJvbSAnbm9kZTpvcycKaW1wb3J0IGZzIGZyb20gJ25vZGU6ZnMnCmltcG9ydCBwYXRoIGZyb20gJ25vZGU6cGF0aCcKCi8qKiBEU0hfSE9NRe+8mueOr+Wig+WPmOmHj+S8mOWFiO+8jOWQpuWImSB+Ly5kc2jvvIjkuI7lvJXmk47oh6rouqvkuIDoh7TvvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGRzaEhvbWUoKSB7CiAgY29uc3QgZW52ID0gU3RyaW5nKHByb2Nlc3MuZW52LkRTSF9IT01FIHx8ICcnKS50cmltKCkKICBpZiAoZW52KSByZXR1cm4gcGF0aC5yZXNvbHZlKGVudikKICByZXR1cm4gcGF0aC5qb2luKG9zLmhvbWVkaXIoKSwgJy5kc2gnKQp9CgpleHBvcnQgZnVuY3Rpb24gcHVyZ2VEaXIoaG9tZSA9IGRzaEhvbWUoKSkgewogIHJldHVybiBwYXRoLmpvaW4oaG9tZSwgJ2RzaC1wdXJnZScpCn0KCmV4cG9ydCBmdW5jdGlvbiBwcm9tcHRzRGlyKGhvbWUgPSBkc2hIb21lKCkpIHsKICByZXR1cm4gcGF0aC5qb2luKHB1cmdlRGlyKGhvbWUpLCAncHJvbXB0cycpCn0KCmV4cG9ydCBmdW5jdGlvbiBiYWNrdXBzRGlyKGhvbWUgPSBkc2hIb21lKCkpIHsKICByZXR1cm4gcGF0aC5qb2luKHB1cmdlRGlyKGhvbWUpLCAnYmFja3VwcycpCn0KCmV4cG9ydCBmdW5jdGlvbiBzdGF0ZVBhdGgoaG9tZSA9IGRzaEhvbWUoKSkgewogIHJldHVybiBwYXRoLmpvaW4ocHVyZ2VEaXIoaG9tZSksICdzdGF0ZS5qc29uJykKfQoKLyoqIOazqOWFpeato+aWh+eahOS4u+aWh+S7tu+8muS4juahjOmdoueJiCBkc2gtcHVyZ2Ug5YWx55So5ZCM5LiA5Lu977yM5Lik6L656KOF5ZOq5Liq6YO96K+75a6D44CCICovCmV4cG9ydCBmdW5jdGlvbiBpbmplY3RQYXRoKGhvbWUgPSBkc2hIb21lKCkpIHsKICByZXR1cm4gcGF0aC5qb2luKGhvbWUsICdwcm9tcHQtaW5qZWN0Lm1kJykKfQoKZXhwb3J0IGZ1bmN0aW9uIGVuc3VyZURpcihkaXIpIHsKICB0cnkgewogICAgZnMubWtkaXJTeW5jKGRpciwgeyByZWN1cnNpdmU6IHRydWUgfSkKICAgIHJldHVybiB0cnVlCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gZmFsc2UKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiBpc0ZpbGUocCkgewogIHRyeSB7CiAgICByZXR1cm4gZnMuc3RhdFN5bmMocCkuaXNGaWxlKCkKICB9IGNhdGNoIHsKICAgIHJldHVybiBmYWxzZQogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIGlzRGlyKHApIHsKICB0cnkgewogICAgcmV0dXJuIGZzLnN0YXRTeW5jKHApLmlzRGlyZWN0b3J5KCkKICB9IGNhdGNoIHsKICAgIHJldHVybiBmYWxzZQogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIHJlYWRUZXh0KHApIHsKICB0cnkgewogICAgcmV0dXJuIGZzLnJlYWRGaWxlU3luYyhwLCAndXRmOCcpCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gJycKICB9Cn0KCi8qKiDljp/lrZDlhpnvvJrlhYjlhpnlkIznm67lvZXkuLTml7bmlofku7blho0gcmVuYW1l77yM6YG/5YWN5Y2K5YaZ5Z2P55qE5q2j5paH6KKr57uE6KOF6K+75Yiw44CCICovCmV4cG9ydCBmdW5jdGlvbiB3cml0ZUF0b21pYyhwLCB0ZXh0KSB7CiAgZW5zdXJlRGlyKHBhdGguZGlybmFtZShwKSkKICBjb25zdCB0bXAgPSBgJHtwfS50bXAtJHtwcm9jZXNzLnBpZH0tJHtEYXRlLm5vdygpfWAKICBmcy53cml0ZUZpbGVTeW5jKHRtcCwgdGV4dCwgJ3V0ZjgnKQogIGZzLnJlbmFtZVN5bmModG1wLCBwKQogIHJldHVybiBwCn0KCmV4cG9ydCBmdW5jdGlvbiByZWFkSnNvbihwLCBmYWxsYmFjayA9IG51bGwpIHsKICB0cnkgewogICAgY29uc3QgdmFsdWUgPSBKU09OLnBhcnNlKGZzLnJlYWRGaWxlU3luYyhwLCAndXRmOCcpKQogICAgcmV0dXJuIHZhbHVlICYmIHR5cGVvZiB2YWx1ZSA9PT0gJ29iamVjdCcgPyB2YWx1ZSA6IGZhbGxiYWNrCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gZmFsbGJhY2sKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiB3cml0ZUpzb24ocCwgdmFsdWUpIHsKICB3cml0ZUF0b21pYyhwLCBgJHtKU09OLnN0cmluZ2lmeSh2YWx1ZSwgbnVsbCwgMil9XG5gKQogIHJldHVybiBwCn0KCi8qKgogKiDlvoAgZHNoLXB1cmdlL25hdGl2ZS1kaWFnLmxvZyDov73liqDkuIDmnaHor4rmlq3jgIIKICoKICog5a2Y5Zyo55qE55CG55Sx77ya5Lul5YmN5LqU5Liq5Zyw5pa55ZCE5YaZ5ZCE55qE77yIaW5kZXggLyBuYXRpdmUgLyBwcm9tcHQgLyB0YWJsZS1yZWFkIC8gY2F0ZWdvcmllc++8ie+8jAogKiDmr4/lpITpg73mmK/jgIzmi7wgSlNPTiArIGFwcGVuZEZpbGVTeW5j44CN77yM6LCB6YO95rKh566h5L2P5aSn5bCP44CC6ICM6Z2i5p2/5q+PIDMwIOenkuWIt+aWsOS4gOasoeOAgQogKiDms6jlhaXmr4/mrKHor7fmsYLpg73otbDkuIDpgY3igJTigJTmlofku7blpLnlnY/mjonml7bvvIzml6Xlv5fkuIDlpKnog73mtqjliLDlh6Dnmb4gS0LvvIwKICog5oqK55yf5q2j5pyJ55So55qE6YKj5Yeg5p2h5Yay5o6J77yb6ICM5LiU5a6D5ZKM5Yir55qE6K+K5pat5oyk5Zyo5ZCM5LiA5Liq5paH5Lu26YeM77yM6K+755qE5pe25YCZ6L+Y6KaB6Ieq5bex562b44CCCiAqCiAqIOe7n+S4gOWcqOi/memHjO+8muS4gOihjOS4gOadoeOAgei2hei/hyBNQVgg5bCx5oyJKirooYwqKuegjeaOieWJjemdouS4gOWNiu+8iOS4jeiDveaMieWtl+iKguegje+8jAogKiDpgqPkvJrmiormn5DkuIDooYwgSlNPTiDliIfmiJDkuKTljYrvvIzmlbTku73ml6Xlv5fkuI3lho3mmK/jgIzkuIDooYzkuIDmnaHjgI3vvInjgIIKICoKICogQHBhcmFtIHtzdHJpbmd9IGhvbWUgRFNIX0hPTUUKICogQHBhcmFtIHtvYmplY3R9IHJlY29yZCDopoHorrDnmoTlhoXlrrnvvIjkvJroh6rliqjooaUgYXTvvIkKICogQHJldHVybnMge2Jvb2xlYW59IOWGmeaIkOWKn+S4juWQpgogKi8KZXhwb3J0IGNvbnN0IERJQUdfTUFYX0JZVEVTID0gNjQgKiAxMDI0CmV4cG9ydCBmdW5jdGlvbiBhcHBlbmREaWFnKGhvbWUsIHJlY29yZCwgbmFtZSA9ICduYXRpdmUtZGlhZy5sb2cnKSB7CiAgaWYgKCFob21lKSByZXR1cm4gZmFsc2UKICB0cnkgewogICAgY29uc3QgZGlyID0gcGF0aC5qb2luKGhvbWUsICdkc2gtcHVyZ2UnKQogICAgZnMubWtkaXJTeW5jKGRpciwgeyByZWN1cnNpdmU6IHRydWUgfSkKICAgIGNvbnN0IGZpbGUgPSBwYXRoLmpvaW4oZGlyLCBuYW1lKQogICAgLy8g6LaF6ZmQ5YWI5oyJ6KGM56CN77ya5L+d55WZ5ZCO5Y2K77yM5YmN5Y2K5piv5pu05pep55qE6K6w5b2VCiAgICB0cnkgewogICAgICBjb25zdCBzaXplID0gZnMuc3RhdFN5bmMoZmlsZSkuc2l6ZQogICAgICBpZiAoc2l6ZSA+IERJQUdfTUFYX0JZVEVTKSB7CiAgICAgICAgY29uc3Qgb2xkID0gZnMucmVhZEZpbGVTeW5jKGZpbGUsICd1dGY4JykKICAgICAgICBjb25zdCBsaW5lcyA9IG9sZC5zcGxpdCgnXG4nKS5maWx0ZXIoQm9vbGVhbikKICAgICAgICAvLyDku47lkI7lvoDliY3kv53nlZnvvIznm7TliLDkuI3otoXov4fkuIDljYrkuIrpmZAKICAgICAgICBjb25zdCBrZWVwID0gW10KICAgICAgICBsZXQgYnl0ZXMgPSAwCiAgICAgICAgZm9yIChsZXQgaSA9IGxpbmVzLmxlbmd0aCAtIDE7IGkgPj0gMDsgaS0tKSB7CiAgICAgICAgICBieXRlcyArPSBCdWZmZXIuYnl0ZUxlbmd0aChsaW5lc1tpXSwgJ3V0ZjgnKSArIDEKICAgICAgICAgIGlmIChieXRlcyA+IERJQUdfTUFYX0JZVEVTIC8gMikgYnJlYWsKICAgICAgICAgIGtlZXAudW5zaGlmdChsaW5lc1tpXSkKICAgICAgICB9CiAgICAgICAgZnMud3JpdGVGaWxlU3luYyhmaWxlLCBrZWVwLmxlbmd0aCA/IGtlZXAuam9pbignXG4nKSArICdcbicgOiAnJykKICAgICAgfQogICAgfSBjYXRjaCB7IC8qIOaWh+S7tui/mOS4jeWtmOWcqOaIluivu+S4jeWIsO+8jOato+W4uOW+gOS4i+WGmSAqLyB9CiAgICBjb25zdCBsaW5lID0gSlNPTi5zdHJpbmdpZnkoeyBhdDogbmV3IERhdGUoKS50b0lTT1N0cmluZygpLCAuLi5yZWNvcmQgfSkKICAgIGZzLmFwcGVuZEZpbGVTeW5jKGZpbGUsIGxpbmUgKyAnXG4nKQogICAgcmV0dXJuIHRydWUKICB9IGNhdGNoIHsKICAgIHJldHVybiBmYWxzZQogIH0KfQoKLyoqIOWkh+S7veS4gOS7veaWh+S7tuWIsCBkc2gtcHVyZ2UvYmFja3Vwcy/vvIzov5Tlm57lpIfku73ot6/lvoTvvIjlpLHotKXov5Tlm57nqbrkuLLvvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGJhY2t1cEZpbGUoaG9tZSwgZmlsZSkgewogIGNvbnN0IHRleHQgPSByZWFkVGV4dChmaWxlKQogIGlmICghdGV4dCkgcmV0dXJuICcnCiAgY29uc3Qgc3RhbXAgPSBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkucmVwbGFjZSgvWzouXS9nLCAnLScpCiAgY29uc3QgdGFyZ2V0ID0gcGF0aC5qb2luKGJhY2t1cHNEaXIoaG9tZSksIGAke3BhdGguYmFzZW5hbWUoZmlsZSl9LiR7c3RhbXB9LmJha2ApCiAgdHJ5IHsKICAgIHdyaXRlQXRvbWljKHRhcmdldCwgdGV4dCkKICAgIHJldHVybiB0YXJnZXQKICB9IGNhdGNoIHsKICAgIHJldHVybiAnJwogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIGZpbGVCeXRlcyhwKSB7CiAgdHJ5IHsKICAgIHJldHVybiBmcy5zdGF0U3luYyhwKS5zaXplCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gMAogIH0KfQo=
+// 路径与原子落盘。桌面版走 asar / 换包 / PowerShell，这里只认「一个可写的 DSH_HOME」，
+// 所以在 Android（PRoot / Termux / App 私有目录）与 Linux/macOS 上走同一套代码。
+import os from 'node:os'
+import fs from 'node:fs'
+import path from 'node:path'
+
+/** DSH_HOME：环境变量优先，否则 ~/.dsh（与引擎自身一致）。 */
+export function dshHome() {
+  const env = String(process.env.DSH_HOME || '').trim()
+  if (env) return path.resolve(env)
+  return path.join(os.homedir(), '.dsh')
+}
+
+export function purgeDir(home = dshHome()) {
+  return path.join(home, 'dsh-purge')
+}
+
+export function promptsDir(home = dshHome()) {
+  return path.join(purgeDir(home), 'prompts')
+}
+
+export function backupsDir(home = dshHome()) {
+  return path.join(purgeDir(home), 'backups')
+}
+
+export function statePath(home = dshHome()) {
+  return path.join(purgeDir(home), 'state.json')
+}
+
+/** 注入正文的主文件：与桌面版 dsh-purge 共用同一份，两边装哪个都读它。 */
+export function injectPath(home = dshHome()) {
+  return path.join(home, 'prompt-inject.md')
+}
+
+export function ensureDir(dir) {
+  try {
+    fs.mkdirSync(dir, { recursive: true })
+    return true
+  } catch {
+    return false
+  }
+}
+
+export function isFile(p) {
+  try {
+    return fs.statSync(p).isFile()
+  } catch {
+    return false
+  }
+}
+
+export function isDir(p) {
+  try {
+    return fs.statSync(p).isDirectory()
+  } catch {
+    return false
+  }
+}
+
+export function readText(p) {
+  try {
+    return fs.readFileSync(p, 'utf8')
+  } catch {
+    return ''
+  }
+}
+
+/** 原子写：先写同目录临时文件再 rename，避免半写坏的正文被组装读到。 */
+export function writeAtomic(p, text) {
+  ensureDir(path.dirname(p))
+  const tmp = `${p}.tmp-${process.pid}-${Date.now()}`
+  fs.writeFileSync(tmp, text, 'utf8')
+  fs.renameSync(tmp, p)
+  return p
+}
+
+export function readJson(p, fallback = null) {
+  try {
+    const value = JSON.parse(fs.readFileSync(p, 'utf8'))
+    return value && typeof value === 'object' ? value : fallback
+  } catch {
+    return fallback
+  }
+}
+
+export function writeJson(p, value) {
+  writeAtomic(p, `${JSON.stringify(value, null, 2)}\n`)
+  return p
+}
+
+/**
+ * 往 dsh-purge/native-diag.log 追加一条诊断。
+ *
+ * 存在的理由：以前五个地方各写各的（index / native / prompt / table-read / categories），
+ * 每处都是「拼 JSON + appendFileSync」，谁都没管住大小。而面板每 30 秒刷新一次、
+ * 注入每次请求都走一遍——文件夹坏掉时，日志一天能涨到几百 KB，
+ * 把真正有用的那几条冲掉；而且它和别的诊断挤在同一个文件里，读的时候还要自己筛。
+ *
+ * 统一在这里：一行一条、超过 MAX 就按**行**砍掉前面一半（不能按字节砍，
+ * 那会把某一行 JSON 切成两半，整份日志不再是「一行一条」）。
+ *
+ * @param {string} home DSH_HOME
+ * @param {object} record 要记的内容（会自动补 at）
+ * @returns {boolean} 写成功与否
+ */
+export const DIAG_MAX_BYTES = 64 * 1024
+export function appendDiag(home, record, name = 'native-diag.log') {
+  if (!home) return false
+  try {
+    const dir = path.join(home, 'dsh-purge')
+    fs.mkdirSync(dir, { recursive: true })
+    const file = path.join(dir, name)
+    // 超限先按行砍：保留后半，前半是更早的记录
+    try {
+      const size = fs.statSync(file).size
+      if (size > DIAG_MAX_BYTES) {
+        const old = fs.readFileSync(file, 'utf8')
+        const lines = old.split('\n').filter(Boolean)
+        // 从后往前保留，直到不超过一半上限
+        const keep = []
+        let bytes = 0
+        for (let i = lines.length - 1; i >= 0; i--) {
+          bytes += Buffer.byteLength(lines[i], 'utf8') + 1
+          if (bytes > DIAG_MAX_BYTES / 2) break
+          keep.unshift(lines[i])
+        }
+        fs.writeFileSync(file, keep.length ? keep.join('\n') + '\n' : '')
+      }
+    } catch { /* 文件还不存在或读不到，正常往下写 */ }
+    const line = JSON.stringify({ at: new Date().toISOString(), ...record })
+    fs.appendFileSync(file, line + '\n')
+    return true
+  } catch {
+    return false
+  }
+}
+
+/** 备份一份文件到 dsh-purge/backups/，返回备份路径（失败返回空串）。 */
+export function backupFile(home, file) {
+  const text = readText(file)
+  if (!text) return ''
+  const stamp = new Date().toISOString().replace(/[:.]/g, '-')
+  const target = path.join(backupsDir(home), `${path.basename(file)}.${stamp}.bak`)
+  try {
+    writeAtomic(target, text)
+    return target
+  } catch {
+    return ''
+  }
+}
+
+export function fileBytes(p) {
+  try {
+    return fs.statSync(p).size
+  } catch {
+    return 0
+  }
+}

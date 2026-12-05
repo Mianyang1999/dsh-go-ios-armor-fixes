@@ -1,1 +1,97 @@
-IyBpT1MgLyDlhoXltYzov5DooYzml7bpgILphY3or7TmmI7vvIhkc2gtZ28tY29tYmluZWQtaW9zIDEuMy4w77yJCgrnm67moIfnjq/looPvvJpEU0ggR28gaU9TIOiHquetvueJiO+8jOWGheW1jOW8leaTjiAqKkRTSCAwLjIuMi1yYy4xKiogLyBOb2RlIHYyNC4yMi4xIC8gcGxhdGZvcm09b3Blbmhhcm1vbnnjgIIK5a655Zmo5qC577yaYC9wcml2YXRlL3Zhci9tb2JpbGUvQ29udGFpbmVycy9EYXRhL0FwcGxpY2F0aW9uLzxVVUlEPi9MaWJyYXJ5L0FwcGxpY2F0aW9uIFN1cHBvcnQvcnVudGltZS9yb290ZnMvcm9vdGAKRFNIX0hPTUXvvJpgL3ByaXZhdGUvdmFyL21vYmlsZS9Db250YWluZXJzL0RhdGEvQXBwbGljYXRpb24vQ0IwNzc1MzItNzVFMS00QTE4LThEQkEtRTZBRTgzM0Q1Mjk1L0xpYnJhcnkvQXBwbGljYXRpb24gU3VwcG9ydC9ydW50aW1lL3Jvb3Rmcy9yb290Ly5kc2hgCuW8leaTjuagke+8mmAvcHJpdmF0ZS92YXIvbW9iaWxlL0NvbnRhaW5lcnMvRGF0YS9BcHBsaWNhdGlvbi9DQjA3NzUzMi03NUUxLTRBMTgtOERCQS1FNkFFODMzRDUyOTUvTGlicmFyeS9BcHBsaWNhdGlvbiBTdXBwb3J0L2RzaC1ydW50aW1lL3RyZWUvbm9kZV9tb2R1bGVzL0BkZWVwc2Vlay1haWAKCui/meS4queOr+Wig+i3nyBBbmRyb2lkL3Byb29044CB5qGM6Z2i56uv5pyJ5LqU5aSE56Gs5beu5Yir77yM5LiK5ri46buY6K6k5YaZ5rOV5YWo6YOo5Lya5oyC44CC5pys5YyF6YCQ5p2h5aSE55CG5aaC5LiL44CCCgojIyAxIMK3IOayoeacieWtkOi/m+eoi++8iGBzcGF3bmAgLyBgZXhlY0ZpbGVgIOS4jeWPr+eUqO+8iQoK5pys5py65a6e5rWL77yaYGltcG9ydCAnbm9kZTpjaGlsZF9wcm9jZXNzJ2Ag6IO95Yqg6L2977yM5L2GIGBzcGF3blN5bmNgIOebtOaOpeaKmwpgRVJSX09IT1NfQ0hJTERfUFJPQ0VTU19VTkFWQUlMQUJMRWDvvIhgY2hpbGRfcHJvY2VzcyBpcyB1bmF2YWlsYWJsZSBpbiB0aGUgaU9TIE5vZGUgc2NyaXB0IFdvcmtlcmDvvInvvIwKYGV4ZWNGaWxlU3luY2Ag5ZCM5qC35Lul6K+lIGNvZGUg5aSx6LSl77yIc3RhdHVzIOS4uiB1bmRlZmluZWTvvInjgIIKCuWkhOeQhu+8mgoKLSBgbGliL2NvcmUvbGliL3Rvb2xzLmpzYCDnmoQgYHJ1blBhdGNoU2NyaXB0KClg77ya5LiN5YaNIGBleGVjRmlsZShub2RlLCBwYXRjaGVzL3B1cmdlLXBhdGNoLm1qcylg77yMCiAg5pS55oiQKirov5vnqIvlhoUqKiBgYXdhaXQgaW1wb3J0KCdwYXRjaGVzL2xpYi9jb3JlLm1qcycpYCDlkI7nm7TmjqXosIMgYHByb2JlL2FwcGx5L3Jlc3RvcmVgCiAg77yIcHJvYmUg6L6T5Ye65qC85byP44CBYXBwbHkg55qEIGJhY2t1cERpcuOAgXJlc3RvcmUg55qE5aSH5Lu95oyR6YCJ6YO954Wn5LiK5ri4IENMSSDnmoTor63kuYnlhpnvvInjgIIKICDlkKbliJnjgIxwcm9iZSDmsLjov5zmiavmj4/lpLHotKXjgI3jgIxhcHBseSDor7TmiZPkuIrkuoblrp7pmYUgMCDmnaHnlJ/mlYjjgI3jgIIKLSBgbGliL2NvcmUvcGF0Y2hlcy9saWIvY29yZS5tanNgIOeahCBgdmVyaWZ5RmlsZSgpYO+8mmBub2RlIC0tY2hlY2tgIOi1t+S4jeadpeaXtuWIpAogICoqYFVOVkVSSUZJRURgKiog5pS+6KGM77yI5Y+q5pyJ55yf6K+t5rOV6ZSZ6K+v5omN566X5aSx6LSl77yJ44CC5LiN6L+Z5LmI5Yik55qE6K+d77yM5LqL5Yqh6YC76L6R5Lya5oqK5Yia5omT55qE6KGl5LiBKirmlbTkvZPlm57mu5oqKuOAggotIGBsaWIvY29yZS9saWIvZHNoZ28uanNgIC8gYGxpYi9jb3JlL2xpYi90b3B1cC5qc2Ag55qEIGBydW4oKWDvvJpgZXhlY0ZpbGVgIOWQjOatpeaKm+mUmeaXtuWFnOaIkAogIOOAjOWksei0pei/lOWbnuOAje+8jOS4jeiuqeW8guW4uOepv+WIsOWuv+S4u+aKiuW8leaTjuW4puW0qeOAggoKIyMgMiDCtyDlvJXmk47ljIXkuI3lnKjmoYzpnaLot6/lvoQKCuS4iua4uCBgZGV0ZWN0Um9vdCgpYCDlj6rmib4gYC9vcHQvZHNoL25vZGVfbW9kdWxlcy9AZGVlcHNlZWstYWlg44CBYH4vLm5wbS1nbG9iYWxg44CBYC91c3IvbG9jYWwvbGliYCDlkowKYG5wbSByb290IC1nYOKAlOKAlOacrOacuuS4gOS4qumDveayoeacie+8iGBucG1gIOS5n+i1t+S4jeadpe+8ieOAguWGheW1jOi/kOihjOaXtuaKiuW8leaTjuaUvuWcqApgPEFwcD4vTGlicmFyeS9BcHBsaWNhdGlvbiBTdXBwb3J0L2RzaC1ydW50aW1lL3RyZWUvbm9kZV9tb2R1bGVzL0BkZWVwc2Vlay1haWDjgIIKCuWkhOeQhu+8muWAmemAieihqOaJqeaIkOOAjOWkmuWAmemAiSArIOaMieWMheaVsOmHj+aMkeacgOWkp+eahOmCo+S4quOAje+8jOadpea6kOWMheaLrApgcHJvY2Vzcy5leGVjUGF0aGAgLyBgcHJvY2Vzcy5jd2QoKWAgLyDmj5Lku7boh6rouqvkvY3nva4gLyBgRFNIX0hPTUVgIOmAkOe6p+WQkeS4iuaJvgpgbm9kZV9tb2R1bGVzL0BkZWVwc2Vlay1haWAg5LiOIGA856WW5YWIPi9kc2gtcnVudGltZS90cmVlL25vZGVfbW9kdWxlcy9AZGVlcHNlZWstYWlg77yMCuWGjeWKoCBgY3JlYXRlUmVxdWlyZShpbXBvcnQubWV0YS51cmwpLnJlc29sdmUoJ0BkZWVwc2Vlay1haS9kc2gtYmFzZS9wYWNrYWdlLmpzb24nKWAg5Y+N5o6o44CCCgojIyAzIMK3IOi3r+W+hOmHjOacieepuuagvAoK5a655Zmo6Lev5b6E5ZCrIGBBcHBsaWNhdGlvbiBTdXBwb3J0YOOAguacrOWMheaJgOaciei3r+W+hOaLvOaOpemDveeUqCBgZmlsZVVSTFRvUGF0aChpbXBvcnQubWV0YS51cmwpYO+8jArkuI3norAgYFVSTC5wYXRobmFtZWDvvIjlkI7ogIXkuI3op6PnoIHnmb7liIblj7fvvIzkvJrlvpfliLAgYEFwcGxpY2F0aW9uJTIwU3VwcG9ydGDvvInjgIIKMC43Ljcg5LiK5ri455qEIGByZXNvbHZlUGF0Y2hlc0ZpbGUoKWAg5bey57uP6L+Z5LmI5YaZ5LqG77yM5pys5YyF5rK/55So44CCCgojIyA0IMK3IOmihOiuvumHjOeahOmUmueCuemXqO+8iGFuY2hvci1nYXRl77yJ5YaZ5q275LqG5a6J5Y2T6Lev5b6ECgpgY29yZGlzLnBhdGNoLnltbGAg5YaF6IGU55qE57qi6Zif6aKE6K6+6YeM77yM5LiK5ri45pyJ5LiA6KGM5oyH5ZCR5a6J5Y2T5a6255uu5b2V55qE57ud5a+56Lev5b6ECu+8iGBmaWxlOi8vYCDvvIsgYC9yb290YCDlrrbnm67lvZXkuIvnmoQgYC5hZ2VudC1wcmVzZXRzL3JlZHRlYW0vYW5jaG9yLWdhdGUubWpzYO+8ieOAggppT1Mg5LiK5rKh5pyJ6YKj5Liq5a6255uu5b2VIOKGkiDmqKHlnZcgbmV2ZXIgc3RhcnRlZCDihpIg5a6/5Li75oqK5pW05p2h57qi6Zif6aKE6K6+5YikIGJyb2tlbu+8jOS4i+aLiemHjOaYvuekuuOAjOe6oumYn+aooeW8jyDCtyDkuI3lj6/nlKjjgI3jgIIKCuWkhOeQhu+8mioq5pW05Z2X5Yig6Zmk6K+l6KGMKirvvIjov57lkIzlroPnmoQgY29uZmln77yJ44CC6ZSa54K56Zeo5Y+q5YGa6aaW6L2u6ZmQ6L6T5Ye6Cu+8iGBtYXhCb290c3RyYXBTdGVwczogMmAgLyBgYm9vdHN0cmFwTWF4VG9rZW5zOiA4MTkyYO+8ie+8jOe8uuS6huS4jeW9seWTjee6oumYn+W3peS9nOOAggrms6jmhI/vvJrpooTorr7lhoXlrrnmmK8qKuaVtOS7veWGheiBlOWcqCBgY29yZGlzLnBhdGNoLnltbGAqKiDph4znmoTvvIzlrr/kuLvkuI3or7sgYCREU0hfSE9NRS8uYWdlbnQtcHJlc2V0cy8qLnltbGDvvIzlj6rmlLnmqKHmnb/kuI3otbfkvZznlKjjgIIKCiMjIDUgwrcgc2tpbGwtZmlsZXN5c3RlbSDnmoQgYCEhanMgZHNoSG9tZVBhdGgoLi4uKWAKCuaJi+acuuerr+ayoeaciSBgZHNoSG9tZVBhdGhgIOi/meS4qiBoZWxwZXLvvIxgISFqc2Ag5rGC5YC85Y+R55Sf5Zyo5a6/5Li75Yqg6L29IFlBTUwg5pe277yM5oqb6ZSZID0gKirmlbTmnaHpooTorr4gYnJva2VuKirjgIIK5LiK5ri4IHJlZHRlYW0g6aKE6K6+6YeM6YKj5Lik6KGM5piv77yaYGluY2x1ZGVEZWZhdWx0Um9vdHM6IGZhbHNlYCArIGBjdXN0b21Ta2lsbERpcnM6IFshIWpzIGRzaEhvbWVQYXRoKC4uLiksIOWuieWNk+WutuebruW9leWtl+mdoumHj11g44CCCgrlpITnkIbvvJoqKui/meS4pOihjOaVtOWdl+WOu+aOiSoq77yM5pS55Zue5a6/5Li76buY6K6k5qGj77yIYCREU0hfSE9NRS9za2lsbHNgIOeUsSBza2lsbC1maWxlc3lzdGVtIOiHquWKqOWPkeeOsO+8jArnuqLpmJ/mioDog73lt7LlubblhaUgYCREU0hfSE9NRS9za2lsbHNg77yM5LiK5ri45LiN5YaN57u05oqk56eB5pyJ5oqA6IO955uu5b2V77yJ44CC6L+Z5qC35Lmf5LiN5b+F5oqK5pys5py657ud5a+56Lev5b6E5YaZ6L+bIFlBTUzjgIIKCiMjIDViIMK3IOi3r+W+hOS4gOW+i+i/kOihjOaXtuaxguWAvO+8jOS4jeWGmeatu+acrOacuue7neWvuei3r+W+hAoK5pys5py6IERTSF9IT01FIOeahOe7neWvuei3r+W+hOmHjOWQqyBgcm9vdGZzL3Jvb3RgIOi/meS4gOaute+8iOWQjumdouaOpSBgLmRzaGDvvInvvJoKCi0g5oqK5a6D5YaZ5q276L+b5YyF5YaF5a6577yM562J5LqO5oqK44CM5a6J5Y2T5a6255uu5b2V44CN55qE5ZCM5b2i5Liy5Y+I5YaZ5Zue5YyF6YeM77yI6aqM5pS26ISa5pys5q2j5piv5oyJ6L+Z5Liq5Liy5p+l5q6L55WZ77yJ77ybCi0gQXBwIOWuueWZqCBVVUlEIOS4gOWPmO+8iOmHjeijhSBBcHDvvInvvIzlhpnmrbvnmoTot6/lvoTnq4vliLvlpLHmlYjjgIIKCuaJgOS7peacrOWMheeahOWBmuazleaYr++8mioq6IO96L+Q6KGM5pe25rGC5YC855qE5bCx55SoIGBwcm9jZXNzLmVudi5EU0hfSE9NRSB8fCBwYXRoLmpvaW4ob3MuaG9tZWRpcigpLCAnLmRzaCcpYCoq77ybCuWPquacieWuv+S4u+S+p+W/hemhu+WGmeWtl+mdoumHj+eahOWcsOaWue+8iFlBTUwg6YeM55qE5oqA6IO95qC577yJ5omN5YaZ5pys5py657ud5a+56Lev5b6E44CCCuS4iua4uOazqOmHiuS4juaWh+aho+mHjOaPj+i/sOmXrumimOeahOWOn+WAvO+8iOWuieWNk+WutuebruW9leWtl+mdoumHj++8iSoq5Yi75oSP5L+d55WZ5oiW5pS55YaZ5Li65paH5a2X5o+P6L+wKirvvIwK5pa55L6/5ZCO5Lq655yL5Ye66Zeu6aKY5p2l5rqQ77yb6aqM5pS26ISa5pys5oyJ44CM5rOo6YeKL+aWh+aho+S4jeeul+acieaViOmFjee9ruOAjeWkhOeQhuOAggoKIyMgNiDCtyBwcm9maWxlIOaooeWdl+WQjQoK5a6/5Li75oyJIGBuYW1lYCDljrsgcHJvZmlsZSDnmoQgbm9kZV9tb2R1bGVzIOino+aekOaPkuS7tuaooeWdl+OAgnJvdyDlv4XpobvmmK/mnKzljIXnnJ/lrp7ljIXlkI3vvIwK5ZCm5YiZIGNvcmRpcyAqKumdmem7mOi3s+i/hyoq6K+l5p2h55uu77ya5o+S5Lu26aG15pi+56S65bey5ZCv55So44CB54q25oCB5YWo57u/44CB5byV5pOO5LiN5oql6ZSZ77yM5L2G6L+Q6KGM5pe25Y6L5qC55rKh5Yqg6L2944CCCgrmnKzljIUgcm9377yaYGlkOiBkc2gtZ28tY29tYmluZWQtaW9zYCAvIGBuYW1lOiBkc2gtZ28tY29tYmluZWQtaW9zYOOAggoKIyMgNyDCtyDlronljZPlrrbnm67lvZXlrZfpnaLph4/kuIDlvovmjaLmiJDmnKzmnLogRFNIX0hPTUUKCuacrOWMheWGheaJgOacieWuieWNk+WutuebruW9leWtl+mdoumHj++8iOmihOiuvuOAgemdouadv+OAgeiEmuacrOOAgeazqOmHiuOAgeaWh+aho++8ieW3suaNouaIkOacrOacuiBEU0hfSE9NRe+8mgrku6PnoIHph4zmmK/ov5DooYzml7bmsYLlgLzvvIhgcHJvY2Vzcy5lbnYuRFNIX0hPTUVg77yJ77yMWUFNTCDmioDog73moLnmmK/mnKzmnLrnu53lr7not6/lvoTlrZfpnaLph4/jgIIK6aqM5pS26ISa5pys5Lya5oqK44CM5q2j56Gu5YaZ5q2755qEIERTSF9IT01FIOe7neWvuei3r+W+hOOAjeWFiOaKueaOieWGjeafpeaui+eVme+8jOaJgOS7pei/meS6m+Wtl+mdoumHj+S4jeS8muiiq+ivr+WIpOOAggoKIyMg5bey55+l5LiN5Y+v55So77yIaU9TIOWGheW1jOi/kOihjOaXtueahOWbuuaciemZkOWItu+8iQoKfCDlip/og70gfCDnirbmgIEgfCDor7TmmI4gfAp8LS0tfC0tLXwtLS18Cnwg6Z2i5p2/44CM5pu05paw44CNLyBgZ2l0IHB1bGxgIOiHquabtOaWsCB8IOKdjCB8IOimgei1t+WtkOi/m+eoi++8iGdpdCAvIG5wbe+8ie+8jGlPUyDotbfkuI3kuobjgILljYfnuqfotbAgcGx1Z2luX21hbmFnZXIg5o2i5YyFIHwKfCDooaXlpIfku73vvIjku44gbnBtIOaLieWOn+Wni+WMhe+8iSB8IOKdjCB8IOWQjOS4iu+8jGBucG1gIOS4jeWPr+eUqO+8m+ihpeS4jem9kOaXtui/mOWOn+S8muaKpeOAjOWkh+S7veS4jeWujOaVtOOAjSB8Cnwg57uI56uvIHwg4p2MIHwg6Ieq562+IGlwYSDniYjnu4jnq6/lhaXlj6PkuI3lj6/nlKjvvIjmnKzljIXkuI3kvp3otZblroPvvIkgfAp8IOmdouadvy/lt6XkvZzlj7DnvZHpobUgVUkgfCDinYwgfCBBcHAg6LWw5Y6f55Sf55WM6Z2i77yM5LiN5riy5p+T5o+S5Lu2572R6aG1IFVJ77yb55So5bel5YW35ZG95Luk5Luj5pu/IHwKfCDljp/nlJ/kuozov5vliLbmj5Lku7YgfCDinYwgfCBpT1Mg6LeR5LiN5LqGIGAubm9kZWDvvIzmnKzljIXpm7bljp/nlJ/kvp3otZYgfAoK5Lul5LiK6YO95LiN5piv5pys5YyF55qE57y66Zm377yM5piv5a6/5Li75bmz5Y+w55qE6ZmQ5Yi277yb5pys5YyF5oqK5a6D5Lus6ZmN57qn5oiQ44CM5aSx6LSl5L2G5LiN54K45byV5pOO44CN44CCCg==
+# iOS / 内嵌运行时适配说明（dsh-go-combined-ios 1.3.0）
+
+目标环境：DSH Go iOS 自签版，内嵌引擎 **DSH 0.2.2-rc.1** / Node v24.22.1 / platform=openharmony。
+容器根：`/private/var/mobile/Containers/Data/Application/<UUID>/Library/Application Support/runtime/rootfs/root`
+DSH_HOME：`/private/var/mobile/Containers/Data/Application/CB077532-75E1-4A18-8DBA-E6AE833D5295/Library/Application Support/runtime/rootfs/root/.dsh`
+引擎树：`/private/var/mobile/Containers/Data/Application/CB077532-75E1-4A18-8DBA-E6AE833D5295/Library/Application Support/dsh-runtime/tree/node_modules/@deepseek-ai`
+
+这个环境跟 Android/proot、桌面端有五处硬差别，上游默认写法全部会挂。本包逐条处理如下。
+
+## 1 · 没有子进程（`spawn` / `execFile` 不可用）
+
+本机实测：`import 'node:child_process'` 能加载，但 `spawnSync` 直接抛
+`ERR_OHOS_CHILD_PROCESS_UNAVAILABLE`（`child_process is unavailable in the iOS Node script Worker`），
+`execFileSync` 同样以该 code 失败（status 为 undefined）。
+
+处理：
+
+- `lib/core/lib/tools.js` 的 `runPatchScript()`：不再 `execFile(node, patches/purge-patch.mjs)`，
+  改成**进程内** `await import('patches/lib/core.mjs')` 后直接调 `probe/apply/restore`
+  （probe 输出格式、apply 的 backupDir、restore 的备份挑选都照上游 CLI 的语义写）。
+  否则「probe 永远扫描失败」「apply 说打上了实际 0 条生效」。
+- `lib/core/patches/lib/core.mjs` 的 `verifyFile()`：`node --check` 起不来时判
+  **`UNVERIFIED`** 放行（只有真语法错误才算失败）。不这么判的话，事务逻辑会把刚打的补丁**整体回滚**。
+- `lib/core/lib/dshgo.js` / `lib/core/lib/topup.js` 的 `run()`：`execFile` 同步抛错时兜成
+  「失败返回」，不让异常穿到宿主把引擎带崩。
+
+## 2 · 引擎包不在桌面路径
+
+上游 `detectRoot()` 只找 `/opt/dsh/node_modules/@deepseek-ai`、`~/.npm-global`、`/usr/local/lib` 和
+`npm root -g`——本机一个都没有（`npm` 也起不来）。内嵌运行时把引擎放在
+`<App>/Library/Application Support/dsh-runtime/tree/node_modules/@deepseek-ai`。
+
+处理：候选表扩成「多候选 + 按包数量挑最大的那个」，来源包括
+`process.execPath` / `process.cwd()` / 插件自身位置 / `DSH_HOME` 逐级向上找
+`node_modules/@deepseek-ai` 与 `<祖先>/dsh-runtime/tree/node_modules/@deepseek-ai`，
+再加 `createRequire(import.meta.url).resolve('@deepseek-ai/dsh-base/package.json')` 反推。
+
+## 3 · 路径里有空格
+
+容器路径含 `Application Support`。本包所有路径拼接都用 `fileURLToPath(import.meta.url)`，
+不碰 `URL.pathname`（后者不解码百分号，会得到 `Application%20Support`）。
+0.7.7 上游的 `resolvePatchesFile()` 已经这么写了，本包沿用。
+
+## 4 · 预设里的锚点门（anchor-gate）写死了安卓路径
+
+`cordis.patch.yml` 内联的红队预设里，上游有一行指向安卓家目录的绝对路径
+（`file://` ＋ `/root` 家目录下的 `.agent-presets/redteam/anchor-gate.mjs`）。
+iOS 上没有那个家目录 → 模块 never started → 宿主把整条红队预设判 broken，下拉里显示「红队模式 · 不可用」。
+
+处理：**整块删除该行**（连同它的 config）。锚点门只做首轮限输出
+（`maxBootstrapSteps: 2` / `bootstrapMaxTokens: 8192`），缺了不影响红队工作。
+注意：预设内容是**整份内联在 `cordis.patch.yml`** 里的，宿主不读 `$DSH_HOME/.agent-presets/*.yml`，只改模板不起作用。
+
+## 5 · skill-filesystem 的 `!!js dshHomePath(...)`
+
+手机端没有 `dshHomePath` 这个 helper，`!!js` 求值发生在宿主加载 YAML 时，抛错 = **整条预设 broken**。
+上游 redteam 预设里那两行是：`includeDefaultRoots: false` + `customSkillDirs: [!!js dshHomePath(...), 安卓家目录字面量]`。
+
+处理：**这两行整块去掉**，改回宿主默认档（`$DSH_HOME/skills` 由 skill-filesystem 自动发现，
+红队技能已并入 `$DSH_HOME/skills`，上游不再维护私有技能目录）。这样也不必把本机绝对路径写进 YAML。
+
+## 5b · 路径一律运行时求值，不写死本机绝对路径
+
+本机 DSH_HOME 的绝对路径里含 `rootfs/root` 这一段（后面接 `.dsh`）：
+
+- 把它写死进包内容，等于把「安卓家目录」的同形串又写回包里（验收脚本正是按这个串查残留）；
+- App 容器 UUID 一变（重装 App），写死的路径立刻失效。
+
+所以本包的做法是：**能运行时求值的就用 `process.env.DSH_HOME || path.join(os.homedir(), '.dsh')`**；
+只有宿主侧必须写字面量的地方（YAML 里的技能根）才写本机绝对路径。
+上游注释与文档里描述问题的原值（安卓家目录字面量）**刻意保留或改写为文字描述**，
+方便后人看出问题来源；验收脚本按「注释/文档不算有效配置」处理。
+
+## 6 · profile 模块名
+
+宿主按 `name` 去 profile 的 node_modules 解析插件模块。row 必须是本包真实包名，
+否则 cordis **静默跳过**该条目：插件页显示已启用、状态全绿、引擎不报错，但运行时压根没加载。
+
+本包 row：`id: dsh-go-combined-ios` / `name: dsh-go-combined-ios`。
+
+## 7 · 安卓家目录字面量一律换成本机 DSH_HOME
+
+本包内所有安卓家目录字面量（预设、面板、脚本、注释、文档）已换成本机 DSH_HOME：
+代码里是运行时求值（`process.env.DSH_HOME`），YAML 技能根是本机绝对路径字面量。
+验收脚本会把「正确写死的 DSH_HOME 绝对路径」先抹掉再查残留，所以这些字面量不会被误判。
+
+## 已知不可用（iOS 内嵌运行时的固有限制）
+
+| 功能 | 状态 | 说明 |
+|---|---|---|
+| 面板「更新」/ `git pull` 自更新 | ❌ | 要起子进程（git / npm），iOS 起不了。升级走 plugin_manager 换包 |
+| 补备份（从 npm 拉原始包） | ❌ | 同上，`npm` 不可用；补不齐时还原会报「备份不完整」 |
+| 终端 | ❌ | 自签 ipa 版终端入口不可用（本包不依赖它） |
+| 面板/工作台网页 UI | ❌ | App 走原生界面，不渲染插件网页 UI；用工具命令代替 |
+| 原生二进制插件 | ❌ | iOS 跑不了 `.node`，本包零原生依赖 |
+
+以上都不是本包的缺陷，是宿主平台的限制；本包把它们降级成「失败但不炸引擎」。

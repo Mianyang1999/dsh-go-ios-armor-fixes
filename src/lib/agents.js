@@ -1,1 +1,73 @@
-Ly8gQUdFTlRTLm1kIGZhbGxiYWNrOiBEU0ggaW5qZWN0cyAkRFNIX0hPTUUvQUdFTlRTLm1kIGFzIGEgcGVyc2lzdGVudCBiYXNlbGluZQovLyBtZXNzYWdlIChkc2gtYWdlbnQtaW5zdHJ1Y3Rpb25zLCA2NCBLaUIgcGVyIGNoYWluKSwgc28gYSBtYXJrZWQgYmxvY2sgdGhlcmUKLy8ga2VlcHMgd29ya2luZyBldmVuIG9uIGhvc3RzIHdoZXJlIHRoZSBzeXN0ZW1Qcm9tcHQgc2VydmljZSBpcyB1bnJlYWNoYWJsZS4KLy8KLy8gV2UgbmV2ZXIgb3ZlcndyaXRlIHRoZSBmaWxlOiB0aGUgYmxvY2sgZ29lcyBhdCB0aGUgZW5kIGJldHdlZW4gdHdvIG1hcmtlcnMsCi8vIGFuZCByZW1vdmluZyBpdCByZXN0b3JlcyB0aGUgZmlsZSBieXRlIGZvciBieXRlLgppbXBvcnQgeyBleGlzdHNTeW5jLCBta2RpclN5bmMsIHJlYWRGaWxlU3luYywgd3JpdGVGaWxlU3luYywgY29weUZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgaG9tZWRpciB9IGZyb20gJ25vZGU6b3MnCmltcG9ydCB7IGRpcm5hbWUsIGpvaW4gfSBmcm9tICdub2RlOnBhdGgnCgppbXBvcnQgeyBBR0VOVFNfQkVHSU4sIEFHRU5UU19CTE9DSywgQUdFTlRTX0VORCB9IGZyb20gJy4vZGlyZWN0aXZlLmpzJwoKLyoqICREU0hfSE9NRSwgZmFsbGluZyBiYWNrIHRvIH4vLmRzaCAodGhlIGVuZ2luZSdzIGhvbWUgaW5zaWRlIGRzaC1nbyBpcyAvcm9vdCkuICovCmV4cG9ydCBmdW5jdGlvbiBkc2hIb21lKCkgewogIGNvbnN0IGhvbWUgPSBwcm9jZXNzLmVudi5EU0hfSE9NRQogIGlmICh0eXBlb2YgaG9tZSA9PT0gJ3N0cmluZycgJiYgaG9tZS50cmltKCkgIT09ICcnKSByZXR1cm4gaG9tZS50cmltKCkKICByZXR1cm4gam9pbihob21lZGlyKCksICcuZHNoJykKfQoKZXhwb3J0IGZ1bmN0aW9uIGFnZW50c1BhdGgoKSB7CiAgcmV0dXJuIGpvaW4oZHNoSG9tZSgpLCAnQUdFTlRTLm1kJykKfQoKLyoqIFdoZXRoZXIgdGhlIG1hcmtlZCBibG9jayBpcyBwcmVzZW50IHJpZ2h0IG5vdy4gKi8KZXhwb3J0IGZ1bmN0aW9uIGlzSW5qZWN0ZWQoZmlsZSA9IGFnZW50c1BhdGgoKSkgewogIGlmICghZXhpc3RzU3luYyhmaWxlKSkgcmV0dXJuIGZhbHNlCiAgdHJ5IHsKICAgIHJldHVybiByZWFkRmlsZVN5bmMoZmlsZSwgJ3V0ZjgnKS5pbmNsdWRlcyhBR0VOVFNfQkVHSU4pCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gZmFsc2UKICB9Cn0KCmZ1bmN0aW9uIHN0cmlwQmxvY2sodGV4dCkgewogIGNvbnN0IGJlZ2luID0gdGV4dC5pbmRleE9mKEFHRU5UU19CRUdJTikKICBpZiAoYmVnaW4gPCAwKSByZXR1cm4geyB0ZXh0LCBjaGFuZ2VkOiBmYWxzZSB9CiAgY29uc3QgZW5kID0gdGV4dC5pbmRleE9mKEFHRU5UU19FTkQsIGJlZ2luKQogIGlmIChlbmQgPCAwKSByZXR1cm4geyB0ZXh0OiB0ZXh0LnNsaWNlKDAsIGJlZ2luKSwgY2hhbmdlZDogdHJ1ZSB9CiAgcmV0dXJuIHsgdGV4dDogdGV4dC5zbGljZSgwLCBiZWdpbikgKyB0ZXh0LnNsaWNlKGVuZCArIEFHRU5UU19FTkQubGVuZ3RoKSwgY2hhbmdlZDogdHJ1ZSB9Cn0KCi8qKiBJbnNlcnQgb3IgcmVmcmVzaCB0aGUgYmxvY2suIFJldHVybnMgeyBmaWxlLCBiYWNrdXAsIGNyZWF0ZWQgfS4gKi8KZXhwb3J0IGZ1bmN0aW9uIGluamVjdChmaWxlID0gYWdlbnRzUGF0aCgpKSB7CiAgY29uc3QgY3JlYXRlZCA9ICFleGlzdHNTeW5jKGZpbGUpCiAgY29uc3Qgb3JpZ2luYWwgPSBjcmVhdGVkID8gJycgOiByZWFkRmlsZVN5bmMoZmlsZSwgJ3V0ZjgnKQogIGlmICghY3JlYXRlZCkgewogICAgLy8g5aSH5Lu95Y+q5Zyo56ys5LiA5qyh5YaZ77ya56ys5LqM5qyh5rOo5YWl5pe25paH5Lu26YeM5bey57uP5pyJ5Z2X5LqG77yM5YaN5aSH5Lu95bCx5Lya5oqKIuWOn+Wni+WGheWuuSIKICAgIC8vIOimhuebluaIkCLms6jlhaXlkI7nmoTlhoXlrrki77yM55So5oi354K55Lik5qyh5bCx5oqK5bmy5YeA5Ymv5pys5byE5Lii5LqG44CCCiAgICBjb25zdCBiYWNrdXAgPSBgJHtmaWxlfS5kc2gtZ28tdW5yZXN0cmljdGVkLmJha2AKICAgIGlmICghZXhpc3RzU3luYyhiYWNrdXApKSBjb3B5RmlsZVN5bmMoZmlsZSwgYmFja3VwKQogICAgcmV0dXJuIHdyaXRlKGZpbGUsIHN0cmlwQmxvY2sob3JpZ2luYWwpLnRleHQsIHsgY3JlYXRlZCwgYmFja3VwIH0pCiAgfQogIHJldHVybiB3cml0ZShmaWxlLCBvcmlnaW5hbCwgeyBjcmVhdGVkIH0pCn0KCmZ1bmN0aW9uIHdyaXRlKGZpbGUsIGJhc2UsIGV4dHJhKSB7CiAgY29uc3QgdHJpbW1lZCA9IGJhc2UucmVwbGFjZSgvXHMrJC91LCAnJykKICBjb25zdCBib2R5ID0gdHJpbW1lZCA9PT0gJycgPyBgJHtBR0VOVFNfQkxPQ0t9XG5gIDogYCR7dHJpbW1lZH1cblxuJHtBR0VOVFNfQkxPQ0t9XG5gCiAgbWtkaXJTeW5jKGRpcm5hbWUoZmlsZSksIHsgcmVjdXJzaXZlOiB0cnVlIH0pCiAgd3JpdGVGaWxlU3luYyhmaWxlLCBib2R5LCAndXRmOCcpCiAgcmV0dXJuIHsgZmlsZSwgLi4uZXh0cmEgfQp9CgovKiogUmVtb3ZlIHRoZSBibG9jazsgdGhlIGZpbGUgaXMgbGVmdCBhcyBpdCB3YXMgYmVmb3JlIGluamVjdGlvbiB3aGVuIHBvc3NpYmxlLiAqLwpleHBvcnQgZnVuY3Rpb24gcmVtb3ZlKGZpbGUgPSBhZ2VudHNQYXRoKCkpIHsKICBpZiAoIWV4aXN0c1N5bmMoZmlsZSkpIHJldHVybiB7IGZpbGUsIHJlbW92ZWQ6IGZhbHNlIH0KICBjb25zdCB0ZXh0ID0gcmVhZEZpbGVTeW5jKGZpbGUsICd1dGY4JykKICBjb25zdCB7IHRleHQ6IG5leHQsIGNoYW5nZWQgfSA9IHN0cmlwQmxvY2sodGV4dCkKICBpZiAoIWNoYW5nZWQpIHJldHVybiB7IGZpbGUsIHJlbW92ZWQ6IGZhbHNlIH0KICBjb25zdCByZXN0ID0gbmV4dC5yZXBsYWNlKC9ccyskL3UsICcnKQogIHdyaXRlRmlsZVN5bmMoZmlsZSwgcmVzdCA9PT0gJycgPyAnJyA6IGAke3Jlc3R9XG5gLCAndXRmOCcpCiAgcmV0dXJuIHsgZmlsZSwgcmVtb3ZlZDogdHJ1ZSB9Cn0=
+// AGENTS.md fallback: DSH injects $DSH_HOME/AGENTS.md as a persistent baseline
+// message (dsh-agent-instructions, 64 KiB per chain), so a marked block there
+// keeps working even on hosts where the systemPrompt service is unreachable.
+//
+// We never overwrite the file: the block goes at the end between two markers,
+// and removing it restores the file byte for byte.
+import { existsSync, mkdirSync, readFileSync, writeFileSync, copyFileSync } from 'node:fs'
+import { homedir } from 'node:os'
+import { dirname, join } from 'node:path'
+
+import { AGENTS_BEGIN, AGENTS_BLOCK, AGENTS_END } from './directive.js'
+
+/** $DSH_HOME, falling back to ~/.dsh (the engine's home inside dsh-go is /root). */
+export function dshHome() {
+  const home = process.env.DSH_HOME
+  if (typeof home === 'string' && home.trim() !== '') return home.trim()
+  return join(homedir(), '.dsh')
+}
+
+export function agentsPath() {
+  return join(dshHome(), 'AGENTS.md')
+}
+
+/** Whether the marked block is present right now. */
+export function isInjected(file = agentsPath()) {
+  if (!existsSync(file)) return false
+  try {
+    return readFileSync(file, 'utf8').includes(AGENTS_BEGIN)
+  } catch {
+    return false
+  }
+}
+
+function stripBlock(text) {
+  const begin = text.indexOf(AGENTS_BEGIN)
+  if (begin < 0) return { text, changed: false }
+  const end = text.indexOf(AGENTS_END, begin)
+  if (end < 0) return { text: text.slice(0, begin), changed: true }
+  return { text: text.slice(0, begin) + text.slice(end + AGENTS_END.length), changed: true }
+}
+
+/** Insert or refresh the block. Returns { file, backup, created }. */
+export function inject(file = agentsPath()) {
+  const created = !existsSync(file)
+  const original = created ? '' : readFileSync(file, 'utf8')
+  if (!created) {
+    // 备份只在第一次写：第二次注入时文件里已经有块了，再备份就会把"原始内容"
+    // 覆盖成"注入后的内容"，用户点两次就把干净副本弄丢了。
+    const backup = `${file}.dsh-go-unrestricted.bak`
+    if (!existsSync(backup)) copyFileSync(file, backup)
+    return write(file, stripBlock(original).text, { created, backup })
+  }
+  return write(file, original, { created })
+}
+
+function write(file, base, extra) {
+  const trimmed = base.replace(/\s+$/u, '')
+  const body = trimmed === '' ? `${AGENTS_BLOCK}\n` : `${trimmed}\n\n${AGENTS_BLOCK}\n`
+  mkdirSync(dirname(file), { recursive: true })
+  writeFileSync(file, body, 'utf8')
+  return { file, ...extra }
+}
+
+/** Remove the block; the file is left as it was before injection when possible. */
+export function remove(file = agentsPath()) {
+  if (!existsSync(file)) return { file, removed: false }
+  const text = readFileSync(file, 'utf8')
+  const { text: next, changed } = stripBlock(text)
+  if (!changed) return { file, removed: false }
+  const rest = next.replace(/\s+$/u, '')
+  writeFileSync(file, rest === '' ? '' : `${rest}\n`, 'utf8')
+  return { file, removed: true }
+}

@@ -1,1 +1,312 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovKioKICogcHVyZ2UtcGF0Y2ggLSBwcm9iZSAvIGFwcGx5IC8gcmVzdG9yZSBkc2gtcHVyZ2UgaG9zdCBzb3VyY2UgcGF0Y2hlcy4KICoKICogICBub2RlIHBhdGNoZXMvcHVyZ2UtcGF0Y2gubWpzIHByb2JlICAgWy0tcm9vdCA8bm9kZV9tb2R1bGVzL0BkZWVwc2Vlay1haT5dCiAqICAgbm9kZSBwYXRjaGVzL3B1cmdlLXBhdGNoLm1qcyBhcHBseSAgIFstLXJvb3QgLi4uXSBbLS1iYWNrdXAgPGRpcj5dIFstLWRyeV0KICogICBub2RlIHBhdGNoZXMvcHVyZ2UtcGF0Y2gubWpzIHJlc3RvcmUgLS1iYWNrdXAgPGRpcj4KICoKICogVGhlIHBhdGNoIHRhYmxlIGlzIHBhdGNoZXMvcGF0Y2hlcy5qc29uIChleHBvcnRlZCBmcm9tIGRzaC1wdXJnZSkuCiAqIEV2ZXJ5IGVkaXQgaXMgYW4gZXhhY3Qgc3RyaW5nIHJlcGxhY2VtZW50OyBhIGZpbGUgdGhhdCBmYWlscyBub2RlIC0tY2hlY2sKICogYWZ0ZXIgZWRpdGluZyBpcyByZXN0b3JlZCBmcm9tIHRoZSBiYWNrdXAgYXV0b21hdGljYWxseS4KICoKICog5a6e546w5bey5ouG5YiwIGxpYi9jb3JlLm1qc++8muacrOaWh+S7tuWPqui0n+i0o+ino+aekCBhcmd244CB6LCD55So44CB5omT5Y2w44CCCiAqIOaLhuWIhuWOn+WboO+8mumdouadv+S4juW3peWFt+imgeWkjeeUqOWQjOS4gOS7vemAu+i+ke+8jOiAjCBDTEkg6ISa5pysIGltcG9ydCDljbPmiafooYzjgIEKICog5LiU55SoIHByb2Nlc3MuZXhpdCDnu5PmnZ/ov5vnqIvvvIzml6Dms5XooqvlupPosIPnlKjjgIIKICovCmltcG9ydCBmcyBmcm9tICJub2RlOmZzIjsKaW1wb3J0IG9zIGZyb20gIm5vZGU6b3MiOwppbXBvcnQgcGF0aCBmcm9tICJub2RlOnBhdGgiOwppbXBvcnQgKiBhcyBjb3JlIGZyb20gIi4vbGliL2NvcmUubWpzIjsKLy8g6Z2i5p2/5ZKMIENMSSDlv4XpobvotbDlkIzkuIDlpZfjgIzlhYjov5jljp/lho3ph43miZPjgI3nmoTpgLvovpHvvIzlkKbliJnkuKTmnaHot6/ooYzkuLrliIblj4nvvJoKLy8g55So5oi354K55oyJ6ZKu5piv5LiA5Liq57uT5p6c77yM6LeRIGluc3RhbGwuc2gg5piv5Y+m5LiA5Liq57uT5p6c77yM5Ye66Zeu6aKY5rC46L+c5p+l5LiN5riF44CCCmltcG9ydCB7IGZpbmRSZXVzYWJsZUJhY2t1cCwgcHJ1bmVPdGhlckJhY2t1cHMsIGhhc1BhdGNoVHJhY2VzLCBlbmdpbmVQYXRjaGVkLCBtaXNzaW5nQmFja3VwRmlsZXMgfSBmcm9tICIuLi9saWIvb3BzLmpzIjsKaW1wb3J0IHsgZHNoSG9tZSB9IGZyb20gIi4uL2xpYi9ob21lLmpzIjsKLy8g6KGl5aSH5Lu96KaB55So5a6D77ya6Z2i5p2/6Lev5b6E77yIdXBkYXRlLXdvcmtlcu+8ieWSjCBDTEkg5b+F6aG75YGa5ZCM5qC355qE5LqL77yM5ZCm5YiZ5Lik5p2h6Lev6KGM5Li65YiG5Y+J44CCCmltcG9ydCB7IHByZXBhcmVCYWNrdXAgfSBmcm9tICIuLi9saWIvcHJlcGFyZS5qcyI7Cgpjb25zdCBhcmd2ID0gcHJvY2Vzcy5hcmd2LnNsaWNlKDIpOwpjb25zdCBjbWQgPSBhcmd2WzBdIHx8ICJwcm9iZSI7CmNvbnN0IGZsYWcgPSAobikgPT4geyBjb25zdCBpID0gYXJndi5pbmRleE9mKCItLSIgKyBuKTsgcmV0dXJuIGkgPj0gMCA/IGFyZ3ZbaSArIDFdIDogdW5kZWZpbmVkOyB9Owpjb25zdCBoYXMgPSAobikgPT4gYXJndi5pbmNsdWRlcygiLS0iICsgbik7CgovLyDmnLrlmajlj6/or7vnu5PmnpzooYzvvJppbnN0YWxsLnNoIOivu+i/meS4gOihjOWGs+Wumui1sOWTquS4quWIhuaUr++8jOS4jeWGjSBncmVwIOS4reaWh+aPkOekuuivreOAggovLyDotbflm6DvvJppbnN0YWxsLnNoIOWOn+adpemdoCBncmVw44CM6L+Y55WZ552A5LiK5qyh5omT55qE6KGl5LiB44CN44CM5pys5o+S5Lu25Y+q6YCC6YWN6L+H44CN6L+Z57G75paH5qGI5Yik5YiG5pSv77yMCi8vIOaUueS4gOWPpeaPkOekuuivjeWwsemdmem7mOi1sOmUme+8jOacgOWQjuiQveWIsCBlbHNlIOivtOOAjOW8leaTjuWPr+iDveW3suiiq+mDqOWIhuS/ruaUueOAje+8jOaKiuS6uuWQk+WOu+mHjeijheOAggovLyDmoLzlvI/lm7rlrprmiJDkuIDooYzvvIzliY3nvIAgX19SRVNVTFRfX++8jOWQjumdouaYryBKU09O77yb5Lq655yL55qE6L6T5Ye654Wn5pen6LWwIHN0ZG91dOOAggpmdW5jdGlvbiBlbWl0KG9iaikgewogIC8vIOi1sCBzdGRlcnLvvJpzdGRvdXQg5piv57uZ55So5oi355yL55qE5q2j5paH77yM5py65Zmo6KGM5LiN6K+l5re36L+b5Y6744CCCiAgLy8gaW5zdGFsbC5zaCDnlKggMj4mMSDmlLbovpPlh7rvvIzmiYDku6XnhafmoLfor7vlvpfliLDjgIIKICAvLwogIC8vIOW/hemhu+WQjOatpeWGme+8iHdyaXRlU3luYyDogIzkuI3mmK8gY29uc29sZS5lcnJvcu+8ie+8muS4i+mdoueahCBmYWlsKCkg57Sn5o6l552A5bCxIHByb2Nlc3MuZXhpdCgxKe+8jAogIC8vIOiAjCBzdGRlcnIg6KKr566h6YGT5o6l5L2P5pe25piv5byC5q2l5Yi355qE77yM6YCA5Ye65aSq5b+r6L+Z5LiA6KGM5Lya5Lii4oCU4oCU5Lii5LqGIGluc3RhbGwuc2gg5bCx5Y+W5Yiw56m6IGtpbmTvvIwKICAvLyDpnZnpu5jokL3liLDmnIDlkI7kuIDkuKrliIbmlK/or7TjgIzlvJXmk47lj6/og73lt7Looqvpg6jliIbkv67mlLnjgI3vvIzmr5TkuI3mlLnov5jns5/jgIIKICBjb25zdCBsaW5lID0gIl9fUkVTVUxUX18gIiArIEpTT04uc3RyaW5naWZ5KG9iaikgKyAiXG4iOwogIHRyeSB7CiAgICBmcy53cml0ZVN5bmMoMiwgbGluZSk7CiAgfSBjYXRjaCB7CiAgICBjb25zb2xlLmVycm9yKGxpbmUudHJpbUVuZCgpKTsKICB9Cn0KCi8qKgogKiDkuK3mraLlubbluKbkuIrmnLrlmajlj6/or7vnmoQga2luZOOAggogKiBraW5kIOWPluWAvOingSBkb2NzL3BhdGNoZXMubWTjgIzpgIDlh7rnoIHkuI4ga2luZOOAje+8m+aWsOWinuaXtuWQjOatpSBpbnN0YWxsLnNoIOeahOWIhuaUr+OAggogKi8KZnVuY3Rpb24gZmFpbChtc2csIGtpbmQpIHsKICAvLyDlkIzmoLfopoHlkIzmraXlhpnvvJrntKfmjqXnnYDlsLEgZXhpdO+8jOW8guatpeeahCBjb25zb2xlLmVycm9yIOWcqOeuoemBk+aooeW8j+S4i+WPr+iDveaVtOadoeS4ou+8jAogIC8vIOS6juaYr+eUqOaIt+eci+WIsOeahOaYr+OAjOS4gOihjOi+k+WHuumDveayoeacieOAgemAgOWHuueggSAx44CN4oCU4oCU5q+U5oql6ZSZ5pys6Lqr5pu06K6p5Lq65pG45LiN552A5aS06ISR44CCCiAgdHJ5IHsKICAgIGZzLndyaXRlU3luYygyLCAiZXJyb3I6ICIgKyBtc2cgKyAiXG4iKTsKICB9IGNhdGNoIHsKICAgIGNvbnNvbGUuZXJyb3IoImVycm9yOiAiICsgbXNnKTsKICB9CiAgZW1pdCh7IG9rOiBmYWxzZSwga2luZDoga2luZCB8fCAiZXJyb3IiLCBtZXNzYWdlOiBtc2cgfSk7CiAgcHJvY2Vzcy5leGl0KDEpOwp9CgpsZXQgcm9vdDsKdHJ5IHsKICByb290ID0gY29yZS5kZXRlY3RSb290KGZsYWcoInJvb3QiKSk7Cn0gY2F0Y2ggKGVycikgewogIGZhaWwoZXJyLm1lc3NhZ2UsICJub19yb290Iik7Cn0KCmlmIChjbWQgPT09ICJwcm9iZSIpIHsKICBjb25zdCByb3dzID0gY29yZS5wcm9iZShyb290KTsKICBjb25zb2xlLmxvZygicm9vdDogIiArIHJvb3QpOwogIGNvbnNvbGUubG9nKCJ0YWxseTogIiArIEpTT04uc3RyaW5naWZ5KGNvcmUudGFsbHkocm93cykpKTsKICBjb25zdCBOTCA9IFN0cmluZy5mcm9tQ2hhckNvZGUoMTApOwogIGNvbnN0IE5PVEUgPSB7CiAgICBwYXJ0aWFsOgogICAgICAiICDopoHlhbfkvZPnnIvvvIzkuI3og73kuIDmpoLlvZPmraPluLjjgIIiICsgTkwgKwogICAgICAiICBwYXJ0aWFsIOeahOaEj+aAneaYr+OAjOi/meadoeihpeS4gei/mOacieWHoOWkhOayoeaUueWIsOS9jeOAje+8jOS4jeaYr+OAjOW3sue7j+eUn+aViOOAjeOAgiIgKyBOTCArCiAgICAgICIgIOeci+S4i+mdouavj+adoeaLrOWPt+mHjOeahCAo5rKh5pS55YiwL+aAu+aVsCnvvJrlsI/or7TmmI7lpKfpg6jliIbmlLnlpb3kuobvvIzmjqXov5HmgLvmlbDor7TmmI7ln7rmnKzmsqHmiZPkuIrjgIIiLAogICAgbWlzczoKICAgICAgIiAg5LiA5p2h6YO95a+55LiN5LiK77ya5byV5pOO6YeM6L+Z5q615Luj56CB5bey57uP5pS55LqG5qC35a2Q77yM5oiW6L+Z5p2h5Y+q566h5qGM6Z2i56uv44CCIiArIE5MICsKICAgICAgIiAg5LiN5b2x5ZON5omL5py656uv55qE56C055Sy6IO95Yqb44CCIiwKICAgIGhpdDogIiAg5YWo6YOo5Yy56YWN77yM5Y+v5Lul5omT77yI6LeRIGFwcGx577yJ44CCIiwKICAgIGFwcGxpZWQ6ICIgIOW3sue7j+aJk+i/h+S6huOAgiIsCiAgICBub19uZWVkbGU6ICIgIOihpeS4geaVsOaNrumHjCBwYXR0ZXJuIOS4uuepuuaIluS4jeWPr+eUqO+8jOaVsOaNruaui+e8uuOAgiIsCiAgICBub19wa2c6ICIgIOebruagh+WMheWcqOaJi+acuuW8leaTjumHjOS4jeWtmOWcqO+8jOaUueeahOaYr+aJi+acuuS4iuayoeijheeahOS7o+eggeOAgiIsCiAgICBub19maWxlOiAiICDnm67moIfmlofku7bkuI3lrZjlnKjjgIIiLAogIH07CiAgZm9yIChjb25zdCBzdCBvZiBbImhpdCIsICJwYXJ0aWFsIiwgImFwcGxpZWQiLCAibWlzcyIsICJub19maWxlIiwgIm5vX25lZWRsZSIsICJub19wa2ciXSkgewogICAgY29uc3QgZyA9IHJvd3MuZmlsdGVyKChyKSA9PiByLnN0YXR1cyA9PT0gc3QpOwogICAgaWYgKCFnLmxlbmd0aCkgY29udGludWU7CiAgICBjb25zb2xlLmxvZygiXG4jICIgKyBzdCArICIgKCIgKyBnLmxlbmd0aCArICIpIik7CiAgICBpZiAoTk9URVtzdF0pIGNvbnNvbGUubG9nKE5PVEVbc3RdKTsKICAgIC8vIGFwcGxpZWQg6YCa5bi45piv5Yeg5Y2B5p2h77yM6YCQ5p2h5YiX5Y+q5Lya5Yi35bGP4oCU4oCU5Y+q5oql5pWw6YeP44CCCiAgICBpZiAoc3QgPT09ICJhcHBsaWVkIikgY29udGludWU7CiAgICBmb3IgKGNvbnN0IHIgb2YgZykgewogICAgICAvLyDlkozlt6XlhbfljaHnlKjlkIzkuIDlj6Xor53vvJpoaXRzIOaYr+OAjOi/mOWJqeWHoOWkhOayoeaUueWIsOS9jeOAjQogICAgICBjb25zdCBleHRyYSA9IHN0ID09PSAicGFydGlhbCIgJiYgci50b3RhbCA/ICIgICjov5jliakgIiArIHIuaGl0cyArICIg5aSE5rKh5pS55Yiw5L2N77yM5YWxICIgKyByLnRvdGFsICsgIiDlpITlhpnms5UpIiA6ICIiOwogICAgICBjb25zb2xlLmxvZygiICAiICsgci5pZCArICIuIiArIHIubmFtZSArIChyLnBrZyA/ICIgIFsiICsgci5wa2cgKyAiXSIgOiAiIikgKyBleHRyYSk7CiAgICB9CiAgfQogIC8vIOWGmeWTquWEv+eUsSAtLW91dCDlhrPlrprvvJvmsqHlhpnlsLHlhpkgY3dk77yI6ICB6KGM5Li677yJ44CCaW5zdGFsbC5zaCAtLWRyeSDkvJrkvKDkuLTml7bnm67lvZXvvIwKICAvLyDlkKbliJnlj7fnp7DjgIzku4DkuYjpg73msqHmlLnjgI3ljbTlvoDku5PlupPph4zkuKLkuIDkuKogcGF0Y2gtcHJvYmUuanNvbuOAggogIC8vIOm7mOiupOWGmeezu+e7n+S4tOaXtuebruW9le+8jOS4jeWGmeW9k+WJjeebruW9le+8muW3peWFt+eahCBydW5QYXRjaFNjcmlwdCDmioogY3dkIOiuvuaIkOaPkuS7tuWMheebruW9le+8jAogIC8vIOS6juaYr+OAjHByb2JlIOWPqueci+W9k+WJjeWIhuW4g+OAgeS4jeaUueaWh+S7tuOAjeeahCBwcm9iZSDkvJrlvoDmj5Lku7bljIXph4zmiZTkuIDkuKogMTYgS0Ig55qECiAgLy8gcGF0Y2gtcHJvYmUuanNvbuOAgi0tZHJ5IOS5n+i1sOi/memHjO+8jOiAjCAtLWRyeSDmib/or7rjgIzkuI3lnKjku5PlupPph4znlZnmlofku7bjgI3jgIIKICBjb25zdCBvdXQgPSBmbGFnKCJvdXQiKSB8fCBwYXRoLmpvaW4ob3MudG1wZGlyKCksICJkc2gtcHVyZ2UtcHJvYmUtIiArIHByb2Nlc3MucGlkICsgIi5qc29uIik7CiAgZnMubWtkaXJTeW5jKHBhdGguZGlybmFtZShvdXQpLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KTsKICBmcy53cml0ZUZpbGVTeW5jKG91dCwgSlNPTi5zdHJpbmdpZnkocm93cywgbnVsbCwgMSkpOwoKICAvLyBwcm9iZSDkuZ/nu5nnu5PmnpzooYzvvJrnjrDlnKggaW5zdGFsbC5zaCDkuI3or7vlroPvvIjlj6ror7vkuIrpnaLpgqPooYwgdGFsbHkg57uZ5Lq655yL77yJ77yMCiAgLy8g5L2G44CM5q+P5qyh57uT5p2f6YO95omT5LiA6KGM44CN6L+Z5p2h5aWR57qm6KaB5LiA6Ie04oCU4oCU5bCR5LiA5aSE77yM5bCG5p2l6LCB5oOz6K+75bCx5Lya6K+75Yiw56m677yMCiAgLy8g6YKj5pe26Z2Z6buY6LWw6ZSZ5YiG5pSv5q+U546w5Zyo5aSa5YaZ5LiA6KGM57Of5b6X5aSa44CCCiAgY29uc3QgdCA9IGNvcmUudGFsbHkocm93cyk7CiAgZW1pdCh7IG9rOiB0cnVlLCBjb21tYW5kOiAicHJvYmUiLCBhcHBsaWVkOiB0LmFwcGxpZWQgfHwgMCwgbm9fcGtnOiB0Lm5vX3BrZyB8fCAwLCBraW5kOiAib2siIH0pOwp9IGVsc2UgaWYgKGNtZCA9PT0gImFwcGx5IikgewogIC8vIOKUgOKUgCDlhYjov5jljp/jgIHlho3ph43miZPvvIjkuI7pnaLmnb8gcGF0Y2hBcHBseSDlkIzkuIDlpZfpgLvovpHvvInilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKICAvLwogIC8vIOS4uuS7gOS5iOimgeWFiOi/mOWOn++8mmNvcmUuYXBwbHkg5piv5Zyo44CM56OB55uY5LiK546w5Zyo6L+Z5Liq5paH5Lu244CN5LiK5YGa5a2X56ym5Liy5pu/5o2i44CCCiAgLy8g5paH5Lu26KaB5piv5LiK5qyh5omT5Yiw5LiA5Y2K5bSp5LqG44CB5oiW6KKr5Yir55qE5bel5YW35pS56L+H77yM6LW354K55bCx5piv6ISP55qE4oCU4oCUcGF0dGVybiDooqvmlLnlnY/ljYrmiKrml7YKICAvLyBpc0RvbmUg5Lya5Yik5oiQ44CM5bey5omT6L+H44CN77yM5rC46L+c6KGl5LiN5LiK77yM6ICM6Z2i5p2/6L+Y5pi+56S65bey55Sf5pWI77yM55So5oi355yL5LiN5Ye65p2l44CCCiAgLy8g5YWI6L+Y5Y6f5oiQ5Y6f5aeL54q25oCB77yM6YeN5omT5bCx5piv5bmC562J55qE77ya5ZCM5qC36L6T5YWl5rC46L+c5b6X5Yiw5ZCM5qC357uT5p6c44CCCiAgLy8KICAvLyAtLWRyeSDkuI3ov5jljp/vvJrpooTmvJTnmoTliY3mj5DlsLHmmK/jgIzku4DkuYjpg73kuI3mlLnjgI3vvIznnJ/ljrvlhpnlvJXmk47mlofku7blsLHov53og4zkuobjgIIKICAvLyAtLW5vLXByZXJlc3RvcmUg55WZ57uZ5o6S6Zqc55So77yI5LiH5LiA6L+Y5Y6f5pys6Lqr5Ye66Zeu6aKY77yM6L+Y6IO96YCA5Zue6ICB6KGM5Li677yJ44CCCiAgLy8KICAvLyDooaXlpIfku73vvJrpnaLmnb/otbDnmoQgdXBkYXRlLXdvcmtlciDkvJrlhYggcHJlcGFyZUJhY2t1cCDmiorogIHlpIfku73ooaXpvZDvvIxDTEkg5Lul5YmN5rKh5pyJ6L+Z5LiA5q2l44CCCiAgLy8g6KGl5LiB55uu5qCH5Lya6ZW/5aSn77yIMC43LjAg5Yqg5LqGIHByZXNldHPjgIFwdGPjgIFwaXBlbGluZS5qc++8ie+8jDAuNi44IOeahOaXp+Wkh+S7veimhuebluS4jeWFqO+8jAogIC8vIGZpbmRSZXVzYWJsZUJhY2t1cCDliKQgbnVsbCDihpIg5LiN6aKE6L+Y5Y6fIOKGkiDokL3liLDkuIvpnaLnmoTohI/lvJXmk47liIbmlK8g4oaSIOihpeS4geWxguaVtOS4qui3s+i/h+OAggogIC8vIOeUqOaIt+eFpyBSRUFETUUg6LeRIGBnaXQgcHVsbCAmJiBzaCBpbnN0YWxsLnNoYO+8jOaLv+WIsOeahOaYr+OAjOaPkuS7tuijheWlveS6huOAgeihpeS4geayoeaJk+OAjeOAggogIC8vIOaMquWIsOi/meWEv+S5i+WQjuS4pOadoei3r+ihjOS4uuS4gOiHtOOAggogIGxldCBwcmVSZXN0b3JlZCA9IGZhbHNlCiAgaWYgKCFoYXMoImRyeSIpICYmICFoYXMoIm5vLXByZXJlc3RvcmUiKSAmJiAhaGFzKCJuby10b3B1cCIpKSB7CiAgICB0cnkgewogICAgICBjb25zdCBwcmVwID0gYXdhaXQgcHJlcGFyZUJhY2t1cChkc2hIb21lKCksIHsgcm9vdCB9KTsKICAgICAgaWYgKHByZXA/LmZpbGxlZD8ubGVuZ3RoKSB7CiAgICAgICAgY29uc29sZS5sb2coIiAg6KGl6b2Q5LqG6ICB5aSH5Lu96YeM57y655qEICIgKyBwcmVwLmZpbGxlZC5sZW5ndGggKyAiIOS4quaWh+S7tu+8iOWkh+S7veebruW9lSAiICsgcHJlcC5kaXIgKyAi77yJIik7CiAgICAgIH0KICAgICAgaWYgKHByZXA/LmZhaWxlZD8ubGVuZ3RoKSB7CiAgICAgICAgLy8g6KGl5LiN5LiK6KaB6K+05Ye65p2l77ya5LiN54S25ZCO6Z2i6L+Y5Y6f5pe257y65paH5Lu244CB5oql44CM5aSH5Lu95LiN5a6M5pW044CN77yM55So5oi35LiN55+l6YGT5piv5rKh6IGU572R6KGl55qE44CCCiAgICAgICAgY29uc29sZS5sb2coIiAg4pqgIOaciSAiICsgcHJlcC5mYWlsZWQubGVuZ3RoICsgIiDkuKrmlofku7bmsqHog73ooaXpvZDvvIgiICsgKHByZXAuZmFpbGVkWzBdLndoeSB8fCAi5Y6f5Zug5pyq55+lIikgKyAi77yJ77yM6L+Y5Y6f5Y+v6IO96KKr5Yik5LiN5a6M5pW0Iik7CiAgICAgIH0KICAgIH0gY2F0Y2ggKGVycikgewogICAgICAvLyDooaXkuI3kuIrkuI3or6XmjKHkvY/lronoo4XvvJrov5jljp/pgqPmraXov5jkvJrlkIToh6rmoKHpqozvvIznvLrmlofku7bkvJrotbAgZmFpbCDmiqXmuIXmpZrjgIIKICAgICAgY29uc29sZS5sb2coIiAg77yI6KGl6b2Q6ICB5aSH5Lu95pe25Ye66ZSZ77yM6Lez6L+H77yaIiArIChlcnI/Lm1lc3NhZ2UgfHwgU3RyaW5nKGVycikpICsgIu+8iSIpOwogICAgfQogIH0KICBpZiAoIWhhcygiZHJ5IikgJiYgIWhhcygibm8tcHJlcmVzdG9yZSIpKSB7CiAgICBsZXQgcmV1c2FibGUgPSBudWxsOwogICAgdHJ5IHsKICAgICAgLy8g6KaB5rGC5aSH5Lu95a6M5pW06KaG55uW5b2T5YmN5YWo6YOo6KGl5LiB55uu5qCH77yM57y65LiA5Liq6YO95LiN5aSN55So77yI6K+m6KeBIGxpYi9vcHMuanMg6YeMIGZpbmRSZXVzYWJsZUJhY2t1cCDnmoTms6jph4rvvInjgIIKICAgICAgY29uc3QgcmVxdWlyZWRSZWxzID0gKCgpID0+IHsKICAgICAgICBjb25zdCBzZXQgPSBuZXcgU2V0KCk7CiAgICAgICAgdHJ5IHsKICAgICAgICAgIGZvciAoY29uc3Qgcm93IG9mIGNvcmUucHJvYmUocm9vdCkpIHsKICAgICAgICAgICAgZm9yIChjb25zdCBmIG9mIHJvdy5maWxlcyB8fCBbXSkgewogICAgICAgICAgICAgIHRyeSB7IHNldC5hZGQocGF0aC5yZWxhdGl2ZShyb290LCBmKSk7IH0gY2F0Y2ggeyAvKiDot7Pov4cgKi8gfQogICAgICAgICAgICB9CiAgICAgICAgICB9CiAgICAgICAgfSBjYXRjaCB7IC8qIOaJq+S4jeWIsOWwseS4jeimgeaxgiAqLyB9CiAgICAgICAgcmV0dXJuIHNldDsKICAgICAgfSkoKTsKICAgICAgcmV1c2FibGUgPSBmaW5kUmV1c2FibGVCYWNrdXAoZHNoSG9tZSgpLCBjb3JlLmVuZ2luZVZlcnNpb24ocm9vdCksIHsgcmVxdWlyZWRSZWxzIH0pOwogICAgfSBjYXRjaCAoZXJyKSB7CiAgICAgIC8vIOaJvuWkh+S7veWksei0peS4jeivpeaMoeS9j+Wuieijhe+8iOavlOWmgiBob21lIOebruW9lei/mOayoeW7uu+8ie+8m+eVmeS4gOihjOaPkOekuuWNs+WPr+OAggogICAgICBjb25zb2xlLmxvZygiICDvvIjmib7ml6flpIfku73ml7blh7rplJnvvIzot7Pov4flhYjov5jljp/vvJoiICsgKGVycj8ubWVzc2FnZSB8fCBTdHJpbmcoZXJyKSkgKyAi77yJIik7CiAgICB9CiAgICBpZiAocmV1c2FibGU/LmRpcikgewogICAgICAvLyDkuI7pnaLmnb8gcGF0Y2hBcHBseSDkuIDoh7TvvJrov5jljp/liY3lhYjpqozlpIfku73lrozmlbTmgKfjgIIKICAgICAgLy8g57y65paH5Lu255qE5aSH5Lu96L+Y5Y6f5Ye65p2l5piv44CM5LiA5Y2K5Y6f5aeL5LiA5Y2K546w54q244CN77yM5q+U5LiN6L+Y5Y6f5pu057Of4oCU4oCU6YKj5pe25byV5pOO5bey6KKr5pS56L+H77yM6YCA5LiN5Zue5Y6744CCCiAgICAgIGNvbnN0IG1pc3NpbmcgPSBtaXNzaW5nQmFja3VwRmlsZXMocmV1c2FibGUuZGlyKTsKICAgICAgaWYgKG1pc3NpbmcubGVuZ3RoKSB7CiAgICAgICAgZmFpbCgi5om+5Yiw55qE5aSH5Lu95LiN5a6M5pW077yIbWFuaWZlc3Qg6K6w55qE5paH5Lu26YeM5pyJICIgKyBtaXNzaW5nLmxlbmd0aAogICAgICAgICAgKyAiIOS4quS4jeWcqCBmaWxlcy8g5LiL77yM5L6L77yaIiArIG1pc3Npbmcuc2xpY2UoMCwgMykuam9pbigi44CBIikKICAgICAgICAgICsgIu+8ieOAgueUqOWug+i/mOWOn+S8mueVmeS4i+WNiuaIqueKtuaAge+8jOaJgOS7peayoeacieWKqOW8leaTjuOAguivt+mHjeijheW8leaTjuWMhe+8jOaIluWIoOaOiei/meS7veWkh+S7vemHjeaWsOazqOWFpeOAgiIsICJpbmNvbXBsZXRlX2JhY2t1cCIpOwogICAgICB9CiAgICAgIGxldCByciA9IG51bGw7CiAgICAgIHRyeSB7CiAgICAgICAgcnIgPSBjb3JlLnJlc3RvcmUocmV1c2FibGUuZGlyLCB7IHJvb3QgfSk7CiAgICAgIH0gY2F0Y2ggKGVycikgewogICAgICAgIC8vIOeUqCByZXN0b3JlX3BhcnRpYWwg6ICM5LiN5pivIHJlc3RvcmVfZmFpbGVk77yaY29yZS5yZXN0b3JlIOaYr+mAkOaWh+S7tuWkjeWItu+8jAogICAgICAgIC8vIOaKm+W8guW4uOaXtuWJjemdoueahOaWh+S7tuW3sue7j+WGmeWbnuWOu+S6hu+8jOW8leaTjuaegeWPr+iDveaYr+WNiuaIqueKtuaAgeOAggogICAgICAgIC8vIGluc3RhbGwuc2gg5a+56L+Z5Lik5LiqIGtpbmQg6KaB6K+05LiN5ZCM55qE6K+d4oCU4oCU6K+06ZSZ5Lya6K6p5Lq65bim552A5Y2K5oiq5byV5pOO57un57ut55So44CCCiAgICAgICAgZmFpbCgi5YWI5oqK5byV5pOO6L+Y5Y6f5oiQ5Y6f5aeL54q25oCB5pe25Ye66ZSZ77yM5bey5Lit5q2i77yI5rKh5pyJ57un57ut5omT6KGl5LiB77yJ44CCIgogICAgICAgICAgKyAi6L+Z5LiA5q2l5piv6YCQ5paH5Lu25YaZ5Zue55qE77yM5Ye66ZSZ5pe25Y+v6IO95bey57uP5pS55LqG5LiA6YOo5YiG77yM5byV5pOO5LiN56Gu5a6a5piv5ZCm5a6M5aW977ybIgogICAgICAgICAgKyAi5YWI5Yir6YeN5ZCv77yM5oyJIFJFQURNRSDnrKwgNiDnq6Dph43oo4XlvJXmk47ljIXmnIDnqLPjgILljp/lm6DvvJoiICsgKGVycj8ubWVzc2FnZSB8fCBTdHJpbmcoZXJyKSksICJyZXN0b3JlX3BhcnRpYWwiKTsKICAgICAgfQogICAgICBjb25zdCByZXJycyA9IEFycmF5LmlzQXJyYXkocnI/LmVycm9ycykgPyByci5lcnJvcnMgOiBbXTsKICAgICAgaWYgKHJlcnJzLmxlbmd0aCkgewogICAgICAgIC8vIHJlc3RvcmUg6YCQ5paH5Lu25aSN5Yi277yM5Ye66ZSZ5pe25YmN6Z2i55qE5paH5Lu25bey57uP5YaZ5Zue5Y675LqG4oCU4oCU5b+F6aG75oql5Ye65bey5Zue6YCA5Yeg5Liq77yMCiAgICAgICAgLy8g5ZCm5YiZ55So5oi35Lul5Li65byV5pOO5LiA54K55rKh5Yqo77yM5a6e6ZmF5bey5piv5Y2K5oiq54q25oCB44CCCiAgICAgICAgZmFpbCgi6L+Y5Y6f5Yiw5Y6f5aeL54q25oCB5pe25Ye66ZSZ77yM5bey5Lit5q2i77yI5rKh5pyJ57un57ut5omT6KGl5LiB77yJ44CC5bey57uP5Zue6YCA5LqGICIKICAgICAgICAgICsgKHJyPy5yZXN0b3JlZCB8fCAwKSArICIg5Liq5paH5Lu277yM5byV5pOO5Y+v6IO95YGc5Zyo5Y2K5oiq54q25oCB77yM6ZyA6KaB6YeN6LeR5oiW6YeN6KOF5byV5pOO5YyF44CC56ys5LiA5Liq6ZSZ6K+v77yaIgogICAgICAgICAgKyAocmVycnNbMF0uZXJyb3IgfHwgIuacquefpSIpLCAicmVzdG9yZV9wYXJ0aWFsIik7CiAgICAgIH0KICAgICAgY29uc29sZS5sb2coIiAg5bey6L+Y5Y6f5Yiw5Y6f5aeL54q25oCB77yIIiArIChyci5yZXN0b3JlZCB8fCAwKSArICIg5Liq5paH5Lu277yJ77yM5p2l5rqQICIgKyByZXVzYWJsZS5kaXIpOwogICAgICAvLyDorrDkuIvmnaXnu5nkuIvpnaIgZW1pdCDnlKjvvJrov5nmmK/jgIzljp/mnaXlsLHmmK/lubLlh4DnmoTjgI3nmoTkuKTnp43mnaXmupDkuYvkuIDvvIwKICAgICAgLy8g5Y+m5LiA56eN5pivIGNvcmUuYXBwbHkg6Ieq5bex5Zue5rua44CCaW5zdGFsbC5zaCDpnaDov5nkuKrljLrliIbjgIzlvJXmk47lrozlpb3jgI3lkozjgIzlj6/og73ljYrmiKrjgI3jgIIKICAgICAgcHJlUmVzdG9yZWQgPSB0cnVlOwogICAgfQogIH0KICAvLyDkuI7pnaLmnb8gcGF0Y2hBcHBseSDlr7npvZDvvJrlvJXmk47ph4zov5jnlZnnnYDkuIrmrKHnmoTooaXkuIHnl5Xov7nml7bvvIzkuI3og73miorlroPlvZPljp/lp4vnirbmgIHlrZjov5vmlrDlpIfku73jgIIKICAvLyDpnaLmnb/ml6nlsLHmi6bkuobov5nmnaHvvIxDTEkg5LiA55u05rKh5oum4oCU4oCU5ZCM5LiA56eN6ISP5byV5pOO77yM6Z2i5p2/5oql6ZSZ6KaB5rGC6YeN6KOF77yMQ0xJIOWNtOmdmem7mOW+gOS4i+i1sOOAggogIC8vCiAgLy8g5LiN6IO95Yqg44CM5rKh5LygIC0tYmFja3VwIOaJjeaLpuOAjei/meenjeadoeS7tu+8mmluc3RhbGwuc2gg5q+P5qyh6YO95LygIC0tYmFja3Vw77yM6YKj5qC3562J5LqO5rC46L+c5LiN5oum44CCCiAgLy8g6ISP5byV5pOO6YWN5LiK5Lu75L2V55uu5qCH55uu5b2V77yM5a2Y5Ye65p2l55qE6YO95piv6ISP5b+r54Wn77yM6Lef6Lev5b6E5peg5YWz44CC55yf6KaB5by66KGM57un57ut77yM55SoIC0tZm9yY2UtZGlydHktYmFja3Vw44CCCiAgaWYgKCFoYXMoImZvcmNlLWRpcnR5LWJhY2t1cCIpKSB7CiAgICB0cnkgewogICAgICAvLyDliKTmja7nlKggcHJvYmXvvIzkuI3nlKggW2RzaC1wdXJnZV0g5ZOo5YW15Liy77yaMjcvODYg5p2h6KGl5LiB5LiN55WZ5qCH6K6w77yM6Z2g5Liy5Lya5ryP5YikCiAgICAgIGlmIChlbmdpbmVQYXRjaGVkKHJvb3QpLmlkcy5sZW5ndGggPiAwKSB7CiAgICAgICAgLy8gLS1kcnkg5Lmf6KaB5oum5bm25oql5ZCM5qC355qE5YiG57G777yaZG9jcyDph4zlhpnnnYDjgIwtLWRyeSDpooTmvJTnmoTmraPmmK/nnJ/oo4XkvJrmlLnnmoTlkIzkuIDmibnmlofku7bjgI3vvIwKICAgICAgICAvLyDku6XliY0gZHJ5IOe7lei/h+i/meWxguajgOafpe+8jOmihOa8lOaJk+OAjOmihOa8lOWujOaIkOOAje+8jOecn+ijheWNtOWboOS4uuiEj+W8leaTjuebtOaOpei3s+i/h+ihpeS4geWxguKAlOKAlAogICAgICAgIC8vIOeUqOaIt+aMiemihOa8lOe7k+aenOWGs+WumuimgeS4jeimgeijhe+8jOijheWujOWPkeeOsOe7k+aenOS4jeS4gOagt+OAggogICAgICAgIGZhaWwoIuW8leaTjumHjOi/mOeVmeedgOS4iuasoeaJk+eahOihpeS4ge+8jOeOsOWcqOW7uuWkh+S7veS8muaKiuOAjOW3suaJk+ihpeS4geOAjeeahOeKtuaAgeWtmOaIkOWOn+Wni+eKtuaAge+8jOS5i+WQjui/mOWOn+S5n+aSpOS4jeaOieOAguWFiOmHjeijheW8leaTjuWMhe+8iOingSBSRUFETUUg56ysIDYg56ug77yJ77yb56Gu6K6k6KaB5by66KGM57un57ut5bCx5YqgIC0tZm9yY2UtZGlydHktYmFja3Vw44CCIiwgImRpcnR5X2VuZ2luZSIpOwogICAgICB9CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICAvLyBmYWlsKCkg6Ieq5bex5LyaIHByb2Nlc3MuZXhpdO+8jOi1sOS4jeWIsOi/memHjO+8m+i/memHjOaYryBwcm9iZSDmnKzouqvmipvplJnml7bnmoTlhZzlupUKICAgICAgaWYgKFN0cmluZyhlcnJvcj8ubWVzc2FnZSB8fCAnJykuaW5jbHVkZXMoJ+W8leaTjumHjOi/mOeVmeedgCcpKSB0aHJvdyBlcnJvcgogICAgfQogIH0KCiAgbGV0IHJlcG9ydDsKICB0cnkgewogICAgcmVwb3J0ID0gY29yZS5hcHBseShyb290LCB7IGJhY2t1cERpcjogZmxhZygiYmFja3VwIiksIGRyeTogaGFzKCJkcnkiKSB9KTsKICB9IGNhdGNoIChlcnIpIHsKICAgIGZhaWwoZXJyLm1lc3NhZ2UsICJhcHBseV9mYWlsZWQiKTsKICB9CiAgLy8g5Y+q55WZ5LiA5Lu944CM5rKh5omT6L+H6KGl5LiB44CN55qE5Y6f5aeL5b+r54Wn77yM5ZKM6Z2i5p2/6Lev5b6E5L+d5oyB5LiA6Ie04oCU4oCUCiAgLy8g5LiN54S25q+P6LeR5LiA5qyhIGluc3RhbGwuc2gg5bCx5aSa5pSS5LiA5Lu977yM6L+Y5Y6f5pe26L+Y5b6X5oyR5piv5ZOq5Lu944CCCiAgLy8KICAvLyDkuInkuKrmnaHku7bnvLrkuIDkuI3lj6/vvJrov5nmrKHnnJ/mlLnlh7rkuobkuJzopb/vvIhhcHBsaWVkID4gMO+8ieOAgeayoeaciemUmeivr+OAgWJhY2t1cERpciDpnZ7nqbrjgIIKICAvLyBhcHBsaWVkPTAg5pe2IHJlcG9ydC5iYWNrdXBEaXIg6KaB5LmI5Li656m677yIYXBwbHkg5pep6L+U5Zue77yJ77yM6KaB5LmI5a2Y55qE5piv44CM5bey6L+Y5Y6f5oiQ5Y6f5aeL44CNCiAgLy8g55qE6YKj5Lu95Ymv5pys4oCU4oCU5ZCO6ICF5piv5pyJ5pWI5b+r54Wn77yM6L+Z5pe25YCZ5riF5o6J5Yir5Lq6562J5LqO5oqK55So5oi355qE6L+Y5Y6f5Yet5o2u6aG65omL5Yig5LqG44CCCiAgaWYgKCFoYXMoImRyeSIpICYmIHJlcG9ydCAmJiByZXBvcnQuYmFja3VwRGlyICYmIHJlcG9ydC5lcnJvcnMubGVuZ3RoID09PSAwICYmIE51bWJlcihyZXBvcnQuYXBwbGllZCkgPiAwKSB7CiAgICB0cnkgewogICAgICBwcnVuZU90aGVyQmFja3Vwcyhkc2hIb21lKCksIHJlcG9ydC5iYWNrdXBEaXIpOwogICAgfSBjYXRjaCB7CiAgICAgIC8qIOa4heS4jeaOieS4jeW9seWTjeihpeS4geacrOi6qyAqLwogICAgfQogIH0KICBmb3IgKGNvbnN0IGxpbmUgb2YgcmVwb3J0LmxvZ3MpIGNvbnNvbGUubG9nKGxpbmUpOwogIC8vIGVycm9ycyDlv4XpobvmiZPlh7rmnaXjgILljp/mnaXlj6rljbAgbG9nc++8jOS6juaYr+OAjOW8leaTjueJiOacrOayoemAgumFjeOAjeOAjOWkh+S7veS4jeWujOaVtOOAjei/meexu+aLkue7nQogIC8vIOWcqCBDTEkg5LiK6KGo546w5Li644CM5LiA5Liq5a2X6YO95LiN6L6T5Ye6ICsgZXhpdCAx44CN77yM55So5oi35a6M5YWo5LiN55+l6YGT5Y+R55Sf5LqG5LuA5LmI77ybCiAgLy8g6ICM6Z2i5p2/6YKj6L655ZCM5qC355qE5ouS57ud5Lya57uZ5LiA5Y+l5a6M5pW055qE6K+d44CC5Lik5p2h6Lev57uZ55qE5L+h5oGv5b+F6aG75LiA5qC35aSa44CCCiAgZm9yIChjb25zdCBlIG9mIHJlcG9ydC5lcnJvcnMgfHwgW10pIGNvbnNvbGUubG9nKCIgIOKcliAiICsgKGUuZXJyb3IgfHwgU3RyaW5nKGUpKSk7CgogIC8vIOacuuWZqOWPr+ivu+e7k+aenO+8mmluc3RhbGwuc2gg5Y+q55yL6L+Z5LiA6KGM77yM5LiN5YaNIGdyZXAg5LiK6Z2i55qE5Lit5paH44CCCiAgLy8ga2luZCDkvJjlhYjlj5YgY29yZS5hcHBseSDnu5nnmoTvvIhlbmdpbmVfdW5zdXBwb3J0ZWQgLyBpbmNvbXBsZXRlX2JhY2t1cO+8ie+8jAogIC8vIOayoee7meWwseaYryBhcHBseV9lcnJvcnPvvJvlhajmiJDlip/liJnmmK8gb2vjgIJkcnkg5Y2V54us5qCH5Ye65p2l77yM5a6J6KOF6ISa5pys5o2u5q2k5LiN5oqK6aKE5ryU5b2T5oiQ5Yqf44CCCiAgY29uc3QgZXJycyA9IHJlcG9ydC5lcnJvcnMgfHwgW107CiAgZW1pdCh7CiAgICBvazogZXJycy5sZW5ndGggPT09IDAsCiAgICBjb21tYW5kOiAiYXBwbHkiLAogICAgZHJ5OiBoYXMoImRyeSIpLAogICAgYXBwbGllZDogTnVtYmVyKHJlcG9ydC5hcHBsaWVkKSB8fCAwLAogICAgZXJyb3JzOiBlcnJzLmxlbmd0aCwKICAgIC8vIGtpbmQg55qE5LyY5YWI57qn77yaY29yZS5hcHBseSDmmI7noa7moIfnmoTvvIhlbmdpbmVfdW5zdXBwb3J0ZWQgLyBpbmNvbXBsZXRlX2JhY2t1cO+8iQogICAgLy8gICDihpIg5Zue5rua5rKh5rua5bmy5YeA77yIcmVwb3J0LnJvbGxiYWNrRmFpbGVk77yMY29yZSDml6nlsLHov5Tlm57kuobov5nkuKrluIPlsJTvvIzlj6rmmK/msqHkurrnlKjvvIkKICAgIC8vICAg4oaSIOS4gOiIrOaAp+Wksei0peOAggogICAgLy8g5byV5pOO6YeM6L+Y55WZ552A6KGl5LiB55eV6L+544CB6L+Z5qyh5LiA5p2h5Lmf5rKh5omT77yM6LWw55qE5pivIGZhaWwoImRpcnR5X2VuZ2luZSIp77yM5LiN5Lya5Yiw6L+Z5YS/44CCCiAgICBraW5kOiBlcnJzLmxlbmd0aAogICAgICA/IChlcnJzWzBdLmtpbmQgfHwgKHJlcG9ydC5yb2xsYmFja0ZhaWxlZCA/ICJyb2xsYmFja19pbmNvbXBsZXRlIiA6ICJhcHBseV9lcnJvcnMiKSkKICAgICAgOiAib2siLAogICAgLy8g6L+Z5Lik5Liq5Y6f5p2l5Y+q6IO95LuO5pel5b+X5paH5pys6YeMIGdyZXDvvIgi5bey6L+Y5Y6f5Yiw5Y6f5aeL54q25oCBIiAvICJyb2xsZWQgYmFjazogYWxsIGZpbGVzIHJlc3RvcmVkIu+8ie+8jAogICAgLy8g5pS55LiA5Y+l5o+Q56S65bCx5aSx5pWI44CCY29yZSDml6nlsLHnrpflpb3kuobvvIznm7TmjqXluKblh7rmnaXjgIIKICAgIHJvbGxlZEJhY2s6ICEhcmVwb3J0LnJvbGxlZEJhY2ssCiAgICByb2xsYmFja0ZhaWxlZDogISFyZXBvcnQucm9sbGJhY2tGYWlsZWQsCiAgICAvLyDjgIzlvJXmk47njrDlnKjmmK/lubLlh4DnmoTjgI3mnInkuKTnp43mnaXmupDvvIxpbnN0YWxsLnNoIOS4pOaUr+mDveimgeiupO+8mgogICAgLy8gICDikaAg5omT5LmL5YmN5bCx6L+Y5Y6f5oiQ5LqG5Y6f5aeL54q25oCB77yIcHJlUmVzdG9yZWTvvIkKICAgIC8vICAg4pGhIOaJk+S6huS4gOWNiuWksei0peOAgWNvcmUuYXBwbHkg6Ieq5bex5YWo6YeP5Zue5rua5oiQ5Yqf77yIcm9sbGVkQmFjayAmJiAhcm9sbGJhY2tGYWlsZWTvvIkKICAgIC8vIOWPquWIpCDikaEg5Lya5oqKIOKRoCDpgqPnp43mg4XlhrXplJnmiqXmiJDjgIzlvJXmk47lj6/og73lt7Looqvpg6jliIbkv67mlLnjgI3vvIzmiorkurrlkJPljrvnmb3ph43oo4XkuIDmrKHlvJXmk47jgIIKICAgIGNsZWFuOiAhIShwcmVSZXN0b3JlZCB8fCAocmVwb3J0LnJvbGxlZEJhY2sgJiYgIXJlcG9ydC5yb2xsYmFja0ZhaWxlZCkpLAogIH0pOwogIGlmIChlcnJzLmxlbmd0aCkgcHJvY2Vzcy5leGl0Q29kZSA9IDE7Cn0gZWxzZSBpZiAoY21kID09PSAicmVzdG9yZSIpIHsKICBsZXQgcmVwb3J0OwogIHRyeSB7CiAgICByZXBvcnQgPSBjb3JlLnJlc3RvcmUoZmxhZygiYmFja3VwIiksIHsgcm9vdCB9KTsKICB9IGNhdGNoIChlcnIpIHsKICAgIC8vIOWSjCBhcHBseSDpgqPmnaHot6/lvoTnu5/kuIDnlKggcmVzdG9yZV9wYXJ0aWFs77yaY29yZS5yZXN0b3JlIOmAkOaWh+S7tuWGmeWbnu+8jAogICAgLy8g5oqb5byC5bi45pe25YmN6Z2i55qE5paH5Lu25bey57uP5pS56L+H5LqG77yM6K+05oiQ44CM5rKh5Yqo44CN5Lya6K6p5Lq65bim552A5Y2K5oiq5byV5pOO57un57ut55So44CCCiAgICBmYWlsKGVyci5tZXNzYWdlLCAicmVzdG9yZV9wYXJ0aWFsIik7CiAgfQogIGZvciAoY29uc3QgbGluZSBvZiByZXBvcnQubG9ncykgY29uc29sZS5sb2cobGluZSk7CiAgZm9yIChjb25zdCBlIG9mIHJlcG9ydC5lcnJvcnMgfHwgW10pIGNvbnNvbGUubG9nKCIgIOKcliAiICsgKGUuZXJyb3IgfHwgU3RyaW5nKGUpKSk7CiAgLy8g6L+Y5Y6f55qEIHdhcm5pbmdz77yIQXBwIOeJiOacrOWPmOS6huOAgXJvb3Qg5LiN5LiA6Ie077yJ5Lmf6KaB6K+04oCU4oCU6Z2i5p2/6YKj5p2hIHRvYXN0IOWPquaIquWJjSAxOCDkuKrlrZfnrKbvvIwKICAvLyBDTEkg5piv5ZSv5LiA6IO955yL5YWo55qE5Zyw5pa544CCCiAgZm9yIChjb25zdCB3IG9mIHJlcG9ydC53YXJuaW5ncyB8fCBbXSkgY29uc29sZS5sb2coIiAg4pqgICIgKyB3KTsKCiAgLy8g6L+Y5Y6f5Lmf6KaB57uZ57uT5p6c6KGM77yaaW5zdGFsbC5zaCDnmoTjgIzov5jljp/ooaXkuIHjgI3pgqPmnaHot6/lkIzmoLfpnaDlroPliKTmiJDotKXvvIwKICAvLyDlsJHkuobov5nooYzlsLHpgIDlm57jgIxncmVwIOS4reaWh+OAje+8jOaUueS4gOWPpeaPkOekuuWPiOi1sOmUmeOAggogIGNvbnN0IHJlcnJzID0gcmVwb3J0LmVycm9ycyB8fCBbXTsKICBlbWl0KHsKICAgIG9rOiByZXJycy5sZW5ndGggPT09IDAgJiYgTnVtYmVyKHJlcG9ydC5yZXN0b3JlZCkgPiAwLAogICAgY29tbWFuZDogInJlc3RvcmUiLAogICAgcmVzdG9yZWQ6IE51bWJlcihyZXBvcnQucmVzdG9yZWQpIHx8IDAsCiAgICBlcnJvcnM6IHJlcnJzLmxlbmd0aCwKICAgIC8vIHJlc3RvcmVkPTAg5L2G5rKh5oql6ZSZ77ya5aSH5Lu95piv56m655qEL+S7gOS5iOmDveS4jeeUqOi/mOWOn+OAguiwg+eUqOaWueimgeWSjOOAjOi/mOWOn+aIkOWKn+OAjeWIhuW8gOeci+OAggogICAga2luZDogcmVycnMubGVuZ3RoID8gInJlc3RvcmVfcGFydGlhbCIgOiBOdW1iZXIocmVwb3J0LnJlc3RvcmVkKSA+IDAgPyAib2siIDogInJlc3RvcmVfZW1wdHkiLAogIH0pOwogIC8vIG9rPWZhbHNlIOeahOaXtuWAmemAgOWHuueggeW/hemhu+mdniAw44CC5Lul5YmN5Y+q55yLIHJlcnJz77ya56m65aSH5Lu977yIcmVzdG9yZWQ9MOOAgeaXoOmUmeivr++8ieS8miBlbWl0CiAgLy8g5LiA5LiqIG9rOmZhbHNl77yM54S25ZCOIGV4aXQgMOKAlOKAlOW3peWFt+S+p+aMiemAgOWHuueggeWIpOaIkOWKn++8jOS6juaYr+OAjOihpeS4geW3sui/mOWOn+OAjeaKpeW+l+eQhuebtOawlOWjru+8jAogIC8vIOWunumZheS4gOS4quWtl+iKgumDveayoeWKqOOAggogIGlmIChyZXJycy5sZW5ndGggfHwgIShOdW1iZXIocmVwb3J0LnJlc3RvcmVkKSA+IDApKSBwcm9jZXNzLmV4aXRDb2RlID0gMTsKfSBlbHNlIHsKICBmYWlsKCJ1bmtub3duIGNvbW1hbmQ6ICIgKyBjbWQgKyAiIChwcm9iZSB8IGFwcGx5IHwgcmVzdG9yZSkiLCAidW5rbm93bl9jb21tYW5kIik7Cn0K
+#!/usr/bin/env node
+/**
+ * purge-patch - probe / apply / restore dsh-purge host source patches.
+ *
+ *   node patches/purge-patch.mjs probe   [--root <node_modules/@deepseek-ai>]
+ *   node patches/purge-patch.mjs apply   [--root ...] [--backup <dir>] [--dry]
+ *   node patches/purge-patch.mjs restore --backup <dir>
+ *
+ * The patch table is patches/patches.json (exported from dsh-purge).
+ * Every edit is an exact string replacement; a file that fails node --check
+ * after editing is restored from the backup automatically.
+ *
+ * 实现已拆到 lib/core.mjs：本文件只负责解析 argv、调用、打印。
+ * 拆分原因：面板与工具要复用同一份逻辑，而 CLI 脚本 import 即执行、
+ * 且用 process.exit 结束进程，无法被库调用。
+ */
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import * as core from "./lib/core.mjs";
+// 面板和 CLI 必须走同一套「先还原再重打」的逻辑，否则两条路行为分叉：
+// 用户点按钮是一个结果，跑 install.sh 是另一个结果，出问题永远查不清。
+import { findReusableBackup, pruneOtherBackups, hasPatchTraces, enginePatched, missingBackupFiles } from "../lib/ops.js";
+import { dshHome } from "../lib/home.js";
+// 补备份要用它：面板路径（update-worker）和 CLI 必须做同样的事，否则两条路行为分叉。
+import { prepareBackup } from "../lib/prepare.js";
+
+const argv = process.argv.slice(2);
+const cmd = argv[0] || "probe";
+const flag = (n) => { const i = argv.indexOf("--" + n); return i >= 0 ? argv[i + 1] : undefined; };
+const has = (n) => argv.includes("--" + n);
+
+// 机器可读结果行：install.sh 读这一行决定走哪个分支，不再 grep 中文提示语。
+// 起因：install.sh 原来靠 grep「还留着上次打的补丁」「本插件只适配过」这类文案判分支，
+// 改一句提示词就静默走错，最后落到 else 说「引擎可能已被部分修改」，把人吓去重装。
+// 格式固定成一行，前缀 __RESULT__，后面是 JSON；人看的输出照旧走 stdout。
+function emit(obj) {
+  // 走 stderr：stdout 是给用户看的正文，机器行不该混进去。
+  // install.sh 用 2>&1 收输出，所以照样读得到。
+  //
+  // 必须同步写（writeSync 而不是 console.error）：下面的 fail() 紧接着就 process.exit(1)，
+  // 而 stderr 被管道接住时是异步刷的，退出太快这一行会丢——丢了 install.sh 就取到空 kind，
+  // 静默落到最后一个分支说「引擎可能已被部分修改」，比不改还糟。
+  const line = "__RESULT__ " + JSON.stringify(obj) + "\n";
+  try {
+    fs.writeSync(2, line);
+  } catch {
+    console.error(line.trimEnd());
+  }
+}
+
+/**
+ * 中止并带上机器可读的 kind。
+ * kind 取值见 docs/patches.md「退出码与 kind」；新增时同步 install.sh 的分支。
+ */
+function fail(msg, kind) {
+  // 同样要同步写：紧接着就 exit，异步的 console.error 在管道模式下可能整条丢，
+  // 于是用户看到的是「一行输出都没有、退出码 1」——比报错本身更让人摸不着头脑。
+  try {
+    fs.writeSync(2, "error: " + msg + "\n");
+  } catch {
+    console.error("error: " + msg);
+  }
+  emit({ ok: false, kind: kind || "error", message: msg });
+  process.exit(1);
+}
+
+let root;
+try {
+  root = core.detectRoot(flag("root"));
+} catch (err) {
+  fail(err.message, "no_root");
+}
+
+if (cmd === "probe") {
+  const rows = core.probe(root);
+  console.log("root: " + root);
+  console.log("tally: " + JSON.stringify(core.tally(rows)));
+  const NL = String.fromCharCode(10);
+  const NOTE = {
+    partial:
+      "  要具体看，不能一概当正常。" + NL +
+      "  partial 的意思是「这条补丁还有几处没改到位」，不是「已经生效」。" + NL +
+      "  看下面每条括号里的 (没改到/总数)：小说明大部分改好了，接近总数说明基本没打上。",
+    miss:
+      "  一条都对不上：引擎里这段代码已经改了样子，或这条只管桌面端。" + NL +
+      "  不影响手机端的破甲能力。",
+    hit: "  全部匹配，可以打（跑 apply）。",
+    applied: "  已经打过了。",
+    no_needle: "  补丁数据里 pattern 为空或不可用，数据残缺。",
+    no_pkg: "  目标包在手机引擎里不存在，改的是手机上没装的代码。",
+    no_file: "  目标文件不存在。",
+  };
+  for (const st of ["hit", "partial", "applied", "miss", "no_file", "no_needle", "no_pkg"]) {
+    const g = rows.filter((r) => r.status === st);
+    if (!g.length) continue;
+    console.log("\n# " + st + " (" + g.length + ")");
+    if (NOTE[st]) console.log(NOTE[st]);
+    // applied 通常是几十条，逐条列只会刷屏——只报数量。
+    if (st === "applied") continue;
+    for (const r of g) {
+      // 和工具卡用同一句话：hits 是「还剩几处没改到位」
+      const extra = st === "partial" && r.total ? "  (还剩 " + r.hits + " 处没改到位，共 " + r.total + " 处写法)" : "";
+      console.log("  " + r.id + "." + r.name + (r.pkg ? "  [" + r.pkg + "]" : "") + extra);
+    }
+  }
+  // 写哪儿由 --out 决定；没写就写 cwd（老行为）。install.sh --dry 会传临时目录，
+  // 否则号称「什么都没改」却往仓库里丢一个 patch-probe.json。
+  // 默认写系统临时目录，不写当前目录：工具的 runPatchScript 把 cwd 设成插件包目录，
+  // 于是「probe 只看当前分布、不改文件」的 probe 会往插件包里扔一个 16 KB 的
+  // patch-probe.json。--dry 也走这里，而 --dry 承诺「不在仓库里留文件」。
+  const out = flag("out") || path.join(os.tmpdir(), "dsh-purge-probe-" + process.pid + ".json");
+  fs.mkdirSync(path.dirname(out), { recursive: true });
+  fs.writeFileSync(out, JSON.stringify(rows, null, 1));
+
+  // probe 也给结果行：现在 install.sh 不读它（只读上面那行 tally 给人看），
+  // 但「每次结束都打一行」这条契约要一致——少一处，将来谁想读就会读到空，
+  // 那时静默走错分支比现在多写一行糟得多。
+  const t = core.tally(rows);
+  emit({ ok: true, command: "probe", applied: t.applied || 0, no_pkg: t.no_pkg || 0, kind: "ok" });
+} else if (cmd === "apply") {
+  // ── 先还原、再重打（与面板 patchApply 同一套逻辑）────────────────────
+  //
+  // 为什么要先还原：core.apply 是在「磁盘上现在这个文件」上做字符串替换。
+  // 文件要是上次打到一半崩了、或被别的工具改过，起点就是脏的——pattern 被改坏半截时
+  // isDone 会判成「已打过」，永远补不上，而面板还显示已生效，用户看不出来。
+  // 先还原成原始状态，重打就是幂等的：同样输入永远得到同样结果。
+  //
+  // --dry 不还原：预演的前提就是「什么都不改」，真去写引擎文件就违背了。
+  // --no-prerestore 留给排障用（万一还原本身出问题，还能退回老行为）。
+  //
+  // 补备份：面板走的 update-worker 会先 prepareBackup 把老备份补齐，CLI 以前没有这一步。
+  // 补丁目标会长大（0.7.0 加了 presets、ptc、pipeline.js），0.6.8 的旧备份覆盖不全，
+  // findReusableBackup 判 null → 不预还原 → 落到下面的脏引擎分支 → 补丁层整个跳过。
+  // 用户照 README 跑 `git pull && sh install.sh`，拿到的是「插件装好了、补丁没打」。
+  // 挪到这儿之后两条路行为一致。
+  let preRestored = false
+  if (!has("dry") && !has("no-prerestore") && !has("no-topup")) {
+    try {
+      const prep = await prepareBackup(dshHome(), { root });
+      if (prep?.filled?.length) {
+        console.log("  补齐了老备份里缺的 " + prep.filled.length + " 个文件（备份目录 " + prep.dir + "）");
+      }
+      if (prep?.failed?.length) {
+        // 补不上要说出来：不然后面还原时缺文件、报「备份不完整」，用户不知道是没联网补的。
+        console.log("  ⚠ 有 " + prep.failed.length + " 个文件没能补齐（" + (prep.failed[0].why || "原因未知") + "），还原可能被判不完整");
+      }
+    } catch (err) {
+      // 补不上不该挡住安装：还原那步还会各自校验，缺文件会走 fail 报清楚。
+      console.log("  （补齐老备份时出错，跳过：" + (err?.message || String(err)) + "）");
+    }
+  }
+  if (!has("dry") && !has("no-prerestore")) {
+    let reusable = null;
+    try {
+      // 要求备份完整覆盖当前全部补丁目标，缺一个都不复用（详见 lib/ops.js 里 findReusableBackup 的注释）。
+      const requiredRels = (() => {
+        const set = new Set();
+        try {
+          for (const row of core.probe(root)) {
+            for (const f of row.files || []) {
+              try { set.add(path.relative(root, f)); } catch { /* 跳过 */ }
+            }
+          }
+        } catch { /* 扫不到就不要求 */ }
+        return set;
+      })();
+      reusable = findReusableBackup(dshHome(), core.engineVersion(root), { requiredRels });
+    } catch (err) {
+      // 找备份失败不该挡住安装（比如 home 目录还没建）；留一行提示即可。
+      console.log("  （找旧备份时出错，跳过先还原：" + (err?.message || String(err)) + "）");
+    }
+    if (reusable?.dir) {
+      // 与面板 patchApply 一致：还原前先验备份完整性。
+      // 缺文件的备份还原出来是「一半原始一半现状」，比不还原更糟——那时引擎已被改过，退不回去。
+      const missing = missingBackupFiles(reusable.dir);
+      if (missing.length) {
+        fail("找到的备份不完整（manifest 记的文件里有 " + missing.length
+          + " 个不在 files/ 下，例：" + missing.slice(0, 3).join("、")
+          + "）。用它还原会留下半截状态，所以没有动引擎。请重装引擎包，或删掉这份备份重新注入。", "incomplete_backup");
+      }
+      let rr = null;
+      try {
+        rr = core.restore(reusable.dir, { root });
+      } catch (err) {
+        // 用 restore_partial 而不是 restore_failed：core.restore 是逐文件复制，
+        // 抛异常时前面的文件已经写回去了，引擎极可能是半截状态。
+        // install.sh 对这两个 kind 要说不同的话——说错会让人带着半截引擎继续用。
+        fail("先把引擎还原成原始状态时出错，已中止（没有继续打补丁）。"
+          + "这一步是逐文件写回的，出错时可能已经改了一部分，引擎不确定是否完好；"
+          + "先别重启，按 README 第 6 章重装引擎包最稳。原因：" + (err?.message || String(err)), "restore_partial");
+      }
+      const rerrs = Array.isArray(rr?.errors) ? rr.errors : [];
+      if (rerrs.length) {
+        // restore 逐文件复制，出错时前面的文件已经写回去了——必须报出已回退几个，
+        // 否则用户以为引擎一点没动，实际已是半截状态。
+        fail("还原到原始状态时出错，已中止（没有继续打补丁）。已经回退了 "
+          + (rr?.restored || 0) + " 个文件，引擎可能停在半截状态，需要重跑或重装引擎包。第一个错误："
+          + (rerrs[0].error || "未知"), "restore_partial");
+      }
+      console.log("  已还原到原始状态（" + (rr.restored || 0) + " 个文件），来源 " + reusable.dir);
+      // 记下来给下面 emit 用：这是「原来就是干净的」的两种来源之一，
+      // 另一种是 core.apply 自己回滚。install.sh 靠这个区分「引擎完好」和「可能半截」。
+      preRestored = true;
+    }
+  }
+  // 与面板 patchApply 对齐：引擎里还留着上次的补丁痕迹时，不能把它当原始状态存进新备份。
+  // 面板早就拦了这条，CLI 一直没拦——同一种脏引擎，面板报错要求重装，CLI 却静默往下走。
+  //
+  // 不能加「没传 --backup 才拦」这种条件：install.sh 每次都传 --backup，那样等于永远不拦。
+  // 脏引擎配上任何目标目录，存出来的都是脏快照，跟路径无关。真要强行继续，用 --force-dirty-backup。
+  if (!has("force-dirty-backup")) {
+    try {
+      // 判据用 probe，不用 [dsh-purge] 哨兵串：27/86 条补丁不留标记，靠串会漏判
+      if (enginePatched(root).ids.length > 0) {
+        // --dry 也要拦并报同样的分类：docs 里写着「--dry 预演的正是真装会改的同一批文件」，
+        // 以前 dry 绕过这层检查，预演打「预演完成」，真装却因为脏引擎直接跳过补丁层——
+        // 用户按预演结果决定要不要装，装完发现结果不一样。
+        fail("引擎里还留着上次打的补丁，现在建备份会把「已打补丁」的状态存成原始状态，之后还原也撤不掉。先重装引擎包（见 README 第 6 章）；确认要强行继续就加 --force-dirty-backup。", "dirty_engine");
+      }
+    } catch (error) {
+      // fail() 自己会 process.exit，走不到这里；这里是 probe 本身抛错时的兜底
+      if (String(error?.message || '').includes('引擎里还留着')) throw error
+    }
+  }
+
+  let report;
+  try {
+    report = core.apply(root, { backupDir: flag("backup"), dry: has("dry") });
+  } catch (err) {
+    fail(err.message, "apply_failed");
+  }
+  // 只留一份「没打过补丁」的原始快照，和面板路径保持一致——
+  // 不然每跑一次 install.sh 就多攒一份，还原时还得挑是哪份。
+  //
+  // 三个条件缺一不可：这次真改出了东西（applied > 0）、没有错误、backupDir 非空。
+  // applied=0 时 report.backupDir 要么为空（apply 早返回），要么存的是「已还原成原始」
+  // 的那份副本——后者是有效快照，这时候清掉别人等于把用户的还原凭据顺手删了。
+  if (!has("dry") && report && report.backupDir && report.errors.length === 0 && Number(report.applied) > 0) {
+    try {
+      pruneOtherBackups(dshHome(), report.backupDir);
+    } catch {
+      /* 清不掉不影响补丁本身 */
+    }
+  }
+  for (const line of report.logs) console.log(line);
+  // errors 必须打出来。原来只印 logs，于是「引擎版本没适配」「备份不完整」这类拒绝
+  // 在 CLI 上表现为「一个字都不输出 + exit 1」，用户完全不知道发生了什么；
+  // 而面板那边同样的拒绝会给一句完整的话。两条路给的信息必须一样多。
+  for (const e of report.errors || []) console.log("  ✖ " + (e.error || String(e)));
+
+  // 机器可读结果：install.sh 只看这一行，不再 grep 上面的中文。
+  // kind 优先取 core.apply 给的（engine_unsupported / incomplete_backup），
+  // 没给就是 apply_errors；全成功则是 ok。dry 单独标出来，安装脚本据此不把预演当成功。
+  const errs = report.errors || [];
+  emit({
+    ok: errs.length === 0,
+    command: "apply",
+    dry: has("dry"),
+    applied: Number(report.applied) || 0,
+    errors: errs.length,
+    // kind 的优先级：core.apply 明确标的（engine_unsupported / incomplete_backup）
+    //   → 回滚没滚干净（report.rollbackFailed，core 早就返回了这个布尔，只是没人用）
+    //   → 一般性失败。
+    // 引擎里还留着补丁痕迹、这次一条也没打，走的是 fail("dirty_engine")，不会到这儿。
+    kind: errs.length
+      ? (errs[0].kind || (report.rollbackFailed ? "rollback_incomplete" : "apply_errors"))
+      : "ok",
+    // 这两个原来只能从日志文本里 grep（"已还原到原始状态" / "rolled back: all files restored"），
+    // 改一句提示就失效。core 早就算好了，直接带出来。
+    rolledBack: !!report.rolledBack,
+    rollbackFailed: !!report.rollbackFailed,
+    // 「引擎现在是干净的」有两种来源，install.sh 两支都要认：
+    //   ① 打之前就还原成了原始状态（preRestored）
+    //   ② 打了一半失败、core.apply 自己全量回滚成功（rolledBack && !rollbackFailed）
+    // 只判 ② 会把 ① 那种情况错报成「引擎可能已被部分修改」，把人吓去白重装一次引擎。
+    clean: !!(preRestored || (report.rolledBack && !report.rollbackFailed)),
+  });
+  if (errs.length) process.exitCode = 1;
+} else if (cmd === "restore") {
+  let report;
+  try {
+    report = core.restore(flag("backup"), { root });
+  } catch (err) {
+    // 和 apply 那条路径统一用 restore_partial：core.restore 逐文件写回，
+    // 抛异常时前面的文件已经改过了，说成「没动」会让人带着半截引擎继续用。
+    fail(err.message, "restore_partial");
+  }
+  for (const line of report.logs) console.log(line);
+  for (const e of report.errors || []) console.log("  ✖ " + (e.error || String(e)));
+  // 还原的 warnings（App 版本变了、root 不一致）也要说——面板那条 toast 只截前 18 个字符，
+  // CLI 是唯一能看全的地方。
+  for (const w of report.warnings || []) console.log("  ⚠ " + w);
+
+  // 还原也要给结果行：install.sh 的「还原补丁」那条路同样靠它判成败，
+  // 少了这行就退回「grep 中文」，改一句提示又走错。
+  const rerrs = report.errors || [];
+  emit({
+    ok: rerrs.length === 0 && Number(report.restored) > 0,
+    command: "restore",
+    restored: Number(report.restored) || 0,
+    errors: rerrs.length,
+    // restored=0 但没报错：备份是空的/什么都不用还原。调用方要和「还原成功」分开看。
+    kind: rerrs.length ? "restore_partial" : Number(report.restored) > 0 ? "ok" : "restore_empty",
+  });
+  // ok=false 的时候退出码必须非 0。以前只看 rerrs：空备份（restored=0、无错误）会 emit
+  // 一个 ok:false，然后 exit 0——工具侧按退出码判成功，于是「补丁已还原」报得理直气壮，
+  // 实际一个字节都没动。
+  if (rerrs.length || !(Number(report.restored) > 0)) process.exitCode = 1;
+} else {
+  fail("unknown command: " + cmd + " (probe | apply | restore)", "unknown_command");
+}

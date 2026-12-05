@@ -1,1 +1,145 @@
-Ly8g5aSH5Lu96KGl6b2Q77ya5LuOIG5wbSDph43mlrDmi4nljp/lp4vljIXvvIzmiorlpIfku73ph4znvLrnmoTmlofku7booaXlm57mnaXjgIIKLy8KLy8g5Li65LuA5LmI6ZyA6KaB5a6D77ya6KGl5LiB55uu5qCH5piv5Lya6ZW/5aSn55qE77yI5paw54mI5pys5aSa5omT5Yeg5Liq5paH5Lu277yJ77yM5L2G5aSH5Lu95piv5omT6KGl5LiB6YKj5LiA5Yi75bu655qE77yMCi8vIOWPquWMheWQq+W9k+aXtueahOebruagh+OAguS6juaYr+iAgeWkh+S7vei/mOWOn+aXtuOAjDQ3IOS4quebruagh+mHjOWPquimhuebliA0MSDkuKrjgI3vvIzliankuIsgNiDkuKrmsLjov5znlZnnnYAKLy8g6KGl5LiB5qCH6K6w4oCU4oCU6Z2i5p2/5LiA55u05pi+56S644CMTiDmnaHlvoXlpITnkIbjgI3vvIznlKjmiLfku6XkuLrmm7TmlrDmsqHmiJDlip/jgIIKLy8KLy8g5Lul5YmN55qE5YGa5rOV5piv6K6p55So5oi36YeN6KOF5byV5pOO5YyF77yM5Luj5Lu35aSq5aSn77yI5Yeg5Y2B5YWG44CB6KaB6IGU572R44CB5a655piT5oqK546v5aKD5pCe5Z2P77yJ44CCCi8vIOi/memHjOaUueaIkOOAjOe8uuWTquS4quWwseS7jiBucG0g5ouJ5Y6f5aeL5YyF6KGl5ZOq5Liq44CN77yM5Y+q5LiL6L2955So5Yiw55qE6YKj5Yeg5Liq5YyF44CCCmltcG9ydCBmcyBmcm9tICdub2RlOmZzJwppbXBvcnQgcGF0aCBmcm9tICdub2RlOnBhdGgnCmltcG9ydCB7IGV4ZWNGaWxlIH0gZnJvbSAnbm9kZTpjaGlsZF9wcm9jZXNzJwppbXBvcnQgeyBjcmVhdGVIYXNoIH0gZnJvbSAnbm9kZTpjcnlwdG8nCmltcG9ydCB7IG1pc3NpbmdUYXJnZXRzIH0gZnJvbSAnLi9iYWNrdXAtZmlsZXMuanMnCgpjb25zdCBSRUdJU1RSWSA9ICdodHRwczovL3JlZ2lzdHJ5Lm5wbW1pcnJvci5jb20nCgpmdW5jdGlvbiBydW4oY3dkLCBjbWQsIGFyZ3MsIHRpbWVvdXQgPSAxMjBfMDAwKSB7CiAgcmV0dXJuIG5ldyBQcm9taXNlKChyZXNvbHZlKSA9PiB7CiAgICAvLyBbaU9TXSDlhoXltYzov5DooYzml7bmsqHmnInlrZDov5vnqIvvvJrooaXlpIfku73vvIhucG0g5ouJ5YyF77yJ5Zyo6L+Z6YeM6LeR5LiN5LqG77yM5YWc5oiQ5aSx6LSl6L+U5Zue44CCCiAgICB0cnkgewogICAgICBleGVjRmlsZShjbWQsIGFyZ3MsIHsgY3dkLCB0aW1lb3V0LCBtYXhCdWZmZXI6IDggKiAxMDI0ICogMTAyNCB9LCAoZXJyb3IsIHN0ZG91dCwgc3RkZXJyKSA9PiB7CiAgICAgICAgcmVzb2x2ZSh7CiAgICAgICAgICBjb2RlOiBlcnJvciA/ICh0eXBlb2YgZXJyb3IuY29kZSA9PT0gJ251bWJlcicgPyBlcnJvci5jb2RlIDogMSkgOiAwLAogICAgICAgICAgb3V0OiBTdHJpbmcoc3Rkb3V0IHx8ICcnKSwKICAgICAgICAgIGVycjogU3RyaW5nKHN0ZGVyciB8fCAoZXJyb3IgJiYgZXJyb3IubWVzc2FnZSkgfHwgJycpLAogICAgICAgIH0pCiAgICAgIH0pCiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICByZXNvbHZlKHsgY29kZTogMSwgb3V0OiAnJywgZXJyOiBTdHJpbmcoKGVycm9yICYmIGVycm9yLm1lc3NhZ2UpIHx8IGVycm9yKSB9KQogICAgfQogIH0pCn0KCmNvbnN0IHNoYTI1NiA9IChmaWxlKSA9PiBjcmVhdGVIYXNoKCdzaGEyNTYnKS51cGRhdGUoZnMucmVhZEZpbGVTeW5jKGZpbGUpKS5kaWdlc3QoJ2hleCcpCgovLyBtaXNzaW5nVGFyZ2V0cyDlj6rkv53nlZnkuIDku73lrp7njrDvvIhsaWIvYmFja3VwLWZpbGVzLmpz77yJ77yM6L+Z6YeM6L2s5Ye65Y675L6b5pen6LCD55So5pa557un57ut55So44CCCi8vIOabvue7j+i/memHjOacieesrOS6jOS7veWJr+acrO+8jOmAu+i+keavlCBwcmVwYXJlLmpzIOmHjOmCo+S7veaXp++8jOWvvOiHtOOAjOeul+WHuuadpee8uiAzIOS4quOAgeWNtOS4gOS4quS5n+ayoeihpeOAjeOAggpleHBvcnQgeyBtaXNzaW5nVGFyZ2V0cyB9IGZyb20gJy4vYmFja3VwLWZpbGVzLmpzJwoKLyoqCiAqIOihpem9kOWkh+S7vee8uueahOaWh+S7tuOAggogKgogKiDmr4/kuKrmlofku7bku47lroPmiYDlsZ7ljIXnmoQqKuWQjOeJiOacrCoq5Y6f5aeL5YyF77yIbnBtIHJlZ2lzdHJ577yJ6YeM5Y+W77yM5Y+W5LiN5Yiw5bCx6Lez6L+H5bm26K6w5LiL5Y6f5Zug4oCU4oCUCiAqIOihpeS4jem9kOS4jeiDveWBh+ijheaIkOWKn++8jOiwg+eUqOaWueimgeaMiei/lOWbnuWAvOivtOivneOAggogKgogKiBAcGFyYW0ge3N0cmluZ30gZGlyIOWkh+S7veebruW9lQogKiBAcGFyYW0ge3N0cmluZ1tdfSB0YXJnZXRzIOebuOWvueW8leaTjiByb290IOeahOi3r+W+hAogKiBAcGFyYW0ge3N0cmluZ30gZW5naW5lUm9vdCDlvJXmk47ljIXmoLnnm67lvZXvvIg8cm9vdD4vbm9kZV9tb2R1bGVzL0BkZWVwc2Vlay1hae+8iQogKiBAcmV0dXJucyB7UHJvbWlzZTx7ZmlsbGVkOnN0cmluZ1tdLCBmYWlsZWQ6QXJyYXk8e3JlbDpzdHJpbmcsIHdoeTpzdHJpbmd9Pn0+fQogKi8KZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHRvcFVwQmFja3VwKGRpciwgdGFyZ2V0cywgZW5naW5lUm9vdCkgewogIGNvbnN0IG1pc3MgPSBtaXNzaW5nVGFyZ2V0cyhkaXIsIHRhcmdldHMpCiAgaWYgKCFtaXNzLmxlbmd0aCkgcmV0dXJuIHsgZmlsbGVkOiBbXSwgZmFpbGVkOiBbXSB9CgogIC8vIHJlbCDlvaLlpoIgImRzaC13ZWItYXBwL3ByZXNldHMvc3RhbmRhcmQucGF0Y2gueW1sIu+8jOesrOS4gOauteWwseaYr+WMheWQjQogIGNvbnN0IGJ5UGtnID0gbmV3IE1hcCgpCiAgZm9yIChjb25zdCByZWwgb2YgbWlzcykgewogICAgY29uc3QgcGFydHMgPSByZWwuc3BsaXQoJy8nKQogICAgaWYgKHBhcnRzLmxlbmd0aCA8IDIpIGNvbnRpbnVlCiAgICBjb25zdCBwa2cgPSBwYXJ0c1swXQogICAgaWYgKCFieVBrZy5oYXMocGtnKSkgYnlQa2cuc2V0KHBrZywgW10pCiAgICBieVBrZy5nZXQocGtnKS5wdXNoKHsgcmVsLCByZXN0OiBwYXJ0cy5zbGljZSgxKS5qb2luKCcvJykgfSkKICB9CgogIGNvbnN0IGZpbGxlZCA9IFtdCiAgY29uc3QgZmFpbGVkID0gW10KICBjb25zdCB3b3JrID0gZnMubWtkdGVtcFN5bmMocGF0aC5qb2luKCcvdG1wJywgJ3B1cmdlLXRvcHVwLScpKQoKICB0cnkgewogICAgZm9yIChjb25zdCBbcGtnLCBpdGVtc10gb2YgYnlQa2cpIHsKICAgICAgbGV0IHZlcnNpb24gPSAnJwogICAgICB0cnkgewogICAgICAgIHZlcnNpb24gPSBTdHJpbmcoSlNPTi5wYXJzZShmcy5yZWFkRmlsZVN5bmMocGF0aC5qb2luKGVuZ2luZVJvb3QsIHBrZywgJ3BhY2thZ2UuanNvbicpLCAndXRmOCcpKS52ZXJzaW9uIHx8ICcnKQogICAgICB9IGNhdGNoIHsKICAgICAgICB2ZXJzaW9uID0gJycKICAgICAgfQogICAgICBpZiAoIXZlcnNpb24pIHsKICAgICAgICBmb3IgKGNvbnN0IGl0IG9mIGl0ZW1zKSBmYWlsZWQucHVzaCh7IHJlbDogaXQucmVsLCB3aHk6ICfor7vkuI3liLAgJyArIHBrZyArICcg55qE54mI5pys5Y+3JyB9KQogICAgICAgIGNvbnRpbnVlCiAgICAgIH0KCiAgICAgIGNvbnN0IGRpcjIgPSBwYXRoLmpvaW4od29yaywgcGtnKQogICAgICBmcy5ta2RpclN5bmMoZGlyMiwgeyByZWN1cnNpdmU6IHRydWUgfSkKICAgICAgY29uc3QgcGFjayA9IGF3YWl0IHJ1bihkaXIyLCAnbnBtJywgWydwYWNrJywgJ0BkZWVwc2Vlay1haS8nICsgcGtnICsgJ0AnICsgdmVyc2lvbiwgJy0tcmVnaXN0cnk9JyArIFJFR0lTVFJZXSwgMTIwXzAwMCkKICAgICAgaWYgKHBhY2suY29kZSAhPT0gMCkgewogICAgICAgIGZvciAoY29uc3QgaXQgb2YgaXRlbXMpIGZhaWxlZC5wdXNoKHsgcmVsOiBpdC5yZWwsIHdoeTogJ25wbSBwYWNrIOWksei0pe+8micgKyBTdHJpbmcocGFjay5lcnIgfHwgJycpLnNsaWNlKDAsIDYwKSB9KQogICAgICAgIGNvbnRpbnVlCiAgICAgIH0KICAgICAgY29uc3QgdGd6ID0gU3RyaW5nKHBhY2sub3V0KS50cmltKCkuc3BsaXQoJ1xuJykuZmlsdGVyKEJvb2xlYW4pLnBvcCgpCiAgICAgIGlmICghdGd6IHx8ICFmcy5leGlzdHNTeW5jKHBhdGguam9pbihkaXIyLCB0Z3opKSkgewogICAgICAgIGZvciAoY29uc3QgaXQgb2YgaXRlbXMpIGZhaWxlZC5wdXNoKHsgcmVsOiBpdC5yZWwsIHdoeTogJ+aJvuS4jeWIsOS4i+i9veS4i+adpeeahOWMhScgfSkKICAgICAgICBjb250aW51ZQogICAgICB9CgogICAgICBjb25zdCBvdXQgPSBwYXRoLmpvaW4oZGlyMiwgJ3gnKQogICAgICBmcy5ta2RpclN5bmMob3V0LCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KQogICAgICBjb25zdCB1bnRhciA9IGF3YWl0IHJ1bihkaXIyLCAndGFyJywgWyd4emYnLCB0Z3osICctQycsIG91dCwgJy0tc3RyaXAtY29tcG9uZW50cz0xJ10sIDYwXzAwMCkKICAgICAgaWYgKHVudGFyLmNvZGUgIT09IDApIHsKICAgICAgICBmb3IgKGNvbnN0IGl0IG9mIGl0ZW1zKSBmYWlsZWQucHVzaCh7IHJlbDogaXQucmVsLCB3aHk6ICfop6PljIXlpLHotKUnIH0pCiAgICAgICAgY29udGludWUKICAgICAgfQoKICAgICAgZm9yIChjb25zdCBpdCBvZiBpdGVtcykgewogICAgICAgIGNvbnN0IHNyYyA9IHBhdGguam9pbihvdXQsIGl0LnJlc3QpCiAgICAgICAgaWYgKCFmcy5leGlzdHNTeW5jKHNyYykpIHsKICAgICAgICAgIGZhaWxlZC5wdXNoKHsgcmVsOiBpdC5yZWwsIHdoeTogJ+WOn+Wni+WMhemHjOayoeaciei/meS4quaWh+S7ticgfSkKICAgICAgICAgIGNvbnRpbnVlCiAgICAgICAgfQogICAgICAgIGNvbnN0IGRzdCA9IHBhdGguam9pbihkaXIsICdmaWxlcycsIGl0LnJlbCkKICAgICAgICB0cnkgewogICAgICAgICAgZnMubWtkaXJTeW5jKHBhdGguZGlybmFtZShkc3QpLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KQogICAgICAgICAgZnMuY29weUZpbGVTeW5jKHNyYywgZHN0KQogICAgICAgICAgZmlsbGVkLnB1c2goaXQucmVsKQogICAgICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgICAgICBmYWlsZWQucHVzaCh7IHJlbDogaXQucmVsLCB3aHk6ICflhpnov5vlpIfku73lpLHotKXvvJonICsgU3RyaW5nKGVycm9yICYmIGVycm9yLm1lc3NhZ2UpLnNsaWNlKDAsIDQwKSB9KQogICAgICAgIH0KICAgICAgfQogICAgfQoKICAgIC8vIOihpeWujOimgeaKiiBtYW5pZmVzdCDooaXkuIrvvIzlkKbliJnkuIvmrKHov5jorqTkuLrjgIznvLrjgI3vvIhtaXNzaW5nQmFja3VwRmlsZXMg6K+755qE5pivIG1hbmlmZXN077yJCiAgICBpZiAoZmlsbGVkLmxlbmd0aCkgewogICAgICB0cnkgewogICAgICAgIGNvbnN0IG1wID0gcGF0aC5qb2luKGRpciwgJ21hbmlmZXN0Lmpzb24nKQogICAgICAgIGNvbnN0IG1hbmlmZXN0ID0gSlNPTi5wYXJzZShmcy5yZWFkRmlsZVN5bmMobXAsICd1dGY4JykpCiAgICAgICAgY29uc3QgaGF2ZSA9IG5ldyBTZXQoKG1hbmlmZXN0LmZpbGVzIHx8IFtdKS5tYXAoKGYpID0+ICh0eXBlb2YgZiA9PT0gJ3N0cmluZycgPyBmIDogZiAmJiBmLnJlbCkpLmZpbHRlcihCb29sZWFuKSkKICAgICAgICBmb3IgKGNvbnN0IHJlbCBvZiBmaWxsZWQpIHsKICAgICAgICAgIGlmIChoYXZlLmhhcyhyZWwpKSBjb250aW51ZQogICAgICAgICAgY29uc3QgcCA9IHBhdGguam9pbihkaXIsICdmaWxlcycsIHJlbCkKICAgICAgICAgIG1hbmlmZXN0LmZpbGVzLnB1c2goeyByZWwsIHNpemU6IGZzLnN0YXRTeW5jKHApLnNpemUsIHNoYTI1Njogc2hhMjU2KHApIH0pCiAgICAgICAgfQogICAgICAgIGZzLndyaXRlRmlsZVN5bmMobXAsIEpTT04uc3RyaW5naWZ5KG1hbmlmZXN0LCBudWxsLCAyKSkKICAgICAgfSBjYXRjaCB7CiAgICAgICAgLyogbWFuaWZlc3Qg6KGl5LiN5LiK5bCx5LiL5LiA6L2u5YaN6KGl77yM5LiN5b2x5ZON6L+Z5qyh6L+Y5Y6fICovCiAgICAgIH0KICAgIH0KICB9IGZpbmFsbHkgewogICAgdHJ5IHsKICAgICAgZnMucm1TeW5jKHdvcmssIHsgcmVjdXJzaXZlOiB0cnVlLCBmb3JjZTogdHJ1ZSB9KQogICAgfSBjYXRjaCB7CiAgICAgIC8qIOS4tOaXtuebruW9leWIoOS4jeaOieWwseeul+S6hiAqLwogICAgfQogIH0KCiAgcmV0dXJuIHsgZmlsbGVkLCBmYWlsZWQgfQp9Cg==
+// 备份补齐：从 npm 重新拉原始包，把备份里缺的文件补回来。
+//
+// 为什么需要它：补丁目标是会长大的（新版本多打几个文件），但备份是打补丁那一刻建的，
+// 只包含当时的目标。于是老备份还原时「47 个目标里只覆盖 41 个」，剩下 6 个永远留着
+// 补丁标记——面板一直显示「N 条待处理」，用户以为更新没成功。
+//
+// 以前的做法是让用户重装引擎包，代价太大（几十兆、要联网、容易把环境搞坏）。
+// 这里改成「缺哪个就从 npm 拉原始包补哪个」，只下载用到的那几个包。
+import fs from 'node:fs'
+import path from 'node:path'
+import { execFile } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import { missingTargets } from './backup-files.js'
+
+const REGISTRY = 'https://registry.npmmirror.com'
+
+function run(cwd, cmd, args, timeout = 120_000) {
+  return new Promise((resolve) => {
+    // [iOS] 内嵌运行时没有子进程：补备份（npm 拉包）在这里跑不了，兜成失败返回。
+    try {
+      execFile(cmd, args, { cwd, timeout, maxBuffer: 8 * 1024 * 1024 }, (error, stdout, stderr) => {
+        resolve({
+          code: error ? (typeof error.code === 'number' ? error.code : 1) : 0,
+          out: String(stdout || ''),
+          err: String(stderr || (error && error.message) || ''),
+        })
+      })
+    } catch (error) {
+      resolve({ code: 1, out: '', err: String((error && error.message) || error) })
+    }
+  })
+}
+
+const sha256 = (file) => createHash('sha256').update(fs.readFileSync(file)).digest('hex')
+
+// missingTargets 只保留一份实现（lib/backup-files.js），这里转出去供旧调用方继续用。
+// 曾经这里有第二份副本，逻辑比 prepare.js 里那份旧，导致「算出来缺 3 个、却一个也没补」。
+export { missingTargets } from './backup-files.js'
+
+/**
+ * 补齐备份缺的文件。
+ *
+ * 每个文件从它所属包的**同版本**原始包（npm registry）里取，取不到就跳过并记下原因——
+ * 补不齐不能假装成功，调用方要按返回值说话。
+ *
+ * @param {string} dir 备份目录
+ * @param {string[]} targets 相对引擎 root 的路径
+ * @param {string} engineRoot 引擎包根目录（<root>/node_modules/@deepseek-ai）
+ * @returns {Promise<{filled:string[], failed:Array<{rel:string, why:string}>}>}
+ */
+export async function topUpBackup(dir, targets, engineRoot) {
+  const miss = missingTargets(dir, targets)
+  if (!miss.length) return { filled: [], failed: [] }
+
+  // rel 形如 "dsh-web-app/presets/standard.patch.yml"，第一段就是包名
+  const byPkg = new Map()
+  for (const rel of miss) {
+    const parts = rel.split('/')
+    if (parts.length < 2) continue
+    const pkg = parts[0]
+    if (!byPkg.has(pkg)) byPkg.set(pkg, [])
+    byPkg.get(pkg).push({ rel, rest: parts.slice(1).join('/') })
+  }
+
+  const filled = []
+  const failed = []
+  const work = fs.mkdtempSync(path.join('/tmp', 'purge-topup-'))
+
+  try {
+    for (const [pkg, items] of byPkg) {
+      let version = ''
+      try {
+        version = String(JSON.parse(fs.readFileSync(path.join(engineRoot, pkg, 'package.json'), 'utf8')).version || '')
+      } catch {
+        version = ''
+      }
+      if (!version) {
+        for (const it of items) failed.push({ rel: it.rel, why: '读不到 ' + pkg + ' 的版本号' })
+        continue
+      }
+
+      const dir2 = path.join(work, pkg)
+      fs.mkdirSync(dir2, { recursive: true })
+      const pack = await run(dir2, 'npm', ['pack', '@deepseek-ai/' + pkg + '@' + version, '--registry=' + REGISTRY], 120_000)
+      if (pack.code !== 0) {
+        for (const it of items) failed.push({ rel: it.rel, why: 'npm pack 失败：' + String(pack.err || '').slice(0, 60) })
+        continue
+      }
+      const tgz = String(pack.out).trim().split('\n').filter(Boolean).pop()
+      if (!tgz || !fs.existsSync(path.join(dir2, tgz))) {
+        for (const it of items) failed.push({ rel: it.rel, why: '找不到下载下来的包' })
+        continue
+      }
+
+      const out = path.join(dir2, 'x')
+      fs.mkdirSync(out, { recursive: true })
+      const untar = await run(dir2, 'tar', ['xzf', tgz, '-C', out, '--strip-components=1'], 60_000)
+      if (untar.code !== 0) {
+        for (const it of items) failed.push({ rel: it.rel, why: '解包失败' })
+        continue
+      }
+
+      for (const it of items) {
+        const src = path.join(out, it.rest)
+        if (!fs.existsSync(src)) {
+          failed.push({ rel: it.rel, why: '原始包里没有这个文件' })
+          continue
+        }
+        const dst = path.join(dir, 'files', it.rel)
+        try {
+          fs.mkdirSync(path.dirname(dst), { recursive: true })
+          fs.copyFileSync(src, dst)
+          filled.push(it.rel)
+        } catch (error) {
+          failed.push({ rel: it.rel, why: '写进备份失败：' + String(error && error.message).slice(0, 40) })
+        }
+      }
+    }
+
+    // 补完要把 manifest 补上，否则下次还认为「缺」（missingBackupFiles 读的是 manifest）
+    if (filled.length) {
+      try {
+        const mp = path.join(dir, 'manifest.json')
+        const manifest = JSON.parse(fs.readFileSync(mp, 'utf8'))
+        const have = new Set((manifest.files || []).map((f) => (typeof f === 'string' ? f : f && f.rel)).filter(Boolean))
+        for (const rel of filled) {
+          if (have.has(rel)) continue
+          const p = path.join(dir, 'files', rel)
+          manifest.files.push({ rel, size: fs.statSync(p).size, sha256: sha256(p) })
+        }
+        fs.writeFileSync(mp, JSON.stringify(manifest, null, 2))
+      } catch {
+        /* manifest 补不上就下一轮再补，不影响这次还原 */
+      }
+    }
+  } finally {
+    try {
+      fs.rmSync(work, { recursive: true, force: true })
+    } catch {
+      /* 临时目录删不掉就算了 */
+    }
+  }
+
+  return { filled, failed }
+}

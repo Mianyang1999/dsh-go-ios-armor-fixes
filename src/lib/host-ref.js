@@ -1,1 +1,36 @@
-LyoqCiAqIOWuv+S4u+W8leeUqO+8mmFwcGx5KCkg6YeM5oqKIGN0eCDlrZjkuIvmnaXvvIzpnaLmnb/liqjkvZzvvIhhY3Rpb25zLm1qc++8iemcgOimgeWug+WOu+aLvyBsbG0g5pyN5Yqh44CCCiAqCiAqIOS4uuS7gOS5iOimgeS4rei9rO+8mmFjdGlvbnMubWpzIOaYr+mdouadv+S+p+aooeWdl++8jOaLv+S4jeWIsCBhcHBseSDnmoQgY3R477yb6ICMIGluZGV4LmpzIOW3sue7jwogKiBpbXBvcnQgYWN0aW9ucy5tanPvvIzlj43lkJEgaW1wb3J0IOS8muaIkOeOr+OAgueUqOS4gOS4quWPquWtmOW8leeUqOeahOiWhOaooeWdl+acgOecgeS6i+OAggogKi8KbGV0IGhvc3RDdHggPSBudWxsCgpleHBvcnQgZnVuY3Rpb24gc2V0SG9zdEN0eChjdHgpIHsKICBob3N0Q3R4ID0gY3R4ID8/IG51bGwKfQoKZXhwb3J0IGZ1bmN0aW9uIGdldEhvc3RDdHgoKSB7CiAgcmV0dXJuIGhvc3RDdHgKfQoKLyoqIOWPliBsbG0g5pyN5Yqh77yI5ou/5LiN5Yiw6L+U5ZueIG51bGzvvIzosIPnlKjmlrnoh6rlt7HlhZzlupXvvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGdldExsbSgpIHsKICB0cnkgewogICAgaWYgKCFob3N0Q3R4IHx8IHR5cGVvZiBob3N0Q3R4LmdldCAhPT0gJ2Z1bmN0aW9uJykgcmV0dXJuIG51bGwKICAgIHJldHVybiBob3N0Q3R4LmdldCgnbGxtJykgPz8gbnVsbAogIH0gY2F0Y2ggewogICAgcmV0dXJuIG51bGwKICB9Cn0KCi8qKiDlvZPliY3ms6jlhaXmlofmnKzvvIhzeXN0ZW0gcHJvbXB0IOmCo+S4gOaute+8ieOAguiHqua1i+W/hemhu+W4puS4iuWug++8jOWQpuWImea1i+eahOaYr+ijuOaooeWei+OAgiAqLwpsZXQgaW5qZWN0VGV4dCA9ICcnCgpleHBvcnQgZnVuY3Rpb24gc2V0SW5qZWN0VGV4dCh0ZXh0KSB7CiAgaW5qZWN0VGV4dCA9IHR5cGVvZiB0ZXh0ID09PSAnc3RyaW5nJyA/IHRleHQgOiAnJwp9CgpleHBvcnQgZnVuY3Rpb24gZ2V0SW5qZWN0VGV4dFNuYXBzaG90KCkgewogIHJldHVybiBpbmplY3RUZXh0Cn0=
+/**
+ * 宿主引用：apply() 里把 ctx 存下来，面板动作（actions.mjs）需要它去拿 llm 服务。
+ *
+ * 为什么要中转：actions.mjs 是面板侧模块，拿不到 apply 的 ctx；而 index.js 已经
+ * import actions.mjs，反向 import 会成环。用一个只存引用的薄模块最省事。
+ */
+let hostCtx = null
+
+export function setHostCtx(ctx) {
+  hostCtx = ctx ?? null
+}
+
+export function getHostCtx() {
+  return hostCtx
+}
+
+/** 取 llm 服务（拿不到返回 null，调用方自己兜底）。 */
+export function getLlm() {
+  try {
+    if (!hostCtx || typeof hostCtx.get !== 'function') return null
+    return hostCtx.get('llm') ?? null
+  } catch {
+    return null
+  }
+}
+
+/** 当前注入文本（system prompt 那一段）。自测必须带上它，否则测的是裸模型。 */
+let injectText = ''
+
+export function setInjectText(text) {
+  injectText = typeof text === 'string' ? text : ''
+}
+
+export function getInjectTextSnapshot() {
+  return injectText
+}

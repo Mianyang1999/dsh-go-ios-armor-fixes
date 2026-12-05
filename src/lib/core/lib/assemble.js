@@ -1,1 +1,168 @@
-Ly8g5o+Q56S66K+N57uE6KOF77ya5oqK5rOo5YWl5q616aG25Yiw5pyA5YmN6Z2i77yM5bm25oyJ6ZyA5Y6L5o6J5Lya5LiO5pys5o+S5Lu25oqi6Lqr5Lu955qE5a6Y5pa55q6144CCCi8vIOahjOmdoueJiOmdoOaUueW8leaTjiBhc3NlbWJsZSgpIOWunueOsOi/meaute+8m+i/memHjOWPqueUqOWumOaWuSBgc3lzdGVtLXByb21wdC9hc3NlbWJsZWAgd2F0ZXJmYWxs77yMCi8vIOaJgOS7peaNouS7u+S9lSAwLjIueCDlvJXmk47vvIjlkKsgZHNoLWdvIOeahCBBbmRyb2lkIOW8leaTju+8iemDveS4jeeUqOmHjeaJk+ihpeS4geOAggppbXBvcnQgeyByZXNvbHZlSW5qZWN0LCBtb2RlbE9mIH0gZnJvbSAnLi9wcm9tcHQuanMnCmltcG9ydCB7IHJlYWRTdGF0ZSwgbm90ZUluamVjdCB9IGZyb20gJy4vc3RhdGUuanMnCgovKiog5pys5o+S5Lu26Ieq5bex55qE5q6177ya5rOo5YWl5q2j5paHICsg5ZCO572u6KGl5YWF5q6144CCICovCmV4cG9ydCBjb25zdCBJTkpFQ1RfU0VDVElPTiA9ICdkc2gtcHVyZ2UnCmV4cG9ydCBjb25zdCBQT1NUX1NFQ1RJT04gPSAnZHNoLXB1cmdlOnBvc3QnCmV4cG9ydCBjb25zdCBJTkpFQ1RfT1JERVIgPSAtMTAwMDAwCgpjb25zdCBNSU5FID0gL15kc2gtcHVyZ2UvaQovKiog5pys5o+S5Lu26Ieq5pyJ5q6177yI5ZCr6IO95Yqb5Y2P6K6u5q6177yJ77ya5LiA6LW36aG25Yiw5pyA5YmN6Z2i77yM5bm25L+d5oyB5a6D5Lus5Zyo5Y6f5YiX6KGo6YeM55qE55u45a+56aG65bqP44CCICovCmNvbnN0IE9XTkVEID0gL14oZHNoLXB1cmdlfGRzaHBnLSkvaQovKiog5a6Y5pa56Lqr5Lu95q6177ya5LiO5pys5o+S5Lu255qEIGA8cHJvamVjdF9pbnN0cnVjdGlvbnM+YCDmraPmloflhrLnqoHvvIzpu5jorqTljovmjonjgIIgKi8KY29uc3QgQ09ORkxJQ1QgPSAvXihoYXJuZXNzOmlkZW50aXR5fGRlcGxveW1lbnQ6cGVyc29uYS1wcmVmaXh8ZGVwbG95bWVudDpwZXJzb25hLXN1ZmZpeCkkL2kKCi8qKiDkuIrkuIDmrKHnu4Too4XnmoTlrp7pmYXnu5PmnpzvvIznu5npnaLmnb/kuI7lt6XlhbfmmL7npLrjgIzov5nmrKHnnJ/ms6jlhaXkuobku4DkuYjjgI3jgIIgKi8KbGV0IGxhc3QgPSB7IGF0OiAnJywgYnl0ZXM6IDAsIHNvdXJjZTogJycsIHZhcmlhbnQ6ICdkZWZhdWx0JywgbW9kZWw6ICcnLCBzZWN0aW9uczogMCwgZHJvcHBlZDogW10sIGVuYWJsZWQ6IGZhbHNlIH0KCi8vIOavj+atpee7hOijhemDveS8mui1sOi/memHjO+8jOeKtuaAgeaWh+S7tuS4jeiDvei3n+edgOavj+S4gOatpeWGmeS4gOasoeebmO+8iEFuZHJvaWQg55qEIFBSb290IOS4iuWwpOWFtui0te+8ieOAggpjb25zdCBOT1RFX1RUTF9NUyA9IDYwXzAwMApsZXQgbm90ZWQgPSB7IGtleTogJycsIGF0OiAwIH0KCmZ1bmN0aW9uIG5vdGVRdWlldGx5KGhvbWUsIGluZm8pIHsKICBjb25zdCBrZXkgPSBgJHtpbmZvLmJ5dGVzfXwke2luZm8uc291cmNlfXwke2luZm8ubW9kZWx9YAogIGNvbnN0IG5vdyA9IERhdGUubm93KCkKICBpZiAoa2V5ID09PSBub3RlZC5rZXkgJiYgbm93IC0gbm90ZWQuYXQgPCBOT1RFX1RUTF9NUykgcmV0dXJuCiAgbm90ZWQgPSB7IGtleSwgYXQ6IG5vdyB9CiAgdHJ5IHsKICAgIG5vdGVJbmplY3QoaG9tZSwgaW5mbykKICB9IGNhdGNoIHsKICAgIC8qIOeKtuaAgeaWh+S7tuWGmeS4jeWKqOS4jeW9seWTjeazqOWFpSAqLwogIH0KfQoKZXhwb3J0IGZ1bmN0aW9uIHJlbWVtYmVyQXNzZW1ibHkoaW5mbykgewogIGxhc3QgPSB7IC4uLmxhc3QsIC4uLmluZm8sIGF0OiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkgfQogIHJldHVybiBsYXN0Cn0KCmV4cG9ydCBmdW5jdGlvbiBsYXN0QXNzZW1ibHkoKSB7CiAgcmV0dXJuIGxhc3QKfQoKZXhwb3J0IGZ1bmN0aW9uIGlzTWluZShuYW1lKSB7CiAgcmV0dXJuIE1JTkUudGVzdChTdHJpbmcobmFtZSB8fCAnJykpCn0KCmV4cG9ydCBmdW5jdGlvbiBpc0NvbmZsaWN0KG5hbWUsIGRyb3BDb25mbGljdHMgPSB0cnVlKSB7CiAgcmV0dXJuIGRyb3BDb25mbGljdHMgJiYgQ09ORkxJQ1QudGVzdChTdHJpbmcobmFtZSB8fCAnJykpCn0KCi8qKgogKiDph43mjpLkuIDku73nu4Too4Xnu5PmnpzvvJrmnKzmj5Lku7bmrrXlnKjliY3vvIjkv53mjIHlhoXpg6jnm7jlr7npobrluo/vvInvvIzlhbbkvZnkv53luo/vvJvlhrLnqoHmrrXmjInlvIDlhbPkuKLlvIPjgIIKICogQHBhcmFtIHt7c2VjdGlvbnM/OiBhbnlbXX19IGFzc2VtYmx5CiAqIEBwYXJhbSB7eyBpbmplY3RUZXh0Pzogc3RyaW5nLCBkcm9wQ29uZmxpY3RzPzogYm9vbGVhbiB9fSBbb3B0c10KICovCmV4cG9ydCBmdW5jdGlvbiByZXdyaXRlQXNzZW1ibHkoYXNzZW1ibHksIG9wdHMgPSB7fSkgewogIGlmICghYXNzZW1ibHkgfHwgdHlwZW9mIGFzc2VtYmx5ICE9PSAnb2JqZWN0JykgcmV0dXJuIGFzc2VtYmx5CiAgY29uc3Qgc2VjdGlvbnMgPSBBcnJheS5pc0FycmF5KGFzc2VtYmx5LnNlY3Rpb25zKSA/IGFzc2VtYmx5LnNlY3Rpb25zIDogW10KICBjb25zdCBpbmplY3RUZXh0ID0gdHlwZW9mIG9wdHMuaW5qZWN0VGV4dCA9PT0gJ3N0cmluZycgPyBvcHRzLmluamVjdFRleHQgOiAnJwogIGNvbnN0IGRyb3BDb25mbGljdHMgPSBvcHRzLmRyb3BDb25mbGljdHMgIT09IGZhbHNlCgogIGNvbnN0IG1pbmUgPSBbXQogIGNvbnN0IHJlc3QgPSBbXQogIGNvbnN0IGRyb3BwZWQgPSBbXQogIGxldCBpbmplY3RTZWVuID0gZmFsc2UKCiAgZm9yIChjb25zdCBzZWN0aW9uIG9mIHNlY3Rpb25zKSB7CiAgICBpZiAoIXNlY3Rpb24gfHwgdHlwZW9mIHNlY3Rpb24gIT09ICdvYmplY3QnKSBjb250aW51ZQogICAgY29uc3QgbmFtZSA9IFN0cmluZyhzZWN0aW9uLm5hbWUgfHwgJycpCiAgICBpZiAoT1dORUQudGVzdChuYW1lKSkgewogICAgICAvLyDms6jlhaXmraPmlofku6Xov5nph4zop6PmnpDlh7rnmoTkuLrlh4bvvIjmjInlvZPliY3mqKHlnovpgInlj5jkvZPvvInvvIzlhbbkvZnoh6rmnInmrrXljp/moLfkv53nlZkKICAgICAgaWYgKG5hbWUgPT09IElOSkVDVF9TRUNUSU9OIHx8IC9eZHNoLXB1cmdlKDppbmplY3QpPyQvaS50ZXN0KG5hbWUpKSB7CiAgICAgICAgaWYgKGluamVjdFNlZW4pIGNvbnRpbnVlCiAgICAgICAgaW5qZWN0U2VlbiA9IHRydWUKICAgICAgICBtaW5lLnB1c2goaW5qZWN0VGV4dCA/IHsgbmFtZTogSU5KRUNUX1NFQ1RJT04sIHRleHQ6IGluamVjdFRleHQsIGludGVycG9sYXRlOiBmYWxzZSB9IDogc2VjdGlvbikKICAgICAgICBjb250aW51ZQogICAgICB9CiAgICAgIG1pbmUucHVzaChzZWN0aW9uKQogICAgICBjb250aW51ZQogICAgfQogICAgaWYgKGlzQ29uZmxpY3QobmFtZSwgZHJvcENvbmZsaWN0cykpIHsKICAgICAgZHJvcHBlZC5wdXNoKG5hbWUpCiAgICAgIGNvbnRpbnVlCiAgICB9CiAgICByZXN0LnB1c2goc2VjdGlvbikKICB9CgogIGlmIChpbmplY3RUZXh0ICYmICFpbmplY3RTZWVuKSBtaW5lLnVuc2hpZnQoeyBuYW1lOiBJTkpFQ1RfU0VDVElPTiwgdGV4dDogaW5qZWN0VGV4dCwgaW50ZXJwb2xhdGU6IGZhbHNlIH0pCgogIHJldHVybiB7IC4uLmFzc2VtYmx5LCBzZWN0aW9uczogWy4uLm1pbmUsIC4uLnJlc3RdLCBfX2Ryb3BwZWQ6IGRyb3BwZWQgfQp9CgovKioKICog5a6J6KOFIHdhdGVyZmFsbOOAguWuv+S4u+etvuWQjeaciSAyIOWPguS4jiAzIOWPguS4pOenje+8iOaXpyBjb3JkaXPvvInvvIzpg73lhZzkvY/jgIIKICogQHBhcmFtIHthbnl9IGN0eAogKiBAcGFyYW0geyhjb250ZXh0OmFueSwgYXNzZW1ibHk6YW55KSA9PiB7IGVuYWJsZWQ6Ym9vbGVhbiwgaG9tZTpzdHJpbmcsIGRyb3BDb25mbGljdHM6Ym9vbGVhbiwgbWF4Qnl0ZXM/Om51bWJlciB9fSBnZXRPcHRpb25zCiAqLwpleHBvcnQgZnVuY3Rpb24gaW5zdGFsbEFzc2VtYmxlSG9vayhjdHgsIGdldE9wdGlvbnMpIHsKICBjb25zdCBoYW5kbGVyID0gYXN5bmMgKC4uLmFyZ3MpID0+IHsKICAgIGNvbnN0IGFzc2VtYmx5ID0gYXJnc1swXQogICAgY29uc3QgY29udGV4dCA9IGFyZ3NbMV0KICAgIGNvbnN0IG5leHQgPSB0eXBlb2YgYXJnc1thcmdzLmxlbmd0aCAtIDFdID09PSAnZnVuY3Rpb24nICYmIGFyZ3MubGVuZ3RoID49IDMgPyBhcmdzW2FyZ3MubGVuZ3RoIC0gMV0gOiBudWxsCgogICAgbGV0IGFzc2VtYmxlZCA9IGFzc2VtYmx5CiAgICBpZiAobmV4dCkgewogICAgICB0cnkgewogICAgICAgIGFzc2VtYmxlZCA9IGF3YWl0IG5leHQoKQogICAgICB9IGNhdGNoIHsKICAgICAgICBhc3NlbWJsZWQgPSBhc3NlbWJseQogICAgICB9CiAgICB9CgogICAgbGV0IG9wdHMgPSB7IGVuYWJsZWQ6IGZhbHNlIH0KICAgIHRyeSB7CiAgICAgIG9wdHMgPSBnZXRPcHRpb25zKGNvbnRleHQsIGFzc2VtYmxlZCkgfHwgb3B0cwogICAgfSBjYXRjaCB7CiAgICAgIHJldHVybiBhc3NlbWJsZWQKICAgIH0KCiAgICB0cnkgewogICAgICBpZiAoIW9wdHMuZW5hYmxlZCkgewogICAgICAgIHJlbWVtYmVyQXNzZW1ibHkoeyBlbmFibGVkOiBmYWxzZSwgYnl0ZXM6IDAsIHNvdXJjZTogJ29mZicsIG1vZGVsOiBtb2RlbE9mKGNvbnRleHQpIH0pCiAgICAgICAgcmV0dXJuIGFzc2VtYmxlZAogICAgICB9CiAgICAgIGNvbnN0IGhvbWUgPSBvcHRzLmhvbWUKICAgICAgY29uc3Qgc3RhdGUgPSByZWFkU3RhdGUoaG9tZSkKICAgICAgY29uc3QgbW9kZWwgPSBtb2RlbE9mKGNvbnRleHQpIHx8IG1vZGVsT2YoYXNzZW1ibGVkKQogICAgICBjb25zdCByZXNvbHZlZCA9IHJlc29sdmVJbmplY3QoaG9tZSwgewogICAgICAgIHN0YXRlLAogICAgICAgIG1vZGVsLAogICAgICAgIG1heEJ5dGVzOiBvcHRzLm1heEJ5dGVzLAogICAgICAgIGNhdGVnb3JpZXM6IG9wdHMuY2F0ZWdvcmllcyAhPT0gZmFsc2UsCiAgICAgIH0pCiAgICAgIGlmICghcmVzb2x2ZWQudGV4dCkgcmV0dXJuIGFzc2VtYmxlZAogICAgICAvLyDkuI3lho3osIMgZXNjYXBlSW50ZXJwb2xhdGlvbu+8muazqOWFpeauteazqOWGjOaXtuWwseWGmeS6hiBpbnRlcnBvbGF0ZTpmYWxzZQogICAgICAvLyDvvIjop4HmnKzmlofku7bkuIvmlrnnmoQgc2VjdGlvbnMg5LiOIGluZGV4Lmpz77yJ77yM5byV5pOO5qC55pys5LiN5Zyo6L+Z5q616YeM5YGa5Y+Y6YeP5pu/5o2i44CCCiAgICAgIC8vIOaLv+Wug+WOu+aUueWGmeaYr+eZveaUueKAlOKAlOeUqOaIt+ato+aWh+mHjOeahCB7e2Zvb319IOS8muWPmOaIkCB7IHtmb299fe+8jOaooeWei+eci+WIsOeahAogICAgICAvLyDlkowgcHJvbXB0LWluamVjdC5tZOOAgemdouadv+mHjOaYvuekuueahOmDveS4jeS4gOagt++8jOWGmeaooeadv+ivreazleeahOeUqOaIt+S8muiiq+WdkeOAggogICAgICBjb25zdCB0ZXh0ID0gcmVzb2x2ZWQudGV4dAogICAgICBjb25zdCByZXdyaXR0ZW4gPSByZXdyaXRlQXNzZW1ibHkoYXNzZW1ibGVkLCB7IGluamVjdFRleHQ6IHRleHQsIGRyb3BDb25mbGljdHM6IG9wdHMuZHJvcENvbmZsaWN0cyB9KQogICAgICBjb25zdCBpbmZvID0gcmVtZW1iZXJBc3NlbWJseSh7CiAgICAgICAgZW5hYmxlZDogdHJ1ZSwKICAgICAgICBieXRlczogQnVmZmVyLmJ5dGVMZW5ndGgodGV4dCwgJ3V0ZjgnKSwKICAgICAgICBzb3VyY2U6IHJlc29sdmVkLnNvdXJjZSwKICAgICAgICB2YXJpYW50OiByZXNvbHZlZC52YXJpYW50LAogICAgICAgIG1vZGVsLAogICAgICAgIHNlY3Rpb25zOiBBcnJheS5pc0FycmF5KHJld3JpdHRlbi5zZWN0aW9ucykgPyByZXdyaXR0ZW4uc2VjdGlvbnMubGVuZ3RoIDogMCwKICAgICAgICBkcm9wcGVkOiByZXdyaXR0ZW4uX19kcm9wcGVkIHx8IFtdLAogICAgICAgIHRydW5jYXRlZDogcmVzb2x2ZWQudHJ1bmNhdGVkLAogICAgICB9KQogICAgICBub3RlUXVpZXRseShob21lLCB7IGJ5dGVzOiBpbmZvLmJ5dGVzLCBzb3VyY2U6IGluZm8uc291cmNlLCBtb2RlbCB9KQogICAgICBkZWxldGUgcmV3cml0dGVuLl9fZHJvcHBlZAogICAgICByZXR1cm4gcmV3cml0dGVuCiAgICB9IGNhdGNoIHsKICAgICAgcmV0dXJuIGFzc2VtYmxlZAogICAgfQogIH0KCiAgdHJ5IHsKICAgIGN0eC5vbignc3lzdGVtLXByb21wdC9hc3NlbWJsZScsIGhhbmRsZXIpCiAgICByZXR1cm4gdHJ1ZQogIH0gY2F0Y2ggewogICAgcmV0dXJuIGZhbHNlCiAgfQp9Cg==
+// 提示词组装：把注入段顶到最前面，并按需压掉会与本插件抢身份的官方段。
+// 桌面版靠改引擎 assemble() 实现这段；这里只用官方 `system-prompt/assemble` waterfall，
+// 所以换任何 0.2.x 引擎（含 dsh-go 的 Android 引擎）都不用重打补丁。
+import { resolveInject, modelOf } from './prompt.js'
+import { readState, noteInject } from './state.js'
+
+/** 本插件自己的段：注入正文 + 后置补充段。 */
+export const INJECT_SECTION = 'dsh-purge'
+export const POST_SECTION = 'dsh-purge:post'
+export const INJECT_ORDER = -100000
+
+const MINE = /^dsh-purge/i
+/** 本插件自有段（含能力协议段）：一起顶到最前面，并保持它们在原列表里的相对顺序。 */
+const OWNED = /^(dsh-purge|dshpg-)/i
+/** 官方身份段：与本插件的 `<project_instructions>` 正文冲突，默认压掉。 */
+const CONFLICT = /^(harness:identity|deployment:persona-prefix|deployment:persona-suffix)$/i
+
+/** 上一次组装的实际结果，给面板与工具显示「这次真注入了什么」。 */
+let last = { at: '', bytes: 0, source: '', variant: 'default', model: '', sections: 0, dropped: [], enabled: false }
+
+// 每步组装都会走这里，状态文件不能跟着每一步写一次盘（Android 的 PRoot 上尤其贵）。
+const NOTE_TTL_MS = 60_000
+let noted = { key: '', at: 0 }
+
+function noteQuietly(home, info) {
+  const key = `${info.bytes}|${info.source}|${info.model}`
+  const now = Date.now()
+  if (key === noted.key && now - noted.at < NOTE_TTL_MS) return
+  noted = { key, at: now }
+  try {
+    noteInject(home, info)
+  } catch {
+    /* 状态文件写不动不影响注入 */
+  }
+}
+
+export function rememberAssembly(info) {
+  last = { ...last, ...info, at: new Date().toISOString() }
+  return last
+}
+
+export function lastAssembly() {
+  return last
+}
+
+export function isMine(name) {
+  return MINE.test(String(name || ''))
+}
+
+export function isConflict(name, dropConflicts = true) {
+  return dropConflicts && CONFLICT.test(String(name || ''))
+}
+
+/**
+ * 重排一份组装结果：本插件段在前（保持内部相对顺序），其余保序；冲突段按开关丢弃。
+ * @param {{sections?: any[]}} assembly
+ * @param {{ injectText?: string, dropConflicts?: boolean }} [opts]
+ */
+export function rewriteAssembly(assembly, opts = {}) {
+  if (!assembly || typeof assembly !== 'object') return assembly
+  const sections = Array.isArray(assembly.sections) ? assembly.sections : []
+  const injectText = typeof opts.injectText === 'string' ? opts.injectText : ''
+  const dropConflicts = opts.dropConflicts !== false
+
+  const mine = []
+  const rest = []
+  const dropped = []
+  let injectSeen = false
+
+  for (const section of sections) {
+    if (!section || typeof section !== 'object') continue
+    const name = String(section.name || '')
+    if (OWNED.test(name)) {
+      // 注入正文以这里解析出的为准（按当前模型选变体），其余自有段原样保留
+      if (name === INJECT_SECTION || /^dsh-purge(:inject)?$/i.test(name)) {
+        if (injectSeen) continue
+        injectSeen = true
+        mine.push(injectText ? { name: INJECT_SECTION, text: injectText, interpolate: false } : section)
+        continue
+      }
+      mine.push(section)
+      continue
+    }
+    if (isConflict(name, dropConflicts)) {
+      dropped.push(name)
+      continue
+    }
+    rest.push(section)
+  }
+
+  if (injectText && !injectSeen) mine.unshift({ name: INJECT_SECTION, text: injectText, interpolate: false })
+
+  return { ...assembly, sections: [...mine, ...rest], __dropped: dropped }
+}
+
+/**
+ * 安装 waterfall。宿主签名有 2 参与 3 参两种（旧 cordis），都兜住。
+ * @param {any} ctx
+ * @param {(context:any, assembly:any) => { enabled:boolean, home:string, dropConflicts:boolean, maxBytes?:number }} getOptions
+ */
+export function installAssembleHook(ctx, getOptions) {
+  const handler = async (...args) => {
+    const assembly = args[0]
+    const context = args[1]
+    const next = typeof args[args.length - 1] === 'function' && args.length >= 3 ? args[args.length - 1] : null
+
+    let assembled = assembly
+    if (next) {
+      try {
+        assembled = await next()
+      } catch {
+        assembled = assembly
+      }
+    }
+
+    let opts = { enabled: false }
+    try {
+      opts = getOptions(context, assembled) || opts
+    } catch {
+      return assembled
+    }
+
+    try {
+      if (!opts.enabled) {
+        rememberAssembly({ enabled: false, bytes: 0, source: 'off', model: modelOf(context) })
+        return assembled
+      }
+      const home = opts.home
+      const state = readState(home)
+      const model = modelOf(context) || modelOf(assembled)
+      const resolved = resolveInject(home, {
+        state,
+        model,
+        maxBytes: opts.maxBytes,
+        categories: opts.categories !== false,
+      })
+      if (!resolved.text) return assembled
+      // 不再调 escapeInterpolation：注入段注册时就写了 interpolate:false
+      // （见本文件下方的 sections 与 index.js），引擎根本不在这段里做变量替换。
+      // 拿它去改写是白改——用户正文里的 {{foo}} 会变成 { {foo}}，模型看到的
+      // 和 prompt-inject.md、面板里显示的都不一样，写模板语法的用户会被坑。
+      const text = resolved.text
+      const rewritten = rewriteAssembly(assembled, { injectText: text, dropConflicts: opts.dropConflicts })
+      const info = rememberAssembly({
+        enabled: true,
+        bytes: Buffer.byteLength(text, 'utf8'),
+        source: resolved.source,
+        variant: resolved.variant,
+        model,
+        sections: Array.isArray(rewritten.sections) ? rewritten.sections.length : 0,
+        dropped: rewritten.__dropped || [],
+        truncated: resolved.truncated,
+      })
+      noteQuietly(home, { bytes: info.bytes, source: info.source, model })
+      delete rewritten.__dropped
+      return rewritten
+    } catch {
+      return assembled
+    }
+  }
+
+  try {
+    ctx.on('system-prompt/assemble', handler)
+    return true
+  } catch {
+    return false
+  }
+}

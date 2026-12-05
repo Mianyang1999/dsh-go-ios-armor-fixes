@@ -1,1 +1,52 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIGRzaC1nby11bnJlc3RyaWN0ZWQg4oCU4oCUIOmHjeWQr+acrOacuuW8leaTjgojCiMgICBiYXNoIHRvb2xzL3Jlc3RhcnQuc2ggICAgICAgICAgICAjIOWPqueci+eKtuaAge+8iHBpZCAvIOi/kOihjOaXtumVvyAvIOerr+WPo++8iQojICAgYmFzaCB0b29scy9yZXN0YXJ0LnNoIC0tZm9yY2UgICAgIyDnu5nlvJXmk47lj5EgU0lHVEVSTe+8jOW5tuetieWug+mAgOWHugojCiMg6K+05piO77yaZHNoLWdvIOeahOW8leaTjueUsSBBcHAg5ouJ6LW377yM5o+S5Lu25rKh5pyJ44CM6Ieq5oiR6YeN5ZCv44CN55qE5p2D6ZmQ44CCCiMg6L+Z6YeM5YGa55qE5piv5oqK6L+b56iL5bmy5YeA5Zyw5YGc5o6J77yM54S25ZCO5ZyoIEFwcCDnmoTjgIzlvJXmk47jgI3pobXngrnkuIDmrKHlkK/liqjvvIjmiJborqnoh6rliqjlkK/liqjmjqXnrqHvvInjgIIKc2V0IC11CgpQT1JUPSIke0RTSF9XRUJfUE9SVDotMzA4MH0iClBJREZJTEU9L3RtcC9kc2gtd2ViLnBpZApGT1JDRT0wClsgIiR7MTotfSIgPSAiLS1mb3JjZSIgXSAmJiBGT1JDRT0xCgpwaWQ9IiIKaWYgWyAtZiAiJFBJREZJTEUiIF07IHRoZW4KICBwaWQ9IiQoY2F0ICIkUElERklMRSIgMj4vZGV2L251bGwgfCB0ciAtZGMgJzAtOScpIgpmaQppZiBbIC16ICIkcGlkIiBdIHx8ICEga2lsbCAtMCAiJHBpZCIgMj4vZGV2L251bGw7IHRoZW4KICBwaWQ9IiQocHMgLWVvIHBpZCxjbWQgMj4vZGV2L251bGwgfCBncmVwIC1FICdkc2goIHwvKS4qKCB3ZWIpKCB8JCl8YmluXC5qcyB3ZWInIHwgZ3JlcCAtdiBncmVwIHwgYXdrICd7cHJpbnQgJDF9JyB8IGhlYWQgLTEpIgpmaQoKaWYgWyAteiAiJHBpZCIgXTsgdGhlbgogIGVjaG8gIuKGkiDmsqHlj5HnjrDov5DooYzkuK3nmoTlvJXmk47vvIjnq6/lj6MgJFBPUlTvvIkiCiAgZWNobyAiICDlnKggQXBwIOeahOOAjOW8leaTjuOAjemhteeCueWQr+WKqOWNs+WPr+OAgiIKICBleGl0IDAKZmkKCnVwdGltZT0iJChwcyAtbyBldGltZT0gLXAgIiRwaWQiIDI+L2Rldi9udWxsIHwgdHIgLWQgJyAnKSIKZWNobyAi4oaSIOW8leaTjiBwaWQ9JHBpZCDov5DooYzml7bplb89JHt1cHRpbWU6LT99IgplY2hvICIgIOerr+WPo++8mmh0dHA6Ly8xMjcuMC4wLjE6JFBPUlTvvIh0b2tlbiDmr4/mrKHlkK/liqjpg73kvJrlj5jvvIzml6fpk77mjqXkvJogNDAx77yJIgoKaWYgWyAiJEZPUkNFIiAhPSAxIF07IHRoZW4KICBlY2hvCiAgZWNobyAi5Y+q5p+l55yL5qih5byP44CC6KaB5YGc5o6J5bm26K6pIEFwcCDph43mlrDmi4notbfvvJoiCiAgZWNobyAiICBiYXNoIHRvb2xzL3Jlc3RhcnQuc2ggLS1mb3JjZSIKICBleGl0IDAKZmkKCmVjaG8gIuKGkiDlj5HpgIEgU0lHVEVSTSDnu5kgJHBpZCIKa2lsbCAtVEVSTSAiJHBpZCIgMj4vZGV2L251bGwgfHwgeyBlY2hvICLvvIFraWxsIOWksei0pe+8iOadg+mZkOaIluW3sumAgOWHuu+8iSI7IGV4aXQgMTsgfQpmb3IgaSBpbiAkKHNlcSAxIDIwKTsgZG8KICBraWxsIC0wICIkcGlkIiAyPi9kZXYvbnVsbCB8fCB7IGVjaG8gIuKGkiDlt7LpgIDlh7rvvIgke2l9MDBtc++8iSI7IGJyZWFrOyB9CiAgc2xlZXAgMC4xCmRvbmUKaWYga2lsbCAtMCAiJHBpZCIgMj4vZGV2L251bGw7IHRoZW4KICBlY2hvICLvvIExMCDnp5LlhoXmsqHpgIDlh7rvvIzmlLnlj5EgU0lHS0lMTCIKICBraWxsIC1LSUxMICIkcGlkIiAyPi9kZXYvbnVsbCB8fCB0cnVlCmZpCmVjaG8KZWNobyAi5a6M5oiQ44CC5Zue5YiwIEFwcCDnmoTjgIzlvJXmk47jgI3pobXngrnkuIDmrKHlkK/liqjvvJvmnKzkvJror53kvJrmlq3lvIDph43ov57jgIIi
+#!/usr/bin/env bash
+# dsh-go-unrestricted —— 重启本机引擎
+#
+#   bash tools/restart.sh            # 只看状态（pid / 运行时长 / 端口）
+#   bash tools/restart.sh --force    # 给引擎发 SIGTERM，并等它退出
+#
+# 说明：dsh-go 的引擎由 App 拉起，插件没有「自我重启」的权限。
+# 这里做的是把进程干净地停掉，然后在 App 的「引擎」页点一次启动（或让自动启动接管）。
+set -u
+
+PORT="${DSH_WEB_PORT:-3080}"
+PIDFILE=/tmp/dsh-web.pid
+FORCE=0
+[ "${1:-}" = "--force" ] && FORCE=1
+
+pid=""
+if [ -f "$PIDFILE" ]; then
+  pid="$(cat "$PIDFILE" 2>/dev/null | tr -dc '0-9')"
+fi
+if [ -z "$pid" ] || ! kill -0 "$pid" 2>/dev/null; then
+  pid="$(ps -eo pid,cmd 2>/dev/null | grep -E 'dsh( |/).*( web)( |$)|bin\.js web' | grep -v grep | awk '{print $1}' | head -1)"
+fi
+
+if [ -z "$pid" ]; then
+  echo "→ 没发现运行中的引擎（端口 $PORT）"
+  echo "  在 App 的「引擎」页点启动即可。"
+  exit 0
+fi
+
+uptime="$(ps -o etime= -p "$pid" 2>/dev/null | tr -d ' ')"
+echo "→ 引擎 pid=$pid 运行时长=${uptime:-?}"
+echo "  端口：http://127.0.0.1:$PORT（token 每次启动都会变，旧链接会 401）"
+
+if [ "$FORCE" != 1 ]; then
+  echo
+  echo "只查看模式。要停掉并让 App 重新拉起："
+  echo "  bash tools/restart.sh --force"
+  exit 0
+fi
+
+echo "→ 发送 SIGTERM 给 $pid"
+kill -TERM "$pid" 2>/dev/null || { echo "！kill 失败（权限或已退出）"; exit 1; }
+for i in $(seq 1 20); do
+  kill -0 "$pid" 2>/dev/null || { echo "→ 已退出（${i}00ms）"; break; }
+  sleep 0.1
+done
+if kill -0 "$pid" 2>/dev/null; then
+  echo "！10 秒内没退出，改发 SIGKILL"
+  kill -KILL "$pid" 2>/dev/null || true
+fi
+echo
+echo "完成。回到 App 的「引擎」页点一次启动；本会话会断开重连。"

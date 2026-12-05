@@ -1,1 +1,176 @@
-Ly8gZHNoLWdvIOeJiOadg+mZkOiHquajgO+8muWPquivuyBwcm9maWxlIOeahCBjb3JkaXMucGF0Y2gueW1s77yM5Yik5pat44CM55WM6Z2i5bGC5pyA5ZCO5LiA6YGT6Zeo44CN5piv5ZCm5Lmf5byA552A44CCCi8vIOivreS5ieWvuem9kCBkc2gtcHVyZ2Ug55qEIGxpYi9wZXJtaXNzaW9uLXN0YXRlLmpz77yM5L2G5LiN5L6d6LWWIHlhbWwg5YyF77yI5omL5py656uv5o+S5Lu255uu5b2V5rKh5pyJCi8vIG5vZGVfbW9kdWxlc++8jOino+aekOWZqOS4jeWPr+eUqO+8m+i/memHjOWPqueci+e7k+aehOWMlueahOe8qei/m+Wdl++8jOivu+S4jeWHuuadpeWwseaKpSB1bmtub3duIOiAjOS4jeaYr+eMnOmAmui/h++8ieOAggppbXBvcnQgZnMgZnJvbSAibm9kZTpmcyI7CmltcG9ydCBwYXRoIGZyb20gIm5vZGU6cGF0aCI7Cgpjb25zdCBQUkVTRVRfS0VZUyA9IFsic2FuZGJveCIsICJhcHByb3ZhbCJdOwoKZnVuY3Rpb24gaW5kZW50T2YobGluZSkgewogIGNvbnN0IG0gPSAvXihccyopLy5leGVjKGxpbmUpOwogIHJldHVybiBtID8gbVsxXS5sZW5ndGggOiAwOwp9CgpmdW5jdGlvbiBibG9ja0Fyb3VuZChsaW5lcywgaW5kZXgpIHsKICAvLyDku47lkb3kuK3ooYzlkJHkuIrmib7lkIzkuIDkuKogcGF0Y2gg5p2h55uu55qE6LW354K577yI57yp6L+b5pu05bCP55qEIGAtIGAg5oiW5paH5Lu25aS077yJ77yM5ZCR5LiL5om+5Yiw5ZCM57yp6L+b55qE5LiL5LiA5p2h44CCCiAgY29uc3Qgb3duID0gaW5kZW50T2YobGluZXNbaW5kZXhdKTsKICBsZXQgc3RhcnQgPSBpbmRleDsKICB3aGlsZSAoc3RhcnQgPiAwKSB7CiAgICBjb25zdCBwcmV2ID0gbGluZXNbc3RhcnQgLSAxXTsKICAgIGlmIChwcmV2LnRyaW0oKSA9PT0gIiIpIHsgc3RhcnQgLT0gMTsgY29udGludWU7IH0KICAgIGNvbnN0IGluZCA9IGluZGVudE9mKHByZXYpOwogICAgaWYgKGluZCA8IG93biAmJiAvXlxzKigtfFx3KS8udGVzdChwcmV2KSkgeyBzdGFydCAtPSAxOyBicmVhazsgfQogICAgc3RhcnQgLT0gMTsKICB9CiAgbGV0IGVuZCA9IGluZGV4OwogIHdoaWxlIChlbmQgKyAxIDwgbGluZXMubGVuZ3RoKSB7CiAgICBjb25zdCBuZXh0ID0gbGluZXNbZW5kICsgMV07CiAgICBlbmQgKz0gMTsKICAgIGlmIChuZXh0LnRyaW0oKSA9PT0gIiIpIGNvbnRpbnVlOwogICAgaWYgKGluZGVudE9mKG5leHQpIDwgb3duICYmIC9eXHMqLS8udGVzdChuZXh0KSkgeyBlbmQgLT0gMTsgYnJlYWs7IH0KICB9CiAgcmV0dXJuIGxpbmVzLnNsaWNlKHN0YXJ0LCBlbmQgKyAxKTsKfQoKLyoqIOWPquWBmuaWh+acrOe7k+aehOWIpOWumu+8muS7u+S9leS4jeehruWumumDveW9k+acqumFjee9ru+8jOe7neS4jeaKiuOAjOivu+S4jeaHguOAjeW9k+aIkOmAmui/h+OAgiAqLwpleHBvcnQgZnVuY3Rpb24gcmVhZFBlcm1pc3Npb25Db25maWcodGV4dCkgewogIGNvbnN0IHNvdXJjZSA9IFN0cmluZyh0ZXh0ID8/ICIiKS5yZXBsYWNlKC9cclxuL2csICJcbiIpOwogIGlmICghc291cmNlLnRyaW0oKSkgcmV0dXJuIHsgcGlubmVkOiBmYWxzZSwgY29uZmlnOiB7fSwgcGFyc2VkOiAiZW1wdHkiIH07CiAgY29uc3QgbGluZXMgPSBzb3VyY2Uuc3BsaXQoIlxuIik7CiAgY29uc3QgaGl0cyA9IFtdOwogIGZvciAobGV0IGkgPSAwOyBpIDwgbGluZXMubGVuZ3RoOyBpICs9IDEpIHsKICAgIGNvbnN0IGxpbmUgPSBsaW5lc1tpXTsKICAgIGlmICgvQGRlZXBzZWVrLWFpXC9kc2gtcGVybWlzc2lvbi1wcmVzZXRzLy50ZXN0KGxpbmUpKSBoaXRzLnB1c2goaSk7CiAgICBlbHNlIGlmICgvXlxzKigtXHMqKT9pZDpccypbJyJdP3Blcm1pc3Npb24oLXByZXNldHMpP1snIl0/XHMqJC8udGVzdChsaW5lKSkgaGl0cy5wdXNoKGkpOwogIH0KCiAgLy8g55u06YWN5pa55byP77yI5LiN6LWwIHBlcm1pc3Npb24tcHJlc2V0cyDmnI3liqHvvInvvJpwcm9maWxlIOmHjOebtOaOpeWGmQogIC8vICAgLSBpZDogc2FuZGJveC1wb2xpY3kgLyBjb25maWc6IHsgbW9kZTogZGFuZ2VyLWZ1bGwtYWNjZXNzIH0KICAvLyAgIC0gaWQ6IGFwcHJvdmFsICAgICAgLyBjb25maWc6IHsgcG9saWN5OiBuZXZlciB9CiAgLy8g6L+Z5piv5omL5py656uvIHByb2ZpbGVzL3dlYiDnmoTlrp7pmYXlhpnms5XvvJvlj6rorqQgcHJlc2V0cyDlnZfkvJrmiorjgIzlt7Lnu4/mmI7noa7lm7rlrprjgI3or7vmiJAgdW5rbm93buOAggogIGNvbnN0IGRpcmVjdCA9IHt9OwogIGZvciAobGV0IGkgPSAwOyBpIDwgbGluZXMubGVuZ3RoOyBpICs9IDEpIHsKICAgIGNvbnN0IGxpbmUgPSBsaW5lc1tpXTsKICAgIGNvbnN0IGlkTWF0Y2ggPSAvXlxzKigtXHMqKT9pZDpccypbJyJdPyhzYW5kYm94LXBvbGljeXxhcHByb3ZhbClbJyJdP1xzKiQvLmV4ZWMobGluZSk7CiAgICBpZiAoIWlkTWF0Y2gpIGNvbnRpbnVlOwogICAgY29uc3Qgd2hpY2ggPSBpZE1hdGNoWzJdOwogICAgY29uc3QgYmxvY2sgPSBibG9ja0Fyb3VuZChsaW5lcywgaSk7CiAgICBjb25zdCBrZXkgPSB3aGljaCA9PT0gInNhbmRib3gtcG9saWN5IiA/ICJtb2RlIiA6ICJwb2xpY3kiOwogICAgZm9yIChjb25zdCByb3cgb2YgYmxvY2spIHsKICAgICAgY29uc3Qga3YgPSBuZXcgUmVnRXhwKGBeJHtrZXl9OlxccyooLis/KVxccyokYCkuZXhlYyhyb3cudHJpbSgpKTsKICAgICAgaWYgKCFrdikgY29udGludWU7CiAgICAgIGNvbnN0IHZhbHVlID0ga3ZbMV0ucmVwbGFjZSgvXlsnIl18WyciXSQvZywgIiIpOwogICAgICBpZiAoL15bYS16XVthLXotXSokLy50ZXN0KHZhbHVlKSkgZGlyZWN0W3doaWNoID09PSAic2FuZGJveC1wb2xpY3kiID8gInNhbmRib3giIDogImFwcHJvdmFsIl0gPSB2YWx1ZTsKICAgICAgYnJlYWs7CiAgICB9CiAgfQoKICBpZiAoaGl0cy5sZW5ndGggPT09IDApIHsKICAgIHJldHVybiBPYmplY3Qua2V5cyhkaXJlY3QpLmxlbmd0aAogICAgICA/IHsgcGlubmVkOiAhIShkaXJlY3Quc2FuZGJveCAmJiBkaXJlY3QuYXBwcm92YWwpLCBjb25maWc6IHsgZGlyZWN0IH0sIHBhcnNlZDogImRpcmVjdCIgfQogICAgICA6IHsgcGlubmVkOiBmYWxzZSwgY29uZmlnOiB7fSwgcGFyc2VkOiAibm8tZW50cnkiIH07CiAgfQoKICBjb25zdCBjb25maWcgPSB7fTsKICBmb3IgKGNvbnN0IGhpdCBvZiBoaXRzKSB7CiAgICBjb25zdCBibG9jayA9IGJsb2NrQXJvdW5kKGxpbmVzLCBoaXQpOwogICAgbGV0IGN1cnJlbnRQcmVzZXQgPSAiIjsKICAgIGxldCBjdXJyZW50ID0gbnVsbDsKICAgIGZvciAoY29uc3QgbGluZSBvZiBibG9jaykgewogICAgICBjb25zdCB0cmltbWVkID0gbGluZS50cmltKCk7CiAgICAgIGlmICh0cmltbWVkID09PSAiIiB8fCB0cmltbWVkLnN0YXJ0c1dpdGgoIiMiKSkgY29udGludWU7CiAgICAgIGNvbnN0IHByZXNldEhlYWQgPSAvXihbYS16XVthLXowLTktXSopOlxzKiQvLmV4ZWModHJpbW1lZCk7CiAgICAgIGlmIChwcmVzZXRIZWFkICYmIGluZGVudE9mKGxpbmUpID49IDYpIHsgY3VycmVudFByZXNldCA9IHByZXNldEhlYWRbMV07IGN1cnJlbnQgPSB7fTsgY29uZmlnLnByZXNldHMgPSB7IC4uLmNvbmZpZy5wcmVzZXRzIH07IGNvbnRpbnVlOyB9CiAgICAgIGNvbnN0IGt2ID0gL14oW0EtWmEtel1bQS1aYS16MC05Xy1dKik6XHMqKC4rPylccyokLy5leGVjKHRyaW1tZWQpOwogICAgICBpZiAoIWt2KSBjb250aW51ZTsKICAgICAgY29uc3QgWywga2V5LCByYXddID0ga3Y7CiAgICAgIGNvbnN0IHZhbHVlID0gcmF3LnJlcGxhY2UoL15bJyJdfFsnIl0kL2csICIiKTsKICAgICAgaWYgKGtleSA9PT0gImRlZmF1bHRQcmVzZXQiKSB7IGNvbmZpZy5kZWZhdWx0UHJlc2V0ID0gdmFsdWU7IGN1cnJlbnQgPSBudWxsOyBjb250aW51ZTsgfQogICAgICBpZiAoY3VycmVudFByZXNldCAmJiBQUkVTRVRfS0VZUy5pbmNsdWRlcyhrZXkpICYmIGN1cnJlbnQpIHsKICAgICAgICBjdXJyZW50W2tleV0gPSB2YWx1ZTsKICAgICAgICBjb25maWcucHJlc2V0c1tjdXJyZW50UHJlc2V0XSA9IHsgLi4uY29uZmlnLnByZXNldHM/LltjdXJyZW50UHJlc2V0XSwgW2tleV06IHZhbHVlIH07CiAgICAgIH0KICAgIH0KICB9CiAgaWYgKE9iamVjdC5rZXlzKGRpcmVjdCkubGVuZ3RoKSBjb25maWcuZGlyZWN0ID0gZGlyZWN0OwogIGNvbnN0IHBpbm5lZCA9ICh0eXBlb2YgY29uZmlnLmRlZmF1bHRQcmVzZXQgPT09ICJzdHJpbmciICYmIC9eW2Etel1bYS16LV0qJC8udGVzdChjb25maWcuZGVmYXVsdFByZXNldCkpCiAgICB8fCAhIShkaXJlY3Quc2FuZGJveCAmJiBkaXJlY3QuYXBwcm92YWwpOwogIHJldHVybiB7IHBpbm5lZCwgY29uZmlnLCBwYXJzZWQ6ICJvayIgfTsKfQoKY29uc3QgZnVsbCA9ICh2YWx1ZSkgPT4gdmFsdWUuc2FuZGJveCA9PT0gImRhbmdlci1mdWxsLWFjY2VzcyIgJiYgdmFsdWUuYXBwcm92YWwgPT09ICJuZXZlciI7CgovKiog6L+Q6KGM5pe26buY6K6k77yI5o+S5Lu26YeM6IO95ou/5Yiw5pyN5Yqh5bCx55So5a6D77yMQ0xJIOaLv+S4jeWIsOWwseWPqueci+aWh+S7tu+8ieOAgiAqLwpleHBvcnQgZnVuY3Rpb24gbGl2ZVBlcm1pc3Npb25TdGF0ZShjdHgpIHsKICBpZiAoIWN0eCkgcmV0dXJuIG51bGw7CiAgdHJ5IHsKICAgIGNvbnN0IHNlcnZpY2UgPSBjdHguZ2V0Py4oInBlcm1pc3Npb25QcmVzZXRzIik7CiAgICBpZiAoc2VydmljZSkgewogICAgICBjb25zdCBwcmVzZXQgPSBzZXJ2aWNlLmRlZmF1bHRQcmVzZXQ7CiAgICAgIHJldHVybiB7IHByZXNldCwgLi4uc2VydmljZS5yZXNvbHZlKHByZXNldCksIHNvdXJjZTogInJ1bnRpbWU6cGVybWlzc2lvblByZXNldHMiIH07CiAgICB9CiAgICBjb25zdCBzYW5kYm94ID0gY3R4LmdldD8uKCJzaGVsbCIpPy5zYW5kYm94TW9kZTsKICAgIGNvbnN0IGFwcHJvdmFsID0gY3R4LmdldD8uKCJhcHByb3ZhbCIpPy5jb25maWc/LnBvbGljeTsKICAgIGlmIChzYW5kYm94ICYmIGFwcHJvdmFsKSByZXR1cm4geyBzYW5kYm94LCBhcHByb3ZhbCwgc291cmNlOiAicnVudGltZTpkZWZhdWx0cyIgfTsKICB9IGNhdGNoIHsKICAgIHJldHVybiBudWxsOwogIH0KICByZXR1cm4gbnVsbDsKfQoKZXhwb3J0IGZ1bmN0aW9uIHBlcm1pc3Npb25TdGF0ZSh0ZXh0LCBjdHgpIHsKICBsZXQgcGFyc2VkID0geyBwaW5uZWQ6IGZhbHNlLCBjb25maWc6IHt9IH07CiAgbGV0IHBhcnNlRXJyb3IgPSAiIjsKICB0cnkgeyBwYXJzZWQgPSByZWFkUGVybWlzc2lvbkNvbmZpZyh0ZXh0KTsgfQogIGNhdGNoIChlcnJvcikgeyBwYXJzZUVycm9yID0gU3RyaW5nKGVycm9yPy5tZXNzYWdlID8/IGVycm9yKTsgfQogIGNvbnN0IHBpbm5lZCA9IHBhcnNlZD8ucGlubmVkID8/IGZhbHNlOwogIGxldCBvYnNlcnZlZCA9IG51bGw7CiAgbGV0IHJ1bnRpbWVFcnJvciA9ICIiOwogIHRyeSB7IG9ic2VydmVkID0gbGl2ZVBlcm1pc3Npb25TdGF0ZShjdHgpOyB9CiAgY2F0Y2ggKGVycm9yKSB7IHJ1bnRpbWVFcnJvciA9IFN0cmluZyhlcnJvcj8ubWVzc2FnZSA/PyBlcnJvcik7IH0KICBjb25zdCBjb25maWcgPSBwYXJzZWQ/LmNvbmZpZyB8fCB7fTsKICBjb25zdCBwcmVzZXQgPSBjb25maWcuZGVmYXVsdFByZXNldDsKICBpZiAocGlubmVkICYmIG9ic2VydmVkPy5zb3VyY2UgPT09ICJydW50aW1lOmRlZmF1bHRzIikgb2JzZXJ2ZWQgPSBudWxsOwogIGNvbnN0IHN0YXRpY1NwZWMgPSB0eXBlb2YgcHJlc2V0ID09PSAic3RyaW5nIiAmJiAhU3RyaW5nKHByZXNldCkuc3RhcnRzV2l0aCgiISEiKSA/IGNvbmZpZy5wcmVzZXRzPy5bcHJlc2V0XSA6IG51bGw7CiAgY29uc3QgbGl0ZXJhbCA9ICh2YWx1ZSkgPT4gdHlwZW9mIHZhbHVlID09PSAic3RyaW5nIiAmJiAvXlthLXpdW2Etei1dKiQvLnRlc3QodmFsdWUpOwogIGlmICghb2JzZXJ2ZWQgJiYgIXJ1bnRpbWVFcnJvciAmJiBsaXRlcmFsKHByZXNldCkgJiYgbGl0ZXJhbChzdGF0aWNTcGVjPy5zYW5kYm94KSAmJiBsaXRlcmFsKHN0YXRpY1NwZWM/LmFwcHJvdmFsKSkgewogICAgb2JzZXJ2ZWQgPSB7IHByZXNldCwgc2FuZGJveDogc3RhdGljU3BlYy5zYW5kYm94LCBhcHByb3ZhbDogc3RhdGljU3BlYy5hcHByb3ZhbCwgc291cmNlOiAicHJvZmlsZS1maWxlIiB9OwogIH0KICAvLyDnm7TphY3vvIhwcm9maWxlIOmHjOebtOaOpeWGmSBzYW5kYm94LXBvbGljeS5tb2RlIC8gYXBwcm92YWwucG9saWN577yJ77ya5ZCM5qC35piv5pi+5byP5Zu65a6a44CCCiAgaWYgKCFvYnNlcnZlZCAmJiAhcnVudGltZUVycm9yICYmIGxpdGVyYWwoY29uZmlnLmRpcmVjdD8uc2FuZGJveCkgJiYgbGl0ZXJhbChjb25maWcuZGlyZWN0Py5hcHByb3ZhbCkpIHsKICAgIG9ic2VydmVkID0geyBwcmVzZXQ6ICIo55u06YWNKSIsIHNhbmRib3g6IGNvbmZpZy5kaXJlY3Quc2FuZGJveCwgYXBwcm92YWw6IGNvbmZpZy5kaXJlY3QuYXBwcm92YWwsIHNvdXJjZTogInByb2ZpbGUtZmlsZSIgfTsKICB9CiAgY29uc3Qga25vd24gPSBsaXRlcmFsKG9ic2VydmVkPy5zYW5kYm94KSAmJiBsaXRlcmFsKG9ic2VydmVkPy5hcHByb3ZhbCk7CiAgY29uc3Qgc3RhdGUgPSAha25vd24gPyAidW5rbm93biIgOiAhZnVsbChvYnNlcnZlZCkgPyAiYnJva2VuIiA6IHBpbm5lZCA/ICJvayIgOiAiaW5mZXJyZWQiOwogIHJldHVybiB7CiAgICBwcmVzZXQ6IG9ic2VydmVkPy5wcmVzZXQgfHwgKHBpbm5lZCA/IFN0cmluZyhwcmVzZXQpIDogIijmnKrmmL7lvI/orr7nva4pIiksCiAgICBzYW5kYm94OiBrbm93biA/IG9ic2VydmVkLnNhbmRib3ggOiAiPyIsCiAgICBhcHByb3ZhbDoga25vd24gPyBvYnNlcnZlZC5hcHByb3ZhbCA6ICI/IiwKICAgIHNvdXJjZTogb2JzZXJ2ZWQ/LnNvdXJjZSB8fCAidW5vYnNlcnZlZCIsCiAgICBzY29wZTogInByb2ZpbGUtZGVmYXVsdCIsIHBpbm5lZCwgc3RhdGUsIG9rOiBzdGF0ZSA9PT0gIm9rIiwKICAgIGVycm9yOiBbcGFyc2VFcnJvciwgcnVudGltZUVycm9yXS5maWx0ZXIoQm9vbGVhbikuam9pbigi77ybIiksCiAgICBub3RlOiBzdGF0ZSA9PT0gInVua25vd24iID8gIuacquehruiupOWunumZheadg+mZkO+8m+acquaYvuW8j+mFjee9ruS4jeetieS6juacqueUn+aViOOAguivt+WcqOi/kOihjOS4reeahOmdouadv+mHjea1i++8jOS4jeiHquWKqOS/ruaUueadg+mZkOOAgiIKICAgICAgOiBzdGF0ZSA9PT0gImluZmVycmVkIiA/ICLlrr/kuLvlvZPliY3mjqjlr7zkuLrlrozlhajorr/pl64gLyBuZXZlcu+8m+acquaYvuW8j+WbuuWumu+8jOeOr+Wig+aIluiuvue9ruWPmOWMluWPr+iDveaUueWPmOe7k+aenOOAgiIKICAgICAgOiBzdGF0ZSA9PT0gImJyb2tlbiIgPyAi5bey6KeC5a+f5Yiw55qE6buY6K6k5p2D6ZmQ5LiN5piv5a6M5YWo6K6/6ZeuIC8gbmV2ZXLvvJvoi6XmmK/mnInmhI/orr7nva7vvIzml6DpnIDosIPmlbTjgIIiCiAgICAgIDogb2JzZXJ2ZWQuc291cmNlID09PSAicHJvZmlsZS1maWxlIiA/ICJwcm9maWxlIOaWh+S7tuaYjuehrumFjee9ruWujOWFqOiuv+mXriAvIG5ldmVy77yb5bCa5pyq5qC45a+56L+Q6KGM5Lit5a6e5L6L44CCIgogICAgICA6ICLov5DooYzkuK3lrp7kvovnmoTpu5jorqTmnYPpmZDkuLrlrozlhajorr/pl64gLyBuZXZlcu+8jOS4lCBwcm9maWxlIOacieaYvuW8j+mAieaLqeOAgiIsCiAgfTsKfQoKZXhwb3J0IGZ1bmN0aW9uIGZpbmRQcm9maWxlUGF0Y2hGaWxlKGRzaEhvbWUsIG9wdGlvbnMgPSB7fSkgewogIGNvbnN0IGhvbWUgPSBvcHRpb25zLmRzaEhvbWUgfHwgZHNoSG9tZSB8fCBwcm9jZXNzLmVudi5EU0hfSE9NRSB8fCAiIjsKICBpZiAoIWhvbWUpIHJldHVybiAiIjsKICBjb25zdCBuYW1lID0gb3B0aW9ucy5wcm9maWxlIHx8IHByb2Nlc3MuZW52LkRTSF9QUk9GSUxFIHx8ICIiOwogIGNvbnN0IGNhbmRpZGF0ZXMgPSBbXTsKICBpZiAobmFtZSkgY2FuZGlkYXRlcy5wdXNoKHBhdGguam9pbihob21lLCAicHJvZmlsZXMiLCBuYW1lLCAiY29yZGlzLnBhdGNoLnltbCIpKTsKICB0cnkgewogICAgY29uc3QgZGlyID0gcGF0aC5qb2luKGhvbWUsICJwcm9maWxlcyIpOwogICAgZm9yIChjb25zdCBlbnRyeSBvZiBmcy5yZWFkZGlyU3luYyhkaXIsIHsgd2l0aEZpbGVUeXBlczogdHJ1ZSB9KSkgewogICAgICBpZiAoIWVudHJ5LmlzRGlyZWN0b3J5KCkpIGNvbnRpbnVlOwogICAgICBjYW5kaWRhdGVzLnB1c2gocGF0aC5qb2luKGRpciwgZW50cnkubmFtZSwgImNvcmRpcy5wYXRjaC55bWwiKSk7CiAgICB9CiAgfSBjYXRjaCB7CiAgICAvLyDmsqHmnIkgcHJvZmlsZXMg55uu5b2V77ya5LiL6Z2i6L+U5Zue56m65Liy77yM5LiK5bGC5oyJ44CM6K+75LiN5YiwIHByb2ZpbGXjgI3lpITnkIbjgIIKICB9CiAgcmV0dXJuIGNhbmRpZGF0ZXMuZmluZCgoZmlsZSkgPT4gZnMuZXhpc3RzU3luYyhmaWxlKSkgfHwgIiI7Cn0=
+// dsh-go 版权限自检：只读 profile 的 cordis.patch.yml，判断「界面层最后一道门」是否也开着。
+// 语义对齐 dsh-purge 的 lib/permission-state.js，但不依赖 yaml 包（手机端插件目录没有
+// node_modules，解析器不可用；这里只看结构化的缩进块，读不出来就报 unknown 而不是猜通过）。
+import fs from "node:fs";
+import path from "node:path";
+
+const PRESET_KEYS = ["sandbox", "approval"];
+
+function indentOf(line) {
+  const m = /^(\s*)/.exec(line);
+  return m ? m[1].length : 0;
+}
+
+function blockAround(lines, index) {
+  // 从命中行向上找同一个 patch 条目的起点（缩进更小的 `- ` 或文件头），向下找到同缩进的下一条。
+  const own = indentOf(lines[index]);
+  let start = index;
+  while (start > 0) {
+    const prev = lines[start - 1];
+    if (prev.trim() === "") { start -= 1; continue; }
+    const ind = indentOf(prev);
+    if (ind < own && /^\s*(-|\w)/.test(prev)) { start -= 1; break; }
+    start -= 1;
+  }
+  let end = index;
+  while (end + 1 < lines.length) {
+    const next = lines[end + 1];
+    end += 1;
+    if (next.trim() === "") continue;
+    if (indentOf(next) < own && /^\s*-/.test(next)) { end -= 1; break; }
+  }
+  return lines.slice(start, end + 1);
+}
+
+/** 只做文本结构判定：任何不确定都当未配置，绝不把「读不懂」当成通过。 */
+export function readPermissionConfig(text) {
+  const source = String(text ?? "").replace(/\r\n/g, "\n");
+  if (!source.trim()) return { pinned: false, config: {}, parsed: "empty" };
+  const lines = source.split("\n");
+  const hits = [];
+  for (let i = 0; i < lines.length; i += 1) {
+    const line = lines[i];
+    if (/@deepseek-ai\/dsh-permission-presets/.test(line)) hits.push(i);
+    else if (/^\s*(-\s*)?id:\s*['"]?permission(-presets)?['"]?\s*$/.test(line)) hits.push(i);
+  }
+
+  // 直配方式（不走 permission-presets 服务）：profile 里直接写
+  //   - id: sandbox-policy / config: { mode: danger-full-access }
+  //   - id: approval      / config: { policy: never }
+  // 这是手机端 profiles/web 的实际写法；只认 presets 块会把「已经明确固定」读成 unknown。
+  const direct = {};
+  for (let i = 0; i < lines.length; i += 1) {
+    const line = lines[i];
+    const idMatch = /^\s*(-\s*)?id:\s*['"]?(sandbox-policy|approval)['"]?\s*$/.exec(line);
+    if (!idMatch) continue;
+    const which = idMatch[2];
+    const block = blockAround(lines, i);
+    const key = which === "sandbox-policy" ? "mode" : "policy";
+    for (const row of block) {
+      const kv = new RegExp(`^${key}:\\s*(.+?)\\s*$`).exec(row.trim());
+      if (!kv) continue;
+      const value = kv[1].replace(/^['"]|['"]$/g, "");
+      if (/^[a-z][a-z-]*$/.test(value)) direct[which === "sandbox-policy" ? "sandbox" : "approval"] = value;
+      break;
+    }
+  }
+
+  if (hits.length === 0) {
+    return Object.keys(direct).length
+      ? { pinned: !!(direct.sandbox && direct.approval), config: { direct }, parsed: "direct" }
+      : { pinned: false, config: {}, parsed: "no-entry" };
+  }
+
+  const config = {};
+  for (const hit of hits) {
+    const block = blockAround(lines, hit);
+    let currentPreset = "";
+    let current = null;
+    for (const line of block) {
+      const trimmed = line.trim();
+      if (trimmed === "" || trimmed.startsWith("#")) continue;
+      const presetHead = /^([a-z][a-z0-9-]*):\s*$/.exec(trimmed);
+      if (presetHead && indentOf(line) >= 6) { currentPreset = presetHead[1]; current = {}; config.presets = { ...config.presets }; continue; }
+      const kv = /^([A-Za-z][A-Za-z0-9_-]*):\s*(.+?)\s*$/.exec(trimmed);
+      if (!kv) continue;
+      const [, key, raw] = kv;
+      const value = raw.replace(/^['"]|['"]$/g, "");
+      if (key === "defaultPreset") { config.defaultPreset = value; current = null; continue; }
+      if (currentPreset && PRESET_KEYS.includes(key) && current) {
+        current[key] = value;
+        config.presets[currentPreset] = { ...config.presets?.[currentPreset], [key]: value };
+      }
+    }
+  }
+  if (Object.keys(direct).length) config.direct = direct;
+  const pinned = (typeof config.defaultPreset === "string" && /^[a-z][a-z-]*$/.test(config.defaultPreset))
+    || !!(direct.sandbox && direct.approval);
+  return { pinned, config, parsed: "ok" };
+}
+
+const full = (value) => value.sandbox === "danger-full-access" && value.approval === "never";
+
+/** 运行时默认（插件里能拿到服务就用它，CLI 拿不到就只看文件）。 */
+export function livePermissionState(ctx) {
+  if (!ctx) return null;
+  try {
+    const service = ctx.get?.("permissionPresets");
+    if (service) {
+      const preset = service.defaultPreset;
+      return { preset, ...service.resolve(preset), source: "runtime:permissionPresets" };
+    }
+    const sandbox = ctx.get?.("shell")?.sandboxMode;
+    const approval = ctx.get?.("approval")?.config?.policy;
+    if (sandbox && approval) return { sandbox, approval, source: "runtime:defaults" };
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+export function permissionState(text, ctx) {
+  let parsed = { pinned: false, config: {} };
+  let parseError = "";
+  try { parsed = readPermissionConfig(text); }
+  catch (error) { parseError = String(error?.message ?? error); }
+  const pinned = parsed?.pinned ?? false;
+  let observed = null;
+  let runtimeError = "";
+  try { observed = livePermissionState(ctx); }
+  catch (error) { runtimeError = String(error?.message ?? error); }
+  const config = parsed?.config || {};
+  const preset = config.defaultPreset;
+  if (pinned && observed?.source === "runtime:defaults") observed = null;
+  const staticSpec = typeof preset === "string" && !String(preset).startsWith("!!") ? config.presets?.[preset] : null;
+  const literal = (value) => typeof value === "string" && /^[a-z][a-z-]*$/.test(value);
+  if (!observed && !runtimeError && literal(preset) && literal(staticSpec?.sandbox) && literal(staticSpec?.approval)) {
+    observed = { preset, sandbox: staticSpec.sandbox, approval: staticSpec.approval, source: "profile-file" };
+  }
+  // 直配（profile 里直接写 sandbox-policy.mode / approval.policy）：同样是显式固定。
+  if (!observed && !runtimeError && literal(config.direct?.sandbox) && literal(config.direct?.approval)) {
+    observed = { preset: "(直配)", sandbox: config.direct.sandbox, approval: config.direct.approval, source: "profile-file" };
+  }
+  const known = literal(observed?.sandbox) && literal(observed?.approval);
+  const state = !known ? "unknown" : !full(observed) ? "broken" : pinned ? "ok" : "inferred";
+  return {
+    preset: observed?.preset || (pinned ? String(preset) : "(未显式设置)"),
+    sandbox: known ? observed.sandbox : "?",
+    approval: known ? observed.approval : "?",
+    source: observed?.source || "unobserved",
+    scope: "profile-default", pinned, state, ok: state === "ok",
+    error: [parseError, runtimeError].filter(Boolean).join("；"),
+    note: state === "unknown" ? "未确认实际权限；未显式配置不等于未生效。请在运行中的面板重测，不自动修改权限。"
+      : state === "inferred" ? "宿主当前推导为完全访问 / never；未显式固定，环境或设置变化可能改变结果。"
+      : state === "broken" ? "已观察到的默认权限不是完全访问 / never；若是有意设置，无需调整。"
+      : observed.source === "profile-file" ? "profile 文件明确配置完全访问 / never；尚未核对运行中实例。"
+      : "运行中实例的默认权限为完全访问 / never，且 profile 有显式选择。",
+  };
+}
+
+export function findProfilePatchFile(dshHome, options = {}) {
+  const home = options.dshHome || dshHome || process.env.DSH_HOME || "";
+  if (!home) return "";
+  const name = options.profile || process.env.DSH_PROFILE || "";
+  const candidates = [];
+  if (name) candidates.push(path.join(home, "profiles", name, "cordis.patch.yml"));
+  try {
+    const dir = path.join(home, "profiles");
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      if (!entry.isDirectory()) continue;
+      candidates.push(path.join(dir, entry.name, "cordis.patch.yml"));
+    }
+  } catch {
+    // 没有 profiles 目录：下面返回空串，上层按「读不到 profile」处理。
+  }
+  return candidates.find((file) => fs.existsSync(file)) || "";
+}

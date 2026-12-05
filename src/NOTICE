@@ -1,1 +1,27 @@
-ZHNoLWdvLWNvbWJpbmVkLWlvcyAxLjMuMO+8iGlPUyDoh6rnrb7niYjph43miZPljIXvvIkKCuacrOWMheaYr+S4pOS7veS4iua4uOS7o+eggeeahOWQiOW5tumHjeaJk+WMhe+8jOaVtOS9k+aMiSBBR1BMLTMuMCDlj5HluIPjgIIKCiMjIOS4iua4uOS4juS9nOiAhe+8iOivt+S4gOW5tuS/neeVmee9suWQje+8iQoKfCDkvZzogIUgfCDotKHnjK4gfCDku5PlupMgfAp8LS0tfC0tLXwtLS18CnwgKipOQU5BN01JMCoqIHwgZHNoLWdvLXB1cmdlIDAuNy4377ya5o+Q56S66K+N5rOo5YWl5bGC44CBcHVyZ2VfKiDlt6XlhbfjgIE4NyDmnaHlvJXmk47ooaXkuIHooaggfCBodHRwczovL2dpdGh1Yi5jb20vTkFOQTdNSTAvZHNoLXB1cmdlLWdvIHwKfCAqKmxpbmdzbWFsbGNvZGUqKu+8iOWOnyBsaW5nc21hbGwtY29kZe+8iSB8IGRzaC1nby11bnJlc3RyaWN0ZWQgMS43Ljc177ya5LiJ5aWXIGFnZW50IOmihOiuvuOAgemdouadv+OAgeiHquajgOOAgeW8leaTjuihpeS4geW8leaTjiB8IGh0dHBzOi8vZ2l0aHViLmNvbS9saW5nc21hbGxjb2RlL2RzaGdvLXB1cmdlIHwKfCAqKll1SnVuWmhpWHVlKiogfCBkc2gtcHVyZ2Ug5Y6f5aeL5L2c6ICF77yIZHNoLXB1cmdlIOWutuaXj++8iSB8IOKAlCB8CnwgKipqaXhpYW9sYW43KiogfCBkc2gtZ28tY29tYmluZWQgMS4yLjMg5ZCI5bm25YyF77yI5pys5YyFIDEuMi4zIOKGkiAxLjMuMCDnmoTliY3ouqvvvIkgfCBodHRwczovL2dpdGh1Yi5jb20vaml4aWFvbGFuNy9kc2gtZ28tcHVyZ2UtaW9z77yI5bey5Yig5bqT77yJIHwKfCAqKk1pYW55YW5nMTk5OSoqIHwgaU9TIOiHquetvueJiOmHjeaJk+WMheS4jumAgumFje+8iOacrOWMhe+8iSB8IGh0dHBzOi8vZ2l0aHViLmNvbS9NaWFueWFuZzE5OTkvZHNoLWdvLWlvcy1yZWdpc3RyeSB8CgojIyDmnKzljIXlgZrkuobku4DkuYgKCjEuIOaKiiBkc2gtZ28tcHVyZ2UgMC43LjfvvIjms6jlhaXlsYIgKyA4NyDmnaHooaXkuIHooajvvInkuI4gZHNoLWdvLXVucmVzdHJpY3RlZCAxLjcuNzXvvIjpooTorr4gLyDpnaLmnb8gLyDoh6rmo4AgLyDlvJXmk47ooaXkuIHlvJXmk47vvIkKICAg5ZCI5oiQ5LiA5LiqIG5wbSDljIXvvIzmjIkgMS4yLjMg55qEIHVuaW9uIOWFpeWPo+WGmeazle+8iGBpbmRleC5qc2Ag5ZCM5pe26LCD5Lik5Y2K55qEIGFwcGx577yJ44CCCjIuIOaMiSBpT1Mg5YaF5bWM6L+Q6KGM5pe26YCC6YWN77ya5peg5a2Q6L+b56iL77yI6L+b56iL5YaF6LeR6KGl5LiB77yJ44CB5byV5pOO5qCR5o6i5rWL44CBRFNIX0hPTUUg5a2X6Z2i6YeP44CB5Yig6ZmkIGFuY2hvci1nYXRl44CBCiAgIGAhIWpzIGRzaEhvbWVQYXRoKC4uLilgIOaUueWtl+mdoumHj+OAgXByb2ZpbGUgcm93IGlkIOaUueWQjeOAgumAkOadoeingSBgSU9TLU5PVEVTLm1kYOOAggozLiDljIXlkI3kuI7niYjmnKzvvJpgZHNoLWdvLWNvbWJpbmVkLWlvc0AxLjMuMGDjgIIKCiMjIOiuuOWPrwoKLSBkc2gtZ28tcHVyZ2UgMC43LjfvvIhsaWIvY29yZS/vvInvvJpBR1BMLTMuMO+8jOingSBgTElDRU5TRWDjgIIKLSBkc2gtZ28tdW5yZXN0cmljdGVkIDEuNy43Ne+8iGxpYi/jgIFwcmVzZXRzL+OAgXNraWxscy/jgIFwYW5lbO+8ie+8mk1JVO+8jOingeS4iua4uCBMSUNFTlNF44CCCi0g5ZCI5bm25ZCO5pW05L2T5oyJIEFHUEwtMy4wIOWPkeW4g++8iE1JVCDihpIgQUdQTCDlhbzlrrnvvIzlj43lkJHkuI3ooYzvvInjgILkuozmrKHliIblj5Hpobvkv53nlZnmnKzlo7DmmI7kuI7kuIrmuLjnvbLlkI3jgIIK
+dsh-go-combined-ios 1.3.0（iOS 自签版重打包）
+
+本包是两份上游代码的合并重打包，整体按 AGPL-3.0 发布。
+
+## 上游与作者（请一并保留署名）
+
+| 作者 | 贡献 | 仓库 |
+|---|---|---|
+| **NANA7MI0** | dsh-go-purge 0.7.7：提示词注入层、purge_* 工具、87 条引擎补丁表 | https://github.com/NANA7MI0/dsh-purge-go |
+| **lingsmallcode**（原 lingsmall-code） | dsh-go-unrestricted 1.7.75：三套 agent 预设、面板、自检、引擎补丁引擎 | https://github.com/lingsmallcode/dshgo-purge |
+| **YuJunZhiXue** | dsh-purge 原始作者（dsh-purge 家族） | — |
+| **jixiaolan7** | dsh-go-combined 1.2.3 合并包（本包 1.2.3 → 1.3.0 的前身） | https://github.com/jixiaolan7/dsh-go-purge-ios（已删库） |
+| **Mianyang1999** | iOS 自签版重打包与适配（本包） | https://github.com/Mianyang1999/dsh-go-ios-registry |
+
+## 本包做了什么
+
+1. 把 dsh-go-purge 0.7.7（注入层 + 87 条补丁表）与 dsh-go-unrestricted 1.7.75（预设 / 面板 / 自检 / 引擎补丁引擎）
+   合成一个 npm 包，按 1.2.3 的 union 入口写法（`index.js` 同时调两半的 apply）。
+2. 按 iOS 内嵌运行时适配：无子进程（进程内跑补丁）、引擎树探测、DSH_HOME 字面量、删除 anchor-gate、
+   `!!js dshHomePath(...)` 改字面量、profile row id 改名。逐条见 `IOS-NOTES.md`。
+3. 包名与版本：`dsh-go-combined-ios@1.3.0`。
+
+## 许可
+
+- dsh-go-purge 0.7.7（lib/core/）：AGPL-3.0，见 `LICENSE`。
+- dsh-go-unrestricted 1.7.75（lib/、presets/、skills/、panel）：MIT，见上游 LICENSE。
+- 合并后整体按 AGPL-3.0 发布（MIT → AGPL 兼容，反向不行）。二次分发须保留本声明与上游署名。

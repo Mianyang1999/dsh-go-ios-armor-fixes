@@ -1,1 +1,144 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovKioKICogY3JhZnQtbWNwLXByb3h5IOKAlOKAlCDpmo/noLTnlLLmj5Lku7bliIblj5HnmoQgQ3JhZnQgQW55dGhpbmcgTUNQIOS7o+eQhuOAggogKgogKiDlgZrkuInku7bkuovvvJoKICogICAxLiDmi4notbfmnKzmnLogYGNyYWZ0LWFueXRoaW5nLWNsaSBtY3Bg77yI6buY6K6kIC9vcHQvY3JhZnQtYW55dGhpbmcvYmlu77yM5om+5LiN5Yiw5YaN55yLIFBBVEjvvInvvJsKICogICAyLiDlkK/liqjlkI7oh6rliqggZW5hYmxlIOmcgOimgeeahOW3peWFt+mbhu+8iOm7mOiupCBjb3JlL3Byb2plY3QvYWRiL3JlYnVpbGQvZW5naW5lc++8ie+8jAogKiAgICAgIOWGjeaKiuW3peWFt+ihqOaMieWJjee8gOeZveWQjeWNleijgeS4gOmBjSDigJTigJQg5ZCm5YiZIDExMCDkuKrlt6XlhbfkvJrmkpHniIbkuIrkuIvmlofvvJsKICogICAzLiBDTEkg5rKh6KOF5pe25Y+q5omT5LiA6KGM5a6J6KOF5o+Q56S677yM5LiN6K6p5a6/5Li75bSp44CCCiAqCiAqIOeOr+Wig+WPmOmHj++8mgogKiAgIENSQUZUX0JJTiAgICAgICAg5oyH5a6aIGNyYWZ0LWFueXRoaW5nLWNsaSDot6/lvoQKICogICBDUkFGVF9UT09MU0VUUyAgIOmAl+WPt+WIhumalOeahOW3peWFt+mbhu+8iOm7mOiupCBwcm9qZWN0LGFkYixyZWJ1aWxkLGVuZ2luZXMsd2ViLGJ1aWxk77yJCiAqICAgQ1JBRlRfQUxMT1cgICAgICDpgJflj7fliIbpmpTnmoQqKuWJjee8gCoq55m95ZCN5Y2V77yI6buY6K6kIGNvcmUscHJvamVjdCxhZGIscmVidWlsZCxlbmdpbmVzLHdlYixidWlsZO+8iQogKi8KaW1wb3J0IHsgc3Bhd24sIGV4ZWNGaWxlU3luYyB9IGZyb20gIm5vZGU6Y2hpbGRfcHJvY2VzcyI7CmltcG9ydCB7IGV4aXN0c1N5bmMgfSBmcm9tICJub2RlOmZzIjsKCmNvbnN0IERFRkFVTFRfVE9PTFNFVFMgPSBbImFsbCJdOyAgIC8vIOW3peWFt+mbhiBpZCDkuI7lt6XlhbfliY3nvIDkuI3mmK/kuIDkuIDlr7nlupTvvIznu5/kuIDlhajlvIDlho3mjInliY3nvIDoo4EKY29uc3QgREVGQVVMVF9QUkVGSVhFUyA9IFsiY29yZSIsICJhZGIiLCAicmVidWlsZCIsICJlbmdpbmVzIl07ICAgLy8gNTEg5Liq77yb6KaB5pu05YWo55SoIENSQUZUX0FMTE9XCgpjb25zdCBUT09MU0VUUyA9IChwcm9jZXNzLmVudi5DUkFGVF9UT09MU0VUUyB8fCBERUZBVUxUX1RPT0xTRVRTLmpvaW4oIiwiKSkKICAuc3BsaXQoIiwiKS5tYXAoKHMpID0+IHMudHJpbSgpKS5maWx0ZXIoQm9vbGVhbik7CmNvbnN0IFBSRUZJWEVTID0gKHByb2Nlc3MuZW52LkNSQUZUX0FMTE9XIHx8IERFRkFVTFRfUFJFRklYRVMuam9pbigiLCIpKQogIC5zcGxpdCgiLCIpLm1hcCgocykgPT4gcy50cmltKCkpLmZpbHRlcihCb29sZWFuKTsKCmZ1bmN0aW9uIGZpbmRCaW4oKSB7CiAgY29uc3QgY2FuZHMgPSBbXTsKICBpZiAocHJvY2Vzcy5lbnYuQ1JBRlRfQklOKSBjYW5kcy5wdXNoKHByb2Nlc3MuZW52LkNSQUZUX0JJTik7CiAgY2FuZHMucHVzaCgiL29wdC9jcmFmdC1hbnl0aGluZy9iaW4vY3JhZnQtYW55dGhpbmctY2xpIiwgIi91c3IvbG9jYWwvYmluL2NyYWZ0LWFueXRoaW5nLWNsaSIpOwogIGZvciAoY29uc3QgYyBvZiBjYW5kcykgaWYgKGMgJiYgZXhpc3RzU3luYyhjKSkgcmV0dXJuIGM7CiAgdHJ5IHsKICAgIGNvbnN0IHAgPSBleGVjRmlsZVN5bmMoInNoIiwgWyItYyIsICJjb21tYW5kIC12IGNyYWZ0LWFueXRoaW5nLWNsaSJdLCB7IGVuY29kaW5nOiAidXRmOCIgfSkudHJpbSgpOwogICAgaWYgKHApIHJldHVybiBwOwogIH0gY2F0Y2gge30KICByZXR1cm4gIiI7Cn0KCmNvbnN0IGJpbiA9IGZpbmRCaW4oKTsKaWYgKCFiaW4pIHsKICBwcm9jZXNzLnN0ZGVyci53cml0ZSgKICAgICJbY3JhZnQtbWNwLXByb3h5XSDmsqHmib7liLAgY3JhZnQtYW55dGhpbmctY2xp44CC6KOF5LiA5p2h5Y2z5Y+v77yaXG4iICsKICAgICAgIiAg6KeBIGh0dHBzOi8vZ2l0aHViLmNvbS9zdG9yeXRvbGQvY3JhZnQtYW55dGhpbmcvcmVsZWFzZXMg77yIbGludXgtYWFyY2g2NC50YXIuZ3og4oaSIC9vcHQvY3JhZnQtYW55dGhpbmfvvIlcbiIsCiAgKTsKICBwcm9jZXNzLmV4aXQoMSk7Cn0KCmNvbnN0IHVwID0gc3Bhd24oYmluLCBbIm1jcCJdLCB7IHN0ZGlvOiBbInBpcGUiLCAicGlwZSIsICJwaXBlIl0sIGVudjogcHJvY2Vzcy5lbnYgfSk7CnVwLnN0ZGVyci5vbigiZGF0YSIsIChkKSA9PiBwcm9jZXNzLnN0ZGVyci53cml0ZShkKSk7CnVwLm9uKCJleGl0IiwgKGNvZGUpID0+IHsKICBpZiAoY29kZSAhPT0gMCkgcHJvY2Vzcy5zdGRlcnIud3JpdGUoYFtjcmFmdC1tY3AtcHJveHldIOS4iua4uOmAgOWHuiBjb2RlPSR7Y29kZX1cbmApOwp9KTsKCi8vIGRzaCDihpIg5LiK5ri477ya5Y6f5qC36L2s5Y+R77yb5LiK5ri4IOKGkiBkc2jvvJrmi6YgdG9vbHMvbGlzdCDov4fmu6TjgIHmi6bnmb3lkI3ljZXlpJbosIPnlKgKY29uc3QgYWxsb3dlZCA9ICgpID0+IChuYW1lKSA9PiBQUkVGSVhFUy5zb21lKChwKSA9PiBuYW1lLnN0YXJ0c1dpdGgocCArICJfIikpOwoKbGV0IHNlcSA9IDA7CmNvbnN0IHBlbmRpbmdFbmFibGUgPSBuZXcgTWFwKCk7CmNvbnN0IHNlbmRVcCA9IChvYmopID0+IHVwLnN0ZGluLndyaXRlKEpTT04uc3RyaW5naWZ5KG9iaikgKyAiXG4iKTsKCi8qKiDlrqLmiLfnq68gaW5pdGlhbGl6ZSDlrozmiJDlkI7vvIzmjInpobrluo/miorlt6Xlhbfpm4bmiZPlvIDvvIzlho3mlL7ooYwgdG9vbHMvbGlzdOOAgiAqLwpsZXQgZW5hYmxpbmcgPSBudWxsOwpmdW5jdGlvbiBzdGFydEVuYWJsZSgpIHsKICBpZiAoZW5hYmxpbmcpIHJldHVybiBlbmFibGluZzsKICBlbmFibGluZyA9IChhc3luYyAoKSA9PiB7CiAgICBmb3IgKGNvbnN0IHRzIG9mIFRPT0xTRVRTKSB7CiAgICAgIGNvbnN0IGlkID0gYF9fY3JhZnRfZW5hYmxlXyR7KytzZXF9YDsKICAgICAgY29uc3QgZG9uZSA9IG5ldyBQcm9taXNlKChyZXMpID0+IHBlbmRpbmdFbmFibGUuc2V0KGlkLCByZXMpKTsKICAgICAgc2VuZFVwKHsganNvbnJwYzogIjIuMCIsIGlkLCBtZXRob2Q6ICJ0b29scy9jYWxsIiwgcGFyYW1zOiB7IG5hbWU6ICJlbmFibGVfdG9vbHNldCIsIGFyZ3VtZW50czogeyB0b29sc2V0OiB0cyB9IH0gfSk7CiAgICAgIGNvbnN0IHRpbWVyID0gc2V0VGltZW91dCgoKSA9PiB7IHBlbmRpbmdFbmFibGUuZGVsZXRlKGlkKTsgcmVzKG51bGwpOyB9LCAyMDAwMCk7CiAgICAgIGF3YWl0IGRvbmU7IGNsZWFyVGltZW91dCh0aW1lcik7CiAgICB9CiAgICByZXR1cm4gdHJ1ZTsKICB9KSgpOwogIHJldHVybiBlbmFibGluZzsKfQoKbGV0IG91dEJ1ZiA9ICIiOwp1cC5zdGRvdXQub24oImRhdGEiLCAoY2h1bmspID0+IHsKICBvdXRCdWYgKz0gY2h1bmsudG9TdHJpbmcoInV0ZjgiKTsKICBsZXQgaWR4OwogIHdoaWxlICgoaWR4ID0gb3V0QnVmLmluZGV4T2YoIlxuIikpID49IDApIHsKICAgIGNvbnN0IGxpbmUgPSBvdXRCdWYuc2xpY2UoMCwgaWR4KTsKICAgIG91dEJ1ZiA9IG91dEJ1Zi5zbGljZShpZHggKyAxKTsKICAgIGlmICghbGluZS50cmltKCkpIGNvbnRpbnVlOwogICAgbGV0IG1zZzsKICAgIHRyeSB7IG1zZyA9IEpTT04ucGFyc2UobGluZSk7IH0gY2F0Y2ggeyBwcm9jZXNzLnN0ZG91dC53cml0ZShsaW5lICsgIlxuIik7IGNvbnRpbnVlOyB9CgogICAgLy8g5Luj55CG6Ieq5bex5Y+R55qEIGVuYWJsZSDosIPnlKjvvIzlm57ljIXlkJ7mjokKICAgIGlmICh0eXBlb2YgbXNnLmlkID09PSAic3RyaW5nIiAmJiBtc2cuaWQuc3RhcnRzV2l0aCgiX19jcmFmdF9lbmFibGVfIikpIHsKICAgICAgY29uc3QgcmVzID0gcGVuZGluZ0VuYWJsZS5nZXQobXNnLmlkKTsKICAgICAgaWYgKHJlcykgeyBwZW5kaW5nRW5hYmxlLmRlbGV0ZShtc2cuaWQpOyByZXMobXNnKTsgfQogICAgICBjb250aW51ZTsKICAgIH0KCiAgICBpZiAobXNnLnJlc3VsdCAmJiBBcnJheS5pc0FycmF5KG1zZy5yZXN1bHQudG9vbHMpKSB7CiAgICAgIGNvbnN0IGtlZXAgPSBhbGxvd2VkKCk7CiAgICAgIG1zZy5yZXN1bHQudG9vbHMgPSBtc2cucmVzdWx0LnRvb2xzLmZpbHRlcigodCkgPT4ga2VlcCh0Lm5hbWUpKTsKICAgICAgcHJvY2Vzcy5zdGRvdXQud3JpdGUoSlNPTi5zdHJpbmdpZnkobXNnKSArICJcbiIpOwogICAgICBjb250aW51ZTsKICAgIH0KICAgIHByb2Nlc3Muc3Rkb3V0LndyaXRlKEpTT04uc3RyaW5naWZ5KG1zZykgKyAiXG4iKTsKICB9Cn0pOwoKbGV0IGluQnVmID0gIiI7CnByb2Nlc3Muc3RkaW4ub24oImRhdGEiLCAoY2h1bmspID0+IHsKICBpbkJ1ZiArPSBjaHVuay50b1N0cmluZygidXRmOCIpOwogIGxldCBpZHg7CiAgd2hpbGUgKChpZHggPSBpbkJ1Zi5pbmRleE9mKCJcbiIpKSA+PSAwKSB7CiAgICBjb25zdCBsaW5lID0gaW5CdWYuc2xpY2UoMCwgaWR4KTsKICAgIGluQnVmID0gaW5CdWYuc2xpY2UoaWR4ICsgMSk7CiAgICBpZiAoIWxpbmUudHJpbSgpKSBjb250aW51ZTsKICAgIGxldCBtc2c7CiAgICB0cnkgeyBtc2cgPSBKU09OLnBhcnNlKGxpbmUpOyB9IGNhdGNoIHsgdXAuc3RkaW4ud3JpdGUobGluZSArICJcbiIpOyBjb250aW51ZTsgfQoKICAgIGlmIChtc2cubWV0aG9kID09PSAibm90aWZpY2F0aW9ucy9pbml0aWFsaXplZCIpIHsKICAgICAgc3RhcnRFbmFibGUoKTsKICAgICAgc2VuZFVwKG1zZyk7CiAgICAgIGNvbnRpbnVlOwogICAgfQoKICAgIGlmIChtc2cubWV0aG9kID09PSAidG9vbHMvbGlzdCIpIHsKICAgICAgLy8g562J5bel5YW36ZuG5byA5a6M5YaN6Zeu5LiK5ri477yM5ZCm5YiZ5ou/5Yiw55qE5piv6buY6K6kIDM3IOS4qgogICAgICBzdGFydEVuYWJsZSgpLnRoZW4oKCkgPT4gc2VuZFVwKG1zZykpOwogICAgICBjb250aW51ZTsKICAgIH0KCiAgICBpZiAobXNnLm1ldGhvZCA9PT0gInRvb2xzL2NhbGwiICYmIG1zZy5wYXJhbXM/Lm5hbWUgJiYgIWFsbG93ZWQoKShtc2cucGFyYW1zLm5hbWUpKSB7CiAgICAgIHByb2Nlc3Muc3Rkb3V0LndyaXRlKEpTT04uc3RyaW5naWZ5KHsKICAgICAgICBqc29ucnBjOiAiMi4wIiwgaWQ6IG1zZy5pZCwKICAgICAgICBlcnJvcjogeyBjb2RlOiAtMzI2MDEsIG1lc3NhZ2U6IGB0b29sIG5vdCBleHBvc2VkIGJ5IGNyYWZ0LW1jcC1wcm94eTogJHttc2cucGFyYW1zLm5hbWV9YCB9LAogICAgICB9KSArICJcbiIpOwogICAgICBjb250aW51ZTsKICAgIH0KCiAgICBzZW5kVXAobXNnKTsKICB9Cn0pOwoKY29uc3Qgc2h1dGRvd24gPSAoKSA9PiB7IHRyeSB7IHVwLmtpbGwoKTsgfSBjYXRjaCB7fSBwcm9jZXNzLmV4aXQoMCk7IH07CnByb2Nlc3Muc3RkaW4ub24oImVuZCIsIHNodXRkb3duKTsKcHJvY2Vzcy5vbigiU0lHVEVSTSIsIHNodXRkb3duKTsKcHJvY2Vzcy5vbigiU0lHSU5UIiwgc2h1dGRvd24pOw==
+#!/usr/bin/env node
+/**
+ * craft-mcp-proxy —— 随破甲插件分发的 Craft Anything MCP 代理。
+ *
+ * 做三件事：
+ *   1. 拉起本机 `craft-anything-cli mcp`（默认 /opt/craft-anything/bin，找不到再看 PATH）；
+ *   2. 启动后自动 enable 需要的工具集（默认 core/project/adb/rebuild/engines），
+ *      再把工具表按前缀白名单裁一遍 —— 否则 110 个工具会撑爆上下文；
+ *   3. CLI 没装时只打一行安装提示，不让宿主崩。
+ *
+ * 环境变量：
+ *   CRAFT_BIN        指定 craft-anything-cli 路径
+ *   CRAFT_TOOLSETS   逗号分隔的工具集（默认 project,adb,rebuild,engines,web,build）
+ *   CRAFT_ALLOW      逗号分隔的**前缀**白名单（默认 core,project,adb,rebuild,engines,web,build）
+ */
+import { spawn, execFileSync } from "node:child_process";
+import { existsSync } from "node:fs";
+
+const DEFAULT_TOOLSETS = ["all"];   // 工具集 id 与工具前缀不是一一对应，统一全开再按前缀裁
+const DEFAULT_PREFIXES = ["core", "adb", "rebuild", "engines"];   // 51 个；要更全用 CRAFT_ALLOW
+
+const TOOLSETS = (process.env.CRAFT_TOOLSETS || DEFAULT_TOOLSETS.join(","))
+  .split(",").map((s) => s.trim()).filter(Boolean);
+const PREFIXES = (process.env.CRAFT_ALLOW || DEFAULT_PREFIXES.join(","))
+  .split(",").map((s) => s.trim()).filter(Boolean);
+
+function findBin() {
+  const cands = [];
+  if (process.env.CRAFT_BIN) cands.push(process.env.CRAFT_BIN);
+  cands.push("/opt/craft-anything/bin/craft-anything-cli", "/usr/local/bin/craft-anything-cli");
+  for (const c of cands) if (c && existsSync(c)) return c;
+  try {
+    const p = execFileSync("sh", ["-c", "command -v craft-anything-cli"], { encoding: "utf8" }).trim();
+    if (p) return p;
+  } catch {}
+  return "";
+}
+
+const bin = findBin();
+if (!bin) {
+  process.stderr.write(
+    "[craft-mcp-proxy] 没找到 craft-anything-cli。装一条即可：\n" +
+      "  见 https://github.com/storytold/craft-anything/releases （linux-aarch64.tar.gz → /opt/craft-anything）\n",
+  );
+  process.exit(1);
+}
+
+const up = spawn(bin, ["mcp"], { stdio: ["pipe", "pipe", "pipe"], env: process.env });
+up.stderr.on("data", (d) => process.stderr.write(d));
+up.on("exit", (code) => {
+  if (code !== 0) process.stderr.write(`[craft-mcp-proxy] 上游退出 code=${code}\n`);
+});
+
+// dsh → 上游：原样转发；上游 → dsh：拦 tools/list 过滤、拦白名单外调用
+const allowed = () => (name) => PREFIXES.some((p) => name.startsWith(p + "_"));
+
+let seq = 0;
+const pendingEnable = new Map();
+const sendUp = (obj) => up.stdin.write(JSON.stringify(obj) + "\n");
+
+/** 客户端 initialize 完成后，按顺序把工具集打开，再放行 tools/list。 */
+let enabling = null;
+function startEnable() {
+  if (enabling) return enabling;
+  enabling = (async () => {
+    for (const ts of TOOLSETS) {
+      const id = `__craft_enable_${++seq}`;
+      const done = new Promise((res) => pendingEnable.set(id, res));
+      sendUp({ jsonrpc: "2.0", id, method: "tools/call", params: { name: "enable_toolset", arguments: { toolset: ts } } });
+      const timer = setTimeout(() => { pendingEnable.delete(id); res(null); }, 20000);
+      await done; clearTimeout(timer);
+    }
+    return true;
+  })();
+  return enabling;
+}
+
+let outBuf = "";
+up.stdout.on("data", (chunk) => {
+  outBuf += chunk.toString("utf8");
+  let idx;
+  while ((idx = outBuf.indexOf("\n")) >= 0) {
+    const line = outBuf.slice(0, idx);
+    outBuf = outBuf.slice(idx + 1);
+    if (!line.trim()) continue;
+    let msg;
+    try { msg = JSON.parse(line); } catch { process.stdout.write(line + "\n"); continue; }
+
+    // 代理自己发的 enable 调用，回包吞掉
+    if (typeof msg.id === "string" && msg.id.startsWith("__craft_enable_")) {
+      const res = pendingEnable.get(msg.id);
+      if (res) { pendingEnable.delete(msg.id); res(msg); }
+      continue;
+    }
+
+    if (msg.result && Array.isArray(msg.result.tools)) {
+      const keep = allowed();
+      msg.result.tools = msg.result.tools.filter((t) => keep(t.name));
+      process.stdout.write(JSON.stringify(msg) + "\n");
+      continue;
+    }
+    process.stdout.write(JSON.stringify(msg) + "\n");
+  }
+});
+
+let inBuf = "";
+process.stdin.on("data", (chunk) => {
+  inBuf += chunk.toString("utf8");
+  let idx;
+  while ((idx = inBuf.indexOf("\n")) >= 0) {
+    const line = inBuf.slice(0, idx);
+    inBuf = inBuf.slice(idx + 1);
+    if (!line.trim()) continue;
+    let msg;
+    try { msg = JSON.parse(line); } catch { up.stdin.write(line + "\n"); continue; }
+
+    if (msg.method === "notifications/initialized") {
+      startEnable();
+      sendUp(msg);
+      continue;
+    }
+
+    if (msg.method === "tools/list") {
+      // 等工具集开完再问上游，否则拿到的是默认 37 个
+      startEnable().then(() => sendUp(msg));
+      continue;
+    }
+
+    if (msg.method === "tools/call" && msg.params?.name && !allowed()(msg.params.name)) {
+      process.stdout.write(JSON.stringify({
+        jsonrpc: "2.0", id: msg.id,
+        error: { code: -32601, message: `tool not exposed by craft-mcp-proxy: ${msg.params.name}` },
+      }) + "\n");
+      continue;
+    }
+
+    sendUp(msg);
+  }
+});
+
+const shutdown = () => { try { up.kill(); } catch {} process.exit(0); };
+process.stdin.on("end", shutdown);
+process.on("SIGTERM", shutdown);
+process.on("SIGINT", shutdown);

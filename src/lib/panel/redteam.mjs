@@ -1,1 +1,241 @@
-Ly8gZHNoLWdvLXVucmVzdHJpY3RlZCDigJTigJQg44CM5ryU57uD5Y+w44CN6Z2i5p2/77yI57qi6Zif6LWE5Lqn5bqT55qE5omL5py65Y6f55Sf6Z2i77yJCi8vCi8vIOabv+S7o+WOn+adpeeahCBwdXJnZS1ydCDmp73kvY3vvIjlrr/kuLvmr4/kuKrmj5Lku7bmnIDlpJogNCDkuKrpnaLmnb/vvInjgILmlbDmja7lhajpg6jmnaXoh6oKLy8gbGliL3JlZHRlYW0vc3RvcmUtY29yZS5qcyDnmoQgUmVkdGVhbVN0b3Jl77ya5ZCM5LiA5Lu9IFNRTGl0Ze+8iCREU0hfSE9NRS9yZWR0ZWFt77yJ77yMCi8vIOS4jiA1NiDkuKogcmVkdGVhbV8qIOW3peWFt+OAgXRvb2xzL2V4cG9ydC1yZXBvcnQubWpzIOWFseeUqO+8jOS4jeWPpumAoOecn+ebuOOAggppbXBvcnQgeyBleGVjRmlsZSB9IGZyb20gJ25vZGU6Y2hpbGRfcHJvY2VzcycKaW1wb3J0IHsgZXhpc3RzU3luYyB9IGZyb20gJ25vZGU6ZnMnCmltcG9ydCB7IGhvbWVkaXIgfSBmcm9tICdub2RlOm9zJwppbXBvcnQgeyBqb2luIH0gZnJvbSAnbm9kZTpwYXRoJwppbXBvcnQgeyBmaWxlVVJMVG9QYXRoIH0gZnJvbSAnbm9kZTp1cmwnCgpjb25zdCBIRVJFID0gZmlsZVVSTFRvUGF0aChuZXcgVVJMKCcuJywgaW1wb3J0Lm1ldGEudXJsKSkKY29uc3QgUExVR0lOX1JPT1QgPSBqb2luKEhFUkUsICcuLicsICcuLicpCgpmdW5jdGlvbiBkYXRhUm9vdCgpIHsKICBpZiAocHJvY2Vzcy5lbnYuUkVEVEVBTV9IT01FKSByZXR1cm4gcHJvY2Vzcy5lbnYuUkVEVEVBTV9IT01FCiAgcmV0dXJuIGpvaW4ocHJvY2Vzcy5lbnYuRFNIX0hPTUUgfHwgam9pbihob21lZGlyKCksICcuZHNoJyksICdyZWR0ZWFtJykKfQoKbGV0IHN0b3JlUHJvbWlzZSA9IG51bGwKYXN5bmMgZnVuY3Rpb24gc3RvcmUoKSB7CiAgaWYgKCFzdG9yZVByb21pc2UpIHsKICAgIHN0b3JlUHJvbWlzZSA9IChhc3luYyAoKSA9PiB7CiAgICAgIGNvbnN0IHsgUmVkdGVhbVN0b3JlIH0gPSBhd2FpdCBpbXBvcnQoJy4uL3JlZHRlYW0vc3RvcmUtY29yZS5qcycpCiAgICAgIHJldHVybiBuZXcgUmVkdGVhbVN0b3JlKGRhdGFSb290KCkpCiAgICB9KSgpCiAgfQogIHJldHVybiBzdG9yZVByb21pc2UKfQoKZnVuY3Rpb24gYXJyKHYpIHsKICBpZiAoQXJyYXkuaXNBcnJheSh2KSkgcmV0dXJuIHYKICBpZiAodiAmJiBBcnJheS5pc0FycmF5KHYuaXRlbXMpKSByZXR1cm4gdi5pdGVtcwogIHJldHVybiBbXQp9CgovKiog6K+75LiA5qyh5ryU57uD5Y+w5pWw5o2u77yI5YaF6YOo55So77yMdmlldyDkuI4gZGF0YSDlhbHnlKjvvInjgIIgKi8KYXN5bmMgZnVuY3Rpb24gc25hcHNob3QoKSB7CiAgY29uc3QgcyA9IGF3YWl0IHN0b3JlKCkKICBjb25zdCBpZCA9IHMuYWN0aXZlRW5nYWdlbWVudElkKCkKICBpZiAoIWlkKSB7CiAgICByZXR1cm4geyBvazogdHJ1ZSwgaGFzVGFyZ2V0OiBmYWxzZSwgcm9vdDogZGF0YVJvb3QoKSwgZW5nYWdlbWVudHM6IGFycihzLmxpc3RFbmdhZ2VtZW50cygpKS5sZW5ndGggfQogIH0KICBjb25zdCBvdXQgPSB7IG9rOiB0cnVlLCBoYXNUYXJnZXQ6IHRydWUsIGlkIH0KICB0cnkgeyBvdXQubWV0YSA9IHMub3BlbkVuZ2FnZW1lbnQgJiYgcy5fX21ldGEgPyBudWxsIDogbnVsbCB9IGNhdGNoIHsgLyogaWdub3JlICovIH0KICB0cnkgewogICAgY29uc3QgbGlzdCA9IGFycihzLmxpc3RFbmdhZ2VtZW50cygpKQogICAgb3V0Lm1ldGEgPSBsaXN0LmZpbmQoKHgpID0+IHggJiYgeC5pZCA9PT0gaWQpIHx8IG51bGwKICB9IGNhdGNoIHsgLyogaWdub3JlICovIH0KICB0cnkgeyBvdXQuc3RhdHMgPSBzLnN0YXRzKGlkKSB8fCBudWxsIH0gY2F0Y2ggeyBvdXQuc3RhdHMgPSBudWxsIH0KICB0cnkgewogICAgY29uc3Qgc3AgPSBzLmxpc3RTY29yZVBvaW50cyhpZCwge30pCiAgICBvdXQuc2NvcmUgPSBzcCAmJiBzcC5zdW1tYXJ5ID8gc3Auc3VtbWFyeSA6IG51bGwKICAgIG91dC5ydWxlR3JvdXBzID0gc3AgJiYgQXJyYXkuaXNBcnJheShzcC5ydWxlR3JvdXBzKSA/IHNwLnJ1bGVHcm91cHMubGVuZ3RoIDogMAogIH0gY2F0Y2ggeyBvdXQuc2NvcmUgPSBudWxsIH0KICB0cnkgeyBvdXQudGltZWxpbmUgPSBhcnIocy5kaXNjb3ZlcnlUaW1lbGluZShpZCwgeyBsaW1pdDogNSB9KSkgfSBjYXRjaCB7IG91dC50aW1lbGluZSA9IFtdIH0KICByZXR1cm4gb3V0Cn0KCmZ1bmN0aW9uIHRleHQodCkgeyByZXR1cm4geyB0eXBlOiAndGV4dCcsIHRleHQ6IFN0cmluZyh0KSB9IH0KZnVuY3Rpb24gbWV0cmljKGxhYmVsLCB2YWx1ZSwgY2FwdGlvbiwgdG9uZSkgewogIHJldHVybiB7IHR5cGU6ICdtZXRyaWMnLCBsYWJlbCwgdmFsdWU6IFN0cmluZyh2YWx1ZSksIC4uLihjYXB0aW9uID8geyBjYXB0aW9uIH0gOiB7fSksIC4uLih0b25lID8geyB0b25lIH0gOiB7fSkgfQp9CmZ1bmN0aW9uIGNhbGxvdXQodCwgdG9uZSkgeyByZXR1cm4geyB0eXBlOiAnY2FsbG91dCcsIHRleHQ6IFN0cmluZyh0KSwgLi4uKHRvbmUgPyB7IHRvbmUgfSA6IHt9KSB9IH0KCi8qKgogKiDpnaLmnb/op4blm74g4oCU4oCUIOS4juegtOeUsuS4u+mdouadv+WQjOS4gOWll+iuvuiuoeivreiogO+8mgogKgogKiAgIOKRoCDpobbmoI/vvJrliKTlrprlj6XvvIjnjrDlnKjlnKjlubLku4DkuYggLyDor6XlubLku4DkuYjvvInvvIzkuIDlj6Xor50KICogICDikaEg5LiJ5Liq5oyH5qCHICsg6L+b5bqm5p2h77yI6LWE5LqnIC8g5Y+R546wIC8g5b6X5YiG77yJCiAqICAg4pGiIOaKmOWPoOaute+8muaYjue7hu+8iOacgOi/keWPkeeOsOOAgemdtuagh+S/oeaBr++8ieS4juWKqOS9nAogKgogKiDljp/mnaXmmK/kuIDliJflubPpk7rvvIhjYWxsb3V0IOKGkiByb3cg4oaSIGxpc3Qg4oaSIGFjdGlvbnMg4oaSIOi3r+W+hO+8ie+8jAogKiDlkoznoLTnlLLpnaLmnb/nmoTjgIznirbmgIHljaEgKyAzIOauteOAjeS4jeaYr+S4gOWll+S4nOilv+OAguWQjOS4gOS4quWFpeWPo+eCuei/m+adpeWDj+S4pOS4quaPkuS7tuOAggogKi8KCi8qKiDmrrXvvJrmioogY2hpbGRyZW4g5oqY6L+bIGFjY29yZGlvbu+8jOagh+mimOebtOaOpeW4pueKtuaAge+8iOaKmOWPoOaAgeS5n+iDveivu++8iSAqLwpmdW5jdGlvbiBmb2xkKGxhYmVsLCBjaGlsZHJlbikgewogIHJldHVybiB7IHR5cGU6ICdhY2NvcmRpb24nLCBpdGVtczogW3sgbGFiZWwsIGNoaWxkcmVuOiBjaGlsZHJlbi5maWx0ZXIoQm9vbGVhbikgfV0gfQp9CgpmdW5jdGlvbiBwcm9ncmVzcyhsYWJlbCwgdmFsdWUsIG1heCwgdG9uZSkgewogIGNvbnN0IHYgPSBOdW1iZXIodmFsdWUpCiAgY29uc3QgbSA9IE51bWJlcihtYXgpCiAgaWYgKCFOdW1iZXIuaXNGaW5pdGUodikgfHwgIU51bWJlci5pc0Zpbml0ZShtKSB8fCBtIDw9IDApIHJldHVybiBudWxsCiAgcmV0dXJuIHsgdHlwZTogJ3Byb2dyZXNzJywgbGFiZWwsIHZhbHVlOiBNYXRoLm1heCgwLCBNYXRoLnJvdW5kKHYpKSwgbWF4OiBNYXRoLnJvdW5kKG0pLCAuLi4odG9uZSA/IHsgdG9uZSB9IDoge30pIH0KfQoKLyoqIOmhtuagj+WIpOWumu+8muaJk+W8gOa8lOe7g+WPsOeahOS6uuWPquaDs+efpemBk+OAjOaJk+WujOS6huayoSAvIOi/mOW3ruS7gOS5iOOAjeOAgiAqLwpmdW5jdGlvbiB2ZXJkaWN0KHNuYXApIHsKICBjb25zdCBzdCA9IHNuYXAuc3RhdHMgfHwge30KICBjb25zdCBzYyA9IHNuYXAuc2NvcmUgfHwge30KICBjb25zdCBmaW5kaW5ncyA9IE51bWJlcihzdC5maW5kaW5ncyA/PyBzdC5maW5kaW5nQ291bnQgPz8gMCkKICBjb25zdCBhc3NldHMgPSBOdW1iZXIoc3QuYXNzZXRzID8/IHN0LmFzc2V0Q291bnQgPz8gMCkKICBjb25zdCBwb2ludHMgPSBOdW1iZXIoc2MucG9pbnRzID8/IHNjLnRvdGFsID8/IDApCgogIGlmICghYXNzZXRzKSB7CiAgICByZXR1cm4geyB0ZXh0OiAnKirpnbbmoIflt7Llu7rvvIzov5jmsqHotYTkuqcqKiDigJTigJQg6K6p5pm66IO95L2T5YWI6LeR5L+h5oGv5pS26ZuG77yM5oiW5omL5Yqo5b2V5YWl6LWE5Lqn44CCJywgdG9uZTogJ3dhcm4nIH0KICB9CiAgaWYgKCFmaW5kaW5ncykgewogICAgcmV0dXJuIHsgdGV4dDogYCoqJHthc3NldHN9IOS4qui1hOS6p++8jOi/mOayoeacieWPkeeOsCoqIOKAlOKAlCDkuIvkuIDmraXmiavmvI/mtJ7pnaLjgIJgLCB0b25lOiAnd2FybicgfQogIH0KICByZXR1cm4geyB0ZXh0OiBg5Zyo5omTICoqJHtzbmFwLmlkfSoqIMK3ICR7YXNzZXRzfSDotYTkuqcgwrcgJHtmaW5kaW5nc30g5Y+R546wJHtwb2ludHMgPyBgIMK3ICR7cG9pbnRzfSDliIZgIDogJyd9YCwgdG9uZTogJ2dvb2QnIH0KfQoKLyoqIOe6r+a4suafk++8mue7meWumiBzbmFwc2hvdCDlh7rop4blm77jgILlr7zlh7rku6Xkvr/nlKjlgYfmlbDmja7mtYvkuKTkuKrliIbmlK/vvIjnqbrmgIEgLyDmnInpnbbmoIfvvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHJlbmRlclZpZXcoc25hcCkgewogIC8vIOepuuaAge+8mue7meS4i+S4gOatpe+8jOiAjOS4jeaYr+WPquaKpeeKtuaAgQogIGlmICghc25hcC5oYXNUYXJnZXQpIHsKICAgIHJldHVybiB7CiAgICAgIHR5cGU6ICdzdGFjaycsCiAgICAgIHRpdGxlOiAn5ryU57uD5Y+wJywKICAgICAgY2hpbGRyZW46IFsKICAgICAgICBjYWxsb3V0KCcqKui/mOayoeaciemdtuaghyoqIOKAlOKAlCDlnKjnuqLpmJ/mqKHlvI/ph4zor7TkuIDlj6XjgIzlvIDkuIDkuKrpnbbmoIcgPOWQjeensC9JUD7jgI3vvIzmiJborqnmmbrog73kvZPosIPnlKggcmVkdGVhbV9lbmdhZ2VtZW50X29wZW7jgIInLCAnaW5mbycpLAogICAgICAgIGZvbGQoJ+i1hOS6p+W6kyDCtyDotbfmraXkv6Hmga8nLCBbCiAgICAgICAgICB7IHR5cGU6ICdrZXlWYWx1ZScsIGl0ZW1zOiBbWyfotYTkuqflupMnLCBzbmFwLnJvb3RdLCBbJ+WOhuWPsumdtuaghycsIFN0cmluZyhzbmFwLmVuZ2FnZW1lbnRzKV1dLCB9LAogICAgICAgICAgdGV4dCgn5q+P5Liq6Z225qCH54us56uL5a2Y5LiA5Lu96LWE5Lqn5LiO5oiY5p6c77yb5YiH5o2i6Z225qCH55SoIHJlZHRlYW1fZW5nYWdlbWVudF9zd2l0Y2jjgIInKSwKICAgICAgICBdKSwKICAgICAgICB7CiAgICAgICAgICB0eXBlOiAnYWN0aW9ucycsCiAgICAgICAgICBpdGVtczogWwogICAgICAgICAgICB7IGxhYmVsOiAn5Yi35pawJywgYWN0aW9uOiAncmVkdGVhbS5yZWZyZXNoJywgaWNvbjogJ3JlZnJlc2gnIH0sCiAgICAgICAgICAgIHsgbGFiZWw6ICflr7zlh7rmiqXlkYonLCBhY3Rpb246ICdyZWR0ZWFtLmV4cG9ydCcsIGljb246ICdkb2N1bWVudCcgfSwKICAgICAgICAgIF0sCiAgICAgICAgfSwKICAgICAgXSwKICAgIH0KICB9CgogIGNvbnN0IHN0ID0gc25hcC5zdGF0cyB8fCB7fQogIGNvbnN0IHNjID0gc25hcC5zY29yZSB8fCB7fQogIGNvbnN0IHYgPSB2ZXJkaWN0KHNuYXApCiAgY29uc3QgYXNzZXRzID0gTnVtYmVyKHN0LmFzc2V0cyA/PyBzdC5hc3NldENvdW50ID8/IDApCiAgY29uc3QgZmluZGluZ3MgPSBOdW1iZXIoc3QuZmluZGluZ3MgPz8gc3QuZmluZGluZ0NvdW50ID8/IDApCiAgY29uc3QgdmVyaWZpZWQgPSBOdW1iZXIoc3QudmVyaWZpZWQgPz8gc3QudmVyaWZpZWRGaW5kaW5ncyA/PyBOYU4pCiAgY29uc3QgcG9pbnRzID0gTnVtYmVyKHNjLnBvaW50cyA/PyBzYy50b3RhbCA/PyAwKQogIGNvbnN0IG5hbWUgPSBzbmFwLm1ldGE/Lm5hbWUgJiYgc25hcC5tZXRhLm5hbWUgIT09IHNuYXAuaWQgPyBg77yIJHtzbmFwLm1ldGEubmFtZX3vvIlgIDogJycKCiAgY29uc3Qga2lkcyA9IFsKICAgIC8vIOKRoCDliKTlrpogKyDkuInkuKrmjIfmoIcKICAgIGNhbGxvdXQodi50ZXh0LCB2LnRvbmUpLAogICAgewogICAgICB0eXBlOiAncm93JywKICAgICAgY2hpbGRyZW46IFsKICAgICAgICBtZXRyaWMoJ+i1hOS6pycsIGFzc2V0cyB8fCAn4oCUJywgJ+Wfn+WQjS9JUC/mnI3liqEnKSwKICAgICAgICBtZXRyaWMoJ+WPkeeOsCcsIGZpbmRpbmdzIHx8ICfigJQnLCBOdW1iZXIuaXNGaW5pdGUodmVyaWZpZWQpID8gYOW3sumqjOivgSAke3ZlcmlmaWVkfWAgOiAn5ZCr5pyq6aqM6K+BJywgZmluZGluZ3MgPyAoTnVtYmVyLmlzRmluaXRlKHZlcmlmaWVkKSAmJiB2ZXJpZmllZCA9PT0gZmluZGluZ3MgPyAnZ29vZCcgOiAnd2FybicpIDogdW5kZWZpbmVkKSwKICAgICAgICBtZXRyaWMoJ+W+l+WIhicsIHBvaW50cywgc25hcC5ydWxlR3JvdXBzID8gYCR7c25hcC5ydWxlR3JvdXBzfSDnu4Top4TliJlgIDogJycsIHBvaW50cyA/ICdnb29kJyA6IHVuZGVmaW5lZCksCiAgICAgIF0sCiAgICB9LAogIF0KCiAgLy8g4pGhIOi/m+W6pu+8muWPquacieaLv+W+l+WIsOWIhuavjeaXtuaJjeeUu++8iOS4jee8luaVsO+8iQogIGNvbnN0IHAxID0gcHJvZ3Jlc3MoJ+WPkeeOsOmqjOivgeeOhycsIHZlcmlmaWVkLCBmaW5kaW5ncykKICBpZiAocDEpIGtpZHMucHVzaChwMSkKCiAgLy8g4pGiIOaKmOWPoOautQogIGNvbnN0IHRpbWVsaW5lID0gQXJyYXkuaXNBcnJheShzbmFwLnRpbWVsaW5lKSA/IHNuYXAudGltZWxpbmUgOiBbXQogIGtpZHMucHVzaCgKICAgIGZvbGQoYOacgOi/keWPkeeOsCDCtyAke3RpbWVsaW5lLmxlbmd0aCA/IHRpbWVsaW5lLmxlbmd0aCArICcg5p2hJyA6ICfmmoLml6AnfWAsIFsKICAgICAgdGltZWxpbmUubGVuZ3RoCiAgICAgICAgPyB7CiAgICAgICAgICAgIHR5cGU6ICdsaXN0JywKICAgICAgICAgICAgaXRlbXM6IHRpbWVsaW5lLnNsaWNlKDAsIDgpLm1hcCgoeCkgPT4gKHsKICAgICAgICAgICAgICB0aXRsZTogU3RyaW5nKHg/LnRpdGxlIHx8IHg/LnN1bW1hcnkgfHwgeD8ua2luZCB8fCAn5Y+R546wJyksCiAgICAgICAgICAgICAgc3VidGl0bGU6IFN0cmluZyh4Py5hdCB8fCB4Py5jcmVhdGVkX2F0IHx8IHg/LmFzc2V0IHx8ICcnKS5zbGljZSgwLCA2MCksCiAgICAgICAgICAgICAgLi4uKHg/LnNldmVyaXR5ID8geyB0cmFpbGluZzogU3RyaW5nKHguc2V2ZXJpdHkpIH0gOiB7fSksCiAgICAgICAgICAgIH0pKSwKICAgICAgICAgIH0KICAgICAgICA6IHRleHQoJ+i/mOayoeacieWPkeeOsOiusOW9leOAgui3keWujOS4gOi9ruaJq+aPj+WQjuS8muWHuueOsOWcqOi/memHjOOAgicpLAogICAgXSksCiAgKQoKICBraWRzLnB1c2goCiAgICBmb2xkKGDpnbbmoIcgwrcgJHtzbmFwLmlkfSR7bmFtZX1gLCBbCiAgICAgIHsKICAgICAgICB0eXBlOiAna2V5VmFsdWUnLAogICAgICAgIGl0ZW1zOiBbCiAgICAgICAgICBbJ+mdtuaghyBJRCcsIFN0cmluZyhzbmFwLmlkKV0sCiAgICAgICAgICAuLi4oc25hcC5tZXRhPy5uYW1lID8gW1sn5ZCN56ewJywgU3RyaW5nKHNuYXAubWV0YS5uYW1lKV1dIDogW10pLAogICAgICAgICAgWyfotYTkuqflupMnLCBTdHJpbmcoc25hcC5yb290KV0sCiAgICAgICAgXSwKICAgICAgfSwKICAgICAgdGV4dCgn5a+85Ye65oql5ZGK5Lya5oqK6L+Z5Liq6Z225qCH55qE6LWE5Lqn44CB5Y+R546w5LiO5b6X5YiG5omT5oiQ5LiA6aG177yM55So5LqO55WZ5qGj5oiW5Lqk5LuY44CCJyksCiAgICBdKSwKICApCgogIC8vIOKRoyDliqjkvZzmlL7mnIDlkI7vvJrov5nmmK8i5LiL5LiA5q2lIu+8jOS4jeaYryLnjrDlnKjnirbmgIEiCiAga2lkcy5wdXNoKHsKICAgIHR5cGU6ICdhY3Rpb25zJywKICAgIGl0ZW1zOiBbCiAgICAgIHsgbGFiZWw6ICflr7zlh7rmiqXlkYonLCBhY3Rpb246ICdyZWR0ZWFtLmV4cG9ydCcsIGljb246ICdkb2N1bWVudCcsIHN0eWxlOiAncHJpbWFyeScgfSwKICAgICAgeyBsYWJlbDogJ+WIt+aWsCcsIGFjdGlvbjogJ3JlZHRlYW0ucmVmcmVzaCcsIGljb246ICdyZWZyZXNoJyB9LAogICAgXSwKICB9KQoKICByZXR1cm4geyB0eXBlOiAnc3RhY2snLCB0aXRsZTogJ+a8lOe7g+WPsCcsIGNoaWxkcmVuOiBraWRzIH0KfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHZpZXcoKSB7CiAgbGV0IHNuYXAKICB0cnkgeyBzbmFwID0gYXdhaXQgc25hcHNob3QoKSB9IGNhdGNoIChlKSB7CiAgICByZXR1cm4geyB0eXBlOiAnc3RhY2snLCB0aXRsZTogJ+a8lOe7g+WPsCcsIGNoaWxkcmVuOiBbY2FsbG91dChg6LWE5Lqn5bqT6K+75LiN5LqG77yaJHtlPy5tZXNzYWdlID8/IGV9YCwgJ3dhcm4nKV0gfQogIH0KICByZXR1cm4gcmVuZGVyVmlldyhzbmFwKQp9CgovKiog5pWw5o2u5o6o6YCB77ya6K6pIEFwcCDog73mlLbliLDlj5jljJbvvIjov5nph4zlj6rmjqjmkZjopoHvvIzop4blm77ku43mmK8gdmlldyDnjrDmi7zvvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGRhdGEoX3Njb3BlLCBlbWl0KSB7CiAgbGV0IGFsaXZlID0gdHJ1ZQogIGNvbnN0IHB1c2ggPSBhc3luYyAoKSA9PiB7CiAgICBpZiAoIWFsaXZlKSByZXR1cm4KICAgIHRyeSB7CiAgICAgIGNvbnN0IHNuYXAgPSBhd2FpdCBzbmFwc2hvdCgpCiAgICAgIGVtaXQoewogICAgICAgIGhhc1RhcmdldDogc25hcC5oYXNUYXJnZXQgPT09IHRydWUsCiAgICAgICAgaWQ6IHNuYXAuaGFzVGFyZ2V0ID8gc25hcC5pZCA6ICcnLAogICAgICAgIGFzc2V0czogc25hcC5zdGF0cz8uYXNzZXRzID8/IDAsCiAgICAgICAgcG9pbnRzOiBzbmFwLnNjb3JlPy5wb2ludHMgPz8gMCwKICAgICAgfSkKICAgIH0gY2F0Y2ggeyAvKiDor7vlpLHotKXlsLHkv53mjIHkuIrkuIDku70gKi8gfQogIH0KICBwdXNoKCkKICBjb25zdCB0aW1lciA9IHNldEludGVydmFsKHB1c2gsIDE1XzAwMCkKICByZXR1cm4gKCkgPT4geyBhbGl2ZSA9IGZhbHNlOyBjbGVhckludGVydmFsKHRpbWVyKSB9Cn0KCi8qKiDliqjkvZzvvJrlr7zlh7rmiqXlkYogLyDliLfmlrDop4blm77jgIIgKi8KZXhwb3J0IGNvbnN0IGFjdGlvbnMgPSB7CiAgJ3JlZHRlYW0uZXhwb3J0JzogYXN5bmMgKCkgPT4gewogICAgY29uc3Qgc2NyaXB0ID0gam9pbihQTFVHSU5fUk9PVCwgJ3Rvb2xzJywgJ2V4cG9ydC1yZXBvcnQubWpzJykKICAgIGlmICghZXhpc3RzU3luYyhzY3JpcHQpKSByZXR1cm4geyB0b2FzdDogJ+aJvuS4jeWIsOWvvOWHuuiEmuacrCcgfQogICAgcmV0dXJuIGF3YWl0IG5ldyBQcm9taXNlKChyZXNvbHZlKSA9PiB7CiAgICAgIGV4ZWNGaWxlKHByb2Nlc3MuZXhlY1BhdGgsIFtzY3JpcHQsICctLW91dCcsICcvc2RjYXJkL0Rvd25sb2FkL0RTSC1Hby/nuqLpmJ/miqXlkYonXSwgeyB0aW1lb3V0OiA2MF8wMDAgfSwgKGVyciwgc3Rkb3V0KSA9PiB7CiAgICAgICAgaWYgKGVycikgcmV0dXJuIHJlc29sdmUoeyB0b2FzdDogYOWvvOWHuuWksei0pe+8miR7U3RyaW5nKGVyci5tZXNzYWdlKS5zbGljZSgwLCA0MCl9YCB9KQogICAgICAgIGNvbnN0IGxpbmUgPSBTdHJpbmcoc3Rkb3V0KS5zcGxpdCgnXG4nKVswXSB8fCAn5bey5a+85Ye6JwogICAgICAgIHJlc29sdmUoeyB0b2FzdDogbGluZS5zbGljZSgwLCA0MCksIHJlZnJlc2g6IHRydWUgfSkKICAgICAgfSkKICAgIH0pCiAgfSwKICAncmVkdGVhbS5yZWZyZXNoJzogYXN5bmMgKCkgPT4gKHsgcmVmcmVzaDogdHJ1ZSB9KSwKfQ==
+// dsh-go-unrestricted —— 「演练台」面板（红队资产库的手机原生面）
+//
+// 替代原来的 purge-rt 槽位（宿主每个插件最多 4 个面板）。数据全部来自
+// lib/redteam/store-core.js 的 RedteamStore：同一份 SQLite（$DSH_HOME/redteam），
+// 与 56 个 redteam_* 工具、tools/export-report.mjs 共用，不另造真相。
+import { execFile } from 'node:child_process'
+import { existsSync } from 'node:fs'
+import { homedir } from 'node:os'
+import { join } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const HERE = fileURLToPath(new URL('.', import.meta.url))
+const PLUGIN_ROOT = join(HERE, '..', '..')
+
+function dataRoot() {
+  if (process.env.REDTEAM_HOME) return process.env.REDTEAM_HOME
+  return join(process.env.DSH_HOME || join(homedir(), '.dsh'), 'redteam')
+}
+
+let storePromise = null
+async function store() {
+  if (!storePromise) {
+    storePromise = (async () => {
+      const { RedteamStore } = await import('../redteam/store-core.js')
+      return new RedteamStore(dataRoot())
+    })()
+  }
+  return storePromise
+}
+
+function arr(v) {
+  if (Array.isArray(v)) return v
+  if (v && Array.isArray(v.items)) return v.items
+  return []
+}
+
+/** 读一次演练台数据（内部用，view 与 data 共用）。 */
+async function snapshot() {
+  const s = await store()
+  const id = s.activeEngagementId()
+  if (!id) {
+    return { ok: true, hasTarget: false, root: dataRoot(), engagements: arr(s.listEngagements()).length }
+  }
+  const out = { ok: true, hasTarget: true, id }
+  try { out.meta = s.openEngagement && s.__meta ? null : null } catch { /* ignore */ }
+  try {
+    const list = arr(s.listEngagements())
+    out.meta = list.find((x) => x && x.id === id) || null
+  } catch { /* ignore */ }
+  try { out.stats = s.stats(id) || null } catch { out.stats = null }
+  try {
+    const sp = s.listScorePoints(id, {})
+    out.score = sp && sp.summary ? sp.summary : null
+    out.ruleGroups = sp && Array.isArray(sp.ruleGroups) ? sp.ruleGroups.length : 0
+  } catch { out.score = null }
+  try { out.timeline = arr(s.discoveryTimeline(id, { limit: 5 })) } catch { out.timeline = [] }
+  return out
+}
+
+function text(t) { return { type: 'text', text: String(t) } }
+function metric(label, value, caption, tone) {
+  return { type: 'metric', label, value: String(value), ...(caption ? { caption } : {}), ...(tone ? { tone } : {}) }
+}
+function callout(t, tone) { return { type: 'callout', text: String(t), ...(tone ? { tone } : {}) } }
+
+/**
+ * 面板视图 —— 与破甲主面板同一套设计语言：
+ *
+ *   ① 顶栏：判定句（现在在干什么 / 该干什么），一句话
+ *   ② 三个指标 + 进度条（资产 / 发现 / 得分）
+ *   ③ 折叠段：明细（最近发现、靶标信息）与动作
+ *
+ * 原来是一列平铺（callout → row → list → actions → 路径），
+ * 和破甲面板的「状态卡 + 3 段」不是一套东西。同一个入口点进来像两个插件。
+ */
+
+/** 段：把 children 折进 accordion，标题直接带状态（折叠态也能读） */
+function fold(label, children) {
+  return { type: 'accordion', items: [{ label, children: children.filter(Boolean) }] }
+}
+
+function progress(label, value, max, tone) {
+  const v = Number(value)
+  const m = Number(max)
+  if (!Number.isFinite(v) || !Number.isFinite(m) || m <= 0) return null
+  return { type: 'progress', label, value: Math.max(0, Math.round(v)), max: Math.round(m), ...(tone ? { tone } : {}) }
+}
+
+/** 顶栏判定：打开演练台的人只想知道「打完了没 / 还差什么」。 */
+function verdict(snap) {
+  const st = snap.stats || {}
+  const sc = snap.score || {}
+  const findings = Number(st.findings ?? st.findingCount ?? 0)
+  const assets = Number(st.assets ?? st.assetCount ?? 0)
+  const points = Number(sc.points ?? sc.total ?? 0)
+
+  if (!assets) {
+    return { text: '**靶标已建，还没资产** —— 让智能体先跑信息收集，或手动录入资产。', tone: 'warn' }
+  }
+  if (!findings) {
+    return { text: `**${assets} 个资产，还没有发现** —— 下一步扫漏洞面。`, tone: 'warn' }
+  }
+  return { text: `在打 **${snap.id}** · ${assets} 资产 · ${findings} 发现${points ? ` · ${points} 分` : ''}`, tone: 'good' }
+}
+
+/** 纯渲染：给定 snapshot 出视图。导出以便用假数据测两个分支（空态 / 有靶标）。 */
+export function renderView(snap) {
+  // 空态：给下一步，而不是只报状态
+  if (!snap.hasTarget) {
+    return {
+      type: 'stack',
+      title: '演练台',
+      children: [
+        callout('**还没有靶标** —— 在红队模式里说一句「开一个靶标 <名称/IP>」，或让智能体调用 redteam_engagement_open。', 'info'),
+        fold('资产库 · 起步信息', [
+          { type: 'keyValue', items: [['资产库', snap.root], ['历史靶标', String(snap.engagements)]], },
+          text('每个靶标独立存一份资产与战果；切换靶标用 redteam_engagement_switch。'),
+        ]),
+        {
+          type: 'actions',
+          items: [
+            { label: '刷新', action: 'redteam.refresh', icon: 'refresh' },
+            { label: '导出报告', action: 'redteam.export', icon: 'document' },
+          ],
+        },
+      ],
+    }
+  }
+
+  const st = snap.stats || {}
+  const sc = snap.score || {}
+  const v = verdict(snap)
+  const assets = Number(st.assets ?? st.assetCount ?? 0)
+  const findings = Number(st.findings ?? st.findingCount ?? 0)
+  const verified = Number(st.verified ?? st.verifiedFindings ?? NaN)
+  const points = Number(sc.points ?? sc.total ?? 0)
+  const name = snap.meta?.name && snap.meta.name !== snap.id ? `（${snap.meta.name}）` : ''
+
+  const kids = [
+    // ① 判定 + 三个指标
+    callout(v.text, v.tone),
+    {
+      type: 'row',
+      children: [
+        metric('资产', assets || '—', '域名/IP/服务'),
+        metric('发现', findings || '—', Number.isFinite(verified) ? `已验证 ${verified}` : '含未验证', findings ? (Number.isFinite(verified) && verified === findings ? 'good' : 'warn') : undefined),
+        metric('得分', points, snap.ruleGroups ? `${snap.ruleGroups} 组规则` : '', points ? 'good' : undefined),
+      ],
+    },
+  ]
+
+  // ② 进度：只有拿得到分母时才画（不编数）
+  const p1 = progress('发现验证率', verified, findings)
+  if (p1) kids.push(p1)
+
+  // ③ 折叠段
+  const timeline = Array.isArray(snap.timeline) ? snap.timeline : []
+  kids.push(
+    fold(`最近发现 · ${timeline.length ? timeline.length + ' 条' : '暂无'}`, [
+      timeline.length
+        ? {
+            type: 'list',
+            items: timeline.slice(0, 8).map((x) => ({
+              title: String(x?.title || x?.summary || x?.kind || '发现'),
+              subtitle: String(x?.at || x?.created_at || x?.asset || '').slice(0, 60),
+              ...(x?.severity ? { trailing: String(x.severity) } : {}),
+            })),
+          }
+        : text('还没有发现记录。跑完一轮扫描后会出现在这里。'),
+    ]),
+  )
+
+  kids.push(
+    fold(`靶标 · ${snap.id}${name}`, [
+      {
+        type: 'keyValue',
+        items: [
+          ['靶标 ID', String(snap.id)],
+          ...(snap.meta?.name ? [['名称', String(snap.meta.name)]] : []),
+          ['资产库', String(snap.root)],
+        ],
+      },
+      text('导出报告会把这个靶标的资产、发现与得分打成一页，用于留档或交付。'),
+    ]),
+  )
+
+  // ④ 动作放最后：这是"下一步"，不是"现在状态"
+  kids.push({
+    type: 'actions',
+    items: [
+      { label: '导出报告', action: 'redteam.export', icon: 'document', style: 'primary' },
+      { label: '刷新', action: 'redteam.refresh', icon: 'refresh' },
+    ],
+  })
+
+  return { type: 'stack', title: '演练台', children: kids }
+}
+
+export async function view() {
+  let snap
+  try { snap = await snapshot() } catch (e) {
+    return { type: 'stack', title: '演练台', children: [callout(`资产库读不了：${e?.message ?? e}`, 'warn')] }
+  }
+  return renderView(snap)
+}
+
+/** 数据推送：让 App 能收到变化（这里只推摘要，视图仍是 view 现拼）。 */
+export function data(_scope, emit) {
+  let alive = true
+  const push = async () => {
+    if (!alive) return
+    try {
+      const snap = await snapshot()
+      emit({
+        hasTarget: snap.hasTarget === true,
+        id: snap.hasTarget ? snap.id : '',
+        assets: snap.stats?.assets ?? 0,
+        points: snap.score?.points ?? 0,
+      })
+    } catch { /* 读失败就保持上一份 */ }
+  }
+  push()
+  const timer = setInterval(push, 15_000)
+  return () => { alive = false; clearInterval(timer) }
+}
+
+/** 动作：导出报告 / 刷新视图。 */
+export const actions = {
+  'redteam.export': async () => {
+    const script = join(PLUGIN_ROOT, 'tools', 'export-report.mjs')
+    if (!existsSync(script)) return { toast: '找不到导出脚本' }
+    return await new Promise((resolve) => {
+      execFile(process.execPath, [script, '--out', '/sdcard/Download/DSH-Go/红队报告'], { timeout: 60_000 }, (err, stdout) => {
+        if (err) return resolve({ toast: `导出失败：${String(err.message).slice(0, 40)}` })
+        const line = String(stdout).split('\n')[0] || '已导出'
+        resolve({ toast: line.slice(0, 40), refresh: true })
+      })
+    })
+  },
+  'redteam.refresh': async () => ({ refresh: true }),
+}

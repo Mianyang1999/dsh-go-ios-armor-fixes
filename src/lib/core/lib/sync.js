@@ -1,1 +1,120 @@
-Ly8g5oqK5LuT5bqT6YeM55qE5LiA5Lu977yM5ZCM5q2l5YiwIGRzaC1nbyDnmoTljp/nlJ/nlYzpnaLnm67lvZXjgIIKLy8KLy8g5Li65LuA5LmI6ZyA6KaB6L+Z5Liq77ya5Y6f55Sf55uu5b2V5piv44CM5aSN5Yi244CN6ICM5LiN5piv6L2v6ZO+77yI55CG55Sx6KeBIGluc3RhbGwuc2gg56ysIDIg5q2l77yJ77yMCi8vIOaJgOS7pSBnaXQgcHVsbCDkuYvlkI7lv4Xpobvph43mlrDmi7fkuIDpgY3vvIzlkKbliJnmj5Lku7bor7vliLDnmoTov5jmmK/ml6fku6PnoIHjgIIKLy8KLy8g562W55Wl5ZKMIGluc3RhbGwuc2gg5LiA6Ie077ya5YWI5bu65YiwIC50bXDjgIHpgJDkuKrmoKHpqozjgIHlhajpgJrov4fmiY3mlbTkvZPmm7/mjaLjgIIKLy8g5Lit6YCU5aSx6LSl5bCx5pS+5byD77yM5pen55uu5b2V5LiA54K55LiN5Yqo4oCU4oCU6L+Z5Liq55uu5b2V5q6L57y65Lya6K6pIEFwcCDmlbTkuKrotbfkuI3mnaXjgIIKaW1wb3J0IGZzIGZyb20gJ25vZGU6ZnMnCmltcG9ydCBwYXRoIGZyb20gJ25vZGU6cGF0aCcKaW1wb3J0IG9zIGZyb20gJ25vZGU6b3MnCmltcG9ydCB7IGZpbGVVUkxUb1BhdGggfSBmcm9tICdub2RlOnVybCcKCmNvbnN0IElURU1TID0gWwogICdMSUNFTlNFJywgJ05PVElDRScsICdSRUFETUUubWQnLCAnQ0hBTkdFTE9HLm1kJywKICAnY29yZGlzLnBhdGNoLnltbCcsICdkb2NzJywgJ2luc3RhbGwuc2gnLAogICdsaWInLCAncGF0Y2hlcycsICdwYWNrYWdlLmpzb24nLApdCgovKiog5Y6f55Sf55uu5b2V6Lev5b6E77ya6LefIGluc3RhbGwuc2gg6YeM6YKj5LiA5Lu95L+d5oyB5LiA6Ie044CCICovCmV4cG9ydCBmdW5jdGlvbiBuYXRpdmVEaXIoKSB7CiAgY29uc3QgaG9tZSA9IFN0cmluZyhwcm9jZXNzLmVudi5EU0hfSE9NRSB8fCAnJykudHJpbSgpIHx8IHBhdGguam9pbihvcy5ob21lZGlyKCksICcuZHNoJykKICByZXR1cm4gcGF0aC5qb2luKGhvbWUsICdkc2gtZ28nLCAncGx1Z2lucycsICdkc2gtZ28tcHVyZ2UnKQp9CgovKioKICog5ZCM5q2l5LiA5qyh44CC6L+U5ZueIHsgb2ssIGNvcGllZCwgc2tpcHBlZCwgZXJyb3IgfeOAggogKiDkuI3mipvplJnigJTigJTosIPnlKjmlrnmmK/pnaLmnb/mjInpkq7vvIzlpLHotKXlj6ror6XlvbHlk43mj5DnpLrvvIzkuI3or6XngrjmjonpnaLmnb/jgIIKICovCmV4cG9ydCBmdW5jdGlvbiBzeW5jTmF0aXZlKHJlcG9Sb290KSB7CiAgLy8g5Lyg5YWl55qE5Y+v6IO95LiN5piv5LuT5bqT5qC544CC5pu05paw5pS25bC+6YKj5p2h6Lev5b6E77yIc2V0dGxlLXN0ZXBz77yJ5ou/5Yiw55qEIGN0eC5yb290IOaYryoq5byV5pOO5YyF5qC5KioKICAvLyDvvIhAZGVlcHNlZWstYWkg55qE5LiK5LiA5bGC77yJ77yM5Lul5YmN55u05o6l5oqK5a6D5Lyg6L+b5p2l77yMMTEg6aG55YWo6YOoIHNraXBwZWTjgIFjb3BpZWQ6MO+8jAogIC8vIOiAjOiwg+eUqOaWueS4jeeciyBva++8jOaXpeW/l+i/mOiusOOAjHN5bmMtbmF0aXZlIG9r44CN4oCU4oCU5LqO5piv44CM54K55pu05pawIOKGkiDku6PnoIHlkozooaXkuIHpg73mjaLkuoYg4oaSCiAgLy8g6IO25ZuK5ZKM6Z2i5p2/6L+Y5piv5pen5Luj56CB44CN77yM55So5oi35a6M5YWo55yL5LiN5Yiw5oql6ZSZ44CCCiAgLy8KICAvLyDlhZzlupXmlL7lnKjov5nph4zogIzkuI3mmK/lj6rmlLnosIPnlKjmlrnvvJpzeW5jTmF0aXZlIOacieS4pOS4quiwg+eUqOaWue+8iOabtOaWsOaUtuWwvuOAgWluc3RhbGwg5pS25bC+77yJ77yMCiAgLy8g5Yik5pat44CM6L+Z5Liq55uu5b2V5YOP5LiN5YOP5o+S5Lu25LuT5bqT44CN5q+U6K6p5q+P5Liq6LCD55So5pa56YO96K6w5b6X5Lyg5a+55Y+C5pWw5pu05Y+v6Z2g44CCCiAgY29uc3QgbG9va3NMaWtlUmVwbyA9IChkKSA9PiB7CiAgICB0cnkgewogICAgICByZXR1cm4gZnMuZXhpc3RzU3luYyhwYXRoLmpvaW4oZCwgJ3BhY2thZ2UuanNvbicpKSAmJiBmcy5leGlzdHNTeW5jKHBhdGguam9pbihkLCAnbGliJykpCiAgICB9IGNhdGNoIHsgcmV0dXJuIGZhbHNlIH0KICB9CiAgbGV0IHNyYyA9IHJlcG9Sb290CiAgaWYgKCFsb29rc0xpa2VSZXBvKHNyYykpIHsKICAgIGNvbnN0IGd1ZXNzZWQgPSBwYXRoLmRpcm5hbWUoZmlsZVVSTFRvUGF0aChpbXBvcnQubWV0YS51cmwpKQogICAgY29uc3QgdXAgPSBwYXRoLmRpcm5hbWUoZ3Vlc3NlZCkKICAgIGlmIChsb29rc0xpa2VSZXBvKHVwKSkgc3JjID0gdXAKICB9CiAgY29uc3QgZGVzdCA9IG5hdGl2ZURpcigpCiAgY29uc3QgdG1wID0gZGVzdCArICcudG1wJwogIHRyeSB7CiAgICBmcy5ybVN5bmModG1wLCB7IHJlY3Vyc2l2ZTogdHJ1ZSwgZm9yY2U6IHRydWUgfSkKICAgIGZzLm1rZGlyU3luYyh0bXAsIHsgcmVjdXJzaXZlOiB0cnVlIH0pCiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgY29waWVkOiAwLCBlcnJvcjogJ+W7uuS4jeS6huS4tOaXtuebruW9le+8micgKyBTdHJpbmcoZXJyb3I/Lm1lc3NhZ2UgfHwgZXJyb3IpLnNsaWNlKDAsIDQwKSB9CiAgfQoKICBsZXQgY29waWVkID0gMAogIGNvbnN0IHNraXBwZWQgPSBbXQogIGZvciAoY29uc3QgaXRlbSBvZiBJVEVNUykgewogICAgbGV0IGZyb20gPSAnJwogICAgbGV0IGRzdCA9ICcnCiAgICB0cnkgewogICAgICAvLyDot6/lvoTorqHnrpfkuZ/mlL7ov5sgdHJ577yac3JjIOS4uuepuuS4suaXtiBwYXRoLmpvaW4g5Lya5oqbIFR5cGVFcnJvcu+8jAogICAgICAvLyDlnKjlpJbpnaLmipvlh7rnmoTor53osIPnlKjmlrnlj6rog73nnIvliLDkuIDlj6XjgIxDYW5ub3QgcmVhZCBwcm9wZXJ0aWVz44CN77yM55yL5LiN5Ye65piv5ZOq5LiA6aG544CCCiAgICAgIGZyb20gPSBwYXRoLmpvaW4oc3JjLCBpdGVtKQogICAgICBkc3QgPSBwYXRoLmpvaW4odG1wLCBpdGVtKQogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgc2tpcHBlZC5wdXNoKGl0ZW0gKyAnKCcgKyBTdHJpbmcoZXJyb3I/Lm1lc3NhZ2UgfHwgZXJyb3IpLnNsaWNlKDAsIDIwKSArICcpJykKICAgICAgY29udGludWUKICAgIH0KICAgIGlmICghZnMuZXhpc3RzU3luYyhmcm9tKSkgeyBza2lwcGVkLnB1c2goaXRlbSk7IGNvbnRpbnVlIH0KICAgIHRyeSB7CiAgICAgIC8vIOaLt+i0nea6kOW/hemhu+aYryBmcm9t77yI6L+Z5LiA6aG577yJ77yM5LiN5pivIHNyY++8iOaVtOS4quS7k+W6k++8ieOAggogICAgICAvLyDlhpnplJnov5nkuIDlpITkvJrmiormlbTkuKrku5PlupPlpI3liLbmiJDmr4/kuIDpobnvvJrljp/nlJ/nm67lvZXph4wgTElDRU5TRSDlj5jmiJDnm67lvZXjgIEKICAgICAgLy8gcGFja2FnZS5qc29uIOWPmOaIkOebruW9le+8iEFwcCDor7vlroPlsLHmmK8gRUlTRElS77yJ44CBbGliL2xpYi9pbmRleC5qcyDlsYLlsYLltYzlpZfvvIwKICAgICAgLy8g5L2T56ev5LuOIDEuMyBNQiDmtqjliLAgMjYgTULjgILogIzkuJQgY29waWVkIOS+neeEtui/lOWbniAxMOOAgW9rIOS+neeEtiB0cnVl77yMCiAgICAgIC8vIOaXpeW/l+mHjOeci+S4jeWHuuS7u+S9leW8guW4uOOAggogICAgICBmcy5jcFN5bmMoZnJvbSwgZHN0LCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KQogICAgICAvLyDmoKHpqozvvJrmi7fov4fljrvlv4Xpobvog73or7vvvIzlkKbliJkgQXBwIOivu+WIsOS8muW0qQogICAgICBpZiAoIWZzLmV4aXN0c1N5bmMoZHN0KSkgeyBza2lwcGVkLnB1c2goaXRlbSk7IGNvbnRpbnVlIH0KICAgICAgZnMuYWNjZXNzU3luYyhkc3QsIGZzLmNvbnN0YW50cy5SX09LKQogICAgICBjb3BpZWQgKz0gMQogICAgfSBjYXRjaCB7CiAgICAgIHNraXBwZWQucHVzaChpdGVtKQogICAgfQogIH0KCiAgLy8g5pyJ5LiA5Liq5rKh5ou35oiQ5bCx5pW05om55pS+5byD77yM5pen55uu5b2V5Y6f5qC35L+d55WZCiAgaWYgKHNraXBwZWQubGVuZ3RoKSB7CiAgICBmcy5ybVN5bmModG1wLCB7IHJlY3Vyc2l2ZTogdHJ1ZSwgZm9yY2U6IHRydWUgfSkKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgY29waWVkLCBza2lwcGVkLCBlcnJvcjogJ+i/meS6m+ayoeWQjOatpeaIkO+8micgKyBza2lwcGVkLmpvaW4oJywgJykgfQogIH0KCiAgdHJ5IHsKICAgIGNvbnN0IG9sZCA9IGRlc3QgKyAnLm9sZCcKICAgIGZzLnJtU3luYyhvbGQsIHsgcmVjdXJzaXZlOiB0cnVlLCBmb3JjZTogdHJ1ZSB9KQogICAgaWYgKGZzLmV4aXN0c1N5bmMoZGVzdCkpIGZzLnJlbmFtZVN5bmMoZGVzdCwgb2xkKQogICAgZnMucmVuYW1lU3luYyh0bXAsIGRlc3QpCiAgICBmcy5ybVN5bmMob2xkLCB7IHJlY3Vyc2l2ZTogdHJ1ZSwgZm9yY2U6IHRydWUgfSkKICAgIHJldHVybiB7IG9rOiB0cnVlLCBjb3BpZWQsIHNraXBwZWQ6IFtdIH0KICB9IGNhdGNoIChlcnJvcikgewogICAgLy8g5o2i5aSx6LSl5bCx5bC96YeP6L+Y5Y6fCiAgICB0cnkgewogICAgICBjb25zdCBvbGQgPSBkZXN0ICsgJy5vbGQnCiAgICAgIGlmICghZnMuZXhpc3RzU3luYyhkZXN0KSAmJiBmcy5leGlzdHNTeW5jKG9sZCkpIGZzLnJlbmFtZVN5bmMob2xkLCBkZXN0KQogICAgfSBjYXRjaCB7IC8qIOi/mOWOn+S4jeS6huS5n+ayoeWIq+eahOWKnuazlSAqLyB9CiAgICBmcy5ybVN5bmModG1wLCB7IHJlY3Vyc2l2ZTogdHJ1ZSwgZm9yY2U6IHRydWUgfSkKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgY29waWVkLCBlcnJvcjogJ+abv+aNouWksei0pe+8micgKyBTdHJpbmcoZXJyb3I/Lm1lc3NhZ2UgfHwgZXJyb3IpLnNsaWNlKDAsIDQwKSB9CiAgfQp9CgovKiog5b2T5YmN5Y6f55Sf55uu5b2V5piv5LiN5piv6L2v6ZO+77yI6ICB6KOF5rOV55WZ5LiL55qE77yJ4oCU4oCU5piv55qE6K+d5o+Q56S66YeN6KOF5LiA5qyh44CCICovCmV4cG9ydCBmdW5jdGlvbiBuYXRpdmVJc0xpbmtlZCgpIHsKICB0cnkgewogICAgY29uc3QgbGliID0gcGF0aC5qb2luKG5hdGl2ZURpcigpLCAnbGliJykKICAgIHJldHVybiBmcy5sc3RhdFN5bmMobGliKS5pc1N5bWJvbGljTGluaygpCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gZmFsc2UKICB9Cn0=
+// 把仓库里的一份，同步到 dsh-go 的原生界面目录。
+//
+// 为什么需要这个：原生目录是「复制」而不是软链（理由见 install.sh 第 2 步），
+// 所以 git pull 之后必须重新拷一遍，否则插件读到的还是旧代码。
+//
+// 策略和 install.sh 一致：先建到 .tmp、逐个校验、全通过才整体替换。
+// 中途失败就放弃，旧目录一点不动——这个目录残缺会让 App 整个起不来。
+import fs from 'node:fs'
+import path from 'node:path'
+import os from 'node:os'
+import { fileURLToPath } from 'node:url'
+
+const ITEMS = [
+  'LICENSE', 'NOTICE', 'README.md', 'CHANGELOG.md',
+  'cordis.patch.yml', 'docs', 'install.sh',
+  'lib', 'patches', 'package.json',
+]
+
+/** 原生目录路径：跟 install.sh 里那一份保持一致。 */
+export function nativeDir() {
+  const home = String(process.env.DSH_HOME || '').trim() || path.join(os.homedir(), '.dsh')
+  return path.join(home, 'dsh-go', 'plugins', 'dsh-go-purge')
+}
+
+/**
+ * 同步一次。返回 { ok, copied, skipped, error }。
+ * 不抛错——调用方是面板按钮，失败只该影响提示，不该炸掉面板。
+ */
+export function syncNative(repoRoot) {
+  // 传入的可能不是仓库根。更新收尾那条路径（settle-steps）拿到的 ctx.root 是**引擎包根**
+  // （@deepseek-ai 的上一层），以前直接把它传进来，11 项全部 skipped、copied:0，
+  // 而调用方不看 ok，日志还记「sync-native ok」——于是「点更新 → 代码和补丁都换了 →
+  // 胶囊和面板还是旧代码」，用户完全看不到报错。
+  //
+  // 兜底放在这里而不是只改调用方：syncNative 有两个调用方（更新收尾、install 收尾），
+  // 判断「这个目录像不像插件仓库」比让每个调用方都记得传对参数更可靠。
+  const looksLikeRepo = (d) => {
+    try {
+      return fs.existsSync(path.join(d, 'package.json')) && fs.existsSync(path.join(d, 'lib'))
+    } catch { return false }
+  }
+  let src = repoRoot
+  if (!looksLikeRepo(src)) {
+    const guessed = path.dirname(fileURLToPath(import.meta.url))
+    const up = path.dirname(guessed)
+    if (looksLikeRepo(up)) src = up
+  }
+  const dest = nativeDir()
+  const tmp = dest + '.tmp'
+  try {
+    fs.rmSync(tmp, { recursive: true, force: true })
+    fs.mkdirSync(tmp, { recursive: true })
+  } catch (error) {
+    return { ok: false, copied: 0, error: '建不了临时目录：' + String(error?.message || error).slice(0, 40) }
+  }
+
+  let copied = 0
+  const skipped = []
+  for (const item of ITEMS) {
+    let from = ''
+    let dst = ''
+    try {
+      // 路径计算也放进 try：src 为空串时 path.join 会抛 TypeError，
+      // 在外面抛出的话调用方只能看到一句「Cannot read properties」，看不出是哪一项。
+      from = path.join(src, item)
+      dst = path.join(tmp, item)
+    } catch (error) {
+      skipped.push(item + '(' + String(error?.message || error).slice(0, 20) + ')')
+      continue
+    }
+    if (!fs.existsSync(from)) { skipped.push(item); continue }
+    try {
+      // 拷贝源必须是 from（这一项），不是 src（整个仓库）。
+      // 写错这一处会把整个仓库复制成每一项：原生目录里 LICENSE 变成目录、
+      // package.json 变成目录（App 读它就是 EISDIR）、lib/lib/index.js 层层嵌套，
+      // 体积从 1.3 MB 涨到 26 MB。而且 copied 依然返回 10、ok 依然 true，
+      // 日志里看不出任何异常。
+      fs.cpSync(from, dst, { recursive: true })
+      // 校验：拷过去必须能读，否则 App 读到会崩
+      if (!fs.existsSync(dst)) { skipped.push(item); continue }
+      fs.accessSync(dst, fs.constants.R_OK)
+      copied += 1
+    } catch {
+      skipped.push(item)
+    }
+  }
+
+  // 有一个没拷成就整批放弃，旧目录原样保留
+  if (skipped.length) {
+    fs.rmSync(tmp, { recursive: true, force: true })
+    return { ok: false, copied, skipped, error: '这些没同步成：' + skipped.join(', ') }
+  }
+
+  try {
+    const old = dest + '.old'
+    fs.rmSync(old, { recursive: true, force: true })
+    if (fs.existsSync(dest)) fs.renameSync(dest, old)
+    fs.renameSync(tmp, dest)
+    fs.rmSync(old, { recursive: true, force: true })
+    return { ok: true, copied, skipped: [] }
+  } catch (error) {
+    // 换失败就尽量还原
+    try {
+      const old = dest + '.old'
+      if (!fs.existsSync(dest) && fs.existsSync(old)) fs.renameSync(old, dest)
+    } catch { /* 还原不了也没别的办法 */ }
+    fs.rmSync(tmp, { recursive: true, force: true })
+    return { ok: false, copied, error: '替换失败：' + String(error?.message || error).slice(0, 40) }
+  }
+}
+
+/** 当前原生目录是不是软链（老装法留下的）——是的话提示重装一次。 */
+export function nativeIsLinked() {
+  try {
+    const lib = path.join(nativeDir(), 'lib')
+    return fs.lstatSync(lib).isSymbolicLink()
+  } catch {
+    return false
+  }
+}

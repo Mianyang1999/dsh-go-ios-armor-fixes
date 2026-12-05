@@ -1,1 +1,84 @@
-Ly8g5pys5Zyw6YeN6ZSa6KaG55uW77ya5a6/5Li75Y2H57qn5oqK6ZSa54K55pS55Z2P5pe277yM5YWB6K645oqK5p+Q5p2h6KGl5LiB55qE5p+Q5LiqIHBhdHRlcm4KLy8g5o2i5oiQIuS7juW9k+WJjeWuv+S4u+mHjOWPluWHuuadpeeahOecn+WunueJh+autSLvvIzogIzkuI3ljrvmlLnmj5Lku7bmupDnoIHjgIIKLy8KLy8g6KaG55uW5a2Y5ZyoICREU0hfSE9NRS9kc2gtcHVyZ2UvYW5jaG9yLW92ZXJyaWRlcy5qc29u77yaCi8vICAgeyAiMjQiOiB7ICIwIjogeyAicGF0dGVybiI6ICIuLi4iLCAiYXQiOiAiLi4uIiwgImhvc3QiOiAiMC4yLjEtcmMuMiIgfSB9IH0KLy8gYXBwbHkg5pe25Lya5Y+g5Yqg5Yiw6KGl5LiB6KGo5LiK77yb5riF5o6J5paH5Lu25Y2z5oGi5aSN5Ye65Y6C6ZSa54K544CCCmltcG9ydCBmcyBmcm9tICJub2RlOmZzIjsKaW1wb3J0IHBhdGggZnJvbSAibm9kZTpwYXRoIjsKaW1wb3J0IG9zIGZyb20gIm5vZGU6b3MiOwoKLy8g5pWF5oSP5LiNIGltcG9ydCBjb3Jl77yaY29yZSDkvJogaW1wb3J0IOacrOaooeWdl++8jOW9ouaIkOW+queOr+S+nei1luOAggovLyDov5nph4zlj6rpnIDopoEi5pWw5o2u55uu5b2VIu+8jOeUqOWQjOagt+eahOino+aekOmhuuW6j+WNs+WPr+OAggpmdW5jdGlvbiBkc2hIb21lKCkgewogIGNvbnN0IGVudiA9IFN0cmluZyhwcm9jZXNzLmVudi5EU0hfSE9NRSB8fCAiIikudHJpbSgpOwogIGlmIChlbnYpIHJldHVybiBlbnY7CiAgcmV0dXJuIHBhdGguam9pbihvcy5ob21lZGlyKCksICIuZHNoIik7Cn0KCmV4cG9ydCBjb25zdCBPVkVSUklERVNfRklMRSA9ICJhbmNob3Itb3ZlcnJpZGVzLmpzb24iOwoKZnVuY3Rpb24gZmlsZShleHBsaWNpdCkgewogIGNvbnN0IGhvbWUgPSBleHBsaWNpdCB8fCBkc2hIb21lKCk7CiAgaWYgKCFob21lKSByZXR1cm4gIiI7CiAgcmV0dXJuIHBhdGguam9pbihob21lLCAiZHNoLXB1cmdlIiwgT1ZFUlJJREVTX0ZJTEUpOwp9CgpleHBvcnQgZnVuY3Rpb24gcmVhZE92ZXJyaWRlcyhkc2hIb21lKSB7CiAgY29uc3QgZnAgPSBmaWxlKGRzaEhvbWUpOwogIGlmICghZnApIHJldHVybiB7fTsKICB0cnkgewogICAgY29uc3QgZGF0YSA9IEpTT04ucGFyc2UoZnMucmVhZEZpbGVTeW5jKGZwLCAidXRmOCIpKTsKICAgIHJldHVybiBkYXRhICYmIHR5cGVvZiBkYXRhID09PSAib2JqZWN0IiA/IGRhdGEgOiB7fTsKICB9IGNhdGNoIHsKICAgIHJldHVybiB7fTsKICB9Cn0KCmV4cG9ydCBmdW5jdGlvbiB3cml0ZU92ZXJyaWRlKGRzaEhvbWUsIHBhdGNoSWQsIGluZGV4LCBwYXR0ZXJuLCBleHRyYSA9IHt9KSB7CiAgY29uc3QgZnAgPSBmaWxlKGRzaEhvbWUpOwogIGlmICghZnApIHRocm93IG5ldyBFcnJvcigi5pyq5a6a5L2NIERTSCDmlbDmja7nm67lvZXvvIzml6Dms5Xlhpnph43plJropobnm5YiKTsKICBjb25zdCBhbGwgPSByZWFkT3ZlcnJpZGVzKGRzaEhvbWUpOwogIGNvbnN0IGtleSA9IFN0cmluZyhwYXRjaElkKTsKICBhbGxba2V5XSA9IGFsbFtrZXldIHx8IHt9OwogIGFsbFtrZXldW1N0cmluZyhpbmRleCldID0gewogICAgcGF0dGVybiwKICAgIGF0OiBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCksCiAgICAuLi5leHRyYSwKICB9OwogIGZzLm1rZGlyU3luYyhwYXRoLmRpcm5hbWUoZnApLCB7IHJlY3Vyc2l2ZTogdHJ1ZSwgbW9kZTogMG83MDAgfSk7CiAgZnMud3JpdGVGaWxlU3luYyhmcCwgSlNPTi5zdHJpbmdpZnkoYWxsLCBudWxsLCAyKSwgeyBtb2RlOiAwbzYwMCB9KTsKICByZXR1cm4gYWxsOwp9CgpleHBvcnQgZnVuY3Rpb24gY2xlYXJPdmVycmlkZShkc2hIb21lLCBwYXRjaElkLCBpbmRleCkgewogIGNvbnN0IGFsbCA9IHJlYWRPdmVycmlkZXMoZHNoSG9tZSk7CiAgY29uc3Qga2V5ID0gU3RyaW5nKHBhdGNoSWQpOwogIGlmICghYWxsW2tleV0pIHJldHVybiBhbGw7CiAgaWYgKGluZGV4ID09PSB1bmRlZmluZWQpIGRlbGV0ZSBhbGxba2V5XTsKICBlbHNlIGRlbGV0ZSBhbGxba2V5XVtTdHJpbmcoaW5kZXgpXTsKICBpZiAoYWxsW2tleV0gJiYgT2JqZWN0LmtleXMoYWxsW2tleV0pLmxlbmd0aCA9PT0gMCkgZGVsZXRlIGFsbFtrZXldOwogIGNvbnN0IGZwID0gZmlsZShkc2hIb21lKTsKICBpZiAoZnApIGZzLndyaXRlRmlsZVN5bmMoZnAsIEpTT04uc3RyaW5naWZ5KGFsbCwgbnVsbCwgMiksIHsgbW9kZTogMG82MDAgfSk7CiAgcmV0dXJuIGFsbDsKfQoKLyoqIOaKiuimhuebluWPoOWIsOS4gOadoeihpeS4geeahCByZXBsYWNlbWVudHMg5LiK77yI5LiN5pS55Y6f5a+56LGh77yJ44CCICovCmV4cG9ydCBmdW5jdGlvbiBhcHBseU92ZXJyaWRlcyhwYXRjaCwgb3ZlcnJpZGVzKSB7CiAgY29uc3QgYWxsID0gb3ZlcnJpZGVzIHx8IHt9OwogIGNvbnN0IG1pbmUgPSBhbGxbU3RyaW5nKHBhdGNoICYmIHBhdGNoLmlkKV07CiAgaWYgKCFtaW5lKSByZXR1cm4gcGF0Y2g7CiAgY29uc3QgbGlzdCA9IEFycmF5LmlzQXJyYXkocGF0Y2gucmVwbGFjZW1lbnRzKQogICAgPyBwYXRjaC5yZXBsYWNlbWVudHMuc2xpY2UoKQogICAgOiAocGF0Y2gucGF0dGVybnMgPz8gW10pLm1hcCgocGF0KSA9PiAoeyBwYXR0ZXJuOiBwYXQsIHJlcGxhY2U6IHBhdGNoLnJlcGxhY2UgfSkpOwogIGxldCBjaGFuZ2VkID0gZmFsc2U7CiAgZm9yIChjb25zdCBbaW5kZXgsIGVudHJ5XSBvZiBPYmplY3QuZW50cmllcyhtaW5lKSkgewogICAgY29uc3QgaSA9IE51bWJlcihpbmRleCk7CiAgICBpZiAoIU51bWJlci5pc0ludGVnZXIoaSkgfHwgaSA8IDAgfHwgaSA+PSBsaXN0Lmxlbmd0aCkgY29udGludWU7CiAgICBpZiAoIWVudHJ5IHx8IHR5cGVvZiBlbnRyeS5wYXR0ZXJuICE9PSAic3RyaW5nIiB8fCAhZW50cnkucGF0dGVybikgY29udGludWU7CiAgICBsaXN0W2ldID0geyAuLi5saXN0W2ldLCBwYXR0ZXJuOiBlbnRyeS5wYXR0ZXJuIH07CiAgICBjaGFuZ2VkID0gdHJ1ZTsKICB9CiAgaWYgKCFjaGFuZ2VkKSByZXR1cm4gcGF0Y2g7CiAgcmV0dXJuIHsgLi4ucGF0Y2gsIHJlcGxhY2VtZW50czogbGlzdCwgb3ZlcnJpZGRlbjogdHJ1ZSB9Owp9
+// 本地重锚覆盖：宿主升级把锚点改坏时，允许把某条补丁的某个 pattern
+// 换成"从当前宿主里取出来的真实片段"，而不去改插件源码。
+//
+// 覆盖存在 $DSH_HOME/dsh-purge/anchor-overrides.json：
+//   { "24": { "0": { "pattern": "...", "at": "...", "host": "0.2.1-rc.2" } } }
+// apply 时会叠加到补丁表上；清掉文件即恢复出厂锚点。
+import fs from "node:fs";
+import path from "node:path";
+import os from "node:os";
+
+// 故意不 import core：core 会 import 本模块，形成循环依赖。
+// 这里只需要"数据目录"，用同样的解析顺序即可。
+function dshHome() {
+  const env = String(process.env.DSH_HOME || "").trim();
+  if (env) return env;
+  return path.join(os.homedir(), ".dsh");
+}
+
+export const OVERRIDES_FILE = "anchor-overrides.json";
+
+function file(explicit) {
+  const home = explicit || dshHome();
+  if (!home) return "";
+  return path.join(home, "dsh-purge", OVERRIDES_FILE);
+}
+
+export function readOverrides(dshHome) {
+  const fp = file(dshHome);
+  if (!fp) return {};
+  try {
+    const data = JSON.parse(fs.readFileSync(fp, "utf8"));
+    return data && typeof data === "object" ? data : {};
+  } catch {
+    return {};
+  }
+}
+
+export function writeOverride(dshHome, patchId, index, pattern, extra = {}) {
+  const fp = file(dshHome);
+  if (!fp) throw new Error("未定位 DSH 数据目录，无法写重锚覆盖");
+  const all = readOverrides(dshHome);
+  const key = String(patchId);
+  all[key] = all[key] || {};
+  all[key][String(index)] = {
+    pattern,
+    at: new Date().toISOString(),
+    ...extra,
+  };
+  fs.mkdirSync(path.dirname(fp), { recursive: true, mode: 0o700 });
+  fs.writeFileSync(fp, JSON.stringify(all, null, 2), { mode: 0o600 });
+  return all;
+}
+
+export function clearOverride(dshHome, patchId, index) {
+  const all = readOverrides(dshHome);
+  const key = String(patchId);
+  if (!all[key]) return all;
+  if (index === undefined) delete all[key];
+  else delete all[key][String(index)];
+  if (all[key] && Object.keys(all[key]).length === 0) delete all[key];
+  const fp = file(dshHome);
+  if (fp) fs.writeFileSync(fp, JSON.stringify(all, null, 2), { mode: 0o600 });
+  return all;
+}
+
+/** 把覆盖叠到一条补丁的 replacements 上（不改原对象）。 */
+export function applyOverrides(patch, overrides) {
+  const all = overrides || {};
+  const mine = all[String(patch && patch.id)];
+  if (!mine) return patch;
+  const list = Array.isArray(patch.replacements)
+    ? patch.replacements.slice()
+    : (patch.patterns ?? []).map((pat) => ({ pattern: pat, replace: patch.replace }));
+  let changed = false;
+  for (const [index, entry] of Object.entries(mine)) {
+    const i = Number(index);
+    if (!Number.isInteger(i) || i < 0 || i >= list.length) continue;
+    if (!entry || typeof entry.pattern !== "string" || !entry.pattern) continue;
+    list[i] = { ...list[i], pattern: entry.pattern };
+    changed = true;
+  }
+  if (!changed) return patch;
+  return { ...patch, replacements: list, overridden: true };
+}

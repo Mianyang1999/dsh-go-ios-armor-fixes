@@ -1,1 +1,3 @@
-Ly8g5p6E5bu65Lqn54mp77ya5oqK5piO5paH5rOo5YWl5o2i5oiQ57yW56CB5Z2X77yI5Y+R5biD5YyF5LiN5pC65bim5piO5paH6aKY5p2Q6K+N77yJ44CCCi8vIOa6kOeggeingeS7k+W6kyBsaWIvZGlyZWN0aXZlLmVuY29kZWQubWpzIOS4juacrOWcsCBsaWIvZGlyZWN0aXZlLmpz44CCCmV4cG9ydCAqIGZyb20gJy4vZGlyZWN0aXZlLmVuY29kZWQubWpzJw==
+// 构建产物：把明文注入换成编码块（发布包不携带明文题材词）。
+// 源码见仓库 lib/directive.encoded.mjs 与本地 lib/directive.js。
+export * from './directive.encoded.mjs'

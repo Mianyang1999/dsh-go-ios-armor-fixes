@@ -1,1 +1,187 @@
-Ly8g5LuT5bqT5pu05paw5qOA5rWL77ya5p+lIEdpdEh1YiBSZWxlYXNl77yM6Lef5pys5ZywIHBhY2thZ2UuanNvbiDnmoTniYjmnKzmr5TjgIIKLy8KLy8g5LiJ5Liq57qm5p2f77yaCi8vICAgMS4g5LiN6Zi75aGe6Z2i5p2/4oCU4oCUY29sbGVjdCgpIOaYr+WQjOatpeeahO+8jOi/memHjOWPquivu+e8k+WtmO+8jOi/h+acn+S6huaJjeW8guatpeWOu+afpe+8mwovLyAgIDIuIOafpeS4jeWIsOWwseW9k+ayoeacieKAlOKAlOWbveWGhei/nuS4jeS4iiBHaXRIdWIg5piv5bi45oCB77yM5oql6ZSZ5Y+q5Zyo5pel5b+X6YeM77yM55WM6Z2i5LiK6Z2Z6buY77ybCi8vICAgMy4g57yT5a2YIDYg5bCP5pe24oCU4oCUR2l0SHViIOWMv+WQjSBBUEkg5q+P5bCP5pe2IDYwIOasoe+8jDMwIOenkuS4gOasoeeahOaOqOmAgeS4jeiDveavj+asoemDveaJk+OAggppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcycKaW1wb3J0IG9zIGZyb20gJ25vZGU6b3MnCmltcG9ydCBwYXRoIGZyb20gJ25vZGU6cGF0aCcKaW1wb3J0IHsgZmlsZVVSTFRvUGF0aCB9IGZyb20gJ25vZGU6dXJsJwppbXBvcnQgeyBhcHBlbmREaWFnIH0gZnJvbSAnLi9ob21lLmpzJwoKY29uc3QgUkVQTyA9ICdOQU5BN01JMC9kc2gtcHVyZ2UtZ28nCmNvbnN0IENBQ0hFX01TID0gNiAqIDM2MDAgKiAxMDAwCi8vIOWunua1i++8muWbveWGheWIsCBHaXRIdWIg6KaBIDMg56eS5Ye65aS077yMNCDnp5LkvJrljaHlnKjovrnnvJjvvJs4IOenkueVmeWHuuS9memHj+OAggpjb25zdCBUSU1FT1VUX01TID0gODAwMAovLyDlvZLmoaPpgqPmnaHot6/ljZXni6znu5nml7bpl7TvvJpjb2RlbG9hZCDopoHnjrDmiZPljIXlho3kvKDvvIzlrp7mtYsgNjYzIEtCIOiKsSAxLjk1IOenku+8jAovLyDlvLHnvZHkuIsgOCDnp5Llv4XnhLbkuI3lpJ/jgILlroPlj6rmmK/lhZzlupXot6/lvoTvvIzlpJrnrYnkuIDkvJrlhL/kuI3lvbHlk43mraPluLjmo4Dmn6XjgIIKY29uc3QgVEFSQkFMTF9USU1FT1VUX01TID0gMzBfMDAwCi8vIOivu+S7k+W6k+mHjOeahCBwYWNrYWdlLmpzb24g6ICM5LiN5pivIEdpdEh1YiBBUEnvvJoKLy8g5Yy/5ZCNIEFQSSDmr4/lsI/ml7blj6rmnIkgNjAg5qyh77yM6KOF55qE5Lq65LiA5aSa5b+F54S2IDQwM++8m3JhdyDkuI3otbDpgqPkuKrphY3pop3vvIzkuZ/mm7Tlv6vjgIIKY29uc3QgUkFXX1VSTCA9IGBodHRwczovL3Jhdy5naXRodWJ1c2VyY29udGVudC5jb20vJHtSRVBPfS9tYWluL3BhY2thZ2UuanNvbmAKLy8gcmF3IOS4jemAmuaXtueahOWkh+eUqO+8mmNvZGVsb2FkIOaYryBHaXRIdWIg55qE5paH5Lu25YiG5Y+R6IqC54K577yM6Lef5Li756uZ5LiN5piv5ZCM5LiA5p2h6Lev44CCCmNvbnN0IFRBUkJBTExfVVJMID0gYGh0dHBzOi8vY29kZWxvYWQuZ2l0aHViLmNvbS8ke1JFUE99L3Rhci5nei9yZWZzL2hlYWRzL21haW5gCgpsZXQgY2FjaGUgPSB7IGF0OiAwLCBsYXRlc3Q6ICcnLCBlcnJvcjogJycgfQpsZXQgaW5mbGlnaHQgPSBudWxsCgovKiog5pys5py654mI5pys77ya5LuO5LuT5bqT55qEIHBhY2thZ2UuanNvbiDor7vvvIzova/pk77ot6/lvoTlhYjop6PmnpDmiJDnnJ/lrp7ot6/lvoTjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGxvY2FsVmVyc2lvbigpIHsKICB0cnkgewogICAgY29uc3QgaGVyZSA9IHBhdGguZGlybmFtZShmaWxlVVJMVG9QYXRoKGltcG9ydC5tZXRhLnVybCkpCiAgICBjb25zdCByZWFsID0gZnMucmVhbHBhdGhTeW5jKGhlcmUpCiAgICBjb25zdCBwa2cgPSBwYXRoLmpvaW4ocGF0aC5kaXJuYW1lKHJlYWwpLCAncGFja2FnZS5qc29uJykKICAgIHJldHVybiBTdHJpbmcoSlNPTi5wYXJzZShmcy5yZWFkRmlsZVN5bmMocGtnLCAndXRmOCcpKS52ZXJzaW9uIHx8ICcnKQogIH0gY2F0Y2ggewogICAgcmV0dXJuICcnCiAgfQp9CgovKiog5LuT5bqT5qC577ya5pu05paw6KaB5Zyo6YKj6YeM6LeRIGdpdCBwdWxs44CC5ou/5LiN5Yiw5bCx6K+05piO6L+Z5LiN5pivIGdpdCDlhYvpmoboo4Xms5XjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHJlcG9Sb290KCkgewogIHRyeSB7CiAgICBjb25zdCBoZXJlID0gcGF0aC5kaXJuYW1lKGZpbGVVUkxUb1BhdGgoaW1wb3J0Lm1ldGEudXJsKSkKICAgIGNvbnN0IHJvb3QgPSBwYXRoLmRpcm5hbWUoZnMucmVhbHBhdGhTeW5jKGhlcmUpKQogICAgcmV0dXJuIGZzLmV4aXN0c1N5bmMocGF0aC5qb2luKHJvb3QsICcuZ2l0JykpID8gcm9vdCA6ICcnCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gJycKICB9Cn0KCi8qKiDniYjmnKzmr5TovoPvvJrlj6rorqQgeC55Lnog5LiJ5q6177yMYT5iIOi/lOWbnuato+aVsOOAgiAqLwpleHBvcnQgZnVuY3Rpb24gY29tcGFyZVZlcnNpb24oYSwgYikgewogIGNvbnN0IHBhID0gU3RyaW5nKGEpLnJlcGxhY2UoL152LywgJycpLnNwbGl0KCcuJykubWFwKChuKSA9PiBwYXJzZUludChuLCAxMCkgfHwgMCkKICBjb25zdCBwYiA9IFN0cmluZyhiKS5yZXBsYWNlKC9edi8sICcnKS5zcGxpdCgnLicpLm1hcCgobikgPT4gcGFyc2VJbnQobiwgMTApIHx8IDApCiAgZm9yIChsZXQgaSA9IDA7IGkgPCAzOyBpKyspIHsKICAgIGNvbnN0IGQgPSAocGFbaV0gfHwgMCkgLSAocGJbaV0gfHwgMCkKICAgIGlmIChkKSByZXR1cm4gZAogIH0KICByZXR1cm4gMAp9CgovKiog5YaZ5LiA6KGM6K+K5pat4oCU4oCU5byV5pOO55qEIHN0ZGVyciDmjIflkJEgL2Rldi9udWxs77yMY29uc29sZSDnnIvkuI3liLDjgIIgKi8KZnVuY3Rpb24gZGlhZyhwYXlsb2FkKSB7CiAgdHJ5IHsKICAgIGNvbnN0IGhvbWUgPSBTdHJpbmcocHJvY2Vzcy5lbnYuRFNIX0hPTUUgfHwgJycpLnRyaW0oKSB8fCBwYXRoLmpvaW4ob3MuaG9tZWRpcigpLCAnLmRzaCcpCiAgICBhcHBlbmREaWFnKGhvbWUsIHBheWxvYWQsICd1cGRhdGUtZGlhZy5sb2cnKQogIH0gY2F0Y2gge30KfQoKLyoqIOaKiue8k+WtmOS9nOW6n++8jOS4i+asoSBjaGVjaygpIOS4gOWumuecn+WOu+afpeOAgueUqOaIt+eCueOAjOmHjeivu+OAjeaXtueUqOOAgiAqLwpleHBvcnQgZnVuY3Rpb24gY2xlYXJVcGRhdGVDYWNoZSgpIHsKICBjYWNoZSA9IHsgYXQ6IDAsIGxhdGVzdDogY2FjaGUubGF0ZXN0LCBlcnJvcjogJycgfQp9CgovKiog57yT5a2Y5piv5ZCm5paw6bKc44CCY29sbGVjdCgpIOeUqOWug+WGs+WumuimgeS4jeimgeWcqOeVjOmdouS4iuaYvuekuuS4nOilv+OAgiAqLwpleHBvcnQgZnVuY3Rpb24gcGVlaygpIHsKICByZXR1cm4gY2FjaGUKfQoKLyoqIOaYr+WQpuivpeWOu+afpeS6hu+8iOe8k+WtmOi/h+acn+aIluS7juayoeafpei/h++8ieOAgiAqLwpleHBvcnQgZnVuY3Rpb24gc3RhbGUoKSB7CiAgcmV0dXJuIERhdGUubm93KCkgLSBjYWNoZS5hdCA+IENBQ0hFX01TCn0KCi8qKiDku44gY29kZWxvYWQg55qE5b2S5qGj6YeM5Y+q5Y+W5qC557qnIHBhY2thZ2UuanNvbiDnmoQgdmVyc2lvbuKAlOKAlHJhdyDkuI3pgJrml7bnmoTlpIfnlKjot6/jgIIgKi8KYXN5bmMgZnVuY3Rpb24gdmVyc2lvbkZyb21UYXJiYWxsKHNpZ25hbCkgewogIGNvbnN0IHJlcyA9IGF3YWl0IGZldGNoKFRBUkJBTExfVVJMLCB7IGhlYWRlcnM6IHsgJ1VzZXItQWdlbnQnOiAnZHNoLWdvLXB1cmdlJyB9LCBzaWduYWwgfSkKICBpZiAoIXJlcy5vaykgdGhyb3cgbmV3IEVycm9yKGBIVFRQICR7cmVzLnN0YXR1c31gKQogIGNvbnN0IGJ1ZiA9IEJ1ZmZlci5mcm9tKGF3YWl0IHJlcy5hcnJheUJ1ZmZlcigpKQogIGNvbnN0IHsgZ3VuemlwU3luYyB9ID0gYXdhaXQgaW1wb3J0KCdub2RlOnpsaWInKQogIGNvbnN0IHJhdyA9IGd1bnppcFN5bmMoYnVmKQogIC8vIOiAgeWunuaMiSB0YXIg5qC85byP6LWw77ya5q+P6aG55pivIDUxMiDlrZfoioLlpLQgKyDlhoXlrrnvvIjooaXpvZDliLAgNTEyIOeahOaVtOaVsOWAje+8ieOAggogIC8vIOS4gOW8gOWni+WbvuW/q+OAgeebtOaOpeWcqOino+WOi+e7k+aenOmHjOaQnOe0oiAicGFja2FnZS5qc29uIu+8jOe7k+aenOesrOS4gOasoeWRveS4reaYryBSRUFETUUg5q2j5paH6YeM55qECiAgLy8g5a2X5qC377yI5a6e5rWLIEA1NTM5NyDmmK8gIuKApuOAgWNvcmRpcy5wYXRjaC55bWzjgIFcbiAgIHBhY2thZ2UuanNvbuKApiLvvInvvIzmi7/liLDnmoQgc2l6ZSDlhajplJnjgIIKICBsZXQgb2ZmID0gMAogIHdoaWxlIChvZmYgKyA1MTIgPD0gcmF3Lmxlbmd0aCkgewogICAgY29uc3QgaGVhZGVyID0gcmF3LnN1YmFycmF5KG9mZiwgb2ZmICsgNTEyKQogICAgaWYgKGhlYWRlci5ldmVyeSgoYikgPT4gYiA9PT0gMCkpIGJyZWFrCiAgICBjb25zdCBuYW1lID0gaGVhZGVyLnN1YmFycmF5KDAsIDEwMCkudG9TdHJpbmcoJ3V0ZjgnKS5yZXBsYWNlKC9cMC4qJC8sICcnKQogICAgY29uc3Qgc2l6ZUZpZWxkID0gaGVhZGVyLnN1YmFycmF5KDEyNCwgMTM2KS50b1N0cmluZygndXRmOCcpLnJlcGxhY2UoL1wwLiokLywgJycpLnRyaW0oKQogICAgY29uc3Qgc2l6ZSA9IHBhcnNlSW50KHNpemVGaWVsZCwgOCkKICAgIGlmICghTnVtYmVyLmlzRmluaXRlKHNpemUpIHx8IHNpemUgPCAwKSBicmVhawogICAgaWYgKC9eW14vXStcL3BhY2thZ2VcLmpzb24kLy50ZXN0KG5hbWUpKSB7CiAgICAgIGNvbnN0IHRleHQgPSByYXcuc3ViYXJyYXkob2ZmICsgNTEyLCBvZmYgKyA1MTIgKyBzaXplKS50b1N0cmluZygndXRmOCcpCiAgICAgIHRyeSB7CiAgICAgICAgY29uc3QgdiA9IFN0cmluZyhKU09OLnBhcnNlKHRleHQpPy52ZXJzaW9uIHx8ICcnKS50cmltKCkKICAgICAgICBpZiAodikgcmV0dXJuIHYKICAgICAgfSBjYXRjaCB7CiAgICAgICAgLyog6L+Z5LiA6aG55Z2P5LqG5bCx57un57ut5om+ICovCiAgICAgIH0KICAgIH0KICAgIG9mZiArPSA1MTIgKyBNYXRoLmNlaWwoc2l6ZSAvIDUxMikgKiA1MTIKICB9CiAgdGhyb3cgbmV3IEVycm9yKCflvZLmoaPph4zmsqHmib7liLDmoLnnuqcgcGFja2FnZS5qc29uJykKfQoKLyoqIOW8guatpeafpeS4gOasoe+8jOi/lOWbniBQcm9taXNl44CC5bm25Y+R6LCD55So5YWx55So5ZCM5LiA5Liq6K+35rGC44CCICovCmV4cG9ydCBmdW5jdGlvbiBjaGVjaygpIHsKICBpZiAoaW5mbGlnaHQpIHJldHVybiBpbmZsaWdodAogIGluZmxpZ2h0ID0gKGFzeW5jICgpID0+IHsKICAgIGNvbnN0IGN0cmwgPSBuZXcgQWJvcnRDb250cm9sbGVyKCkKICAgIGNvbnN0IHRpbWVyID0gc2V0VGltZW91dCgoKSA9PiBjdHJsLmFib3J0KCksIFRJTUVPVVRfTVMpCiAgICBsZXQgdiA9ICcnCiAgICBsZXQgdmlhID0gJ3JhdycKICAgIHRyeSB7CiAgICAgIGNvbnN0IHJlcyA9IGF3YWl0IGZldGNoKFJBV19VUkwsIHsgaGVhZGVyczogeyAnVXNlci1BZ2VudCc6ICdkc2gtZ28tcHVyZ2UnIH0sIHNpZ25hbDogY3RybC5zaWduYWwgfSkKICAgICAgaWYgKCFyZXMub2spIHRocm93IG5ldyBFcnJvcihgSFRUUCAke3Jlcy5zdGF0dXN9YCkKICAgICAgY29uc3QganNvbiA9IGF3YWl0IHJlcy5qc29uKCkKICAgICAgdiA9IFN0cmluZyhqc29uPy52ZXJzaW9uIHx8ICcnKS50cmltKCkKICAgICAgaWYgKCF2KSB0aHJvdyBuZXcgRXJyb3IoJ3BhY2thZ2UuanNvbiDph4zmsqHmnIkgdmVyc2lvbicpCiAgICB9IGNhdGNoIHsKICAgICAgLy8gcmF3IOWcqOW+iOWkmue9kee7nOS4i+S4jemAmu+8iOWunua1i+WPquaciSBjb2RlbG9hZCDlj6/ovr7vvInjgILmo4DmtYvkuI3og73lm6DmraTlup/mjonigJTigJQKICAgICAgLy8g6K+75LiN5Yiw54mI5pys77yM6Z2i5p2/5bCx5LiN5Lya5Ye6546w44CM5pu05paw44CN5oyJ6ZKu77yM55So5oi36L+e54K555qE5py65Lya6YO95rKh5pyJ44CCCiAgICAgIHZpYSA9ICdjb2RlbG9hZCcKICAgICAgLy8g5LiN6IO95aSN55SoIGN0cmwuc2lnbmFs77yacmF3IOi2heaXtumCo+S4gOaUr+W3sue7j+aKiiBjdHJsIGFib3J0IOS6hu+8jAogICAgICAvLyDmi7/kuIDkuKrlt7IgYWJvcnQg55qEIHNpZ25hbCDljrvor7fmsYIgY29kZWxvYWQg5Lya56uL5Yi75aSx6LSl4oCU4oCUCiAgICAgIC8vIOaFoue9keS4i+WwseWPmOaIkOOAjHJhdyDotoXml7Yg4oaSIOWkh+eUqOS5n+eri+WIu+Wksei0peOAje+8jOato+aYr+OAjOajgOafpeabtOaWsOaYjuaYjue9kee7nOWlveeahOWNtOaKpei/nuS4jeS4iuOAjeOAggogICAgICAvLyDnu5nlroPoh6rlt7HnmoTotoXml7bvvIzkuKTmnaHot6/lkIToh6rni6znq4vjgIIKICAgICAgdHJ5IHsKICAgICAgICAvLyDlvZLmoaPotbDnmoTmmK8gY29kZWxvYWTvvIzopoHmiZPljIXlho3kvKDvvIzmr5QgcmF3IOaFouW+l+Wkmu+8mgogICAgICAgIC8vIOWunua1iyA2NjMgS0Ig55So5LqGIDEuOTUg56eS77yM6ICM6L+Z6YeM5Y6f5p2l5Y+q57uZIDgg56eS77yI5ZKMIHJhdyDlhbHnlKjkuIDkuKrluLjph4/vvInjgIIKICAgICAgICAvLyDlvLHnvZHkuIvlv4XnhLbotoXml7bvvIzkuo7mmK/jgIzmo4Dmn6Xmm7TmlrDjgI3kuIDnm7TmmL7npLrmsqHmnInmlrDniYjmnKzvvIzov5jkuI3luKbku7vkvZXplJnor6/jgIIKICAgICAgICB2ID0gYXdhaXQgdmVyc2lvbkZyb21UYXJiYWxsKEFib3J0U2lnbmFsLnRpbWVvdXQoVEFSQkFMTF9USU1FT1VUX01TKSkKICAgICAgfSBjYXRjaCB7CiAgICAgICAgdiA9ICcnCiAgICAgIH0KICAgIH0KICAgIHRyeSB7CiAgICAgIGlmICghdikgdGhyb3cgbmV3IEVycm9yKCfkuKTmnaHot6/pg73mi7/kuI3liLDniYjmnKwnKQogICAgICBjYWNoZSA9IHsgYXQ6IERhdGUubm93KCksIGxhdGVzdDogdiwgZXJyb3I6ICcnIH0KICAgICAgZGlhZyh7IHN0YWdlOiAnY2hlY2stb2snLCBsYXRlc3Q6IHYsIHZpYSwgbG9jYWw6IGxvY2FsVmVyc2lvbigpIH0pCiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICAvLyDov57kuI3kuIrlsLHkuI3mlLkgbGF0ZXN077yM5Y+q6K6w6ZSZ6K+v4oCU4oCU5LiK5qyh5p+l5Yiw55qE5LuN54S25pyJ5pWI77yM5Yir5Zug5Li65LiA5qyh6LaF5pe25oqK5o+Q56S65riF5o6J44CCCiAgICAgIC8vCiAgICAgIC8vIGF0IOS5n+S4jeiDveaMieOAjOaIkOWKn+OAjemCo+agt+W+gOWQjuaOqCA2IOWwj+aXtu+8mnN0YWxlKCkg5Y+q55yLIGF077yM5LiA5qyh572R57uc5oqW5Yqo5Lya6K6p6Z2i5p2/CiAgICAgIC8vIOaVtOaVtCA2IOWwj+aXtuS4jeWGjeafpeabtOaWsOOAgeS5n+S4jeaYvuekuuWOn+WboOOAguaUueaIkOWPquaOqCA1IOWIhumSn++8jOiuqeS4i+S4gOasoemdouadv+WIt+aWsOacieacuuS8mumHjeivleOAggogICAgICBjb25zdCBSRVRSWV9NUyA9IDUgKiA2MCAqIDEwMDAKICAgICAgY2FjaGUgPSB7CiAgICAgICAgLi4uY2FjaGUsCiAgICAgICAgYXQ6IERhdGUubm93KCkgLSAoQ0FDSEVfTVMgLSBSRVRSWV9NUyksCiAgICAgICAgZXJyb3I6IFN0cmluZyhlcnJvcj8ubWVzc2FnZSB8fCBlcnJvcikuc2xpY2UoMCwgNDApLAogICAgICB9CiAgICAgIGRpYWcoeyBzdGFnZTogJ2NoZWNrLWZhaWwnLCBlcnJvcjogY2FjaGUuZXJyb3IgfSkKICAgIH0gZmluYWxseSB7CiAgICAgIGNsZWFyVGltZW91dCh0aW1lcikKICAgICAgaW5mbGlnaHQgPSBudWxsCiAgICB9CiAgICByZXR1cm4gY2FjaGUKICB9KSgpCiAgcmV0dXJuIGluZmxpZ2h0Cn0KCi8qKiDnlYzpnaLopoHmmL7npLrnmoTkuIDlj6Xor53jgILnqbrlrZfnrKbkuLIgPSDkuI3mmL7npLrjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIHVwZGF0ZVRleHQoKSB7CiAgY29uc3QgbG9jYWwgPSBsb2NhbFZlcnNpb24oKQogIGlmICghbG9jYWwgfHwgIWNhY2hlLmxhdGVzdCkgcmV0dXJuICcnCiAgY29uc3QgbmV3ZXIgPSBjb21wYXJlVmVyc2lvbihjYWNoZS5sYXRlc3QsIGxvY2FsKSA+IDAKICAvLyDlj6rlnKjmnInmm7TmlrDml7borrDkuIDooYzvvIzpgb/lhY0gY29sbGVjdCgpIOavjyAzMCDnp5LliLfkuIDmnaHml6Xlv5cKICBpZiAobmV3ZXIpIGRpYWcoeyBzdGFnZTogJ3VwZGF0ZVRleHQnLCBsYXRlc3Q6IGNhY2hlLmxhdGVzdCwgbG9jYWwgfSkKICByZXR1cm4gbmV3ZXIgPyBg5pyJ5paw54mI5pysICR7Y2FjaGUubGF0ZXN0fe+8iOW9k+WJjSAke2xvY2Fsfe+8iWAgOiAnJwp9CgovKiog5pyJ5rKh5pyJ5pu05paw5Y+v6KOF44CCICovCmV4cG9ydCBmdW5jdGlvbiBoYXNVcGRhdGUoKSB7CiAgcmV0dXJuIEJvb2xlYW4odXBkYXRlVGV4dCgpKQp9
+// 仓库更新检测：查 GitHub Release，跟本地 package.json 的版本比。
+//
+// 三个约束：
+//   1. 不阻塞面板——collect() 是同步的，这里只读缓存，过期了才异步去查；
+//   2. 查不到就当没有——国内连不上 GitHub 是常态，报错只在日志里，界面上静默；
+//   3. 缓存 6 小时——GitHub 匿名 API 每小时 60 次，30 秒一次的推送不能每次都打。
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+import { appendDiag } from './home.js'
+
+const REPO = 'NANA7MI0/dsh-purge-go'
+const CACHE_MS = 6 * 3600 * 1000
+// 实测：国内到 GitHub 要 3 秒出头，4 秒会卡在边缘；8 秒留出余量。
+const TIMEOUT_MS = 8000
+// 归档那条路单独给时间：codeload 要现打包再传，实测 663 KB 花 1.95 秒，
+// 弱网下 8 秒必然不够。它只是兜底路径，多等一会儿不影响正常检查。
+const TARBALL_TIMEOUT_MS = 30_000
+// 读仓库里的 package.json 而不是 GitHub API：
+// 匿名 API 每小时只有 60 次，装的人一多必然 403；raw 不走那个配额，也更快。
+const RAW_URL = `https://raw.githubusercontent.com/${REPO}/main/package.json`
+// raw 不通时的备用：codeload 是 GitHub 的文件分发节点，跟主站不是同一条路。
+const TARBALL_URL = `https://codeload.github.com/${REPO}/tar.gz/refs/heads/main`
+
+let cache = { at: 0, latest: '', error: '' }
+let inflight = null
+
+/** 本机版本：从仓库的 package.json 读，软链路径先解析成真实路径。 */
+export function localVersion() {
+  try {
+    const here = path.dirname(fileURLToPath(import.meta.url))
+    const real = fs.realpathSync(here)
+    const pkg = path.join(path.dirname(real), 'package.json')
+    return String(JSON.parse(fs.readFileSync(pkg, 'utf8')).version || '')
+  } catch {
+    return ''
+  }
+}
+
+/** 仓库根：更新要在那里跑 git pull。拿不到就说明这不是 git 克隆装法。 */
+export function repoRoot() {
+  try {
+    const here = path.dirname(fileURLToPath(import.meta.url))
+    const root = path.dirname(fs.realpathSync(here))
+    return fs.existsSync(path.join(root, '.git')) ? root : ''
+  } catch {
+    return ''
+  }
+}
+
+/** 版本比较：只认 x.y.z 三段，a>b 返回正数。 */
+export function compareVersion(a, b) {
+  const pa = String(a).replace(/^v/, '').split('.').map((n) => parseInt(n, 10) || 0)
+  const pb = String(b).replace(/^v/, '').split('.').map((n) => parseInt(n, 10) || 0)
+  for (let i = 0; i < 3; i++) {
+    const d = (pa[i] || 0) - (pb[i] || 0)
+    if (d) return d
+  }
+  return 0
+}
+
+/** 写一行诊断——引擎的 stderr 指向 /dev/null，console 看不到。 */
+function diag(payload) {
+  try {
+    const home = String(process.env.DSH_HOME || '').trim() || path.join(os.homedir(), '.dsh')
+    appendDiag(home, payload, 'update-diag.log')
+  } catch {}
+}
+
+/** 把缓存作废，下次 check() 一定真去查。用户点「重读」时用。 */
+export function clearUpdateCache() {
+  cache = { at: 0, latest: cache.latest, error: '' }
+}
+
+/** 缓存是否新鲜。collect() 用它决定要不要在界面上显示东西。 */
+export function peek() {
+  return cache
+}
+
+/** 是否该去查了（缓存过期或从没查过）。 */
+export function stale() {
+  return Date.now() - cache.at > CACHE_MS
+}
+
+/** 从 codeload 的归档里只取根级 package.json 的 version——raw 不通时的备用路。 */
+async function versionFromTarball(signal) {
+  const res = await fetch(TARBALL_URL, { headers: { 'User-Agent': 'dsh-go-purge' }, signal })
+  if (!res.ok) throw new Error(`HTTP ${res.status}`)
+  const buf = Buffer.from(await res.arrayBuffer())
+  const { gunzipSync } = await import('node:zlib')
+  const raw = gunzipSync(buf)
+  // 老实按 tar 格式走：每项是 512 字节头 + 内容（补齐到 512 的整数倍）。
+  // 一开始图快、直接在解压结果里搜索 "package.json"，结果第一次命中是 README 正文里的
+  // 字样（实测 @55397 是 "…、cordis.patch.yml、\n   package.json…"），拿到的 size 全错。
+  let off = 0
+  while (off + 512 <= raw.length) {
+    const header = raw.subarray(off, off + 512)
+    if (header.every((b) => b === 0)) break
+    const name = header.subarray(0, 100).toString('utf8').replace(/\0.*$/, '')
+    const sizeField = header.subarray(124, 136).toString('utf8').replace(/\0.*$/, '').trim()
+    const size = parseInt(sizeField, 8)
+    if (!Number.isFinite(size) || size < 0) break
+    if (/^[^/]+\/package\.json$/.test(name)) {
+      const text = raw.subarray(off + 512, off + 512 + size).toString('utf8')
+      try {
+        const v = String(JSON.parse(text)?.version || '').trim()
+        if (v) return v
+      } catch {
+        /* 这一项坏了就继续找 */
+      }
+    }
+    off += 512 + Math.ceil(size / 512) * 512
+  }
+  throw new Error('归档里没找到根级 package.json')
+}
+
+/** 异步查一次，返回 Promise。并发调用共用同一个请求。 */
+export function check() {
+  if (inflight) return inflight
+  inflight = (async () => {
+    const ctrl = new AbortController()
+    const timer = setTimeout(() => ctrl.abort(), TIMEOUT_MS)
+    let v = ''
+    let via = 'raw'
+    try {
+      const res = await fetch(RAW_URL, { headers: { 'User-Agent': 'dsh-go-purge' }, signal: ctrl.signal })
+      if (!res.ok) throw new Error(`HTTP ${res.status}`)
+      const json = await res.json()
+      v = String(json?.version || '').trim()
+      if (!v) throw new Error('package.json 里没有 version')
+    } catch {
+      // raw 在很多网络下不通（实测只有 codeload 可达）。检测不能因此废掉——
+      // 读不到版本，面板就不会出现「更新」按钮，用户连点的机会都没有。
+      via = 'codeload'
+      // 不能复用 ctrl.signal：raw 超时那一支已经把 ctrl abort 了，
+      // 拿一个已 abort 的 signal 去请求 codeload 会立刻失败——
+      // 慢网下就变成「raw 超时 → 备用也立刻失败」，正是「检查更新明明网络好的却报连不上」。
+      // 给它自己的超时，两条路各自独立。
+      try {
+        // 归档走的是 codeload，要打包再传，比 raw 慢得多：
+        // 实测 663 KB 用了 1.95 秒，而这里原来只给 8 秒（和 raw 共用一个常量）。
+        // 弱网下必然超时，于是「检查更新」一直显示没有新版本，还不带任何错误。
+        v = await versionFromTarball(AbortSignal.timeout(TARBALL_TIMEOUT_MS))
+      } catch {
+        v = ''
+      }
+    }
+    try {
+      if (!v) throw new Error('两条路都拿不到版本')
+      cache = { at: Date.now(), latest: v, error: '' }
+      diag({ stage: 'check-ok', latest: v, via, local: localVersion() })
+    } catch (error) {
+      // 连不上就不改 latest，只记错误——上次查到的仍然有效，别因为一次超时把提示清掉。
+      //
+      // at 也不能按「成功」那样往后推 6 小时：stale() 只看 at，一次网络抖动会让面板
+      // 整整 6 小时不再查更新、也不显示原因。改成只推 5 分钟，让下一次面板刷新有机会重试。
+      const RETRY_MS = 5 * 60 * 1000
+      cache = {
+        ...cache,
+        at: Date.now() - (CACHE_MS - RETRY_MS),
+        error: String(error?.message || error).slice(0, 40),
+      }
+      diag({ stage: 'check-fail', error: cache.error })
+    } finally {
+      clearTimeout(timer)
+      inflight = null
+    }
+    return cache
+  })()
+  return inflight
+}
+
+/** 界面要显示的一句话。空字符串 = 不显示。 */
+export function updateText() {
+  const local = localVersion()
+  if (!local || !cache.latest) return ''
+  const newer = compareVersion(cache.latest, local) > 0
+  // 只在有更新时记一行，避免 collect() 每 30 秒刷一条日志
+  if (newer) diag({ stage: 'updateText', latest: cache.latest, local })
+  return newer ? `有新版本 ${cache.latest}（当前 ${local}）` : ''
+}
+
+/** 有没有更新可装。 */
+export function hasUpdate() {
+  return Boolean(updateText())
+}

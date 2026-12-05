@@ -1,1 +1,39 @@
-Ly8g6Kej5byAIHJlZ2lzdHJ5IOS4iueahCB0Z3rvvIhnemlwICsgdGFy77yJ77yM5YiX5Ye65YaF5a6577yM5L6/5LqO5q+U5a+56KGl5LiB5LiO6Ieq5Li+6YC76L6R44CCCmltcG9ydCBmcyBmcm9tICdub2RlOmZzJwppbXBvcnQgcGF0aCBmcm9tICdub2RlOnBhdGgnCmltcG9ydCB6bGliIGZyb20gJ25vZGU6emxpYicKCmNvbnN0IHNyYyA9IHByb2Nlc3MuYXJndlsyXQpjb25zdCBkZXN0ID0gcHJvY2Vzcy5hcmd2WzNdCmNvbnN0IGJ1ZiA9IHpsaWIuZ3VuemlwU3luYyhmcy5yZWFkRmlsZVN5bmMoc3JjKSkKCmNvbnN0IG91dCA9IFtdCmxldCBvZmZzZXQgPSAwCndoaWxlIChvZmZzZXQgKyA1MTIgPD0gYnVmLmxlbmd0aCkgewogIGNvbnN0IGhlYWRlciA9IGJ1Zi5zdWJhcnJheShvZmZzZXQsIG9mZnNldCArIDUxMikKICBpZiAoaGVhZGVyLmV2ZXJ5KGIgPT4gYiA9PT0gMCkpIGJyZWFrCiAgY29uc3QgbmFtZSA9IGhlYWRlci5zdWJhcnJheSgwLCAxMDApLnRvU3RyaW5nKCd1dGY4JykucmVwbGFjZSgvXDAuKiQvLCAnJykKICBjb25zdCBwcmVmaXggPSBoZWFkZXIuc3ViYXJyYXkoMzQ1LCA1MDApLnRvU3RyaW5nKCd1dGY4JykucmVwbGFjZSgvXDAuKiQvLCAnJykKICBjb25zdCBzaXplRmllbGQgPSBoZWFkZXIuc3ViYXJyYXkoMTI0LCAxMzYpLnRvU3RyaW5nKCd1dGY4JykucmVwbGFjZSgvXDAuKiQvLCAnJykudHJpbSgpCiAgY29uc3Qgc2l6ZSA9IHBhcnNlSW50KHNpemVGaWVsZCwgOCkgfHwgMAogIGNvbnN0IHR5cGUgPSBTdHJpbmcuZnJvbUNoYXJDb2RlKGhlYWRlclsxNTZdKQogIG9mZnNldCArPSA1MTIKICBjb25zdCBmdWxsID0gcHJlZml4ID8gYCR7cHJlZml4fS8ke25hbWV9YCA6IG5hbWUKICBjb25zdCBib2R5ID0gYnVmLnN1YmFycmF5KG9mZnNldCwgb2Zmc2V0ICsgc2l6ZSkKICBvZmZzZXQgKz0gTWF0aC5jZWlsKHNpemUgLyA1MTIpICogNTEyCiAgaWYgKHR5cGUgPT09ICcwJyB8fCB0eXBlID09PSAnXDAnKSB7CiAgICBjb25zdCB0YXJnZXQgPSBwYXRoLmpvaW4oZGVzdCwgZnVsbCkKICAgIGZzLm1rZGlyU3luYyhwYXRoLmRpcm5hbWUodGFyZ2V0KSwgeyByZWN1cnNpdmU6IHRydWUgfSkKICAgIGZzLndyaXRlRmlsZVN5bmModGFyZ2V0LCBib2R5KQogICAgb3V0LnB1c2goeyBmdWxsLCBzaXplIH0pCiAgfSBlbHNlIGlmICh0eXBlID09PSAnNScpIHsKICAgIG91dC5wdXNoKHsgZnVsbCwgc2l6ZSwgZGlyOiB0cnVlIH0pCiAgfQp9CgpvdXQuc29ydCgoYSwgYikgPT4gYS5mdWxsLmxvY2FsZUNvbXBhcmUoYi5mdWxsKSkKY29uc29sZS5sb2coYGVudHJpZXM6ICR7b3V0Lmxlbmd0aH0sIGZpbGVzOiAke291dC5maWx0ZXIobyA9PiAhby5kaXIpLmxlbmd0aH1gKQpmb3IgKGNvbnN0IGl0ZW0gb2Ygb3V0KSB7CiAgaWYgKGl0ZW0uZGlyKSBjb250aW51ZQogIGNvbnNvbGUubG9nKGAke1N0cmluZyhpdGVtLnNpemUpLnBhZFN0YXJ0KDkpfSAgJHtpdGVtLmZ1bGx9YCkKfQo=
+// 解开 registry 上的 tgz（gzip + tar），列出内容，便于比对补丁与自举逻辑。
+import fs from 'node:fs'
+import path from 'node:path'
+import zlib from 'node:zlib'
+
+const src = process.argv[2]
+const dest = process.argv[3]
+const buf = zlib.gunzipSync(fs.readFileSync(src))
+
+const out = []
+let offset = 0
+while (offset + 512 <= buf.length) {
+  const header = buf.subarray(offset, offset + 512)
+  if (header.every(b => b === 0)) break
+  const name = header.subarray(0, 100).toString('utf8').replace(/\0.*$/, '')
+  const prefix = header.subarray(345, 500).toString('utf8').replace(/\0.*$/, '')
+  const sizeField = header.subarray(124, 136).toString('utf8').replace(/\0.*$/, '').trim()
+  const size = parseInt(sizeField, 8) || 0
+  const type = String.fromCharCode(header[156])
+  offset += 512
+  const full = prefix ? `${prefix}/${name}` : name
+  const body = buf.subarray(offset, offset + size)
+  offset += Math.ceil(size / 512) * 512
+  if (type === '0' || type === '\0') {
+    const target = path.join(dest, full)
+    fs.mkdirSync(path.dirname(target), { recursive: true })
+    fs.writeFileSync(target, body)
+    out.push({ full, size })
+  } else if (type === '5') {
+    out.push({ full, size, dir: true })
+  }
+}
+
+out.sort((a, b) => a.full.localeCompare(b.full))
+console.log(`entries: ${out.length}, files: ${out.filter(o => !o.dir).length}`)
+for (const item of out) {
+  if (item.dir) continue
+  console.log(`${String(item.size).padStart(9)}  ${item.full}`)
+}

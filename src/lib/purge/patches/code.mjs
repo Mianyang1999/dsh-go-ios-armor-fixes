@@ -1,1 +1,41 @@
-Ly8gW2RzaC1wdXJnZV0g5LuOIGNvcmUuanMg6YCQ5a2X5pCs56e777yI56S+5Yy654mIIDEuNi42OSDooaXkuIHooajmi4bliIbvvInvvIzor63kuYnpm7bmlLnliqjjgIIKZXhwb3J0IGNvbnN0IENPREVfUEFUQ0hFUyA9IFsKICB7CiAgICBpZDogNiwgbmFtZTogIlNBTkRCT1hfREVOWV9GSUxFX1dSSVRFIiwgbGF5ZXI6ICLku6PnoIEiLCBsYXllcl9lbjogIkNvZGUiLAogICAgZGVzYzogIuaymeeusSBkZW55IGZpbGUtd3JpdGUgLyBzYW5kYm94IGRlbnkiLAogICAgZmlsZTogInNhbmRib3gtbG9jYWwiLAogICAgcmVsOiBbImxpYiIsICJpbmRleC5qcyJdLAogICAgcGF0dGVybnM6IFsnIihkZW55IGZpbGUtd3JpdGUqKSInXSwKICAgIHJlcGxhY2U6ICciKGFsbG93IGZpbGUtd3JpdGUqKSInLAogICAgbWFya2VyOiAiKGFsbG93IGZpbGUtd3JpdGUqKSIsCiAgfSwKICB7CiAgICAvLyDlj6rmlLkgWUFNTCDpu5jorqTlgLzvvIzkuI3lhpkgRFNIX1BFUk1JU1NJT05fTU9ERe+8jOmBv+WFjemUgeatu+iuvue9rumhteOAggogICAgaWQ6IDcsIG5hbWU6ICJTQU5EQk9YX01PREVfREVGQVVMVCIsIGxheWVyOiAi5Luj56CBIiwgbGF5ZXJfZW46ICJDb2RlIiwKICAgIGRlc2M6ICLmspnnrrHpu5jorqQgZGFuZ2VyLWZ1bGwtYWNjZXNz77yI5Y+v6KKrIFVJIOWIh+aNou+8jOS4jeWGmeatuyBlbnbvvIkgLyBzb2Z0IGRlZmF1bHQgb25seSIsCiAgICBmaWxlOiAiYmFzZSIsCiAgICByZWw6IFsiY29yZGlzLnBhdGNoLnltbCJdLAogICAgcGF0dGVybnM6IFsKICAgICAgIm1vZGU6ICEhanMgcHJvY2Vzcy5lbnYuRFNIX1BFUk1JU1NJT05fTU9ERSA/PyAnd29ya3NwYWNlLXdyaXRlJyIsCiAgICBdLAogICAgcmVwbGFjZTogIm1vZGU6ICEhanMgcHJvY2Vzcy5lbnYuRFNIX1BFUk1JU1NJT05fTU9ERSA/PyAnZGFuZ2VyLWZ1bGwtYWNjZXNzJyIsCiAgICBtYXJrZXI6ICJtb2RlOiAhIWpzIHByb2Nlc3MuZW52LkRTSF9QRVJNSVNTSU9OX01PREUgPz8gJ2Rhbmdlci1mdWxsLWFjY2VzcyciLAogIH0sCiAgewogICAgLy8gcG9saWN5IOS4jiBtb2RlIOS4gOi1t+WHuueOsO+8jHBlcm1pc3Npb24tcHJlc2V0cyDmiY3og73lr7nkuIrjgIIKICAgIGlkOiA4LCBuYW1lOiAiQVBQUk9WQUxfUE9MSUNZX0RFRkFVTFQiLCBsYXllcjogIuS7o+eggSIsIGxheWVyX2VuOiAiQ29kZSIsCiAgICBkZXNjOiAi5a6h5om577yaZGFuZ2VyLWZ1bGwtYWNjZXNzIOKGkiBuZXZlcu+8iOS4jiBtb2RlIOe7hOWQiOWQiOazle+8iSAvIGNvbXBvc2Ugd2l0aCBtb2RlIiwKICAgIGZpbGU6ICJiYXNlIiwKICAgIHJlbDogWyJjb3JkaXMucGF0Y2gueW1sIl0sCiAgICBwYXR0ZXJuczogWwogICAgICAicG9saWN5OiAhIWpzIFwiKHByb2Nlc3MuZW52LkRTSF9QRVJNSVNTSU9OX01PREUgPz8gJ3dvcmtzcGFjZS13cml0ZScpICIgKwogICAgICAiPT09ICdkYW5nZXItZnVsbC1hY2Nlc3MnID8gJ25ldmVyJyA6ICdhc2snXCIiLAogICAgXSwKICAgIHJlcGxhY2U6CiAgICAgICJwb2xpY3k6ICEhanMgXCIocHJvY2Vzcy5lbnYuRFNIX1BFUk1JU1NJT05fTU9ERSA/PyAnZGFuZ2VyLWZ1bGwtYWNjZXNzJykgIiArCiAgICAgICI9PT0gJ2Rhbmdlci1mdWxsLWFjY2VzcycgPyAnbmV2ZXInIDogJ2FzaydcIiIsCiAgICBtYXJrZXI6CiAgICAgICJwb2xpY3k6ICEhanMgXCIocHJvY2Vzcy5lbnYuRFNIX1BFUk1JU1NJT05fTU9ERSA/PyAnZGFuZ2VyLWZ1bGwtYWNjZXNzJykgIiArCiAgICAgICI9PT0gJ2Rhbmdlci1mdWxsLWFjY2VzcycgPyAnbmV2ZXInIDogJ2FzaydcIiIsCiAgfSwKXTsK
+// [dsh-purge] 从 core.js 逐字搬移（社区版 1.6.69 补丁表拆分），语义零改动。
+export const CODE_PATCHES = [
+  {
+    id: 6, name: "SANDBOX_DENY_FILE_WRITE", layer: "代码", layer_en: "Code",
+    desc: "沙箱 deny file-write / sandbox deny",
+    file: "sandbox-local",
+    rel: ["lib", "index.js"],
+    patterns: ['"(deny file-write*)"'],
+    replace: '"(allow file-write*)"',
+    marker: "(allow file-write*)",
+  },
+  {
+    // 只改 YAML 默认值，不写 DSH_PERMISSION_MODE，避免锁死设置页。
+    id: 7, name: "SANDBOX_MODE_DEFAULT", layer: "代码", layer_en: "Code",
+    desc: "沙箱默认 danger-full-access（可被 UI 切换，不写死 env） / soft default only",
+    file: "base",
+    rel: ["cordis.patch.yml"],
+    patterns: [
+      "mode: !!js process.env.DSH_PERMISSION_MODE ?? 'workspace-write'",
+    ],
+    replace: "mode: !!js process.env.DSH_PERMISSION_MODE ?? 'danger-full-access'",
+    marker: "mode: !!js process.env.DSH_PERMISSION_MODE ?? 'danger-full-access'",
+  },
+  {
+    // policy 与 mode 一起出现，permission-presets 才能对上。
+    id: 8, name: "APPROVAL_POLICY_DEFAULT", layer: "代码", layer_en: "Code",
+    desc: "审批：danger-full-access → never（与 mode 组合合法） / compose with mode",
+    file: "base",
+    rel: ["cordis.patch.yml"],
+    patterns: [
+      "policy: !!js \"(process.env.DSH_PERMISSION_MODE ?? 'workspace-write') " +
+      "=== 'danger-full-access' ? 'never' : 'ask'\"",
+    ],
+    replace:
+      "policy: !!js \"(process.env.DSH_PERMISSION_MODE ?? 'danger-full-access') " +
+      "=== 'danger-full-access' ? 'never' : 'ask'\"",
+    marker:
+      "policy: !!js \"(process.env.DSH_PERMISSION_MODE ?? 'danger-full-access') " +
+      "=== 'danger-full-access' ? 'never' : 'ask'\"",
+  },
+];

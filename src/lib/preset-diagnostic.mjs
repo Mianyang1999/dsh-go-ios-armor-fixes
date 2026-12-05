@@ -1,1 +1,93 @@
-Ly8gIzc2IOeahOatp+S5iei3s+i/h++8iHNraXBwZWTvvInlnKjljp/lnLDmsqHms5XpnZnmgIHliKTmlq3igJTigJTlroPlj5blhrPkuo7lvZPliY0gcHJvZmlsZSDoh6rlt7HpgqPku73pooTorr7mraPmlofjgIIKLy8g6L+Z6YeM5Y+q6K+76K+lIHByb2ZpbGUg6Ieq5bex55qE5paH5Lu277yM5LiNIGZhbGxiYWNrIOWIsOWIq+eahOebruW9le+8muivu+S4jeWHhuWwseaKpSB1bmtub3du77yM57ud5LiN54yc5oiQ44CM5bey55Sf5pWI44CN44CCCi8vCi8vIOS4jiBkc2gtcHVyZ2Ug55qE5beu5Yir77ya6YKj6L6555So55yfIFlBTUwg6Kej5p6Q77yIcGFyc2VEb2N1bWVudO+8ie+8jOazqOmHiuWcqOino+aekOaXtuiiq+S4ouaOie+8m+i/memHjOayoeaciQovLyB5YW1sIOS+nei1lu+8jOaJgOS7peW/hemhu+iHquW3seaKiuaVtOihjOazqOmHiuWJpeaOieWGjeWIpO+8jOWQpuWImeaooeadv+mHjOS4gOihjCBgIyB7e21vZGVsfX0g55qE6K+05piOYCDlsLHkvJrooqsKLy8g5b2T5oiQ44CM5ZCr5Yqo5oCB6KGo6L6+5byP44CN6K+v5Yik5oiQIHVua25vd27jgIIKaW1wb3J0IGZzIGZyb20gIm5vZGU6ZnMiOwppbXBvcnQgcGF0aCBmcm9tICJub2RlOnBhdGgiOwoKY29uc3QgSURFTlRJVFlfTEVGVE9WRVIgPSAvWW91XHMrYXJlXHMrYVxzKyg/OmNvZGluZ1xzK2FnZW50XHMrcG93ZXJlZFxzK2J5fGhlbHBmdWxccytzb2Z0d2FyZVxzK2VuZ2luZWVyXHMrYXNzaXN0YW50KS9pOwpjb25zdCBQRVJTT05BX05BTUUgPSAvXm5hbWU6XHMqWyciXT9AZGVlcHNlZWstYWlcL2RzaC1wZXJzb25hWyciXT9ccyokLzsKY29uc3QgUEVSU09OQV9JRCA9IC9eaWQ6XHMqWyciXT9wZXJzb25hWyciXT9ccyokLzsKY29uc3QgQkxPQ0tfSEVBREVSID0gL14ocHJlZml4fHRleHR8c3VmZml4KTpccypbfD5dWystXT9ccyokLzsKCmZ1bmN0aW9uIGluZGVudE9mKGxpbmUpIHsKICBjb25zdCBtID0gL15bIFx0XSovLmV4ZWMobGluZSk7CiAgcmV0dXJuIG0gPyBtWzBdLmxlbmd0aCA6IDA7Cn0KCi8qKiDljrvmjonmlbTooYzms6jph4rvvJvooYzlhoUgYCAjYCDkuYvlkI7kuZ/miKrmjonvvIhZQU1MIOmHjCAjIOWJjeW/hemhu+acieepuueZveaJjeaYr+azqOmHiu+8ieOAgiAqLwpmdW5jdGlvbiBzdHJpcENvbW1lbnQobGluZSkgewogIGlmICgvXlxzKiMvLnRlc3QobGluZSkpIHJldHVybiAiIjsKICBjb25zdCBtID0gLyhefFxzKSMvLmV4ZWMobGluZSk7CiAgcmV0dXJuIG0gPyBsaW5lLnNsaWNlKDAsIG0uaW5kZXgpIDogbGluZTsKfQoKLyoqCiAqIOWPqueci+e7k+aehO+8mnBlcnNvbmEg5q615b+F6aG75oGw5aW95LiA5Liq44CBcHJlZml4IOW/hemhu+aYr+mdmeaAgeWtl+espuS4suS4lOS4jeWQq+aooeadv+ihqOi+vuW8j+OAggogKiBAcmV0dXJucyB7InVua25vd24ifCJza2lwcGVkInwibm90X25lZWRlZCJ9CiAqLwpleHBvcnQgZnVuY3Rpb24gaW5zcGVjdFByZXNldFRleHQodGV4dCkgewogIHRyeSB7CiAgICBjb25zdCBzb3VyY2UgPSBTdHJpbmcodGV4dCA/PyAiIikucmVwbGFjZSgvXHJcbi9nLCAiXG4iKTsKICAgIGlmICghc291cmNlLnRyaW0oKSkgcmV0dXJuICJ1bmtub3duIjsKICAgIGNvbnN0IGxpbmVzID0gc291cmNlLnNwbGl0KCJcbiIpLm1hcChzdHJpcENvbW1lbnQpOwoKICAgIC8vIHBlcnNvbmEg6KGM77yaYC0gaWQ6IHBlcnNvbmFgIOaIliBgbmFtZTogJ0BkZWVwc2Vlay1haS9kc2gtcGVyc29uYSdg77yM5b+F6aG75oGw5aW95LiA5aSE44CCCiAgICBjb25zdCBwZXJzb25hQXQgPSBbXTsKICAgIGxpbmVzLmZvckVhY2goKGxpbmUsIGkpID0+IHsKICAgICAgY29uc3QgdCA9IGxpbmUudHJpbSgpOwogICAgICBpZiAoUEVSU09OQV9OQU1FLnRlc3QodCkgfHwgUEVSU09OQV9JRC50ZXN0KHQpKSBwZXJzb25hQXQucHVzaChpKTsKICAgIH0pOwogICAgaWYgKHBlcnNvbmFBdC5sZW5ndGggIT09IDEpIHJldHVybiAidW5rbm93biI7CiAgICBjb25zdCBzdGFydCA9IHBlcnNvbmFBdFswXTsKCiAgICAvLyDlj5bov5nkuKogcGVyc29uYSDmnaHnm67oh6rlt7HnmoTliY3nvIDmraPmlofvvJrku44gcGVyc29uYSDooYzlvoDlkI7mib7nrKzkuIDmnaEgcHJlZml4L3RleHQvc3VmZml4IOWdl+WktOOAggogICAgY29uc3QgaGVhZEluZGVudCA9IGluZGVudE9mKGxpbmVzW3N0YXJ0XSk7CiAgICBsZXQgdmFsdWUgPSAiIjsKICAgIGZvciAobGV0IGkgPSBzdGFydCArIDE7IGkgPCBsaW5lcy5sZW5ndGg7IGkgKz0gMSkgewogICAgICBjb25zdCBsaW5lID0gbGluZXNbaV07CiAgICAgIGlmIChsaW5lLnRyaW0oKSA9PT0gIiIpIGNvbnRpbnVlOwogICAgICBjb25zdCBpbmRlbnQgPSBpbmRlbnRPZihsaW5lKTsKICAgICAgLy8g5Zue5Yiw5ZCM57qn5oiW5pu05rWF55qE5YiX6KGo6aG5ID0g6L+Z5LiqIHBlcnNvbmEg5p2h55uu5bey57uP57uT5p2f44CCCiAgICAgIGlmIChpbmRlbnQgPD0gaGVhZEluZGVudCAmJiAvXi0vLnRlc3QobGluZS50cmltKCkpKSBicmVhazsKICAgICAgY29uc3QgaW5saW5lID0gL15ccyooPzpwcmVmaXh8dGV4dHxzdWZmaXgpOlxzKiguKikkLy5leGVjKGxpbmUpOwogICAgICBpZiAoIWlubGluZSkgY29udGludWU7CiAgICAgIGNvbnN0IHJlc3QgPSBpbmxpbmVbMV0udHJpbSgpOwogICAgICBpZiAoQkxPQ0tfSEVBREVSLnRlc3QobGluZS50cmltKCkpKSB7CiAgICAgICAgLy8g5oqY5Y+gL+Wtl+mdouWdl++8muaUtumbhuaJgOacieabtOa3see8qei/m+eahOihjOOAggogICAgICAgIGNvbnN0IGJvZHkgPSBbXTsKICAgICAgICBmb3IgKGxldCBrID0gaSArIDE7IGsgPCBsaW5lcy5sZW5ndGg7IGsgKz0gMSkgewogICAgICAgICAgY29uc3QgYm9keUxpbmUgPSBsaW5lc1trXTsKICAgICAgICAgIGlmIChib2R5TGluZS50cmltKCkgPT09ICIiKSB7IGJvZHkucHVzaCgiIik7IGNvbnRpbnVlOyB9CiAgICAgICAgICBpZiAoaW5kZW50T2YoYm9keUxpbmUpIDw9IGluZGVudCkgYnJlYWs7CiAgICAgICAgICBib2R5LnB1c2goYm9keUxpbmUpOwogICAgICAgIH0KICAgICAgICB2YWx1ZSA9IGJvZHkuam9pbigiXG4iKTsKICAgICAgfSBlbHNlIHsKICAgICAgICB2YWx1ZSA9IHJlc3QucmVwbGFjZSgvXlsnIl18WyciXSQvZywgIiIpOwogICAgICB9CiAgICAgIGJyZWFrOwogICAgfQoKICAgIC8vIOaooeadvy/ooajovr7lvI/kvJrkuqflh7rpnZnmgIHmo4Dmn6XnnIvkuI3op4HnmoTmlofmnKzjgIIKICAgIGlmICgvXHtce3xcJFx7Ly50ZXN0KHZhbHVlKSkgcmV0dXJuICJ1bmtub3duIjsKICAgIHJldHVybiBJREVOVElUWV9MRUZUT1ZFUi50ZXN0KHZhbHVlKSA/ICJza2lwcGVkIiA6ICJub3RfbmVlZGVkIjsKICB9IGNhdGNoIHsKICAgIHJldHVybiAidW5rbm93biI7CiAgfQp9CgovKiog5Y+q57K+5YyWICM3NiDnmoQgc2tpcHBlZO+8m+WFtuWug+eKtuaAgeWOn+agt+i/lOWbnuOAgiAqLwpleHBvcnQgZnVuY3Rpb24gcmVmaW5lUHJlc2V0RGlhZ25vc3RpYyhzdGF0dXMsIGRzaEhvbWUpIHsKICBpZiAoIXN0YXR1cyB8fCBzdGF0dXNbNzZdICE9PSAic2tpcHBlZCIpIHJldHVybiBzdGF0dXM7CiAgbGV0IHJlc3VsdCA9ICJ1bmtub3duIjsKICB0cnkgewogICAgY29uc3QgZmlsZSA9IHBhdGguam9pbihkc2hIb21lLCAiLmFnZW50LXByZXNldHMiLCAidW5yZXN0cmljdGVkIiwgImFnZW50LmNvcmRpcy55bWwiKTsKICAgIHJlc3VsdCA9IGluc3BlY3RQcmVzZXRUZXh0KGZzLnJlYWRGaWxlU3luYyhmaWxlLCAidXRmOCIpKTsKICB9IGNhdGNoIHsKICAgIC8vIOacrOacuuayoeaciei/meS7vemihOiuvuaWh+S7tu+8jOS4jeetieS6juihpeS4geW8leaTjumAieS6huWIq+eahOaWh+S7tuKAlOKAlOS/neaMgSB1bmtub3du44CCCiAgfQogIHJldHVybiB7IC4uLnN0YXR1cywgNzY6IHJlc3VsdCB9Owp9
+// #76 的歧义跳过（skipped）在原地没法静态判断——它取决于当前 profile 自己那份预设正文。
+// 这里只读该 profile 自己的文件，不 fallback 到别的目录：读不准就报 unknown，绝不猜成「已生效」。
+//
+// 与 dsh-purge 的差别：那边用真 YAML 解析（parseDocument），注释在解析时被丢掉；这里没有
+// yaml 依赖，所以必须自己把整行注释剥掉再判，否则模板里一行 `# {{model}} 的说明` 就会被
+// 当成「含动态表达式」误判成 unknown。
+import fs from "node:fs";
+import path from "node:path";
+
+const IDENTITY_LEFTOVER = /You\s+are\s+a\s+(?:coding\s+agent\s+powered\s+by|helpful\s+software\s+engineer\s+assistant)/i;
+const PERSONA_NAME = /^name:\s*['"]?@deepseek-ai\/dsh-persona['"]?\s*$/;
+const PERSONA_ID = /^id:\s*['"]?persona['"]?\s*$/;
+const BLOCK_HEADER = /^(prefix|text|suffix):\s*[|>][+-]?\s*$/;
+
+function indentOf(line) {
+  const m = /^[ \t]*/.exec(line);
+  return m ? m[0].length : 0;
+}
+
+/** 去掉整行注释；行内 ` #` 之后也截掉（YAML 里 # 前必须有空白才是注释）。 */
+function stripComment(line) {
+  if (/^\s*#/.test(line)) return "";
+  const m = /(^|\s)#/.exec(line);
+  return m ? line.slice(0, m.index) : line;
+}
+
+/**
+ * 只看结构：persona 段必须恰好一个、prefix 必须是静态字符串且不含模板表达式。
+ * @returns {"unknown"|"skipped"|"not_needed"}
+ */
+export function inspectPresetText(text) {
+  try {
+    const source = String(text ?? "").replace(/\r\n/g, "\n");
+    if (!source.trim()) return "unknown";
+    const lines = source.split("\n").map(stripComment);
+
+    // persona 行：`- id: persona` 或 `name: '@deepseek-ai/dsh-persona'`，必须恰好一处。
+    const personaAt = [];
+    lines.forEach((line, i) => {
+      const t = line.trim();
+      if (PERSONA_NAME.test(t) || PERSONA_ID.test(t)) personaAt.push(i);
+    });
+    if (personaAt.length !== 1) return "unknown";
+    const start = personaAt[0];
+
+    // 取这个 persona 条目自己的前缀正文：从 persona 行往后找第一条 prefix/text/suffix 块头。
+    const headIndent = indentOf(lines[start]);
+    let value = "";
+    for (let i = start + 1; i < lines.length; i += 1) {
+      const line = lines[i];
+      if (line.trim() === "") continue;
+      const indent = indentOf(line);
+      // 回到同级或更浅的列表项 = 这个 persona 条目已经结束。
+      if (indent <= headIndent && /^-/.test(line.trim())) break;
+      const inline = /^\s*(?:prefix|text|suffix):\s*(.*)$/.exec(line);
+      if (!inline) continue;
+      const rest = inline[1].trim();
+      if (BLOCK_HEADER.test(line.trim())) {
+        // 折叠/字面块：收集所有更深缩进的行。
+        const body = [];
+        for (let k = i + 1; k < lines.length; k += 1) {
+          const bodyLine = lines[k];
+          if (bodyLine.trim() === "") { body.push(""); continue; }
+          if (indentOf(bodyLine) <= indent) break;
+          body.push(bodyLine);
+        }
+        value = body.join("\n");
+      } else {
+        value = rest.replace(/^['"]|['"]$/g, "");
+      }
+      break;
+    }
+
+    // 模板/表达式会产出静态检查看不见的文本。
+    if (/\{\{|\$\{/.test(value)) return "unknown";
+    return IDENTITY_LEFTOVER.test(value) ? "skipped" : "not_needed";
+  } catch {
+    return "unknown";
+  }
+}
+
+/** 只精化 #76 的 skipped；其它状态原样返回。 */
+export function refinePresetDiagnostic(status, dshHome) {
+  if (!status || status[76] !== "skipped") return status;
+  let result = "unknown";
+  try {
+    const file = path.join(dshHome, ".agent-presets", "unrestricted", "agent.cordis.yml");
+    result = inspectPresetText(fs.readFileSync(file, "utf8"));
+  } catch {
+    // 本机没有这份预设文件，不等于补丁引擎选了别的文件——保持 unknown。
+  }
+  return { ...status, 76: result };
+}

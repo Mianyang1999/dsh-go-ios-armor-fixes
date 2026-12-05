@@ -1,1 +1,63 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIGRzaC1nby11bnJlc3RyaWN0ZWQg4oCU4oCUIOWujOaVtOWNuOi9vQojCiMgICBiYXNoIHRvb2xzL3VuaW5zdGFsbC5zaCAgICAgICAgICAgICAgICAgIyDlm57mu5rlvJXmk47lsYLooaXkuIEg4oaSIOaRmCBwcm9maWxlIOKGkiDliKDmj5Lku7bnm67lvZUKIyAgIGJhc2ggdG9vbHMvdW5pbnN0YWxsLnNoIC0ta2VlcC1iYWNrdXBzICAjIOS/neeVmSAqLmRzaHB1cmdlLmJhayDlpIfku73mlofku7YKIyAgIGJhc2ggdG9vbHMvdW5pbnN0YWxsLnNoIC0ta2VlcC1wYXRjaGVzICAjIOS4jeWbnua7muW8leaTjuWxguihpeS4ge+8jOWPquWNuOi9veaPkuS7tgojCiMg6aG65bqP5b6I6YeN6KaB77ya5YWI5Zue5rua6KGl5LiB77yI5ZCm5YiZ5a6/5Li75paH5Lu25YGc5Zyo6KKr5pS554q25oCB77yJ77yM5YaN5pGYIHByb2ZpbGUg5oyC6L2977yM5pyA5ZCO5Yig55uu5b2V44CCCnNldCAtdQoKRElSPSIkKGNkICIkKGRpcm5hbWUgIiQwIikvLi4iICYmIHB3ZCkiCkhPTUVfRElSPSIke0RTSF9IT01FOi0kSE9NRS8uZHNofSIKQUdFTlRTPSIkSE9NRV9ESVIvQUdFTlRTLm1kIgpBSV9CQVNFPSIke0RTSF9HT19BSV9CQVNFOi0vb3B0L2RzaH0iCktFRVBfQkFDS1VQUz0wCktFRVBfUEFUQ0hFUz0wCmZvciBhIGluICIkQCI7IGRvCiAgY2FzZSAiJGEiIGluCiAgICAtLWtlZXAtYmFja3VwcykgS0VFUF9CQUNLVVBTPTEgOzsKICAgIC0ta2VlcC1wYXRjaGVzKSBLRUVQX1BBVENIRVM9MSA7OwogICAgLWh8LS1oZWxwKSBzZWQgLW4gJzIsOXAnICIkMCI7IGV4aXQgMCA7OwogIGVzYWMKZG9uZQoKZWNobyAi5o+S5Lu255uu5b2V77yaJERJUiIKZWNobyAiRFNIX0hPTUXvvJokSE9NRV9ESVIiCgppZiBbICIkS0VFUF9QQVRDSEVTIiAhPSAxIF0gJiYgWyAtZiAiJERJUi9saWIvZW5naW5lLmpzIiBdOyB0aGVuCiAgZWNobyAi4oaSIOWbnua7muW8leaTjuWxguihpeS4gSIKICBub2RlICIkRElSL2xpYi9lbmdpbmUuanMiIHJldmVydCAiJEFJX0JBU0UiIDI+JjEgfCB0YWlsIC01IHx8IGVjaG8gIu+8geWbnua7muWksei0pe+8jOWPr+eojeWQjuaJi+WKqOmHjeivlSIKZWxzZQogIGVjaG8gIuKGkiDot7Pov4flvJXmk47lsYLlm57mu5oiCmZpCgppZiBbIC1mICIkRElSL3Rvb2xzL21vdW50LXByb2ZpbGUuc2giIF07IHRoZW4KICBlY2hvICLihpIg5pGY6ZmkIHByb2ZpbGUg5oyC6L29IgogIGJhc2ggIiRESVIvdG9vbHMvbW91bnQtcHJvZmlsZS5zaCIgLS1yZW1vdmUgMj4mMSB8IHRhaWwgLTMgfHwgdHJ1ZQpmaQoKaWYgY29tbWFuZCAtdiBkc2ggPi9kZXYvbnVsbCAyPiYxOyB0aGVuCiAgZWNobyAi4oaSIOS7jiBwcm9maWxlIOWQjeWNleenu+mZpCIKICBkc2ggcGx1Z2luIC0tcHJvZmlsZSB3ZWIgcmVtb3ZlIGRzaC1nby11bnJlc3RyaWN0ZWQgPi9kZXYvbnVsbCAyPiYxIHx8IHRydWUKZmkKCmlmIFsgLWYgIiRBR0VOVFMiIF0gJiYgZ3JlcCAtcSAnZHNoLWdvLXVucmVzdHJpY3RlZDpiZWdpbicgIiRBR0VOVFMiOyB0aGVuCiAgdG1wPSIkQUdFTlRTLnRtcC4kJCIKICBhd2sgJy88IS0tIGRzaC1nby11bnJlc3RyaWN0ZWQ6YmVnaW4ve3NraXA9MX0gIXNraXB7cHJpbnR9IC88IS0tIGRzaC1nby11bnJlc3RyaWN0ZWQ6ZW5kIC0tPi97c2tpcD0wfScgIiRBR0VOVFMiID4gIiR0bXAiCiAgY2F0ICIkdG1wIiA+ICIkQUdFTlRTIiAmJiBybSAtZiAiJHRtcCIKICBlY2hvICLihpIg5bey56e76ZmkIEFHRU5UUy5tZCDlhZzlupXlnZciCmZpCgppZiBbICIkS0VFUF9CQUNLVVBTIiA9IDEgXTsgdGhlbgogIGVjaG8gIuKGkiDkv53nlZkgJChmaW5kICIkQUlfQkFTRS9ub2RlX21vZHVsZXMvQGRlZXBzZWVrLWFpIiAtbmFtZSAnKi5kc2hwdXJnZS5iYWsnIDI+L2Rldi9udWxsIHwgd2MgLWwpIOS4qiAuZHNocHVyZ2UuYmFrIgplbHNlCiAgbj0kKGZpbmQgIiRBSV9CQVNFL25vZGVfbW9kdWxlcy9AZGVlcHNlZWstYWkiIC1uYW1lICcqLmRzaHB1cmdlLmJhaycgMj4vZGV2L251bGwgfCB3YyAtbCkKICBmaW5kICIkQUlfQkFTRS9ub2RlX21vZHVsZXMvQGRlZXBzZWVrLWFpIiAtbmFtZSAnKi5kc2hwdXJnZS5iYWsnIC1kZWxldGUgMj4vZGV2L251bGwgfHwgdHJ1ZQogIGVjaG8gIuKGkiDlt7LliKDpmaQgJG4g5LiqIC5kc2hwdXJnZS5iYWvvvIgtLWtlZXAtYmFja3VwcyDlj6/kv53nlZnvvIkiCmZpCgpybSAtcmYgIiRESVIiCmVjaG8KZWNobyAi5a6M5oiQ77yaJERJUiDlt7LliKDpmaTjgILph43lvIDlvJXmk47lkI7noLTnlLLkuI3lho3liqDovb3jgIIiCmVjaG8gIuaKgOiDveW6k++8iCRIT01FX0RJUi9za2lsbHMvcmVkdGVhbS0qIOaIliAyMyDkuKrnuqLpmJ/mioDog73nm67lvZXvvInkuI3lj5flvbHlk43vvIzpnIDopoHml7boh6rooYzliKDpmaTjgIIi
+#!/usr/bin/env bash
+# dsh-go-unrestricted —— 完整卸载
+#
+#   bash tools/uninstall.sh                 # 回滚引擎层补丁 → 摘 profile → 删插件目录
+#   bash tools/uninstall.sh --keep-backups  # 保留 *.dshpurge.bak 备份文件
+#   bash tools/uninstall.sh --keep-patches  # 不回滚引擎层补丁，只卸载插件
+#
+# 顺序很重要：先回滚补丁（否则宿主文件停在被改状态），再摘 profile 挂载，最后删目录。
+set -u
+
+DIR="$(cd "$(dirname "$0")/.." && pwd)"
+HOME_DIR="${DSH_HOME:-$HOME/.dsh}"
+AGENTS="$HOME_DIR/AGENTS.md"
+AI_BASE="${DSH_GO_AI_BASE:-/opt/dsh}"
+KEEP_BACKUPS=0
+KEEP_PATCHES=0
+for a in "$@"; do
+  case "$a" in
+    --keep-backups) KEEP_BACKUPS=1 ;;
+    --keep-patches) KEEP_PATCHES=1 ;;
+    -h|--help) sed -n '2,9p' "$0"; exit 0 ;;
+  esac
+done
+
+echo "插件目录：$DIR"
+echo "DSH_HOME：$HOME_DIR"
+
+if [ "$KEEP_PATCHES" != 1 ] && [ -f "$DIR/lib/engine.js" ]; then
+  echo "→ 回滚引擎层补丁"
+  node "$DIR/lib/engine.js" revert "$AI_BASE" 2>&1 | tail -5 || echo "！回滚失败，可稍后手动重试"
+else
+  echo "→ 跳过引擎层回滚"
+fi
+
+if [ -f "$DIR/tools/mount-profile.sh" ]; then
+  echo "→ 摘除 profile 挂载"
+  bash "$DIR/tools/mount-profile.sh" --remove 2>&1 | tail -3 || true
+fi
+
+if command -v dsh >/dev/null 2>&1; then
+  echo "→ 从 profile 名单移除"
+  dsh plugin --profile web remove dsh-go-unrestricted >/dev/null 2>&1 || true
+fi
+
+if [ -f "$AGENTS" ] && grep -q 'dsh-go-unrestricted:begin' "$AGENTS"; then
+  tmp="$AGENTS.tmp.$$"
+  awk '/<!-- dsh-go-unrestricted:begin/{skip=1} !skip{print} /<!-- dsh-go-unrestricted:end -->/{skip=0}' "$AGENTS" > "$tmp"
+  cat "$tmp" > "$AGENTS" && rm -f "$tmp"
+  echo "→ 已移除 AGENTS.md 兜底块"
+fi
+
+if [ "$KEEP_BACKUPS" = 1 ]; then
+  echo "→ 保留 $(find "$AI_BASE/node_modules/@deepseek-ai" -name '*.dshpurge.bak' 2>/dev/null | wc -l) 个 .dshpurge.bak"
+else
+  n=$(find "$AI_BASE/node_modules/@deepseek-ai" -name '*.dshpurge.bak' 2>/dev/null | wc -l)
+  find "$AI_BASE/node_modules/@deepseek-ai" -name '*.dshpurge.bak' -delete 2>/dev/null || true
+  echo "→ 已删除 $n 个 .dshpurge.bak（--keep-backups 可保留）"
+fi
+
+rm -rf "$DIR"
+echo
+echo "完成：$DIR 已删除。重开引擎后破甲不再加载。"
+echo "技能库（$HOME_DIR/skills/redteam-* 或 23 个红队技能目录）不受影响，需要时自行删除。"

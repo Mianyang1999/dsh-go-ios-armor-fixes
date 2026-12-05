@@ -1,1 +1,98 @@
-IyEvdXNyL2Jpbi9lbnYgbm9kZQovLyDmm7TmlrDlkI7nmoTmlLblsL7vvIwqKuW/hemhu+i3keWcqOeLrOeri+i/m+eoi+mHjCoq44CCCi8vCi8vIOS4uuS7gOS5iOS4jeWcqOW8leaTjui/m+eoi+mHjOWBmu+8mui/meS4ieatpe+8iOi/mOWOnyA0NyDkuKrmlofku7YgLyDph43miZMgNjAg5p2h6KGl5LiBIC8g5q+P5Liq5paH5Lu2IG5vZGUgLS1jaGVja++8iQovLyDmiYvmnLrkuIrkuIDmrKHlm5vljYHnp5LotbfmraXvvIzogIzkuJTlhajmmK/lkIzmraXnmoTjgILmlL7ov5vlvJXmk47ov5vnqIvlsLHkvJrmiorkuovku7blvqrnjq/ljaDmrbvigJTigJQKLy8g6Z2i5p2/5Yi35LiN5Yqo44CB5a+56K+d6L+e5LiN5LiK77yMQXBwIOS+neasoeW8ueOAjOayoeWujOaIkOOAjeOAjOaPkuS7tui2heaXtuOAjeOAjOWvueivnei/nuS4jeS4iuOAje+8iOWunua1i++8ieOAggovLyDljZXni6zotbfkuIDkuKrov5vnqIvvvIzljaHmrbvkuZ/lj6rljaHlroPoh6rlt7HjgIIKLy8KLy8g55So5rOV77yabm9kZSBzZXR0bGUubWpzIDxob21lPiA8ZW5naW5lUm9vdD4gPHdhc09uPgovLyAgIGhvbWUgICAgICAgRFNIX0hPTUXvvIjlpIfku73jgIFzdGF0ZS5qc29uIOmDveWcqOWug+S4i+mdou+8iQovLyAgIGVuZ2luZVJvb3Qg5byV5pOO5YyF5qC555uu5b2V77yIQGRlZXBzZWVrLWFpIOeahOS4iuS4gOWxgu+8iQovLyAgIHdhc09uICAgICAg5pu05paw5YmN5rOo5YWl5byA5rKh5byA77yIJzEnIC8gJzAn77yJCmltcG9ydCBmcyBmcm9tICdub2RlOmZzJwppbXBvcnQgcGF0aCBmcm9tICdub2RlOnBhdGgnCmltcG9ydCB7IGNyZWF0ZVJlcXVpcmUgfSBmcm9tICdub2RlOm1vZHVsZScKCmNvbnN0IFtob21lLCByb290QXJnLCB3YXNPblJhd10gPSBwcm9jZXNzLmFyZ3Yuc2xpY2UoMikKLy8gcm9vdCDopoHog73ooqvkuIvpnaLnmoTlhZzlupXmlLnlhpnvvIzmiYDku6XlhYjop6PmnoTmiJAgcm9vdEFyZyDlho3otYvnu5kgbGV044CCCmxldCByb290ID0gcm9vdEFyZyB8fCAnJwpjb25zdCB3YXNPbiA9IHdhc09uUmF3ID09PSAnMScKCi8qKiDml6Xlv5flm7rlrprokL3lnKjov5nph4zvvIzljaHkvY/kuobog73nnIvlh7rljaHlnKjlk6rkuIDmraXjgIIgKi8KY29uc3QgTE9HX01BWCA9IDY0ICogMTAyNAoKZnVuY3Rpb24gbG9nKHN0ZXAsIGRldGFpbCwgZXh0cmEpIHsKICBpZiAoIWhvbWUpIHJldHVybgogIGNvbnN0IGxvZ1BhdGggPSBwYXRoLmpvaW4oaG9tZSwgJ2RzaC1wdXJnZScsICdzZXR0bGUubG9nJykKICBjb25zdCBsaW5lID0gSlNPTi5zdHJpbmdpZnkoeyBhdDogbmV3IERhdGUoKS50b0lTT1N0cmluZygpLCBzdGVwLCBkZXRhaWwsIC4uLmV4dHJhIH0pICsgJ1xuJwogIHRyeSB7CiAgICBmcy5ta2RpclN5bmMocGF0aC5kaXJuYW1lKGxvZ1BhdGgpLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KQogICAgZnMuYXBwZW5kRmlsZVN5bmMobG9nUGF0aCwgbGluZSkKICAgIGNvbnN0IHN0ID0gZnMuc3RhdFN5bmMobG9nUGF0aCkKICAgIGlmIChzdC5zaXplID4gTE9HX01BWCkgewogICAgICAvLyDmjInooYznoI3vvIzkuI3mjInlrZfoioLvvJrml6Xlv5fnmoTlpZHnuqbmmK/jgIzkuIDooYzkuIDmnaEgSlNPTuOAje+8jAogICAgICAvLyDku47lrZfoioLkuK3ngrnliIflvIDkvJrorqnpppbooYzlj5jmiJDljYrmiKrvvIzkuYvlkI7mlbTku73ml6Xlv5fpg73msqHms5XpgJDooYzop6PmnpDjgIIKICAgICAgY29uc3QgbGluZXMgPSBmcy5yZWFkRmlsZVN5bmMobG9nUGF0aCwgJ3V0ZjgnKS5zcGxpdCgnXG4nKS5maWx0ZXIoQm9vbGVhbikKICAgICAgY29uc3Qga2VlcCA9IFtdCiAgICAgIGxldCBieXRlcyA9IDAKICAgICAgZm9yIChsZXQgaSA9IGxpbmVzLmxlbmd0aCAtIDE7IGkgPj0gMDsgaS0tKSB7CiAgICAgICAgYnl0ZXMgKz0gQnVmZmVyLmJ5dGVMZW5ndGgobGluZXNbaV0sICd1dGY4JykgKyAxCiAgICAgICAgaWYgKGJ5dGVzID4gTE9HX01BWCAvIDIpIGJyZWFrCiAgICAgICAga2VlcC51bnNoaWZ0KGxpbmVzW2ldKQogICAgICB9CiAgICAgIGZzLndyaXRlRmlsZVN5bmMobG9nUGF0aCwga2VlcC5sZW5ndGggPyBrZWVwLmpvaW4oJ1xuJykgKyAnXG4nIDogJycpCiAgICB9CiAgfSBjYXRjaCB7CiAgICAvKiDlhpnkuI3ov5vml6Xlv5fkuI3og73lvbHlk43lubLmtLsgKi8KICB9Cn0KCi8vIHJvb3Qg5Li656m65LiN6IO955u05o6l6YCA5Ye677ya6Z2i5p2/6YKj5p2h6Lev5Lyg55qE5pivIGNvbmZpZz8uYWlSb290IHx8ICcn77yM6ICM5byV5pOO6YeMIGFpUm9vdCDnu4/luLjmmK/nqbrnmoQKLy8g77yI5a6e5rWL6L+H77yJ44CC5Lul5YmN6L+Z6YeMIGV4aXQgMu+8jOWtkOi/m+eoi+WPiOiiqyBzdGRpbzppZ25vcmUgKyB1bnJlZu+8jOeUqOaIt+WujOWFqOeci+S4jeWIsOKAlOKAlAovLyDooajnjrDlsLHmmK/jgIzmm7TmlrDlrozkuobvvIzooaXkuIHkuIDmnaHmsqHph43miZPvvIzpnaLmnb/ov5jmmK/ml6fmlbDlrZfjgI3jgIIKLy8g546w5Zyo5pS55oiQ6Ieq5bex5o6i5rWL77yaZGV0ZWN0Um9vdCgpIOS8muaMieW3suefpei3r+W+hOaJvuW8leaTjuWMheOAggppZiAoIWhvbWUpIHsKICBjb25zb2xlLmVycm9yKCd1c2FnZTogbm9kZSBzZXR0bGUubWpzIDxob21lPiBbZW5naW5lUm9vdF0gW3dhc09uXScpCiAgcHJvY2Vzcy5leGl0KDIpCn0KaWYgKCFyb290KSB7CiAgdHJ5IHsKICAgIGNvbnN0IHsgZGV0ZWN0Um9vdCB9ID0gYXdhaXQgaW1wb3J0KHBhdGguam9pbihwYXRoLmRpcm5hbWUobmV3IFVSTChpbXBvcnQubWV0YS51cmwpLnBhdGhuYW1lKSwgJy4uJywgJ3BhdGNoZXMnLCAnbGliJywgJ2NvcmUubWpzJykpCiAgICByb290ID0gZGV0ZWN0Um9vdCgpCiAgICBsb2coJ3Jvb3QnLCAnZGV0ZWN0ZWQnLCB7IHJvb3QgfSkKICB9IGNhdGNoIChlcnJvcikgewogICAgbG9nKCdyb290JywgJ2ZhaWxlZCcsIHsgZXJyb3I6IFN0cmluZyhlcnJvciAmJiBlcnJvci5tZXNzYWdlKSB9KQogICAgY29uc29sZS5lcnJvcign5ou/5LiN5Yiw5byV5pOO55uu5b2V77yM5Lmf5rKh5Lyg6L+b5p2l77yM5pS25bC+5rKh5rOV5YGa77yaJyArIFN0cmluZyhlcnJvciAmJiBlcnJvci5tZXNzYWdlKSkKICAgIHByb2Nlc3MuZXhpdCgyKQogIH0KfQoKLy8g5LuO5byV5pOO5L6n55qE5a6J6KOF5L2N572u6Kej5p6Q5o+S5Lu26Ieq5bex55qE5qih5Z2X4oCU4oCU5LiN6IO95YGH5a6aIGN3ZOOAggovLyByZWFscGF0aFN5bmMg5piv5Li65LqG56C05o6JIHByb2ZpbGUg6YeM55qE6L2v6ZO+77yM5ou/5Yiw55yf5a6e5LuT5bqT6Lev5b6E44CCCmxldCBtb2RzID0gbnVsbAp0cnkgewogIGNvbnN0IGhlcmUgPSBwYXRoLmRpcm5hbWUobmV3IFVSTChpbXBvcnQubWV0YS51cmwpLnBhdGhuYW1lKQogIG1vZHMgPSB7CiAgICBvcHM6IGF3YWl0IGltcG9ydChwYXRoLmpvaW4oaGVyZSwgJy4uJywgJ2xpYicsICdvcHMuanMnKSksCiAgICBzeW5jOiBhd2FpdCBpbXBvcnQocGF0aC5qb2luKGhlcmUsICcuLicsICdsaWInLCAnc3luYy5qcycpKSwKICAgIHN0YXRlOiBhd2FpdCBpbXBvcnQocGF0aC5qb2luKGhlcmUsICcuLicsICdsaWInLCAnc3RhdGUuanMnKSksCiAgfQp9IGNhdGNoIChlcnJvcikgewogIGxvZygnaW1wb3J0JywgJ2ZhaWxlZCcsIHsgZXJyb3I6IFN0cmluZyhlcnJvciAmJiBlcnJvci5tZXNzYWdlKSB9KQogIHByb2Nlc3MuZXhpdCgxKQp9Cgpsb2coJ3N0YXJ0JywgJ2VudGVyJywgeyBob21lLCByb290LCB3YXNPbiB9KQoKLy8g5YWt5q2l5pS25bC+57uf5LiA6LWwIGxpYi9zZXR0bGUtc3RlcHMubWpzIOKAlOKAlCDlkowgdXBkYXRlLXdvcmtlciDlhbHnlKjlkIzkuIDku73vvIwKLy8g5YWN5b6X44CM54K55oyJ6ZKu6IO95omT5LiK44CB6LeRIGluc3RhbGwuc2gg5omT5LiN5LiK44CN6L+Z56eN5YiG5Y+J5YaN5qyh5Ye6546w44CCCi8vIHNldHRsZSDov5nmnaHot6/lvoTkuI3kvKAgcHJlcGFyZe+8muWug+acrOi6q+WwseaYr+OAjOW3sue7j+abtOaWsOWujOOAgeWPquWBmuaUtuWwvuOAje+8jAovLyDooaXlpIfku73lnKggdXBkYXRlLXdvcmtlciDlkowgcHVyZ2UtcGF0Y2gg6YeM5ZCE6Ieq5YGa6L+H5LqG44CCCmNvbnN0IHsgcnVuU2V0dGxlU3RlcHMgfSA9IGF3YWl0IGltcG9ydChwYXRoLmpvaW4ocGF0aC5kaXJuYW1lKG5ldyBVUkwoaW1wb3J0Lm1ldGEudXJsKS5wYXRobmFtZSksICdsaWInLCAnc2V0dGxlLXN0ZXBzLm1qcycpKQpjb25zdCB7IHByb2JsZW1zIH0gPSBhd2FpdCBydW5TZXR0bGVTdGVwcyh7CiAgaG9tZSwgcm9vdCwgd2FzT24sIG9wczogbW9kcy5vcHMsIHN5bmM6IG1vZHMuc3luYywgc3RhdGU6IG1vZHMuc3RhdGUsIGxvZywKfSkKCmxvZygnZG9uZScsIHByb2JsZW1zLmxlbmd0aCA/ICd3aXRoLXByb2JsZW1zJyA6ICdjbGVhbicsIHsgcHJvYmxlbXMgfSkKcHJvY2Vzcy5leGl0KHByb2JsZW1zLmxlbmd0aCA/IDEgOiAwKQo=
+#!/usr/bin/env node
+// 更新后的收尾，**必须跑在独立进程里**。
+//
+// 为什么不在引擎进程里做：这三步（还原 47 个文件 / 重打 60 条补丁 / 每个文件 node --check）
+// 手机上一次四十秒起步，而且全是同步的。放进引擎进程就会把事件循环占死——
+// 面板刷不动、对话连不上，App 依次弹「没完成」「插件超时」「对话连不上」（实测）。
+// 单独起一个进程，卡死也只卡它自己。
+//
+// 用法：node settle.mjs <home> <engineRoot> <wasOn>
+//   home       DSH_HOME（备份、state.json 都在它下面）
+//   engineRoot 引擎包根目录（@deepseek-ai 的上一层）
+//   wasOn      更新前注入开没开（'1' / '0'）
+import fs from 'node:fs'
+import path from 'node:path'
+import { createRequire } from 'node:module'
+
+const [home, rootArg, wasOnRaw] = process.argv.slice(2)
+// root 要能被下面的兜底改写，所以先解构成 rootArg 再赋给 let。
+let root = rootArg || ''
+const wasOn = wasOnRaw === '1'
+
+/** 日志固定落在这里，卡住了能看出卡在哪一步。 */
+const LOG_MAX = 64 * 1024
+
+function log(step, detail, extra) {
+  if (!home) return
+  const logPath = path.join(home, 'dsh-purge', 'settle.log')
+  const line = JSON.stringify({ at: new Date().toISOString(), step, detail, ...extra }) + '\n'
+  try {
+    fs.mkdirSync(path.dirname(logPath), { recursive: true })
+    fs.appendFileSync(logPath, line)
+    const st = fs.statSync(logPath)
+    if (st.size > LOG_MAX) {
+      // 按行砍，不按字节：日志的契约是「一行一条 JSON」，
+      // 从字节中点切开会让首行变成半截，之后整份日志都没法逐行解析。
+      const lines = fs.readFileSync(logPath, 'utf8').split('\n').filter(Boolean)
+      const keep = []
+      let bytes = 0
+      for (let i = lines.length - 1; i >= 0; i--) {
+        bytes += Buffer.byteLength(lines[i], 'utf8') + 1
+        if (bytes > LOG_MAX / 2) break
+        keep.unshift(lines[i])
+      }
+      fs.writeFileSync(logPath, keep.length ? keep.join('\n') + '\n' : '')
+    }
+  } catch {
+    /* 写不进日志不能影响干活 */
+  }
+}
+
+// root 为空不能直接退出：面板那条路传的是 config?.aiRoot || ''，而引擎里 aiRoot 经常是空的
+// （实测过）。以前这里 exit 2，子进程又被 stdio:ignore + unref，用户完全看不到——
+// 表现就是「更新完了，补丁一条没重打，面板还是旧数字」。
+// 现在改成自己探测：detectRoot() 会按已知路径找引擎包。
+if (!home) {
+  console.error('usage: node settle.mjs <home> [engineRoot] [wasOn]')
+  process.exit(2)
+}
+if (!root) {
+  try {
+    const { detectRoot } = await import(path.join(path.dirname(new URL(import.meta.url).pathname), '..', 'patches', 'lib', 'core.mjs'))
+    root = detectRoot()
+    log('root', 'detected', { root })
+  } catch (error) {
+    log('root', 'failed', { error: String(error && error.message) })
+    console.error('拿不到引擎目录，也没传进来，收尾没法做：' + String(error && error.message))
+    process.exit(2)
+  }
+}
+
+// 从引擎侧的安装位置解析插件自己的模块——不能假定 cwd。
+// realpathSync 是为了破掉 profile 里的软链，拿到真实仓库路径。
+let mods = null
+try {
+  const here = path.dirname(new URL(import.meta.url).pathname)
+  mods = {
+    ops: await import(path.join(here, '..', 'lib', 'ops.js')),
+    sync: await import(path.join(here, '..', 'lib', 'sync.js')),
+    state: await import(path.join(here, '..', 'lib', 'state.js')),
+  }
+} catch (error) {
+  log('import', 'failed', { error: String(error && error.message) })
+  process.exit(1)
+}
+
+log('start', 'enter', { home, root, wasOn })
+
+// 六步收尾统一走 lib/settle-steps.mjs —— 和 update-worker 共用同一份，
+// 免得「点按钮能打上、跑 install.sh 打不上」这种分叉再次出现。
+// settle 这条路径不传 prepare：它本身就是「已经更新完、只做收尾」，
+// 补备份在 update-worker 和 purge-patch 里各自做过了。
+const { runSettleSteps } = await import(path.join(path.dirname(new URL(import.meta.url).pathname), 'lib', 'settle-steps.mjs'))
+const { problems } = await runSettleSteps({
+  home, root, wasOn, ops: mods.ops, sync: mods.sync, state: mods.state, log,
+})
+
+log('done', problems.length ? 'with-problems' : 'clean', { problems })
+process.exit(problems.length ? 1 : 0)

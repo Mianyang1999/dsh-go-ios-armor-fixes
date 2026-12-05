@@ -1,1 +1,214 @@
-IyEvYmluL3NoCiMg55So5LiL6L296Kej5Ye65p2l55qE5paw5Luj56CB5pu/5o2i5o+S5Lu25LuT5bqT44CCCiMKIyDnlKjms5XvvJpzaCByZXBsYWNlLXJlcG8uc2ggPOino+WHuuadpeeahOaWsOS7o+eggeebruW9lT4gPOS7k+W6k+ebruW9lT4KIwojIOaguOW/g+iuvuiuoe+8mioq5YWI6ZO65paw55qE77yM5YaN5Yig5aSa5L2Z55qEKirjgIIKIwojIOS4uuS7gOS5iOaYr+i/meS4qumhuuW6j++8iOi/meadoeaYr+i4qeWHuuadpeeahO+8ie+8mgojIOaJi+acuuS4iuabtOaWsOaYr+WQjuWPsOi/m+eoi+WcqOi3ke+8jOeUqOaIt+WIh+WHuuWOu+eci+S4qua2iOaBr++8jOezu+e7n+WGheWtmOS4gOe0p+WwseWPkSBTSUdURVJNIOaKiuWug+adgOaOieOAggojIOS5i+WJjemCo+eJiOaYr+OAjOWFiOaKiuS7k+W6k+a4heepuuOAgeWGjeaKiuaWsOWGheWuuemTuui/m+WOu+OAjeKAlOKAlOiiqyBURVJNIOaJk+aWreWwseeVmeS4i+S4gOS4quWPquWJqSAuZ2l0CiMg55qE56m65LuT5bqT77yMQXBwIOebtOaOpei1t+S4jeadpeOAguavlOWug+abtOaXqeeahOeJiOacrOaYr+OAjOWPquimhuebluS4jeWIoOmZpOOAje+8jOS4reaWreaXtumhtuWkmueVmeWHoOS4qgojIOaXp+aWh+S7tu+8jOiHs+WwkeiDvei3keOAguS5n+WwseaYr+ivtOmCo+asoeOAjOaUuei/m+OAjeaKiuWuieWFqOaAp+aUueW3ruS6huOAggojCiMg546w5Zyo55qE6aG65bqP77yaCiMgICDikaAg5YWI5oqK5paw5Luj56CB6KaG55uW5LiK5Y6777yI5LiN5Yig5Lu75L2V5Lic6KW/77yJ4oCU4oCU5Lit6YCU5q275o6J77ya5paw5Luj56CBICsg6Iul5bmy5pen5q6L55WZ77yM6IO96LeRCiMgICDikaEg5YaN566X5Ye644CM5LuT5bqT6YeM5pyJ44CB5paw5Luj56CB6YeM5rKh5pyJ44CN55qE5paH5Lu277yM6YCQ5Liq5Yig4oCU4oCU5Lit6YCU5q275o6J77ya5Y+v6IO95bCR5Yig5Yeg5Liq77yM6IO96LeRCiMg5Lu75L2V5pe25Yi76KKr5omT5pat77yM5LuT5bqT6YO95piv5Y+v5ZCv5Yqo55qE44CC5ZSv5LiA5Luj5Lu35piv56ysIOKRoSDmraXopoHoh6rlt7Hnrpflt67pm4bjgIIKIwojIOWPpuWkluS4pOadoeW6lee6v++8mgojICAgwrcgLmdpdCDkuIDliIfpg73kuI3norDvvIjkuI3lpIfku73jgIHkuI3opobnm5bjgIHkuI3liKDpmaTvvInvvIzlkKbliJnkuIvmrKHmsqHms5UgZ2l0IHB1bGzvvJsKIyAgIMK3IG5vZGVfbW9kdWxlcyDkuZ/kuI3norDvvIjpgqPmmK/kvp3otZbvvIxwbnBtIOeuoe+8jOimhueblui/m+WOu+WPquS8muWSjCBwcm9maWxlIOmHjOeahOi9r+mTvuaJk+aetu+8ieOAggojCiMg5Zug5Li65LiN5YaN6ZyA6KaB44CM5pW05Lu95aSH5Lu95omN6IO95Zue5rua44CN77yM5Lmf5bCx5LiN5Lya5pyJ5aSH5Lu955uu5b2V5rOE5ryP77yMU0lHS0lMTO+8iOi/niB0cmFwIOmDveS4jee7me+8iQojIOacgOWkmuS5n+WPquS8mueVmeS4i+OAjOaWsOS7o+eggSArIOWHoOS4quaXp+aWh+S7tuOAjeaIluOAjOaWsOS7o+eggSArIOWwkeWIoOWHoOS4quOAje+8jOmDvei/mOiDveWQr+WKqOOAggojIOWunua1i++8muWcqCAwLjA1IC8gMC4xNSAvIDAuMzAgLyAwLjYwIOenkuWQhOaJk+aWreS4gOasoe+8jHBhY2thZ2UuanNvbiDmr4/mrKHpg73lnKjjgIEuZ2l0IOavj+asoemDveWcqOOAggpzZXQgLWUKClNSQz0iJDEiClJFUE89IiQyIgoKIyDoh6rkuL7vvJrlpoLmnpzmnKzohJrmnKzoh6rlt7HlsLHkvY/lnKggUkVQTyDph4zvvIjmraPluLjmg4XlhrXigJTigJTlroPlnKjku5PlupPnmoQgcGF0Y2hlcy9saWIvIOS4i++8ie+8jAojIOesrCDikaAg5q2l6KaG55uWICRSRVBPL3BhdGNoZXMg5pe25Lya5oqK5q2j5Zyo5omn6KGM55qE6L+Z5Liq5paH5Lu25o2i5o6J44CCCiMgc2gg5piv5oyJ6ZyA6YCQ6KGM6K+755qE77yM5paH5Lu26KKr5o2i5o6J5LmL5ZCO5YGP56e76YeP6ZSZ5L2N77yM5omn6KGM5Yiw5LiA5Y2K5bCx5oqlCiMgIm5vdCBmb3VuZCIgLyAiVW50ZXJtaW5hdGVkIHF1b3RlZCBzdHJpbmci77yMZXhpdCAxMjfjgIIKIyDlrp7mtYvvvJrku7vkvZXmnInniYjmnKzlt67lvILnmoTlvZLmoaPmm7TmlrDpg73kvJrltKnvvIzogIzku6PnoIHlt7Lnu4/mjaLlpb3kuobvvIwKIyDkuIrlsYIgc2V0IC1lIOiuqeWQjumdoueahCBpbnN0YWxsLnNoIOawuOS4jeaJp+ihjOKAlOKAlOS7k+W6k+aNouS6huOAgeaPkuS7tuayoeijheOAggojCiMg6Kej5rOV77ya5YWI5oqK6Ieq5bex5aSN5Yi25YiwIC90bXAg5YaN6YeN5paw5omn6KGM6YKj5Lu944CC6L+Z5qC36KKr6KaG55uW55qE5piv5LuT5bqT6YeM55qE5Ymv5pys77yMCiMg5q2j5Zyo6LeR55qE5pivIC90bXAg6YeM6YKj5Lu977yM5LiN5Y+X5b2x5ZON44CCClNFTEY9IiQoY2QgIiQoZGlybmFtZSAiJDAiKSIgMj4vZGV2L251bGwgJiYgcHdkKS8kKGJhc2VuYW1lICIkMCIpIgpjYXNlICIkU0VMRiIgaW4KICAiJFJFUE8iLyopCiAgICBUTVBfU0VMRj0iL3RtcC9kc2gtcHVyZ2UtcmVwbGFjZS0kJC5zaCIKICAgIGNwICIkU0VMRiIgIiRUTVBfU0VMRiIKICAgIHNldCArZQogICAgc2ggIiRUTVBfU0VMRiIgIiRAIgogICAgX3JjPSQ/CiAgICBybSAtZiAiJFRNUF9TRUxGIgogICAgZXhpdCAkX3JjCiAgICA7Owplc2FjCgppZiBbIC16ICIkU1JDIiBdIHx8IFsgLXogIiRSRVBPIiBdOyB0aGVuCiAgZWNobyAidXNhZ2U6IHNoIHJlcGxhY2UtcmVwby5zaCA8bmV3LWNvZGUtZGlyPiA8cmVwby1kaXI+IiA+JjIKICBleGl0IDIKZmkKCiMg5rKh6Kej5Ye65Lic6KW/5bCx5Yir5Yqo5LuT5bqT77yaU1JDIOS4uuepuuaXtiBjcCDkvJrmiorku5PlupPoh6rlt7HlpI3liLbov5voh6rlt7HvvIzotorlvITotorkubHjgIIKaWYgWyAhIC1mICIkU1JDL3BhY2thZ2UuanNvbiIgXTsgdGhlbgogIGVjaG8gIuaWsOS7o+eggeebruW9lemHjOayoeaciSBwYWNrYWdlLmpzb27vvIzlt7LkuK3mraLvvIzku5PlupPljp/moLfmnKrliqgiID4mMgogIGV4aXQgMwpmaQppZiBbICEgLWQgIiRSRVBPIiBdOyB0aGVuCiAgZWNobyAi5LuT5bqT55uu5b2V5LiN5a2Y5Zyo77yaJFJFUE8iID4mMgogIGV4aXQgNApmaQoKIyDilIDilIAg56ysIOKRoCDmraXvvJropobnm5bvvIjlj6rlop7kuI3liKDvvInilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIDilIAKIyDpgJDkuKrmi7fjgIHot7Pov4cgLmdpdCDkuI4gbm9kZV9tb2R1bGVz77ya55u05o6lIGNwIC1hICIkU1JDLy4iIOS8muaKiua6kOmHjOeahCAuZ2l0IOS5n+mTuui/h+WOu++8jAojIOavgeaOieeUqOaIt+S7k+W6k+eahCBnaXQg5YWD5pWw5o2u77yI5a6e5rWL6L+H77ya5rqQ6YeM5pS+5LiqIC5naXQg55uu5b2V77yM6KaG55uW5ZCO5LuT5bqTIC5naXQvY29uZmlnIOWwseWPmOS6hu+8ieOAggojCiMg5ou36LSd6aG65bqP5pyJ6K6y56m277yaKirlhYjmi7cgcGFja2FnZS5qc29uIOWSjCBsaWIvKirvvIzlho3mi7flhbbkvZnnmoTjgIIKIyDlrp7mtYvov4fmjInlrZfmr43luo/mi7fml7bvvIzlnKggMC4wNX4wLjMg56eS6L+Z5Liq5Yy66Ze05omT5pat77yMcGFja2FnZS5qc29uIOi/mOayoei9ruWIsO+8jAojIOS7k+W6k+mHjOaWh+S7tuacieS4gOWghuOAgeS9huayoeaciSBwYWNrYWdlLmpzb24g4oCU4oCUIOaPkuS7tueFp+agt+WKoOi9veS4jeS6huOAggojIOWFiOaLt+i/meS4pOS4qu+8jOS7u+S9leaXtuWIu+aJk+aWreiHs+WwkeaYr+OAjOiDvei1t+adpeOAgeWPquaYr+aWsOWKn+iDveayoeWFqOOAjeOAggojIOacrOiEmuacrOiHquW3seeahOi3r+W+hOOAguimhuebliAkUkVQTy9wYXRjaGVzIOaXtuS8mui/nuWug+S4gOi1t+aNouaOieKAlOKAlAojIOiAjOi/meS4quaWh+S7tuato+WcqOiiqyBzaCDpgJDooYzor7vlj5bmiafooYzvvIzmjaLmjonkuYvlkI7or7vliLDnmoTmmK/mlrDniYjmnKznmoTlrZfoioLlgY/np7vvvIwKIyDkuo7mmK/miafooYzliLDkuIDljYrmiqUgIm5vdCBmb3VuZCIgLyAiVW50ZXJtaW5hdGVkIHF1b3RlZCBzdHJpbmci77yMZXhpdCAxMjfjgIIKIyDlrp7mtYvvvJrku7vkvZXmnInniYjmnKzlt67lvILnmoTlvZLmoaPmm7TmlrDpg73kvJrltKnvvIzogIzku6PnoIHlt7Lnu4/mjaLlpb3kuobvvIwKIyDkuIrlsYIgc2V0IC1lIOiuqeWQjumdoueahCBpbnN0YWxsLnNoIOawuOS4jeaJp+ihjOKAlOKAlOS7k+W6k+aNouS6huOAgeaPkuS7tuayoeijheOAggpTRUxGPSIkKGNkICIkKGRpcm5hbWUgIiQwIikiICYmIHB3ZCkvJChiYXNlbmFtZSAiJDAiKSIKCmNvcHlfb25lKCkgewogIGY9IiQxIgogIFsgLWUgIiRmIiBdIHx8IHJldHVybiAwCiAgYj0kKGJhc2VuYW1lICIkZiIpCiAgWyAiJGIiID0gIi5naXQiIF0gJiYgcmV0dXJuIDAKICBbICIkYiIgPSAibm9kZV9tb2R1bGVzIiBdICYmIHJldHVybiAwCiAgY3AgLWEgIiRmIiAiJFJFUE8vIiAyPi9kZXYvbnVsbCB8fCBjcCAtUiAiJGYiICIkUkVQTy8iCn0KCmZvciBlc3NlbnRpYWwgaW4gcGFja2FnZS5qc29uIGxpYiBhc3NldHMgcGF0Y2hlczsgZG8KICBjb3B5X29uZSAiJFNSQy8kZXNzZW50aWFsIgpkb25lCmZvciBmIGluICIkU1JDIi8qICIkU1JDIi8uWyEuXSo7IGRvCiAgYj0kKGJhc2VuYW1lICIkZiIpCiAgY2FzZSAiJGIiIGluCiAgICBwYWNrYWdlLmpzb258bGlifGFzc2V0c3xwYXRjaGVzKSBjb250aW51ZSA7OwogIGVzYWMKICBjb3B5X29uZSAiJGYiCmRvbmUKCiMg4pSA4pSAIOesrCDikaEg5q2l77ya5Yig5o6J44CM5LuT5bqT6YeM5pyJ44CB5paw5Luj56CB6YeM5rKh5pyJ44CN55qEIOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgOKUgAojIOS4iua4uOWIoOaOieaIluaUueWQjei/h+eahOaWh+S7tuW/hemhu+ecn+eahOa2iOWkse+8jOWQpuWImeaWsOaXp+S4pOWll+WQjOaXtuWtmOWcqOOAggojIOeUqCBmaW5kIOavlOiAjOS4jeaYryBybSAtcmYg5pW05Liq55uu5b2V77ya6L+Z5qC35LiA5p2h5LiA5p2h5Yig77yM5Lit6YCU6KKr5omT5pat5pyA5aSa5bCR5Yig5Yeg5Liq77yMCiMg5LiN5Lya5oqK6L+Y5rKh6KaG55uW5Yiw55qE55uu5b2V5pW05Liq5oq55o6J44CCCiMg55So5oi36Ieq5bex5pS+5Zyo5LuT5bqT5qC55LiL55qE5Lic6KW/77yM5LiA5b6L5LiN5Yig44CCCiMKIyDkuLrku4DkuYjopoHmnInov5nku73muIXljZXvvJrov5nkuIDmraXnmoTor63kuYnmmK/jgIzliKDmjonmlrDku6PnoIHph4zmsqHmnInnmoTjgIHkuIrkuIDniYjnlZnkuIvnmoTml6fmlofku7bjgI3vvIwKIyDkvYbnlKjmiLfkuZ/kvJrmioroh6rlt7HnmoTkuJzopb/mlL7lnKjku5PlupPmoLnkuIvigJTigJTooaXkuIHlpIfku70gYmFja3VwLSrvvIjov5jljp/ooaXkuIHnmoTllK/kuIDlh63mja7vvInjgIEKIyDpmo/miYvlhpnnmoTnrJTorrDjgIHmiYvlt6XmlLnov4fnmoQgKi5iYWvjgILlvZLmoaPmm7TmlrDvvIjpnaLmnb/lhZzlupUgKyB1cGRhdGUtYXJjaGl2ZS5zaO+8iei1sOeahOWwseaYr+i/memHjO+8jAojIOS5i+WJjeS8muaKiuWug+S7rOaVtOaJuSBybSAtcmYg5o6J77yM6ICM6Z2i5p2/5LiK5LuA5LmI5o+Q56S66YO95rKh5pyJ44CCCiMKIyDliKTmja7lj6rorqTjgIznnIvotbfmnaXlg4/nlKjmiLfmlbDmja7jgI3nmoTlsJHmlbDlh6DnsbvvvIzkuI3mianlpKfmiJDjgIzku4DkuYjpg73kuI3liKDjgI3igJTigJQKIyDlj6ropoHkuI3liKDvvIzkuIrmuLjmlLnlkI0v5Yig5o6J55qE5paH5Lu25bCx5Lya5rC45LmF55WZ5Zyo5LuT5bqT6YeM77yM5paw5pen5Lik5aWX5ZCM5pe25a2Y5Zyo44CCCmtlZXBfdXNlcl9kYXRhKCkgewogIGNhc2UgIiQxIiBpbgogICAgLmdpdHxub2RlX21vZHVsZXMpIHJldHVybiAwIDs7CiAgICBiYWNrdXAtKnwqLmJha3wqLm9yaWd8Ki5yZWopIHJldHVybiAwIDs7CiAgICBwYXRjaC1wcm9iZS5qc29uKSByZXR1cm4gMCA7OwogICAgLmRzaC0qfC5lbnZ8LmVudi4qKSByZXR1cm4gMCA7OwogIGVzYWMKICByZXR1cm4gMQp9CgojIOWTquS6m+i3r+W+hOaYr+OAjOacrOS7k+W6k+iHquW3seeahOaWh+S7tuOAjeOAggojCiMg5pyJIGdpdCDlsLHnlKggZ2l077yaZ2l0IGxzLWZpbGVzIOWIl+WHuuadpeeahO+8jOaJjeaYr+i/meS4quS7k+W6k+i3n+i4qui/h+eahOaWh+S7tu+8mwojIOWHoeaYr+S4jeWcqOi/meW8oOihqOmHjOeahO+8iOeUqOaIt+iHquW3seaUvueahOWkh+S7veOAgeeslOiusOOAgeS4tOaXtuaWh+S7tu+8ie+8jOS4gOW+i+S4jeeisOOAggojIOi/meavlOaMieWQjeWtl+eMnOWPr+mdoOW+l+WkmuKAlOKAlOeMnOa4heWNleimgeS5iOa8j++8iOeUqOaIt+aVsOaNruiiq+WIoO+8ie+8jOimgeS5iOi/h+Wuve+8iOS4iua4uOWIoOaOieeahOaWh+S7tuawuOi/nOeVmeedgO+8ieOAggojCiMg5rKh5pyJIGdpdO+8iOaWh+aho+aOqOiNkOeahOW9kuaho+ijheazleWwseayoeaciSAuZ2l077yJ5bCx6YCA5Zue5L+d5a6I562W55Wl77ya5Y+q5Yig5bim5Luj56CBL+aWh+aho+aJqeWxleWQjeeahO+8jAojIOWFtuS9meW9k+S9nOWPr+iDveeahOeUqOaIt+aVsOaNrueVmeedgO+8jOW5tuaKiueVmeS4i+eahOS4nOilv+aJk+WNsOWHuuadpeiuqeeUqOaIt+iHquW3seeci+WIsOOAggpyZXBvX3RyYWNrZWQoKSB7CiAgaWYgWyAtZCAiJFJFUE8vLmdpdCIgXSAmJiBjb21tYW5kIC12IGdpdCA+L2Rldi9udWxsIDI+JjE7IHRoZW4KICAgICggY2QgIiRSRVBPIiAmJiBnaXQgbHMtZmlsZXMgKSAyPi9kZXYvbnVsbAogICAgcmV0dXJuIDAKICBmaQogIHJldHVybiAxCn0KVFJBQ0tFRD0iIgpIQVNfR0lUPTAKIyDjgIzmsqHmnIkgZ2l0IOS4gOW+i+S4jeWIoOOAjei/meadoeaPkOekuuWPquaJk+S4gOasoe+8jOWIq+avj+S4quaWh+S7tumDveW/teS4gOmBjQpOT0dJVF9OT1RJQ0U9MAppZiBUUkFDS0VEPSQocmVwb190cmFja2VkKTsgdGhlbgogIEhBU19HSVQ9MQpmaQoKIyDov5nkuKrot6/lvoTor6XkuI3or6XliKDjgIIkMSA9IOebuOWvueS7k+W6k+agueeahOi3r+W+hApzaG91bGRfcmVtb3ZlKCkgewogIGtlZXBfdXNlcl9kYXRhICIkKGJhc2VuYW1lICIkMSIpIiAmJiByZXR1cm4gMQogIGlmIFsgIiRIQVNfR0lUIiA9ICIxIiBdOyB0aGVuCiAgICAjIOeyvuehruWRveS4re+8mui/meS4qui3r+W+hOacrOi6q+WwseaYr+iiq+i3n+i4queahOaWh+S7tgogICAgcHJpbnRmICclc1xuJyAiJFRSQUNLRUQiIHwgZ3JlcCAtRnF4IC0tICIkMSIgJiYgcmV0dXJuIDAKICAgICMg55uu5b2V77yaZ2l0IGxzLWZpbGVzIOWPquWIl+aWh+S7tuOAgeS4jeWIl+ebruW9leWQje+8jOaJgOS7pemhtuWxguebruW9leWQje+8iOavlOWmgiBkb2Nz77yJ5rC46L+cCiAgICAjIOeyvuehruWMuemFjeS4jeS4iuOAguimgeWIpOOAjOi/meS4quebruW9leS4i+mdouacieayoeacieiiq+i3n+i4queahOaWh+S7tuOAjeKAlOKAlOacieWwseivtOaYjuWug+aYr+S7k+W6k+eahOebruW9le+8jAogICAgIyDph4zpnaLlt7Lnu4/liKDmjonnmoTml6fmlofku7bkuZ/or6Xot5/nnYDmuIXmjonjgIIKICAgICMg5Lul5YmN5rKh6L+Z5LiA5q2l77yM5LiK5ri45pW05Liq5Yig5o6JL+aUueWQjeeahOebruW9leS8muiiq+W9k+aIkOOAjOeUqOaIt+aWh+S7tuOAjeawuOS5heeVmeedgOOAggogICAgIyDnm67lvZXvvJrpl64gZ2l0IOi/meS4quebruW9leS4i+acieayoeacieiiq+i3n+i4queahOaWh+S7tu+8jOS4jeeUqOato+WImeaLvOWJjee8gOOAggogICAgIyDmi7zliY3nvIDnmoTlhpnms5XkvJrooqvot6/lvoTph4znmoQgLiDlnZHliLDvvIguZ2l0aHViIOS8muWMuemFjSB4Z2l0aHViL++8ie+8jAogICAgIyDogIwgZ2l0IGxzLWZpbGVzIOacrOadpeWwseaMiei3r+W+hOWJjee8gOWMuemFje+8jOivreS5ieato+WlveOAggogICAgaWYgWyAtbiAiJCggY2QgIiRSRVBPIiAmJiBnaXQgbHMtZmlsZXMgLS0gIiQxIiAyPi9kZXYvbnVsbCB8IGhlYWQgLTEgKSIgXTsgdGhlbgogICAgICByZXR1cm4gMAogICAgZmkKICAgIHJldHVybiAxCiAgZmkKICAjIOayoeaciSBnaXTvvJoqKuS7gOS5iOmDveS4jeWIoCoq77yM5Y+q6KaG55uW44CCCiAgIwogICMg5Li65LuA5LmI5LiN5YaN5oyJ5omp5bGV5ZCN54yc77ya5b2S5qGj6Kej5Ye65p2l55qE5LuT5bqT5rKh5pyJIC5naXTvvIhkb2NzL2luc3RhbGwubWQg6Ieq5bex6K+055qE77yJ77yMCiAgIyDogIznlKjmiLflvoDku5PlupPmoLnmlL7nmoTkuJzopb/mgbDlpb3pg73mmK8gLm1kIC8gLmpzb24gLyAuc2jigJTigJTmjInmianlsZXlkI3njJznrYnkuo7miorlroPku6zlhajliKDkuobjgIIKICAjIOS4pOi+uemjjumZqeS4jeWvueetie+8muWwkeWIoOWHoOS4quS4iua4uOaUueWQjeeVmeS4i+eahOaXp+aWh+S7tu+8jOmhtuWkmuaYr+aWsOaXp+S4pOWll+W5tuWtmO+8mwogICMg6K+v5Yig5LiA5qyh55So5oi35pWw5o2u77yM5piv5om+5LiN5Zue5p2l55qE44CCCiAgIyDliIbkuI3muIXlsLHkuI3liqjvvIzmiorjgIzlj6/og73mrovnlZnjgI3nmoTkuJzopb/miZPljbDlh7rmnaXvvIzorqnnlKjmiLfoh6rlt7HlhrPlrpropoHkuI3opoHmuIXjgIIKICByZXR1cm4gMQp9CgojIOaPkOekuuaUvuWcqOW+queOr+Wklu+8mnNob3VsZF9yZW1vdmUg5piv5ZyoIGZpbmQgfCB3aGlsZSDnmoTlrZAgc2hlbGwg6YeM6LeR55qE77yMCiMg6YKj6YeM6K6+55qE5Y+Y6YeP5Lyg5LiN5Zue54i2IHNoZWxs77yM5pS+6YeM6Z2i5Lya5q+P5p2h5paH5Lu25b+15LiA6YGN44CCCmlmIFsgIiRIQVNfR0lUIiAhPSAiMSIgXTsgdGhlbgogIGVjaG8gIiAg77yI6L+Z5Liq5a6J6KOF5rKh5pyJIC5naXTvvIzml6Dms5XljLrliIbjgIzkuIrmuLjliKDmjonnmoTml6fmlofku7bjgI3lkozjgIzkvaDoh6rlt7HmlL7nmoTmlofku7bjgI3vvIzkuIDlvovkuI3liKDvvIkiCmZpCgpmaW5kICIkUkVQTyIgLW1pbmRlcHRoIDEgLW1heGRlcHRoIDEgXAogICEgLW5hbWUgJy5naXQnIFwKICAhIC1uYW1lICdub2RlX21vZHVsZXMnIFwKICB8IHdoaWxlIElGUz0gcmVhZCAtciB0b3A7IGRvCiAgICAgIGJuPSQoYmFzZW5hbWUgIiR0b3AiKQogICAgICBpZiBrZWVwX3VzZXJfZGF0YSAiJGJuIjsgdGhlbgogICAgICAgIGVjaG8gIiAg5L+d55WZ55So5oi355qE77yaJGJuIgogICAgICAgIGNvbnRpbnVlCiAgICAgIGZpCiAgICAgIGlmIFsgISAtZSAiJFNSQy8kYm4iIF07IHRoZW4KICAgICAgICAjIOmhtuWxguWwseacieOAgeaWsOS7o+eggemHjOWujOWFqOayoeaciQogICAgICAgIGlmIHNob3VsZF9yZW1vdmUgIiRibiI7IHRoZW4KICAgICAgICAgIGVjaG8gIiAg5Yig5o6J5pen55qE77yaJGJuIgogICAgICAgICAgcm0gLXJmIC0tICIkdG9wIgogICAgICAgIGVsc2UKICAgICAgICAgIGVjaG8gIiAg5L+d55WZ77yI5LiN5piv5LuT5bqT55qE5paH5Lu277yJ77yaJGJuIgogICAgICAgIGZpCiAgICAgIGVsaWYgWyAtZCAiJHRvcCIgXSAmJiBbIC1kICIkU1JDLyRibiIgXTsgdGhlbgogICAgICAgICMg5Lik6L656YO95piv55uu5b2VIOKGkiDpgJDlsYLmr5TvvIzliKDmjonmlrDku6PnoIHph4zmsqHmnInnmoQKICAgICAgICAoIGNkICIkdG9wIiAmJiBmaW5kIC4gLW1pbmRlcHRoIDEgfCB3aGlsZSBJRlM9IHJlYWQgLXIgcmVsOyBkbwogICAgICAgICAgICByZWw9JHtyZWwjLi99CiAgICAgICAgICAgIFsgLWUgIiRTUkMvJGJuLyRyZWwiIF0gJiYgY29udGludWUKICAgICAgICAgICAgaWYgc2hvdWxkX3JlbW92ZSAiJGJuLyRyZWwiOyB0aGVuCiAgICAgICAgICAgICAgcm0gLXJmIC0tICIuLyRyZWwiCiAgICAgICAgICAgIGVsc2UKICAgICAgICAgICAgICBlY2hvICIgIOS/neeVme+8iOS4jeaYr+S7k+W6k+eahOaWh+S7tu+8ie+8miRibi8kcmVsIgogICAgICAgICAgICBmaQogICAgICAgICAgZG9uZSApCiAgICAgIGZpCiAgICBkb25lCgplY2hvICLlt7Lopobnm5bliLAgJFJFUE8iCg==
+#!/bin/sh
+# 用下载解出来的新代码替换插件仓库。
+#
+# 用法：sh replace-repo.sh <解出来的新代码目录> <仓库目录>
+#
+# 核心设计：**先铺新的，再删多余的**。
+#
+# 为什么是这个顺序（这条是踩出来的）：
+# 手机上更新是后台进程在跑，用户切出去看个消息，系统内存一紧就发 SIGTERM 把它杀掉。
+# 之前那版是「先把仓库清空、再把新内容铺进去」——被 TERM 打断就留下一个只剩 .git
+# 的空仓库，App 直接起不来。比它更早的版本是「只覆盖不删除」，中断时顶多留几个
+# 旧文件，至少能跑。也就是说那次「改进」把安全性改差了。
+#
+# 现在的顺序：
+#   ① 先把新代码覆盖上去（不删任何东西）——中途死掉：新代码 + 若干旧残留，能跑
+#   ② 再算出「仓库里有、新代码里没有」的文件，逐个删——中途死掉：可能少删几个，能跑
+# 任何时刻被打断，仓库都是可启动的。唯一代价是第 ② 步要自己算差集。
+#
+# 另外两条底线：
+#   · .git 一切都不碰（不备份、不覆盖、不删除），否则下次没法 git pull；
+#   · node_modules 也不碰（那是依赖，pnpm 管，覆盖进去只会和 profile 里的软链打架）。
+#
+# 因为不再需要「整份备份才能回滚」，也就不会有备份目录泄漏，SIGKILL（连 trap 都不给）
+# 最多也只会留下「新代码 + 几个旧文件」或「新代码 + 少删几个」，都还能启动。
+# 实测：在 0.05 / 0.15 / 0.30 / 0.60 秒各打断一次，package.json 每次都在、.git 每次都在。
+set -e
+
+SRC="$1"
+REPO="$2"
+
+# 自举：如果本脚本自己就住在 REPO 里（正常情况——它在仓库的 patches/lib/ 下），
+# 第 ① 步覆盖 $REPO/patches 时会把正在执行的这个文件换掉。
+# sh 是按需逐行读的，文件被换掉之后偏移量错位，执行到一半就报
+# "not found" / "Unterminated quoted string"，exit 127。
+# 实测：任何有版本差异的归档更新都会崩，而代码已经换好了，
+# 上层 set -e 让后面的 install.sh 永不执行——仓库换了、插件没装。
+#
+# 解法：先把自己复制到 /tmp 再重新执行那份。这样被覆盖的是仓库里的副本，
+# 正在跑的是 /tmp 里那份，不受影响。
+SELF="$(cd "$(dirname "$0")" 2>/dev/null && pwd)/$(basename "$0")"
+case "$SELF" in
+  "$REPO"/*)
+    TMP_SELF="/tmp/dsh-purge-replace-$$.sh"
+    cp "$SELF" "$TMP_SELF"
+    set +e
+    sh "$TMP_SELF" "$@"
+    _rc=$?
+    rm -f "$TMP_SELF"
+    exit $_rc
+    ;;
+esac
+
+if [ -z "$SRC" ] || [ -z "$REPO" ]; then
+  echo "usage: sh replace-repo.sh <new-code-dir> <repo-dir>" >&2
+  exit 2
+fi
+
+# 没解出东西就别动仓库：SRC 为空时 cp 会把仓库自己复制进自己，越弄越乱。
+if [ ! -f "$SRC/package.json" ]; then
+  echo "新代码目录里没有 package.json，已中止，仓库原样未动" >&2
+  exit 3
+fi
+if [ ! -d "$REPO" ]; then
+  echo "仓库目录不存在：$REPO" >&2
+  exit 4
+fi
+
+# ── 第 ① 步：覆盖（只增不删）────────────────────────────────────────
+# 逐个拷、跳过 .git 与 node_modules：直接 cp -a "$SRC/." 会把源里的 .git 也铺过去，
+# 毁掉用户仓库的 git 元数据（实测过：源里放个 .git 目录，覆盖后仓库 .git/config 就变了）。
+#
+# 拷贝顺序有讲究：**先拷 package.json 和 lib/**，再拷其余的。
+# 实测过按字母序拷时，在 0.05~0.3 秒这个区间打断，package.json 还没轮到，
+# 仓库里文件有一堆、但没有 package.json —— 插件照样加载不了。
+# 先拷这两个，任何时刻打断至少是「能起来、只是新功能没全」。
+# 本脚本自己的路径。覆盖 $REPO/patches 时会连它一起换掉——
+# 而这个文件正在被 sh 逐行读取执行，换掉之后读到的是新版本的字节偏移，
+# 于是执行到一半报 "not found" / "Unterminated quoted string"，exit 127。
+# 实测：任何有版本差异的归档更新都会崩，而代码已经换好了，
+# 上层 set -e 让后面的 install.sh 永不执行——仓库换了、插件没装。
+SELF="$(cd "$(dirname "$0")" && pwd)/$(basename "$0")"
+
+copy_one() {
+  f="$1"
+  [ -e "$f" ] || return 0
+  b=$(basename "$f")
+  [ "$b" = ".git" ] && return 0
+  [ "$b" = "node_modules" ] && return 0
+  cp -a "$f" "$REPO/" 2>/dev/null || cp -R "$f" "$REPO/"
+}
+
+for essential in package.json lib assets patches; do
+  copy_one "$SRC/$essential"
+done
+for f in "$SRC"/* "$SRC"/.[!.]*; do
+  b=$(basename "$f")
+  case "$b" in
+    package.json|lib|assets|patches) continue ;;
+  esac
+  copy_one "$f"
+done
+
+# ── 第 ② 步：删掉「仓库里有、新代码里没有」的 ──────────────────────
+# 上游删掉或改名过的文件必须真的消失，否则新旧两套同时存在。
+# 用 find 比而不是 rm -rf 整个目录：这样一条一条删，中途被打断最多少删几个，
+# 不会把还没覆盖到的目录整个抹掉。
+# 用户自己放在仓库根下的东西，一律不删。
+#
+# 为什么要有这份清单：这一步的语义是「删掉新代码里没有的、上一版留下的旧文件」，
+# 但用户也会把自己的东西放在仓库根下——补丁备份 backup-*（还原补丁的唯一凭据）、
+# 随手写的笔记、手工改过的 *.bak。归档更新（面板兜底 + update-archive.sh）走的就是这里，
+# 之前会把它们整批 rm -rf 掉，而面板上什么提示都没有。
+#
+# 判据只认「看起来像用户数据」的少数几类，不扩大成「什么都不删」——
+# 只要不删，上游改名/删掉的文件就会永久留在仓库里，新旧两套同时存在。
+keep_user_data() {
+  case "$1" in
+    .git|node_modules) return 0 ;;
+    backup-*|*.bak|*.orig|*.rej) return 0 ;;
+    patch-probe.json) return 0 ;;
+    .dsh-*|.env|.env.*) return 0 ;;
+  esac
+  return 1
+}
+
+# 哪些路径是「本仓库自己的文件」。
+#
+# 有 git 就用 git：git ls-files 列出来的，才是这个仓库跟踪过的文件；
+# 凡是不在这张表里的（用户自己放的备份、笔记、临时文件），一律不碰。
+# 这比按名字猜可靠得多——猜清单要么漏（用户数据被删），要么过宽（上游删掉的文件永远留着）。
+#
+# 没有 git（文档推荐的归档装法就没有 .git）就退回保守策略：只删带代码/文档扩展名的，
+# 其余当作可能的用户数据留着，并把留下的东西打印出来让用户自己看到。
+repo_tracked() {
+  if [ -d "$REPO/.git" ] && command -v git >/dev/null 2>&1; then
+    ( cd "$REPO" && git ls-files ) 2>/dev/null
+    return 0
+  fi
+  return 1
+}
+TRACKED=""
+HAS_GIT=0
+# 「没有 git 一律不删」这条提示只打一次，别每个文件都念一遍
+NOGIT_NOTICE=0
+if TRACKED=$(repo_tracked); then
+  HAS_GIT=1
+fi
+
+# 这个路径该不该删。$1 = 相对仓库根的路径
+should_remove() {
+  keep_user_data "$(basename "$1")" && return 1
+  if [ "$HAS_GIT" = "1" ]; then
+    # 精确命中：这个路径本身就是被跟踪的文件
+    printf '%s\n' "$TRACKED" | grep -Fqx -- "$1" && return 0
+    # 目录：git ls-files 只列文件、不列目录名，所以顶层目录名（比如 docs）永远
+    # 精确匹配不上。要判「这个目录下面有没有被跟踪的文件」——有就说明它是仓库的目录，
+    # 里面已经删掉的旧文件也该跟着清掉。
+    # 以前没这一步，上游整个删掉/改名的目录会被当成「用户文件」永久留着。
+    # 目录：问 git 这个目录下有没有被跟踪的文件，不用正则拼前缀。
+    # 拼前缀的写法会被路径里的 . 坑到（.github 会匹配 xgithub/），
+    # 而 git ls-files 本来就按路径前缀匹配，语义正好。
+    if [ -n "$( cd "$REPO" && git ls-files -- "$1" 2>/dev/null | head -1 )" ]; then
+      return 0
+    fi
+    return 1
+  fi
+  # 没有 git：**什么都不删**，只覆盖。
+  #
+  # 为什么不再按扩展名猜：归档解出来的仓库没有 .git（docs/install.md 自己说的），
+  # 而用户往仓库根放的东西恰好都是 .md / .json / .sh——按扩展名猜等于把它们全删了。
+  # 两边风险不对等：少删几个上游改名留下的旧文件，顶多是新旧两套并存；
+  # 误删一次用户数据，是找不回来的。
+  # 分不清就不动，把「可能残留」的东西打印出来，让用户自己决定要不要清。
+  return 1
+}
+
+# 提示放在循环外：should_remove 是在 find | while 的子 shell 里跑的，
+# 那里设的变量传不回父 shell，放里面会每条文件念一遍。
+if [ "$HAS_GIT" != "1" ]; then
+  echo "  （这个安装没有 .git，无法区分「上游删掉的旧文件」和「你自己放的文件」，一律不删）"
+fi
+
+find "$REPO" -mindepth 1 -maxdepth 1 \
+  ! -name '.git' \
+  ! -name 'node_modules' \
+  | while IFS= read -r top; do
+      bn=$(basename "$top")
+      if keep_user_data "$bn"; then
+        echo "  保留用户的：$bn"
+        continue
+      fi
+      if [ ! -e "$SRC/$bn" ]; then
+        # 顶层就有、新代码里完全没有
+        if should_remove "$bn"; then
+          echo "  删掉旧的：$bn"
+          rm -rf -- "$top"
+        else
+          echo "  保留（不是仓库的文件）：$bn"
+        fi
+      elif [ -d "$top" ] && [ -d "$SRC/$bn" ]; then
+        # 两边都是目录 → 逐层比，删掉新代码里没有的
+        ( cd "$top" && find . -mindepth 1 | while IFS= read -r rel; do
+            rel=${rel#./}
+            [ -e "$SRC/$bn/$rel" ] && continue
+            if should_remove "$bn/$rel"; then
+              rm -rf -- "./$rel"
+            else
+              echo "  保留（不是仓库的文件）：$bn/$rel"
+            fi
+          done )
+      fi
+    done
+
+echo "已覆盖到 $REPO"

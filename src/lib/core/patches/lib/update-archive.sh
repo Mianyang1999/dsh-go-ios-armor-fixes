@@ -1,1 +1,101 @@
-IyEvYmluL3NoCiMg6L+e5LiN5LiKIGdpdGh1Yi5jb20g5pe255So5b2S5qGj5pu05paw77ya5LiL6L29IGNvZGVsb2FkIOeahCB0YXIuZ3rvvIzop6Plh7rmnaXvvIzmlbTku73mm7/mjaLku5PlupPjgIIKIwojIOeUqOazle+8mnNoIHBhdGNoZXMvbGliL3VwZGF0ZS1hcmNoaXZlLnNoIFvku5PlupPnm67lvZVdCiMgICAgICAg5LiN57uZ5LuT5bqT55uu5b2V5bCx6Ieq5bex5Y+N5p+l77yI5LuOIHByb2ZpbGUg6YeM55qE6L2v6ZO+77yJ44CCCiMKIyDkuLrku4DkuYjopoHmnInov5nkuKrohJrmnKzvvJpSRUFETUUg6YeM6YKj5p2h44CM5b2S5qGj5LiL6L2944CN55qE5omL5bel5ZG95Luk5Y6f5p2l5pivCiMgICB0YXIgeHpmIC4uLiAtLXN0cmlwLWNvbXBvbmVudHM9MSAtQyAuCiMg55u05o6l6Kej5Yiw5LuT5bqT5qC544CC5a6D5Y+q6KaG55uW44CB5LiN5Yig6ZmkIOKAlOKAlCDkuIrmuLjliKDmjonmiJbmlLnlkI3ov4fnmoTmlofku7bkvJrnlZnlnKjljp/lnLDvvIwKIyDkuo7mmK/jgIzmlrDml6fkuKTlpZfmqKHlnZflkIzml7blrZjlnKjjgI3jgILogIzpnaLmnb/lkowgdXBkYXRlLXdvcmtlciDotbDnmoTmmK8gcmVwbGFjZS1yZXBvLnNoCiMg77yI5YWI6ZO65ZCO5Yig44CB6Lez6L+HIC5naXTvvInjgILlkIzkuIDku7bkuovkuKTlpZfooYzkuLrvvIznlKjmiLfmjInmlofmoaPlgZrlkozngrnmjInpkq7lgZrnu5PmnpzkuI3lkIzjgIIKIwojIOeOsOWcqOi/meadoeWRveS7pOaUueaIkOiwg+i/meS4quiEmuacrO+8jOWSjOS7o+eggeWGhemDqOi1sOWQjOS4gOS4qiByZXBsYWNlLXJlcG8uc2jjgIIKc2V0IC1lCgpIRVJFPSQoY2QgIiQoZGlybmFtZSAiJDAiKSIgJiYgcHdkKQoKIyDlhYHorrjmmL7lvI/mjqXlj5fpmY3nuqfvvIgtLWFsbG93LWRvd25ncmFkZSDlj6/ku6Xlh7rnjrDlnKjku7vkvZXkvY3nva7vvIkKQUxMT1dfRE9XTkdSQURFPTAKZm9yIF9hIGluICIkQCI7IGRvCiAgWyAiJF9hIiA9ICItLWFsbG93LWRvd25ncmFkZSIgXSAmJiBBTExPV19ET1dOR1JBREU9MQpkb25lCgojIOS7k+W6k+ebruW9le+8muS8mOWFiOeUqOWPguaVsO+8iOi3s+i/h+agh+W/l+S9je+8ie+8jOWFtuasoeS7juaPkuS7tuazqOWGjOWkhOWPjeafpQpSRVBPPSIkMSIKY2FzZSAiJFJFUE8iIGluCiAgLS0qKSBSRVBPPSIiIDs7CmVzYWMKIyDnlKggRFNIX0hPTUUg5ZKMIC0tcHJvZmlsZe+8jOWIq+WGmeatuyB+Ly5kc2gvcHJvZmlsZXMvd2Vi77yaCiMg6K6+5LqGIERTSF9IT01FIOaIluiAheeUqOWIq+eahCBwcm9maWxlIOijheeahOeUqOaIt++8jOi/memHjOS8muaJvuS4jeWIsOiHquW3seeahOS7k+W6k+OAgeaKpeOAjOaJvuS4jeWIsOaPkuS7tuS7k+W6k+OAjeOAggojIGluc3RhbGwuc2gg5LiA55u05pSv5oyB6L+Z5Lik5Liq77yM5Lik5p2h6Lev6KaB55So5ZCM5LiA5aWX6Kej5p6Q44CCCkRTSF9ST09UPSIke0RTSF9IT01FOi0kSE9NRS8uZHNofSIKUFJPRklMRV9BUkc9IndlYiIKcHJldj0iIgpmb3IgX2EgaW4gIiRAIjsgZG8KICBjYXNlICIkX2EiIGluCiAgICAtLXByb2ZpbGU9KikgUFJPRklMRV9BUkc9IiR7X2EjLS1wcm9maWxlPX0iIDs7CiAgZXNhYwogIFsgIiRwcmV2IiA9ICItLXByb2ZpbGUiIF0gJiYgUFJPRklMRV9BUkc9IiRfYSIKICBwcmV2PSIkX2EiCmRvbmUKaWYgWyAteiAiJFJFUE8iIF07IHRoZW4KICBSRVBPPSQocmVhZGxpbmsgLWYgIiREU0hfUk9PVC9wcm9maWxlcy8kUFJPRklMRV9BUkcvbm9kZV9tb2R1bGVzL2RzaC1nby1wdXJnZSIgMj4vZGV2L251bGwgfHwgdHJ1ZSkKICBpZiBbIC16ICIkUkVQTyIgXSB8fCBbICEgLWQgIiRSRVBPIiBdOyB0aGVuCiAgICBlY2hvICLmib7kuI3liLDmj5Lku7bku5PlupPjgILor7fmmL7lvI/nu5not6/lvoTvvJpzaCB1cGRhdGUtYXJjaGl2ZS5zaCAvcGF0aC90by9kc2gtcHVyZ2UtZ28iID4mMgogICAgZXhpdCAyCiAgZmkKZmkKaWYgWyAhIC1kICIkUkVQTyIgXTsgdGhlbgogIGVjaG8gIuS7k+W6k+ebruW9leS4jeWtmOWcqO+8miRSRVBPIiA+JjIKICBleGl0IDIKZmkKClRNUD0kKG1rdGVtcCAtZCAiJHtUTVBESVI6LS90bXB9L2RzaHB1cmdlLWFyY2guWFhYWFhYIikKdHJhcCAncm0gLXJmICIkVE1QIicgRVhJVCBIVVAgSU5UIFRFUk0KCmVjaG8gIuKWuCDkuIvovb3lvZLmoaMg4oCmIgpub2RlIC0taW5wdXQtdHlwZT1tb2R1bGUgLWUgIgpjb25zdCB1cmwgPSAnaHR0cHM6Ly9jb2RlbG9hZC5naXRodWIuY29tL05BTkE3TUkwL2RzaC1wdXJnZS1nby90YXIuZ3ovcmVmcy9oZWFkcy9tYWluJwpjb25zdCByZXMgPSBhd2FpdCBmZXRjaCh1cmwsIHsgc2lnbmFsOiBBYm9ydFNpZ25hbC50aW1lb3V0KDYwXzAwMCkgfSkKaWYgKCFyZXMub2spIHRocm93IG5ldyBFcnJvcignSFRUUCAnICsgcmVzLnN0YXR1cykKY29uc3QgYnVmID0gQnVmZmVyLmZyb20oYXdhaXQgcmVzLmFycmF5QnVmZmVyKCkpCmlmIChidWYubGVuZ3RoIDwgMTAyNCkgdGhyb3cgbmV3IEVycm9yKCflhoXlrrnlj6rmnIkgJyArIGJ1Zi5sZW5ndGggKyAnIOWtl+iKgu+8jOS4jeWDj+WOi+e8qeWMhScpCmNvbnN0IGZzID0gYXdhaXQgaW1wb3J0KCdub2RlOmZzJykKZnMud3JpdGVGaWxlU3luYyhwcm9jZXNzLmFyZ3ZbMV0sIGJ1ZikKY29uc29sZS5sb2coJyAgJyArIChidWYubGVuZ3RoIC8gMTAyNCAvIDEwMjQpLnRvRml4ZWQoMSkgKyAnIE1CJykKIiAiJFRNUC9yZXBvLnRneiIKCmVjaG8gIuKWuCDop6PljIUg4oCmIgpta2RpciAtcCAiJFRNUC9uZXciCnRhciB4emYgIiRUTVAvcmVwby50Z3oiIC0tc3RyaXAtY29tcG9uZW50cz0xIC1DICIkVE1QL25ldyIKCmVjaG8gIuKWuCDmo4Dmn6XniYjmnKwg4oCmIgojIOimhuebluWJjeWFiOavlOeJiOacrOOAguW9kuaho+aLieeahOaYryBHaXRIdWIgbWFpbiDnmoTlv6vnhafvvIzlroPlj6/og73mr5TmnKzlnLDml6cKIyDvvIhtYWluIOi/mOayoeWQiOW5tuS9oOacrOWcsOeahOaPkOS6pOOAgeaIluiAhemVnOWDj+acieW7tui/n++8ieOAguebtOaOpeimhuebluWwseaYr+mZjee6p++8jAojIOiAjOi/meadoei3r+W+hOS7peWJjeS4gOS4quWtl+mDveS4jeaPkO+8jOeUqOaIt+aMiSBSRUFETUUg6LeR5LiA5qyh5bCx6Z2Z6buY6YCA5Zue5pen54mI44CCCiMg6Z2i5p2/6YKj5p2h6Lev77yIbGliL3VucGFjay1yZXBvLmpz77yJ5bey57uP5pyJ5ZCM5qC355qE5a6I5Y2r77yM6L+Z6YeM5b+F6aG75LiA6Ie044CCCk9MRF9WRVI9JChub2RlIC1wICJyZXF1aXJlKCckUkVQTy9wYWNrYWdlLmpzb24nKS52ZXJzaW9uIiAyPi9kZXYvbnVsbCB8fCBlY2hvICIiKQpORVdfVkVSPSQobm9kZSAtcCAicmVxdWlyZSgnJFRNUC9uZXcvcGFja2FnZS5qc29uJykudmVyc2lvbiIgMj4vZGV2L251bGwgfHwgZWNobyAiIikKaWYgWyAtbiAiJE9MRF9WRVIiIF0gJiYgWyAtbiAiJE5FV19WRVIiIF07IHRoZW4KICBMT1c9JChwcmludGYgJyVzXG4lc1xuJyAiJE9MRF9WRVIiICIkTkVXX1ZFUiIgfCBzb3J0IC1WIHwgaGVhZCAtMSkKICBpZiBbICIkTE9XIiAhPSAiJE9MRF9WRVIiIF07IHRoZW4KICAgIGVjaG8gIuKcliDov5znq6/mmK8gJE5FV19WRVLvvIzmr5TmnKzlnLDnmoQgJE9MRF9WRVIg5pen44CC6KaG55uW5Lya6ZmN57qn77yM5bey5Lit5q2i44CCIiA+JjIKICAgIGVjaG8gIiAg56Gu6K6k6KaB6YCA5Zue5pen54mI5bCx5YqgIC0tYWxsb3ctZG93bmdyYWRlIOmHjei3keS4gOasoeOAgiIgPiYyCiAgICBpZiBbICIkQUxMT1dfRE9XTkdSQURFIiAhPSAiMSIgXTsgdGhlbgogICAgICBybSAtcmYgIiRUTVAiCiAgICAgIGV4aXQgNwogICAgZmkKICAgIGVjaG8gIiAg77yILS1hbGxvdy1kb3duZ3JhZGUg5bey57uZ77yM57un57ut77yJIgogIGVsc2UKICAgIGVjaG8gIiAgJE9MRF9WRVIg4oaSICRORVdfVkVSIgogIGZpCmZpCgplY2hvICLilrgg5pu/5o2i5LuT5bqT77yI5YWI6ZO65paw55qE44CB5YaN5Yig5aSa5L2Z55qE77yJ4oCmIgpzaCAiJEhFUkUvcmVwbGFjZS1yZXBvLnNoIiAiJFRNUC9uZXciICIkUkVQTyIKCmVjaG8gIiIKZWNobyAi4pa4IOijheWIsOW8leaTju+8iOaJk+ihpeS4gSArIOWQjOatpeWOn+eUn+ebruW9lSArIOijheaPkuS7tu+8ieKApiIKY2QgIiRSRVBPIgpzaCBpbnN0YWxsLnNoCg==
+#!/bin/sh
+# 连不上 github.com 时用归档更新：下载 codeload 的 tar.gz，解出来，整份替换仓库。
+#
+# 用法：sh patches/lib/update-archive.sh [仓库目录]
+#       不给仓库目录就自己反查（从 profile 里的软链）。
+#
+# 为什么要有这个脚本：README 里那条「归档下载」的手工命令原来是
+#   tar xzf ... --strip-components=1 -C .
+# 直接解到仓库根。它只覆盖、不删除 —— 上游删掉或改名过的文件会留在原地，
+# 于是「新旧两套模块同时存在」。而面板和 update-worker 走的是 replace-repo.sh
+# （先铺后删、跳过 .git）。同一件事两套行为，用户按文档做和点按钮做结果不同。
+#
+# 现在这条命令改成调这个脚本，和代码内部走同一个 replace-repo.sh。
+set -e
+
+HERE=$(cd "$(dirname "$0")" && pwd)
+
+# 允许显式接受降级（--allow-downgrade 可以出现在任何位置）
+ALLOW_DOWNGRADE=0
+for _a in "$@"; do
+  [ "$_a" = "--allow-downgrade" ] && ALLOW_DOWNGRADE=1
+done
+
+# 仓库目录：优先用参数（跳过标志位），其次从插件注册处反查
+REPO="$1"
+case "$REPO" in
+  --*) REPO="" ;;
+esac
+# 用 DSH_HOME 和 --profile，别写死 ~/.dsh/profiles/web：
+# 设了 DSH_HOME 或者用别的 profile 装的用户，这里会找不到自己的仓库、报「找不到插件仓库」。
+# install.sh 一直支持这两个，两条路要用同一套解析。
+DSH_ROOT="${DSH_HOME:-$HOME/.dsh}"
+PROFILE_ARG="web"
+prev=""
+for _a in "$@"; do
+  case "$_a" in
+    --profile=*) PROFILE_ARG="${_a#--profile=}" ;;
+  esac
+  [ "$prev" = "--profile" ] && PROFILE_ARG="$_a"
+  prev="$_a"
+done
+if [ -z "$REPO" ]; then
+  REPO=$(readlink -f "$DSH_ROOT/profiles/$PROFILE_ARG/node_modules/dsh-go-purge" 2>/dev/null || true)
+  if [ -z "$REPO" ] || [ ! -d "$REPO" ]; then
+    echo "找不到插件仓库。请显式给路径：sh update-archive.sh /path/to/dsh-purge-go" >&2
+    exit 2
+  fi
+fi
+if [ ! -d "$REPO" ]; then
+  echo "仓库目录不存在：$REPO" >&2
+  exit 2
+fi
+
+TMP=$(mktemp -d "${TMPDIR:-/tmp}/dshpurge-arch.XXXXXX")
+trap 'rm -rf "$TMP"' EXIT HUP INT TERM
+
+echo "▸ 下载归档 …"
+node --input-type=module -e "
+const url = 'https://codeload.github.com/NANA7MI0/dsh-purge-go/tar.gz/refs/heads/main'
+const res = await fetch(url, { signal: AbortSignal.timeout(60_000) })
+if (!res.ok) throw new Error('HTTP ' + res.status)
+const buf = Buffer.from(await res.arrayBuffer())
+if (buf.length < 1024) throw new Error('内容只有 ' + buf.length + ' 字节，不像压缩包')
+const fs = await import('node:fs')
+fs.writeFileSync(process.argv[1], buf)
+console.log('  ' + (buf.length / 1024 / 1024).toFixed(1) + ' MB')
+" "$TMP/repo.tgz"
+
+echo "▸ 解包 …"
+mkdir -p "$TMP/new"
+tar xzf "$TMP/repo.tgz" --strip-components=1 -C "$TMP/new"
+
+echo "▸ 检查版本 …"
+# 覆盖前先比版本。归档拉的是 GitHub main 的快照，它可能比本地旧
+# （main 还没合并你本地的提交、或者镜像有延迟）。直接覆盖就是降级，
+# 而这条路径以前一个字都不提，用户按 README 跑一次就静默退回旧版。
+# 面板那条路（lib/unpack-repo.js）已经有同样的守卫，这里必须一致。
+OLD_VER=$(node -p "require('$REPO/package.json').version" 2>/dev/null || echo "")
+NEW_VER=$(node -p "require('$TMP/new/package.json').version" 2>/dev/null || echo "")
+if [ -n "$OLD_VER" ] && [ -n "$NEW_VER" ]; then
+  LOW=$(printf '%s\n%s\n' "$OLD_VER" "$NEW_VER" | sort -V | head -1)
+  if [ "$LOW" != "$OLD_VER" ]; then
+    echo "✖ 远端是 $NEW_VER，比本地的 $OLD_VER 旧。覆盖会降级，已中止。" >&2
+    echo "  确认要退回旧版就加 --allow-downgrade 重跑一次。" >&2
+    if [ "$ALLOW_DOWNGRADE" != "1" ]; then
+      rm -rf "$TMP"
+      exit 7
+    fi
+    echo "  （--allow-downgrade 已给，继续）"
+  else
+    echo "  $OLD_VER → $NEW_VER"
+  fi
+fi
+
+echo "▸ 替换仓库（先铺新的、再删多余的）…"
+sh "$HERE/replace-repo.sh" "$TMP/new" "$REPO"
+
+echo ""
+echo "▸ 装到引擎（打补丁 + 同步原生目录 + 装插件）…"
+cd "$REPO"
+sh install.sh

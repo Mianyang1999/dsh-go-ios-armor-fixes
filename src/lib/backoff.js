@@ -1,1 +1,91 @@
-LyoqCiAqIOmAgOmBv+mHjeivlSDigJTigJQg5oyH5pWw6YCA6YG/ICsg5oqW5YqoICsg5Y+v6YCJ5oiq5q2i5pe26Ze0ICsg5Y+v5Yik5a6a55qEIuivpeS4jeivpemHjeivlSLjgIIKICoKICog5Zu65a6a5qyh5pWw6YeN6K+V5Zyo55yf5a6e572R57uc5LiL5Yeg5LmO5rKh55So77ya56ys5LiA5qyh5aSx6LSl5b6A5b6A5piv5a+556uv6ZmQ5rWB77yMCiAqIOeri+WIu+mHjeivleWPquS8mue7p+e7reiiq+aJk+WbnuOAgui/memHjOaMiSBiYXNlICogMl5uIOmAkuWinu+8jOWKoOaKluWKqOmBv+WFjeWkmuS7u+WKoeWFseaMr++8jAogKiDlubbkuJTlsIrph40gZGVhZGxpbmXvvIjliankvZnml7bpl7TkuI3lpJ/lsLHnm7TmjqXmlL7lvIPvvIzkuI3lho3nqbrnrYnvvInjgIIKICoKICogICBhd2FpdCB3aXRoQmFja29mZigoKSA9PiBmZXRjaCh1cmwpLCB7CiAqICAgICByZXRyaWVzOiA0LCBiYXNlOiAyMDAsIG1heDogNTAwMCwKICogICAgIGRlYWRsaW5lOiBjcmVhdGVEZWFkbGluZSh7IG1zOiAzMF8wMDAgfSksCiAqICAgICBzaG91bGRSZXRyeTogKGUpID0+IGlzVHJhbnNpZW50KGUpLAogKiAgIH0pOwogKi8KaW1wb3J0IHsgc2V0VGltZW91dCBhcyBkZWxheSB9IGZyb20gJ25vZGU6dGltZXJzL3Byb21pc2VzJzsKaW1wb3J0IHsgRGVhZGxpbmVFeGNlZWRlZCB9IGZyb20gJy4vZGVhZGxpbmUuanMnOwoKY29uc3QgVFJBTlNJRU5UX0NPREVTID0gbmV3IFNldChbCiAgJ0VDT05OUkVTRVQnLCAnRUNPTk5SRUZVU0VEJywgJ0VUSU1FRE9VVCcsICdFUElQRScsICdFQUlfQUdBSU4nLAogICdFTk9URk9VTkQnLCAnRU5FVFVOUkVBQ0gnLCAnRUhPU1RVTlJFQUNIJywgJ1VORF9FUlJfU09DS0VUJywKXSk7CmNvbnN0IFRSQU5TSUVOVF9TVEFUVVMgPSBuZXcgU2V0KFs0MDgsIDQyNSwgNDI5LCA1MDAsIDUwMiwgNTAzLCA1MDRdKTsKCmV4cG9ydCBmdW5jdGlvbiBpc1RyYW5zaWVudChlcnJvcikgewogIGlmICghZXJyb3IpIHJldHVybiBmYWxzZTsKICBpZiAoZXJyb3IuY29kZSAmJiBUUkFOU0lFTlRfQ09ERVMuaGFzKGVycm9yLmNvZGUpKSByZXR1cm4gdHJ1ZTsKICBjb25zdCBzdGF0dXMgPSBlcnJvci5zdGF0dXMgPz8gZXJyb3Iuc3RhdHVzQ29kZSA/PyBlcnJvci5yZXNwb25zZT8uc3RhdHVzOwogIGlmIChzdGF0dXMgJiYgVFJBTlNJRU5UX1NUQVRVUy5oYXMoc3RhdHVzKSkgcmV0dXJuIHRydWU7CiAgcmV0dXJuIGZhbHNlOwp9CgpleHBvcnQgZnVuY3Rpb24gYmFja29mZkRlbGF5KGF0dGVtcHQsIHsgYmFzZSA9IDIwMCwgbWF4ID0gNTAwMCwgaml0dGVyID0gMC4yNSwgZmFjdG9yID0gMiB9ID0ge30pIHsKICBjb25zdCByYXcgPSBNYXRoLm1pbihtYXgsIGJhc2UgKiBNYXRoLnBvdyhmYWN0b3IsIGF0dGVtcHQpKTsKICBpZiAoaml0dGVyIDw9IDApIHJldHVybiBNYXRoLnJvdW5kKHJhdyk7CiAgY29uc3Qgc3ByZWFkID0gcmF3ICogaml0dGVyOwogIHJldHVybiBNYXRoLnJvdW5kKHJhdyAtIHNwcmVhZCArIE1hdGgucmFuZG9tKCkgKiBzcHJlYWQgKiAyKTsKfQoKZXhwb3J0IGFzeW5jIGZ1bmN0aW9uIHdpdGhCYWNrb2ZmKGZuLCBvcHRpb25zID0ge30pIHsKICBjb25zdCB7CiAgICByZXRyaWVzID0gMywKICAgIGJhc2UgPSAyMDAsCiAgICBtYXggPSA1MDAwLAogICAgaml0dGVyID0gMC4yNSwKICAgIGZhY3RvciA9IDIsCiAgICBkZWFkbGluZSA9IG51bGwsCiAgICBzaG91bGRSZXRyeSA9IGlzVHJhbnNpZW50LAogICAgb25SZXRyeSA9IG51bGwsCiAgICBsYWJlbCA9ICcnLAogIH0gPSBvcHRpb25zOwoKICBsZXQgYXR0ZW1wdCA9IDA7CiAgbGV0IGxhc3RFcnJvcjsKICBmb3IgKDs7KSB7CiAgICBpZiAoZGVhZGxpbmUpIGRlYWRsaW5lLmNoZWNrKCk7CiAgICB0cnkgewogICAgICByZXR1cm4gYXdhaXQgZm4oYXR0ZW1wdCk7CiAgICB9IGNhdGNoIChlcnJvcikgewogICAgICBsYXN0RXJyb3IgPSBlcnJvcjsKICAgICAgaWYgKGVycm9yIGluc3RhbmNlb2YgRGVhZGxpbmVFeGNlZWRlZCkgdGhyb3cgZXJyb3I7CiAgICAgIGNvbnN0IGNhblJldHJ5ID0gYXR0ZW1wdCA8IHJldHJpZXMgJiYgc2hvdWxkUmV0cnkoZXJyb3IsIGF0dGVtcHQpOwogICAgICBpZiAoIWNhblJldHJ5KSB0aHJvdyBlcnJvcjsKCiAgICAgIGNvbnN0IHdhaXQgPSBiYWNrb2ZmRGVsYXkoYXR0ZW1wdCwgeyBiYXNlLCBtYXgsIGppdHRlciwgZmFjdG9yIH0pOwogICAgICBpZiAoZGVhZGxpbmUpIHsKICAgICAgICBpZiAoZGVhZGxpbmUucmVtYWluaW5nKCkgPD0gd2FpdCkgewogICAgICAgICAgLy8g5Ymp5L2Z5pe26Ze05LiN5aSf562J5LiL5LiA5qyh77yM55u05o6l5pS+5byD5bm25bim5LiK5Y6f5ZugCiAgICAgICAgICBlcnJvci5yZXRyeUFiYW5kb25lZCA9IHsgcmVhc29uOiAnZGVhZGxpbmVfYmVmb3JlX25leHRfYXR0ZW1wdCcsIHdhaXQsIHJlbWFpbmluZzogZGVhZGxpbmUucmVtYWluaW5nKCkgfTsKICAgICAgICAgIHRocm93IGVycm9yOwogICAgICAgIH0KICAgICAgfQogICAgICBpZiAob25SZXRyeSkgewogICAgICAgIHRyeSB7IGF3YWl0IG9uUmV0cnkoeyBhdHRlbXB0LCBlcnJvciwgd2FpdCwgbGFiZWwgfSk7IH0gY2F0Y2ggeyAvKiDlm57osIPlpLHotKXlv73nlaUgKi8gfQogICAgICB9CiAgICAgIGF3YWl0IGRlbGF5KHdhaXQsIHVuZGVmaW5lZCwgZGVhZGxpbmUgPyB7IHNpZ25hbDogZGVhZGxpbmUuc2lnbmFsIH0gOiB1bmRlZmluZWQpLmNhdGNoKChlKSA9PiB7CiAgICAgICAgaWYgKGRlYWRsaW5lICYmIGRlYWRsaW5lLnNpZ25hbC5hYm9ydGVkKSB0aHJvdyBuZXcgRGVhZGxpbmVFeGNlZWRlZChkZWFkbGluZS5sYWJlbCwgZGVhZGxpbmUuYXQpOwogICAgICAgIHRocm93IGU7CiAgICAgIH0pOwogICAgICBhdHRlbXB0ICs9IDE7CiAgICB9CiAgfQp9CgovKiog5bi455So5bCB6KOF77ya5a+55LiA57uE5Lu75Yqh5ZCE6Ieq6YCA6YG/6YeN6K+V77yM5YaN5bm26KGM6LeRICovCmV4cG9ydCBhc3luYyBmdW5jdGlvbiBydW5XaXRoQmFja29mZih0YXNrcywgcGFyYWxsZWxpemUsIG9wdGlvbnMgPSB7fSkgewogIGNvbnN0IHsgcnVuUGFyYWxsZWwgfSA9IGF3YWl0IGltcG9ydCgnLi9wYXJhbGxlbC5qcycpOwogIGNvbnN0IHdyYXBwZWQgPSB0YXNrcy5tYXAoKHRhc2ssIGkpID0+ICgpID0+IHdpdGhCYWNrb2ZmKHRhc2ssIHsgLi4ub3B0aW9ucywgbGFiZWw6IGAke29wdGlvbnMubGFiZWwgfHwgJ3Rhc2snfSMke2l9YCB9KSk7CiAgcmV0dXJuIHJ1blBhcmFsbGVsKHdyYXBwZWQsIHsKICAgIGNvbmN1cnJlbmN5OiBvcHRpb25zLmNvbmN1cnJlbmN5ID8/IDQsCiAgICBkZWFkbGluZTogb3B0aW9ucy5kZWFkbGluZSA/PyBudWxsLAogIH0pOwp9
+/**
+ * 退避重试 —— 指数退避 + 抖动 + 可选截止时间 + 可判定的"该不该重试"。
+ *
+ * 固定次数重试在真实网络下几乎没用：第一次失败往往是对端限流，
+ * 立刻重试只会继续被打回。这里按 base * 2^n 递增，加抖动避免多任务共振，
+ * 并且尊重 deadline（剩余时间不够就直接放弃，不再空等）。
+ *
+ *   await withBackoff(() => fetch(url), {
+ *     retries: 4, base: 200, max: 5000,
+ *     deadline: createDeadline({ ms: 30_000 }),
+ *     shouldRetry: (e) => isTransient(e),
+ *   });
+ */
+import { setTimeout as delay } from 'node:timers/promises';
+import { DeadlineExceeded } from './deadline.js';
+
+const TRANSIENT_CODES = new Set([
+  'ECONNRESET', 'ECONNREFUSED', 'ETIMEDOUT', 'EPIPE', 'EAI_AGAIN',
+  'ENOTFOUND', 'ENETUNREACH', 'EHOSTUNREACH', 'UND_ERR_SOCKET',
+]);
+const TRANSIENT_STATUS = new Set([408, 425, 429, 500, 502, 503, 504]);
+
+export function isTransient(error) {
+  if (!error) return false;
+  if (error.code && TRANSIENT_CODES.has(error.code)) return true;
+  const status = error.status ?? error.statusCode ?? error.response?.status;
+  if (status && TRANSIENT_STATUS.has(status)) return true;
+  return false;
+}
+
+export function backoffDelay(attempt, { base = 200, max = 5000, jitter = 0.25, factor = 2 } = {}) {
+  const raw = Math.min(max, base * Math.pow(factor, attempt));
+  if (jitter <= 0) return Math.round(raw);
+  const spread = raw * jitter;
+  return Math.round(raw - spread + Math.random() * spread * 2);
+}
+
+export async function withBackoff(fn, options = {}) {
+  const {
+    retries = 3,
+    base = 200,
+    max = 5000,
+    jitter = 0.25,
+    factor = 2,
+    deadline = null,
+    shouldRetry = isTransient,
+    onRetry = null,
+    label = '',
+  } = options;
+
+  let attempt = 0;
+  let lastError;
+  for (;;) {
+    if (deadline) deadline.check();
+    try {
+      return await fn(attempt);
+    } catch (error) {
+      lastError = error;
+      if (error instanceof DeadlineExceeded) throw error;
+      const canRetry = attempt < retries && shouldRetry(error, attempt);
+      if (!canRetry) throw error;
+
+      const wait = backoffDelay(attempt, { base, max, jitter, factor });
+      if (deadline) {
+        if (deadline.remaining() <= wait) {
+          // 剩余时间不够等下一次，直接放弃并带上原因
+          error.retryAbandoned = { reason: 'deadline_before_next_attempt', wait, remaining: deadline.remaining() };
+          throw error;
+        }
+      }
+      if (onRetry) {
+        try { await onRetry({ attempt, error, wait, label }); } catch { /* 回调失败忽略 */ }
+      }
+      await delay(wait, undefined, deadline ? { signal: deadline.signal } : undefined).catch((e) => {
+        if (deadline && deadline.signal.aborted) throw new DeadlineExceeded(deadline.label, deadline.at);
+        throw e;
+      });
+      attempt += 1;
+    }
+  }
+}
+
+/** 常用封装：对一组任务各自退避重试，再并行跑 */
+export async function runWithBackoff(tasks, parallelize, options = {}) {
+  const { runParallel } = await import('./parallel.js');
+  const wrapped = tasks.map((task, i) => () => withBackoff(task, { ...options, label: `${options.label || 'task'}#${i}` }));
+  return runParallel(wrapped, {
+    concurrency: options.concurrency ?? 4,
+    deadline: options.deadline ?? null,
+  });
+}

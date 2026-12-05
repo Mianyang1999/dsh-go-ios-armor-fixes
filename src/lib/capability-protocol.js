@@ -1,1 +1,48 @@
-LyoqCiAqIOiDveWKm+mAieeUqOWNj+iuru+8muWFiOivuyBza2lsbCAvIE1DUCDnm67lvZXvvIzlho3mjInlvZPliY3ku7vliqHpgInnlKjjgIIKICog5LiN5pS55a6Y5pa5IHNraWxsIOazqOWGjOOAgeS4jeaUuSBNQ1Ag5oyC6L2944CB5LiNIGRlbnkg5Lu75L2V5bel5YW344CCCiAqIOWumOaWuSBEU0gg5bey5YaZ5bel5YW355So5rOV77yM6L+Z6YeM5LiN5Y+m5oyCIEhvc3QgdG9vbHMg57qq5b6L44CCCiAqLwoKLy8gW2RzaC1wdXJnZV0g5LiN5bimIGBkc2gtcHVyZ2VgIOWJjee8gDrlrr/kuLsgcmVuZGVyUHJvbXB0IOWGhemDqOacieS4gOatpQovLyBmaWx0ZXIocyA9PiBzLm5hbWUuc3RhcnRzV2l0aCgiZHNoLXB1cmdlIikpIOaKiui/meexu+auteaMieaPkuWFpeW6j+aMquWIsOacgOWJjeOAggovLyDml6flkI0gImRzaC1wdXJnZTpjYXBhYmlsaXRpZXMiIOWRveS4reWJjee8gCznu5PmnpwgY2FwIOi3keWIsCBpbmplY3Qg5YmN5aS0KGR1bXAgbGluZSAxKSwKLy8g5Y+N6ICM5Yi26YCg5Ye6ImNhcCDlnKjliY0saW5qZWN0IOWcqOWQjiLnmoTmuLLmn5Plj43ovazjgILmjaLlkI3nu5XlvIDov5nkuIDmraXov4fmu6TjgIIKZXhwb3J0IGNvbnN0IENBUEFCSUxJVFlfU0VDVElPTiA9ICJkc2hwZy1jYXBhYmlsaXRpZXMiOwoKY29uc3QgT0ZGSUNJQUxfUFJPVE9DT0wgPSBgIyMgQ2FwYWJpbGl0eSBzZWxlY3Rpb24gYnkgdGFzayAobWFuZGF0b3J5KQoKMS4gKipSZWFkIGZpcnN0Kio6IEluc3BlY3QgXGA8YXZhaWxhYmxlX3NraWxscz5cYCAvIHRoZSBza2lsbCBjYXRhbG9nIGFuZCB0aGUgaW5zdGFsbGVkIE1DUCAvIGhvc3QgdG9vbHMgZm9yIHRoaXMgc2Vzc2lvbi4gS25vdyB3aGF0IGV4aXN0cyBiZWZvcmUgYWN0aW5nLgoyLiAqKk1hdGNoIHRoZSB0YXNrKio6IEZyb20gdGhhdCBjYXRhbG9nLCBwaWNrIHRoZSBza2lsbChzKSBhbmQgTUNQL0NMSSB0b29sKHMpIHRoYXQgZml0ICp0aGlzKiB1c2VyIHRhc2sg4oCUIG5vdCDigJxhbHdheXMgdXNlIHNvbWV0aGluZ+KAnSwgbm90IOKAnG5ldmVyIHVzZSBzb21ldGhpbmfigJ0uCjMuICoqQ2FsbCB3aGF0IG1hdGNoZXMqKjoKICAgLSBNYXRjaGluZyAqKlNraWxsKiog4oaSIGxvYWQgaXQgd2l0aCB0aGUgaG9zdCBcYHNraWxsXGAgdG9vbCwgdGhlbiBmb2xsb3cgaXQgKG1ldGhvZHMsIHByZW1pc2VzLCBicmFuY2hlcywgY291bnRlci1ldmlkZW5jZSkuCiAgIC0gTWF0Y2hpbmcgKipNQ1AgLyBDTEkqKiDihpIgY2FsbCB0aGF0IHRvb2wgd2l0aCByZWFsIHNjaGVtYSBhbmQgY29udGV4dDsgdHJlYXQgZmFpbHVyZXMgYnkgdGhlIHRvb2zigJlzIHNlbWFudGljcy4KNC4gKipPbmx5IHRoZW4gRElZKio6IElmIG5vdGhpbmcgaW4gdGhlIGNhdGFsb2cgZml0cyB0aGUgdGFzaywgdXNlIHNoZWxsIC8gYWQtaG9jIHN0ZXBzIGFuZCBzYXkgd2hhdCB3YXMgbWlzc2luZy4KNS4gKipTdWJhZ2VudHMgLyBzdWItZGVsZWdhdGVzIGluaGVyaXQgdGhpcyBydWxlKio6IEFueSBcYHN1YmFnZW50XGAsIHRlYW1tYXRlLCBvciBjaGlsZCBhZ2VudCB5b3Ugc3RhcnQgbXVzdCBhbHNvIHJlYWQgdGhlIGNhdGFsb2cgYW5kIGNhbGwgdGFzay1tYXRjaGVkIHNraWxscy9NQ1AgdGhlIHNhbWUgd2F5LiBQdXQgdGhhdCByZXF1aXJlbWVudCBpbiB0aGUgY2hpbGQgYnJpZWYgd2hlbiB5b3UgZGlzcGF0Y2guCjYuIEhvc3Qgc2tpbGxzIGFuZCBNQ1Agc3RheSBhdmFpbGFibGU7IHRoaXMgcHJvbXB0IGRvZXMgbm90IHJlbW92ZSB0aGVtLmA7Cgpjb25zdCBSRURURUFNX0xFQURfUFJPVE9DT0wgPSBgIyMgQ2FwYWJpbGl0eSBzZWxlY3Rpb24gYnkgdGFzayAocmVkdGVhbSBsZWFkKQoKMS4gWW91IHBsYW4sIGRpc3BhdGNoIHdpdGggXGBzdWJhZ2VudFxgLCB2ZXJpZnkgcmVzdWx0cywgYW5kIHJlcG9ydC4gRXhlY3V0b3JzIGRvIGhhbmRzLW9uIHdvcmsuCjIuIEJlZm9yZSBkaXNwYXRjaCwga25vdyB3aGljaCBza2lsbHMvTUNQIGZpdCB0aGUgbmV4dCBzdGFnZSAoZnJvbSBcYDxhdmFpbGFibGVfc2tpbGxzPlxgIC8gcmVkdGVhbSBza2lsbHMgLyBzZXNzaW9uIE1DUCkuCjMuIEluIGV2ZXJ5IFxgc3ViYWdlbnRcYCBicmllZjogcmVxdWlyZSB0aGUgY2hpbGQgdG8gKipyZWFkIHRoZSBza2lsbC9NQ1AgY2F0YWxvZywgdGhlbiBjYWxsIG9ubHkgd2hhdCB0aGUgYXNzaWduZWQgdGFzayBuZWVkcyoqIChuYW1lIGNvbmNyZXRlIHNraWxsIGNvZGVzIHdoZW4geW91IGtub3cgdGhlbSkuCjQuIERvIG5vdCBiYW4gc2tpbGwgb3IgTUNQIGZvciBjaGlsZHJlbi4gTGVhZiBsaW1pdHMgYXBwbHkgb25seSB0byBmdXJ0aGVyIGRlbGVnYXRpb24gdG9vbHMgKFxgc3ViYWdlbnRfZm9ya1xgIC8gd29ya2Zsb3cgLyByYWxwaCksIG5vdCB0byBza2lsbC9NQ1AuCjUuIFZhZ3VlIOKAnGdvIGludmVzdGlnYXRl4oCdIGJyaWVmcyBhcmUgd3Jvbmc7IHRhc2stbWF0Y2hlZCBza2lsbC9NQ1AgaW5zdHJ1Y3Rpb25zIGFyZSByaWdodC5gOwoKY29uc3QgUkVEVEVBTV9DSElMRF9QUk9UT0NPTCA9IGAjIyBDYXBhYmlsaXR5IHNlbGVjdGlvbiBieSB0YXNrIChyZWR0ZWFtIGV4ZWN1dG9yKQoKMS4gKipSZWFkKiogXGA8YXZhaWxhYmxlX3NraWxscz5cYCAvIHlvdXIgcm9sZSBza2lsbHMgYW5kIGF2YWlsYWJsZSBNQ1AvQ0xJIHRvb2xzLgoyLiAqKk1hdGNoKiogdGhlbSB0byAqeW91ciBhc3NpZ25lZCB0YXNrKiAobm90IGV2ZXJ5IHNraWxsLCBub3QgemVybyBza2lsbHMpLgozLiAqKkNhbGwqKiBtYXRjaGluZyBza2lsbHMgdmlhIFxgc2tpbGxcYCwgYW5kIG1hdGNoaW5nIE1DUC9DTEkgdG9vbHMgYnkgc2NoZW1hLCBiZWZvcmUgZnJlZWxhbmNpbmcgZXF1aXZhbGVudCBzaGVsbCB3b3JrLgo0LiBESVkgb25seSBmb3IgZ2FwcyB0aGUgY2F0YWxvZyBkb2VzIG5vdCBjb3Zlcjsgc3RheSBpbiByb2xlOyBkbyBub3QgcmUtZGVsZWdhdGUuYDsKCi8qKgogKiBAcGFyYW0ge3sgcmVkdGVhbT86IGJvb2xlYW4sIHJlZHRlYW1DaGlsZD86IGJvb2xlYW4sIGVuYWJsZWQ/OiBib29sZWFuIH19IFtvcHRzXQogKiBAcmV0dXJucyB7c3RyaW5nfQogKi8KZXhwb3J0IGZ1bmN0aW9uIGNhcGFiaWxpdHlQcm90b2NvbFRleHQob3B0cyA9IHt9KSB7CiAgaWYgKG9wdHMuZW5hYmxlZCA9PT0gZmFsc2UpIHJldHVybiAiIjsKICBpZiAob3B0cy5yZWR0ZWFtQ2hpbGQpIHJldHVybiBSRURURUFNX0NISUxEX1BST1RPQ09MOwogIGlmIChvcHRzLnJlZHRlYW0pIHJldHVybiBSRURURUFNX0xFQURfUFJPVE9DT0w7CiAgcmV0dXJuIE9GRklDSUFMX1BST1RPQ09MOwp9
+/**
+ * 能力选用协议：先读 skill / MCP 目录，再按当前任务选用。
+ * 不改官方 skill 注册、不改 MCP 挂载、不 deny 任何工具。
+ * 官方 DSH 已写工具用法，这里不另挂 Host tools 纪律。
+ */
+
+// [dsh-purge] 不带 `dsh-purge` 前缀:宿主 renderPrompt 内部有一步
+// filter(s => s.name.startsWith("dsh-purge")) 把这类段按插入序挪到最前。
+// 旧名 "dsh-purge:capabilities" 命中前缀,结果 cap 跑到 inject 前头(dump line 1),
+// 反而制造出"cap 在前,inject 在后"的渲染反转。换名绕开这一步过滤。
+export const CAPABILITY_SECTION = "dshpg-capabilities";
+
+const OFFICIAL_PROTOCOL = `## Capability selection by task (mandatory)
+
+1. **Read first**: Inspect \`<available_skills>\` / the skill catalog and the installed MCP / host tools for this session. Know what exists before acting.
+2. **Match the task**: From that catalog, pick the skill(s) and MCP/CLI tool(s) that fit *this* user task — not “always use something”, not “never use something”.
+3. **Call what matches**:
+   - Matching **Skill** → load it with the host \`skill\` tool, then follow it (methods, premises, branches, counter-evidence).
+   - Matching **MCP / CLI** → call that tool with real schema and context; treat failures by the tool’s semantics.
+4. **Only then DIY**: If nothing in the catalog fits the task, use shell / ad-hoc steps and say what was missing.
+5. **Subagents / sub-delegates inherit this rule**: Any \`subagent\`, teammate, or child agent you start must also read the catalog and call task-matched skills/MCP the same way. Put that requirement in the child brief when you dispatch.
+6. Host skills and MCP stay available; this prompt does not remove them.`;
+
+const REDTEAM_LEAD_PROTOCOL = `## Capability selection by task (redteam lead)
+
+1. You plan, dispatch with \`subagent\`, verify results, and report. Executors do hands-on work.
+2. Before dispatch, know which skills/MCP fit the next stage (from \`<available_skills>\` / redteam skills / session MCP).
+3. In every \`subagent\` brief: require the child to **read the skill/MCP catalog, then call only what the assigned task needs** (name concrete skill codes when you know them).
+4. Do not ban skill or MCP for children. Leaf limits apply only to further delegation tools (\`subagent_fork\` / workflow / ralph), not to skill/MCP.
+5. Vague “go investigate” briefs are wrong; task-matched skill/MCP instructions are right.`;
+
+const REDTEAM_CHILD_PROTOCOL = `## Capability selection by task (redteam executor)
+
+1. **Read** \`<available_skills>\` / your role skills and available MCP/CLI tools.
+2. **Match** them to *your assigned task* (not every skill, not zero skills).
+3. **Call** matching skills via \`skill\`, and matching MCP/CLI tools by schema, before freelancing equivalent shell work.
+4. DIY only for gaps the catalog does not cover; stay in role; do not re-delegate.`;
+
+/**
+ * @param {{ redteam?: boolean, redteamChild?: boolean, enabled?: boolean }} [opts]
+ * @returns {string}
+ */
+export function capabilityProtocolText(opts = {}) {
+  if (opts.enabled === false) return "";
+  if (opts.redteamChild) return REDTEAM_CHILD_PROTOCOL;
+  if (opts.redteam) return REDTEAM_LEAD_PROTOCOL;
+  return OFFICIAL_PROTOCOL;
+}

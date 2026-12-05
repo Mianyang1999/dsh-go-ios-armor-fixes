@@ -1,1 +1,53 @@
-Ly8g5oqK5LiA5Liq55uu5b2V5omT5oiQIHRhci5neu+8iHVzdGFyIOagvOW8j++8ie+8jOWPr+mAiSBnemlw44CCCi8vIOeUqOazlTogbm9kZSBwYWNrLmpzIDznm67lvZU+IDzovpPlh7oudGd6PiBb6aG25bGC5YmN57yAXQppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcycKaW1wb3J0IHBhdGggZnJvbSAnbm9kZTpwYXRoJwppbXBvcnQgemxpYiBmcm9tICdub2RlOnpsaWInCgpjb25zdCBkaXIgPSBwcm9jZXNzLmFyZ3ZbMl0KY29uc3Qgb3V0ID0gcHJvY2Vzcy5hcmd2WzNdCmNvbnN0IHByZWZpeCA9IHByb2Nlc3MuYXJndls0XSB8fCAnJwoKZnVuY3Rpb24gaGVhZGVyKG5hbWUsIHNpemUsIG10aW1lLCB0eXBlKSB7CiAgY29uc3QgYnVmID0gQnVmZmVyLmFsbG9jKDUxMikKICBidWYud3JpdGUobmFtZS5zbGljZSgwLCAxMDApLCAwLCAndXRmOCcpCiAgYnVmLndyaXRlKCcwMDA2NDQgXDAnLCAxMDAsICd1dGY4JykKICBidWYud3JpdGUoJzAwMDAwMCBcMCcsIDEwOCwgJ3V0ZjgnKQogIGJ1Zi53cml0ZSgnMDAwMDAwIFwwJywgMTE2LCAndXRmOCcpCiAgYnVmLndyaXRlKHNpemUudG9TdHJpbmcoOCkucGFkU3RhcnQoMTEsICcwJykgKyAnXDAnLCAxMjQsICdhc2NpaScpCiAgYnVmLndyaXRlKE1hdGguZmxvb3IobXRpbWUpLnRvU3RyaW5nKDgpLnBhZFN0YXJ0KDExLCAnMCcpICsgJ1wwJywgMTM2LCAnYXNjaWknKQogIGJ1Zi53cml0ZSgnICAgICAgICAnLCAxNDgsICdhc2NpaScpCiAgYnVmLndyaXRlKHR5cGUsIDE1NiwgJ2FzY2lpJykKICBidWYud3JpdGUoJ3VzdGFyXDAnLCAyNTcsICdhc2NpaScpCiAgYnVmLndyaXRlKCcwMCcsIDI2MywgJ2FzY2lpJykKICBidWYud3JpdGUoJ2RzaCcsIDI2NSwgJ3V0ZjgnKQogIGJ1Zi53cml0ZSgnZHNoJywgMjk3LCAndXRmOCcpCiAgbGV0IHN1bSA9IDAKICBmb3IgKGNvbnN0IGJ5dGUgb2YgYnVmKSBzdW0gKz0gYnl0ZQogIGJ1Zi53cml0ZShzdW0udG9TdHJpbmcoOCkucGFkU3RhcnQoNiwgJzAnKSArICdcMCAnLCAxNDgsICdhc2NpaScpCiAgcmV0dXJuIGJ1Zgp9CgpmdW5jdGlvbiB3YWxrKGJhc2UsIHJlbCwgZmlsZXMpIHsKICBmb3IgKGNvbnN0IGl0ZW0gb2YgZnMucmVhZGRpclN5bmMocGF0aC5qb2luKGJhc2UsIHJlbCksIHsgd2l0aEZpbGVUeXBlczogdHJ1ZSB9KS5zb3J0KChhLCBiKSA9PiBhLm5hbWUubG9jYWxlQ29tcGFyZShiLm5hbWUpKSkgewogICAgY29uc3QgY2hpbGRSZWwgPSByZWwgPyBgJHtyZWx9LyR7aXRlbS5uYW1lfWAgOiBpdGVtLm5hbWUKICAgIGlmIChpdGVtLmlzRGlyZWN0b3J5KCkpIHdhbGsoYmFzZSwgY2hpbGRSZWwsIGZpbGVzKQogICAgZWxzZSBpZiAoaXRlbS5pc0ZpbGUoKSkgZmlsZXMucHVzaChjaGlsZFJlbCkKICB9CiAgcmV0dXJuIGZpbGVzCn0KCmNvbnN0IGZpbGVzID0gd2FsayhkaXIsICcnLCBbXSkKY29uc3QgY2h1bmtzID0gW10KZm9yIChjb25zdCByZWwgb2YgZmlsZXMpIHsKICBjb25zdCBkYXRhID0gZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihkaXIsIHJlbCkpCiAgY29uc3Qgc3QgPSBmcy5zdGF0U3luYyhwYXRoLmpvaW4oZGlyLCByZWwpKQogIGNodW5rcy5wdXNoKGhlYWRlcihwcmVmaXggPyBgJHtwcmVmaXh9LyR7cmVsfWAgOiByZWwsIGRhdGEubGVuZ3RoLCBzdC5tdGltZU1zIC8gMTAwMCwgJzAnKSkKICBjaHVua3MucHVzaChkYXRhKQogIGNvbnN0IHBhZCA9ICg1MTIgLSAoZGF0YS5sZW5ndGggJSA1MTIpKSAlIDUxMgogIGlmIChwYWQpIGNodW5rcy5wdXNoKEJ1ZmZlci5hbGxvYyhwYWQpKQp9CmNodW5rcy5wdXNoKEJ1ZmZlci5hbGxvYygxMDI0KSkKY29uc3QgdGFyID0gQnVmZmVyLmNvbmNhdChjaHVua3MpCmZzLndyaXRlRmlsZVN5bmMob3V0LCB6bGliLmd6aXBTeW5jKHRhciwgeyBsZXZlbDogOSB9KSkKY29uc29sZS5sb2coYCR7b3V0fTogJHtmaWxlcy5sZW5ndGh9IOS4quaWh+S7tiwgJHtmcy5zdGF0U3luYyhvdXQpLnNpemV9IOWtl+iKgmApCg==
+// 把一个目录打成 tar.gz（ustar 格式），可选 gzip。
+// 用法: node pack.js <目录> <输出.tgz> [顶层前缀]
+import fs from 'node:fs'
+import path from 'node:path'
+import zlib from 'node:zlib'
+
+const dir = process.argv[2]
+const out = process.argv[3]
+const prefix = process.argv[4] || ''
+
+function header(name, size, mtime, type) {
+  const buf = Buffer.alloc(512)
+  buf.write(name.slice(0, 100), 0, 'utf8')
+  buf.write('000644 \0', 100, 'utf8')
+  buf.write('000000 \0', 108, 'utf8')
+  buf.write('000000 \0', 116, 'utf8')
+  buf.write(size.toString(8).padStart(11, '0') + '\0', 124, 'ascii')
+  buf.write(Math.floor(mtime).toString(8).padStart(11, '0') + '\0', 136, 'ascii')
+  buf.write('        ', 148, 'ascii')
+  buf.write(type, 156, 'ascii')
+  buf.write('ustar\0', 257, 'ascii')
+  buf.write('00', 263, 'ascii')
+  buf.write('dsh', 265, 'utf8')
+  buf.write('dsh', 297, 'utf8')
+  let sum = 0
+  for (const byte of buf) sum += byte
+  buf.write(sum.toString(8).padStart(6, '0') + '\0 ', 148, 'ascii')
+  return buf
+}
+
+function walk(base, rel, files) {
+  for (const item of fs.readdirSync(path.join(base, rel), { withFileTypes: true }).sort((a, b) => a.name.localeCompare(b.name))) {
+    const childRel = rel ? `${rel}/${item.name}` : item.name
+    if (item.isDirectory()) walk(base, childRel, files)
+    else if (item.isFile()) files.push(childRel)
+  }
+  return files
+}
+
+const files = walk(dir, '', [])
+const chunks = []
+for (const rel of files) {
+  const data = fs.readFileSync(path.join(dir, rel))
+  const st = fs.statSync(path.join(dir, rel))
+  chunks.push(header(prefix ? `${prefix}/${rel}` : rel, data.length, st.mtimeMs / 1000, '0'))
+  chunks.push(data)
+  const pad = (512 - (data.length % 512)) % 512
+  if (pad) chunks.push(Buffer.alloc(pad))
+}
+chunks.push(Buffer.alloc(1024))
+const tar = Buffer.concat(chunks)
+fs.writeFileSync(out, zlib.gzipSync(tar, { level: 9 }))
+console.log(`${out}: ${files.length} 个文件, ${fs.statSync(out).size} 字节`)

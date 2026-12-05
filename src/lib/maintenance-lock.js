@@ -1,1 +1,167 @@
-Ly8gU2VyaWFsaXplcyBtYWludGVuYW5jZSBhbmQgcmVjb3ZlcnkuIEEgbGVhc2UgYWdlIGlzIG5ldmVyIHByb29mIG9mIGRlYXRoLgppbXBvcnQgZnMgZnJvbSAnbm9kZTpmcyc7CmltcG9ydCBvcyBmcm9tICdub2RlOm9zJzsKaW1wb3J0IHBhdGggZnJvbSAnbm9kZTpwYXRoJzsKaW1wb3J0IHtyYW5kb21CeXRlc30gZnJvbSAnbm9kZTpjcnlwdG8nOwppbXBvcnQge2V4ZWNGaWxlU3luY30gZnJvbSAnbm9kZTpjaGlsZF9wcm9jZXNzJzsKCmNvbnN0IGhvc3QgPSBvcy5ob3N0bmFtZSgpOwpjb25zdCBib3JuID0gRGF0ZS5ub3coKSAtIHByb2Nlc3MudXB0aW1lKCkgKiAxMDAwOwpjb25zdCBwZW5kaW5nUmVsZWFzZXMgPSBuZXcgTWFwKCk7IC8vIE9ubHkgY2xvc3VyZXMgZm9yIHRoaXMgcHJvY2VzcydzIGV4cGxpY2l0bHkgcmVsZWFzZWQgbG9ja3MuCmNvbnN0IGFic2VudCA9IGVycm9yID0+IGVycm9yPy5jb2RlID09PSAnRU5PRU5UJzsKLy8gV2luZG93cyBBViAvIGEgY29uY3VycmVudCBybWRpciBjYW4gdHJhbnNpZW50bHkgYmxvY2sgYSBkaXJlY3RvcnkgcmVhZC4KY29uc3QgdHJhbnNpZW50SW8gPSBlcnJvciA9PiBhYnNlbnQoZXJyb3IpIHx8IFsnRVBFUk0nLCdFQUNDRVMnLCdFQlVTWSddLmluY2x1ZGVzKGVycm9yPy5jb2RlKTsKY29uc3QgYnVzeSA9IGRldGFpbCA9PiBPYmplY3QuYXNzaWduKG5ldyBFcnJvcihg5bey5pyJ57u05oqk5pON5L2c5oiW6YGX55WZ6ZSB77yaJHtkZXRhaWx977yb5pyq5bm25Y+R5L+u5pS544CC6K+356Gu6K6k5Y6f57u05oqk6L+b56iL5bey6YCA5Ye677yM5LiN6KaB55u05o6l5Yig6Zmk5rS75Yqo6ZSB44CCYCksIHtjb2RlOidNQUlOVEVOQU5DRV9CVVNZJ30pOwpjb25zdCBsb3N0ID0gKCkgPT4gT2JqZWN0LmFzc2lnbihuZXcgRXJyb3IoJ+e7tOaKpOmUgeW9kuWxnuaXoOazleehruiupO+8jOacrOasoeaTjeS9nOW3suWBnOatou+8m+S/neeVmeWkh+S7veS4juaBouWkjeebruW9le+8jOacque7p+e7reWGmeWFpeaIluiHquWKqOaBouWkjeOAgicpLCB7Y29kZTonTE9DS19MT1NUJ30pOwoKZnVuY3Rpb24gcHJvY2Vzc0JpcnRoKHBpZCkgewogIGlmIChwaWQgPT09IHByb2Nlc3MucGlkKSByZXR1cm4gYm9ybjsKICB0cnkgewogICAgaWYgKHByb2Nlc3MucGxhdGZvcm0gPT09ICd3aW4zMicpIHsKICAgICAgY29uc3QgY29tbWFuZCA9IGAkcD1HZXQtUHJvY2VzcyAtSWQgJHtwaWR9IC1FcnJvckFjdGlvbiBTdG9wOyAoW0RhdGVUaW1lT2Zmc2V0XSRwLlN0YXJ0VGltZS5Ub1VuaXZlcnNhbFRpbWUoKSkuVG9Vbml4VGltZU1pbGxpc2Vjb25kcygpYDsKICAgICAgcmV0dXJuIE51bWJlcihleGVjRmlsZVN5bmMoJ3Bvd2Vyc2hlbGwuZXhlJywgWyctTm9Qcm9maWxlJywnLU5vbkludGVyYWN0aXZlJywnLUNvbW1hbmQnLGNvbW1hbmRdLCB7ZW5jb2Rpbmc6J3V0ZjgnLHRpbWVvdXQ6NTAwMCx3aW5kb3dzSGlkZTp0cnVlLHN0ZGlvOlsnaWdub3JlJywncGlwZScsJ2lnbm9yZSddfSkudHJpbSgpKTsKICAgIH0KICAgIGNvbnN0IHRleHQgPSBleGVjRmlsZVN5bmMoJy9iaW4vcHMnLCBbJy1wJyxTdHJpbmcocGlkKSwnLW8nLCdsc3RhcnQ9J10sIHtlbmNvZGluZzondXRmOCcsdGltZW91dDo1MDAwLGVudjp7Li4ucHJvY2Vzcy5lbnYsTENfQUxMOidDJ30sc3RkaW86WydpZ25vcmUnLCdwaXBlJywnaWdub3JlJ119KS50cmltKCk7CiAgICByZXR1cm4gRGF0ZS5wYXJzZSh0ZXh0KTsKICB9IGNhdGNoIHsgcmV0dXJuIE5hTjsgfQp9CgpmdW5jdGlvbiBvd25lckZyb20ocmF3LCBjcmVhdGVkQXQpIHsKICB0cnkgeyBjb25zdCB2YWx1ZT1KU09OLnBhcnNlKHJhdyk7IGlmICh2YWx1ZSAmJiB0eXBlb2YgdmFsdWUgPT09ICdvYmplY3QnKSByZXR1cm4gdmFsdWU7IH0gY2F0Y2gge30KICBjb25zdCBwYXJ0cz1yYXcudHJpbSgpLnNwbGl0KCc6Jyk7CiAgcmV0dXJuIHtob3N0OnBhcnRzLmxlbmd0aCA+PSAzID8gcGFydHNbMF0gOiBob3N0LCBwaWQ6TnVtYmVyKHBhcnRzLmxlbmd0aCA+PSAzID8gcGFydHNbMV0gOiBwYXJ0c1swXSksIGNyZWF0ZWRBdH07Cn0KCmZ1bmN0aW9uIG93bmVyRGVhZChvd25lciwgaW8pIHsKICBpZiAob3duZXIuaG9zdCAhPT0gaG9zdCB8fCAhTnVtYmVyLmlzU2FmZUludGVnZXIob3duZXIucGlkKSB8fCBvd25lci5waWQgPD0gMCkgcmV0dXJuIGZhbHNlOwogIHRyeSB7IGlvLmtpbGwob3duZXIucGlkLCAwKTsgfQogIGNhdGNoIChlcnJvcikgeyByZXR1cm4gZXJyb3I/LmNvZGUgPT09ICdFU1JDSCc7IH0gLy8gRVBFUk0vdW5rbm93biBpcyBub3QgZGVhdGguCiAgLy8gQSByZXVzZWQgUElEIG11c3QgYmVsb25nIHRvIGEgcHJvY2VzcyBib3JuIGFmdGVyIHRoaXMgbG9jayB3YXMgY3JlYXRlZC4KICAvLyBQcmVjaXNpb24gbWFyZ2luIGNvdmVycyBwcycgc2Vjb25kIHJlc29sdXRpb24gYW5kIHNjaGVkdWxpbmcgZGlmZmVyZW5jZXMuCiAgY29uc3Qgc3RhcnQ9aW8uYmlydGgob3duZXIucGlkKTsKICByZXR1cm4gTnVtYmVyLmlzRmluaXRlKHN0YXJ0KSAmJiBOdW1iZXIuaXNGaW5pdGUob3duZXIuY3JlYXRlZEF0KSAmJiBzdGFydCA+IG93bmVyLmNyZWF0ZWRBdCArIDIwMDA7Cn0KCmZ1bmN0aW9uIHJlZ3VsYXIoaW8sIGZpbGUsIGxpbmtzID0gMSkgewogIGNvbnN0IHN0YXQ9aW8uZnMubHN0YXRTeW5jKGZpbGUpOwogIGlmICghc3RhdC5pc0ZpbGUoKSB8fCBzdGF0Lm5saW5rICE9PSBsaW5rcykgdGhyb3cgYnVzeSgn6ZSB5paH5Lu257G75Z6L5byC5bi477yM5L+d55WZ546w5Zy6Jyk7CiAgcmV0dXJuIHN0YXQ7Cn0KCmV4cG9ydCBmdW5jdGlvbiBhY3F1aXJlTWFpbnRlbmFuY2VMb2NrKGJhc2UsIG9wdGlvbnMgPSB7fSkgewogIGNvbnN0IGlvPXtmcywga2lsbDpwcm9jZXNzLmtpbGwuYmluZChwcm9jZXNzKSwgYmlydGg6cHJvY2Vzc0JpcnRoLCAuLi5vcHRpb25zfTsKICBiYXNlPXBhdGgucmVzb2x2ZShiYXNlKTsKICBjb25zdCBwZW5kaW5nPXBlbmRpbmdSZWxlYXNlcy5nZXQoYmFzZSk7CiAgaWYgKHBlbmRpbmcpIHsgY29uc3Qgd2FybmluZz1wZW5kaW5nKCk7IGlmICh3YXJuaW5nKSB0aHJvdyBPYmplY3QuYXNzaWduKGJ1c3koJ+S4iuasoemHiuaUvuWksei0pe+8jOWOn+mUgeS/neeVmScpLHtjYXVzZTp3YXJuaW5nfSk7IH0KICBjb25zdCBnYXRlPXBhdGguam9pbihiYXNlLCAnbWFpbnRlbmFuY2UuZ3VhcmQnKTsKICBjb25zdCBsZWdhY3k9cGF0aC5qb2luKGJhc2UsICdtYWludGVuYW5jZS5sb2NrJyk7CiAgY29uc3QgdG9rZW49cmFuZG9tQnl0ZXMoMTYpLnRvU3RyaW5nKCdoZXgnKTsKICBjb25zdCBuYW1lPXRva2VuKycuanNvbic7CiAgY29uc3Qgb3duZXI9e3NjaGVtYToxLGhvc3QscGlkOnByb2Nlc3MucGlkLGNyZWF0ZWRBdDpEYXRlLm5vdygpLHRva2VufTsKICBjb25zdCByYXc9SlNPTi5zdHJpbmdpZnkob3duZXIpOwogIGNvbnN0IHN0YWdlPXBhdGguam9pbihiYXNlLCAnLm1haW50ZW5hbmNlLScrdG9rZW4pOwogIGlvLmZzLm1rZGlyU3luYyhzdGFnZSwge21vZGU6MG83MDB9KTsKICB0cnkgeyBpby5mcy53cml0ZUZpbGVTeW5jKHBhdGguam9pbihzdGFnZSxuYW1lKSwgcmF3LCB7ZmxhZzond3gnLG1vZGU6MG82MDB9KTsgfQogIGNhdGNoIChlcnJvcikgeyB0cnkgeyBpby5mcy51bmxpbmtTeW5jKHBhdGguam9pbihzdGFnZSxuYW1lKSk7IGlvLmZzLnJtZGlyU3luYyhzdGFnZSk7IH0gY2F0Y2gge30gdGhyb3cgZXJyb3I7IH0KICBsZXQgaGVsZD1mYWxzZSwgY29tcGF0aWJpbGl0eT1mYWxzZTsKICBmdW5jdGlvbiBwYWlyKCkgewogICAgY29uc3QgYT1yZWd1bGFyKGlvLHBhdGguam9pbihnYXRlLG5hbWUpLDIpLCBiPXJlZ3VsYXIoaW8sbGVnYWN5LDIpOwogICAgaWYoYS5pbm8hPT1iLmlubyB8fCBhLmRldiE9PWIuZGV2KSB0aHJvdyBsb3N0KCk7CiAgfQogIGZ1bmN0aW9uIGNoZWNrKCkgewogICAgZm9yKGxldCBhdHRlbXB0PTA7YXR0ZW1wdDwzO2F0dGVtcHQrKykgewogICAgICB0cnkgewogICAgICAgIGlmICghaGVsZCB8fCBpby5mcy5yZWFkRmlsZVN5bmMocGF0aC5qb2luKGdhdGUsbmFtZSksJ3V0ZjgnKSAhPT0gcmF3IHx8CiAgICAgICAgICAgIGlvLmZzLnJlYWRGaWxlU3luYyhsZWdhY3ksJ3V0ZjgnKSAhPT0gcmF3KSB0aHJvdyBsb3N0KCk7CiAgICAgICAgcGFpcigpOyByZXR1cm47CiAgICAgIH0gY2F0Y2goZXJyb3IpIHsKICAgICAgICBpZihlcnJvci5jb2RlPT09J0xPQ0tfTE9TVCcgfHwgYWJzZW50KGVycm9yKSkgdGhyb3cgT2JqZWN0LmFzc2lnbihsb3N0KCkse2NhdXNlOmVycm9yfSk7CiAgICAgICAgaWYoYXR0ZW1wdD09PTIpIHRocm93IE9iamVjdC5hc3NpZ24obmV3IEVycm9yKCfnu7TmiqTplIHor7vlj5blpLHotKXvvIzlvZLlsZ7mnKrnn6XvvJvlgZzmraLlkI7nu63lhpnlhaXvvIzkv53nlZnmgaLlpI3nm67lvZXjgIInKSx7Y29kZTonTE9DS19VTlJFQURBQkxFJyxjYXVzZTplcnJvcn0pOwogICAgICB9CiAgICB9CiAgfQogIGZ1bmN0aW9uIHJlbGVhc2UoKSB7CiAgICAvLyBSZXRhaW4gdGhlIGdhdGUgb24gZmFpbHVyZS4gQSBsYXRlciBhY3F1aXNpdGlvbiBpbiB0aGlzIHByb2Nlc3MgY2FuIHJldHJ5CiAgICAvLyB0aGlzIGV4YWN0IG93bmVyIGNsb3N1cmU7IGEgbGl2ZSBQSUQgYWxvbmUgbmV2ZXIgcGVybWl0cyByZWNsYW1hdGlvbi4KICAgIGxldCBmYWlsdXJlOwogICAgZm9yKGxldCBhdHRlbXB0PTA7YXR0ZW1wdDwzO2F0dGVtcHQrKykgewogICAgICB0cnkgewogICAgICAgIGlmIChjb21wYXRpYmlsaXR5KSB7CiAgICAgICAgICBjaGVjaygpOwogICAgICAgICAgaW8uZnMudW5saW5rU3luYyhsZWdhY3kpOyBjb21wYXRpYmlsaXR5PWZhbHNlOwogICAgICAgIH0KICAgICAgICBpZiAoaGVsZCkgewogICAgICAgICAgaWYoaW8uZnMucmVhZEZpbGVTeW5jKHBhdGguam9pbihnYXRlLG5hbWUpLCd1dGY4JykhPT1yYXcpIHRocm93IGxvc3QoKTsKICAgICAgICAgIGlvLmZzLnVubGlua1N5bmMocGF0aC5qb2luKGdhdGUsbmFtZSkpOyBoZWxkPWZhbHNlOwogICAgICAgICAgdHJ5IHsgaW8uZnMucm1kaXJTeW5jKGdhdGUpOyB9IGNhdGNoKGUpIHsgaWYoIWFic2VudChlKSAmJiAhWydFTk9URU1QVFknLCdFRVhJU1QnXS5pbmNsdWRlcyhlLmNvZGUpKSB0aHJvdyBlOyB9CiAgICAgICAgfQogICAgICAgIHBlbmRpbmdSZWxlYXNlcy5kZWxldGUoYmFzZSk7IHJldHVybiBudWxsOwogICAgICB9IGNhdGNoKGVycm9yKSB7IGZhaWx1cmU9ZXJyb3I7IH0KICAgIH0KICAgIGlmKGZhaWx1cmU/LmNvZGUgPT09ICJMT0NLX0xPU1QiKSBwZW5kaW5nUmVsZWFzZXMuZGVsZXRlKGJhc2UpOwogICAgZWxzZSBwZW5kaW5nUmVsZWFzZXMuc2V0KGJhc2UscmVsZWFzZSk7CiAgICByZXR1cm4ge3N0YWdlOidsb2NrLXJlbGVhc2UnLGNvZGU6ZmFpbHVyZT8uY29kZSB8fCAnTE9DS19SRUxFQVNFX0ZBSUxFRCcsY2F1c2U6ZmFpbHVyZT8uY2F1c2U/LmNvZGV9OwogIH0KICB0cnkgewogICAgZm9yIChsZXQgYXR0ZW1wdD0wOyBhdHRlbXB0PDQ7IGF0dGVtcHQrKykgewogICAgICB0cnkgewogICAgICAgIC8vIFB1Ymxpc2ggYSBOT05FTVBUWSBwcmVwYXJlZCBkaXJlY3RvcnkgYXRvbWljYWxseS4gVW5saWtlIHJlbmFtaW5nIGFuCiAgICAgICAgLy8gZXhpc3RpbmcgbG9jayBhd2F5LCB0aGlzIG5ldmVyIGV4cG9zZXMgYW4gZW1wdHkgbG9jayBwYXRobmFtZS4KICAgICAgICBpby5mcy5yZW5hbWVTeW5jKHN0YWdlLGdhdGUpOwogICAgICAgIGhlbGQ9dHJ1ZTsKICAgICAgICBicmVhazsKICAgICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgICBsZXQgc3RhdDsKICAgICAgICB0cnkgeyBzdGF0PWlvLmZzLmxzdGF0U3luYyhnYXRlKTsgfSBjYXRjaCAoZSkgeyBpZiAodHJhbnNpZW50SW8oZSkpIHsgaWYgKFsnRUVYSVNUJywnRU5PVEVNUFRZJywnRVBFUk0nLCdFQUNDRVMnXS5pbmNsdWRlcyhlcnJvci5jb2RlKSkgY29udGludWU7IHRocm93IGVycm9yOyB9IHRocm93IGU7IH0KICAgICAgICBpZiAoIXN0YXQuaXNEaXJlY3RvcnkoKSB8fCBzdGF0LmlzU3ltYm9saWNMaW5rKCkpIHRocm93IGJ1c3koJ+e7tOaKpOS6kuaWpeebruW9leexu+Wei+W8guW4uCcpOwogICAgICAgIGxldCBuYW1lczsKICAgICAgICB0cnkgeyBuYW1lcz1pby5mcy5yZWFkZGlyU3luYyhnYXRlKTsgfSBjYXRjaChlKSB7IGlmKHRyYW5zaWVudElvKGUpKSBjb250aW51ZTsgdGhyb3cgZTsgfQogICAgICAgIGlmIChuYW1lcy5sZW5ndGggPT09IDApIHsgdHJ5IHsgaW8uZnMucm1kaXJTeW5jKGdhdGUpOyB9IGNhdGNoIChlKSB7IGlmICghdHJhbnNpZW50SW8oZSkgJiYgZS5jb2RlICE9PSAnRU5PVEVNUFRZJyAmJiBlLmNvZGUgIT09ICdFRVhJU1QnKSB0aHJvdyBlOyB9IGNvbnRpbnVlOyB9CiAgICAgICAgaWYgKG5hbWVzLmxlbmd0aCAhPT0gMSB8fCAhL15bYS1mMC05XXszMn1cLmpzb24kLy50ZXN0KG5hbWVzWzBdKSkgdGhyb3cgYnVzeSgn57u05oqk5LqS5pal55uu5b2V5YaF5a655pyq55+lJyk7CiAgICAgICAgY29uc3QgZmlsZT1wYXRoLmpvaW4oZ2F0ZSxuYW1lc1swXSk7CiAgICAgICAgdHJ5IHsKICAgICAgICAgIGNvbnN0IGVudHJ5PWlvLmZzLmxzdGF0U3luYyhmaWxlKTsKICAgICAgICAgIGlmKGVudHJ5Lm5saW5rPT09MikgewogICAgICAgICAgICBjb25zdCBwZWVyPXJlZ3VsYXIoaW8sbGVnYWN5LDIpOwogICAgICAgICAgICBpZihwZWVyLmlubyE9PWVudHJ5LmlubyB8fCBwZWVyLmRldiE9PWVudHJ5LmRldikgdGhyb3cgYnVzeSgn6ZSB56Gs6ZO+5o6l5LiN5bGe5LqO5b2T5YmN57u05oqk6K6w5b2VJyk7CiAgICAgICAgICAgIHJlZ3VsYXIoaW8sZmlsZSwyKTsKICAgICAgICAgIH0gZWxzZSByZWd1bGFyKGlvLGZpbGUpOwogICAgICAgICAgY29uc3QgcHJpb3I9b3duZXJGcm9tKGlvLmZzLnJlYWRGaWxlU3luYyhmaWxlLCd1dGY4JyksTmFOKTsKICAgICAgICAgIGlmICghb3duZXJEZWFkKHByaW9yLGlvKSkgdGhyb3cgYnVzeShg6L+b56iLICR7cHJpb3IucGlkIHx8ICfmnKrnn6UnfSDnmoTlvZLlsZ7lsJrmnKrnu5PmnZ/miJbml6Dms5Xnoa7orqRgKTsKICAgICAgICAgIC8vIERlbGV0ZSBvbmx5IHRoZSBkZWFkIG93bmVyJ3MgVU5JUVVFIGZpbGVuYW1lLiBBIHJhY2luZyBhY3F1aXJlcgogICAgICAgICAgLy8gcHVibGlzaGVzIGFub3RoZXIgbm9uZW1wdHkgZGlyZWN0b3J5OyBybWRpciB0aGVuIGZhaWxzIHNhZmVseS4KICAgICAgICAgIGlvLmZzLnVubGlua1N5bmMoZmlsZSk7CiAgICAgICAgICB0cnkgeyBpby5mcy5ybWRpclN5bmMoZ2F0ZSk7IH0gY2F0Y2ggKGUpIHsgaWYgKCF0cmFuc2llbnRJbyhlKSAmJiBlLmNvZGUgIT09ICdFTk9URU1QVFknICYmIGUuY29kZSAhPT0gJ0VFWElTVCcpIHRocm93IGU7IH0KICAgICAgICB9IGNhdGNoIChlKSB7IGlmICghdHJhbnNpZW50SW8oZSkpIHRocm93IGU7IH0KICAgICAgfQogICAgfQogICAgaWYgKCFoZWxkKSB0aHJvdyBidXN5KCflhbbku5bnu7TmiqTov5vnqIvmraPlnKjmjqXnrqEnKTsKICAgIGZvciAobGV0IGF0dGVtcHQ9MDsgYXR0ZW1wdDwyOyBhdHRlbXB0KyspIHsKICAgICAgdHJ5IHsKICAgICAgICAvLyBBdG9taWMgY3JlYXRlLWlmLWFic2VudCBvZiBmdWxseSB3cml0dGVuIG1ldGFkYXRhLiBBIGNyYXNoIGNhbm5vdAogICAgICAgIC8vIGxlYXZlIGFuIGVtcHR5IGNvbXBhdGliaWxpdHkgbG9jay4gQm90aCBuYW1lcyBpZGVudGlmeSBvbmUgaW5vZGUuCiAgICAgICAgaW8uZnMubGlua1N5bmMocGF0aC5qb2luKGdhdGUsbmFtZSksbGVnYWN5KTsgY29tcGF0aWJpbGl0eT10cnVlOwogICAgICB9IGNhdGNoKGVycm9yKSB7CiAgICAgICAgaWYoZXJyb3IuY29kZSE9PSdFRVhJU1QnKSB0aHJvdyBlcnJvcjsKICAgICAgICB0cnkgewogICAgICAgICAgY29uc3Qgc3RhdD1yZWd1bGFyKGlvLGxlZ2FjeSk7CiAgICAgICAgICBjb25zdCBwcmV2aW91cz1pby5mcy5yZWFkRmlsZVN5bmMobGVnYWN5LCd1dGY4Jyk7CiAgICAgICAgICBjb25zdCBwcmlvcj1vd25lckZyb20ocHJldmlvdXMsc3RhdC5tdGltZU1zKTsKICAgICAgICAgIGlmKCFvd25lckRlYWQocHJpb3IsaW8pKSB0aHJvdyBidXN5KGDml6fplIEgUElEPSR7cHJpb3IucGlkIHx8ICfmnKrnn6Unfe+8jG10aW1lPSR7c3RhdC5tdGltZS50b0lTT1N0cmluZygpfe+8jOWtmOa0u+aIluW9kuWxnuacquefpWApOwogICAgICAgICAgaWYoaW8uZnMucmVhZEZpbGVTeW5jKGxlZ2FjeSwndXRmOCcpIT09cHJldmlvdXMpIHRocm93IGJ1c3koJ+aXp+mUgeWcqOajgOafpeacn+mXtOWPmOWMlicpOwogICAgICAgICAgY29uc3QgY3VycmVudD1yZWd1bGFyKGlvLGxlZ2FjeSk7CiAgICAgICAgICBpZihjdXJyZW50LmlubyE9PXN0YXQuaW5vIHx8IGN1cnJlbnQuZGV2IT09c3RhdC5kZXYgfHwgY3VycmVudC5tdGltZU1zIT09c3RhdC5tdGltZU1zKSB0aHJvdyBidXN5KCfml6fplIHlnKjmo4Dmn6XmnJ/pl7Tlj5jljJYnKTsKICAgICAgICAgIGlvLmZzLnVubGlua1N5bmMobGVnYWN5KTsKICAgICAgICB9IGNhdGNoKGUpIHsgaWYoIXRyYW5zaWVudElvKGUpKSB0aHJvdyBlOyB9CiAgICAgICAgY29udGludWU7CiAgICAgIH0KICAgICAgY2hlY2soKTsKICAgICAgcmV0dXJuIHtjaGVjayxyZWxlYXNlfTsKICAgIH0KICAgIHRocm93IGJ1c3koJ+acquWPluW+l+e7tOaKpOmUgScpOwogIH0gY2F0Y2ggKGVycm9yKSB7IHJlbGVhc2UoKTsgdGhyb3cgZXJyb3I7IH0KICBmaW5hbGx5IHsKICAgIHRyeSB7IGlvLmZzLnVubGlua1N5bmMocGF0aC5qb2luKHN0YWdlLG5hbWUpKTsgfSBjYXRjaCB7fQogICAgdHJ5IHsgaW8uZnMucm1kaXJTeW5jKHN0YWdlKTsgfSBjYXRjaCB7fQogIH0KfQ==
+// Serializes maintenance and recovery. A lease age is never proof of death.
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {randomBytes} from 'node:crypto';
+import {execFileSync} from 'node:child_process';
+
+const host = os.hostname();
+const born = Date.now() - process.uptime() * 1000;
+const pendingReleases = new Map(); // Only closures for this process's explicitly released locks.
+const absent = error => error?.code === 'ENOENT';
+// Windows AV / a concurrent rmdir can transiently block a directory read.
+const transientIo = error => absent(error) || ['EPERM','EACCES','EBUSY'].includes(error?.code);
+const busy = detail => Object.assign(new Error(`已有维护操作或遗留锁：${detail}；未并发修改。请确认原维护进程已退出，不要直接删除活动锁。`), {code:'MAINTENANCE_BUSY'});
+const lost = () => Object.assign(new Error('维护锁归属无法确认，本次操作已停止；保留备份与恢复目录，未继续写入或自动恢复。'), {code:'LOCK_LOST'});
+
+function processBirth(pid) {
+  if (pid === process.pid) return born;
+  try {
+    if (process.platform === 'win32') {
+      const command = `$p=Get-Process -Id ${pid} -ErrorAction Stop; ([DateTimeOffset]$p.StartTime.ToUniversalTime()).ToUnixTimeMilliseconds()`;
+      return Number(execFileSync('powershell.exe', ['-NoProfile','-NonInteractive','-Command',command], {encoding:'utf8',timeout:5000,windowsHide:true,stdio:['ignore','pipe','ignore']}).trim());
+    }
+    const text = execFileSync('/bin/ps', ['-p',String(pid),'-o','lstart='], {encoding:'utf8',timeout:5000,env:{...process.env,LC_ALL:'C'},stdio:['ignore','pipe','ignore']}).trim();
+    return Date.parse(text);
+  } catch { return NaN; }
+}
+
+function ownerFrom(raw, createdAt) {
+  try { const value=JSON.parse(raw); if (value && typeof value === 'object') return value; } catch {}
+  const parts=raw.trim().split(':');
+  return {host:parts.length >= 3 ? parts[0] : host, pid:Number(parts.length >= 3 ? parts[1] : parts[0]), createdAt};
+}
+
+function ownerDead(owner, io) {
+  if (owner.host !== host || !Number.isSafeInteger(owner.pid) || owner.pid <= 0) return false;
+  try { io.kill(owner.pid, 0); }
+  catch (error) { return error?.code === 'ESRCH'; } // EPERM/unknown is not death.
+  // A reused PID must belong to a process born after this lock was created.
+  // Precision margin covers ps' second resolution and scheduling differences.
+  const start=io.birth(owner.pid);
+  return Number.isFinite(start) && Number.isFinite(owner.createdAt) && start > owner.createdAt + 2000;
+}
+
+function regular(io, file, links = 1) {
+  const stat=io.fs.lstatSync(file);
+  if (!stat.isFile() || stat.nlink !== links) throw busy('锁文件类型异常，保留现场');
+  return stat;
+}
+
+export function acquireMaintenanceLock(base, options = {}) {
+  const io={fs, kill:process.kill.bind(process), birth:processBirth, ...options};
+  base=path.resolve(base);
+  const pending=pendingReleases.get(base);
+  if (pending) { const warning=pending(); if (warning) throw Object.assign(busy('上次释放失败，原锁保留'),{cause:warning}); }
+  const gate=path.join(base, 'maintenance.guard');
+  const legacy=path.join(base, 'maintenance.lock');
+  const token=randomBytes(16).toString('hex');
+  const name=token+'.json';
+  const owner={schema:1,host,pid:process.pid,createdAt:Date.now(),token};
+  const raw=JSON.stringify(owner);
+  const stage=path.join(base, '.maintenance-'+token);
+  io.fs.mkdirSync(stage, {mode:0o700});
+  try { io.fs.writeFileSync(path.join(stage,name), raw, {flag:'wx',mode:0o600}); }
+  catch (error) { try { io.fs.unlinkSync(path.join(stage,name)); io.fs.rmdirSync(stage); } catch {} throw error; }
+  let held=false, compatibility=false;
+  function pair() {
+    const a=regular(io,path.join(gate,name),2), b=regular(io,legacy,2);
+    if(a.ino!==b.ino || a.dev!==b.dev) throw lost();
+  }
+  function check() {
+    for(let attempt=0;attempt<3;attempt++) {
+      try {
+        if (!held || io.fs.readFileSync(path.join(gate,name),'utf8') !== raw ||
+            io.fs.readFileSync(legacy,'utf8') !== raw) throw lost();
+        pair(); return;
+      } catch(error) {
+        if(error.code==='LOCK_LOST' || absent(error)) throw Object.assign(lost(),{cause:error});
+        if(attempt===2) throw Object.assign(new Error('维护锁读取失败，归属未知；停止后续写入，保留恢复目录。'),{code:'LOCK_UNREADABLE',cause:error});
+      }
+    }
+  }
+  function release() {
+    // Retain the gate on failure. A later acquisition in this process can retry
+    // this exact owner closure; a live PID alone never permits reclamation.
+    let failure;
+    for(let attempt=0;attempt<3;attempt++) {
+      try {
+        if (compatibility) {
+          check();
+          io.fs.unlinkSync(legacy); compatibility=false;
+        }
+        if (held) {
+          if(io.fs.readFileSync(path.join(gate,name),'utf8')!==raw) throw lost();
+          io.fs.unlinkSync(path.join(gate,name)); held=false;
+          try { io.fs.rmdirSync(gate); } catch(e) { if(!absent(e) && !['ENOTEMPTY','EEXIST'].includes(e.code)) throw e; }
+        }
+        pendingReleases.delete(base); return null;
+      } catch(error) { failure=error; }
+    }
+    if(failure?.code === "LOCK_LOST") pendingReleases.delete(base);
+    else pendingReleases.set(base,release);
+    return {stage:'lock-release',code:failure?.code || 'LOCK_RELEASE_FAILED',cause:failure?.cause?.code};
+  }
+  try {
+    for (let attempt=0; attempt<4; attempt++) {
+      try {
+        // Publish a NONEMPTY prepared directory atomically. Unlike renaming an
+        // existing lock away, this never exposes an empty lock pathname.
+        io.fs.renameSync(stage,gate);
+        held=true;
+        break;
+      } catch (error) {
+        let stat;
+        try { stat=io.fs.lstatSync(gate); } catch (e) { if (transientIo(e)) { if (['EEXIST','ENOTEMPTY','EPERM','EACCES'].includes(error.code)) continue; throw error; } throw e; }
+        if (!stat.isDirectory() || stat.isSymbolicLink()) throw busy('维护互斥目录类型异常');
+        let names;
+        try { names=io.fs.readdirSync(gate); } catch(e) { if(transientIo(e)) continue; throw e; }
+        if (names.length === 0) { try { io.fs.rmdirSync(gate); } catch (e) { if (!transientIo(e) && e.code !== 'ENOTEMPTY' && e.code !== 'EEXIST') throw e; } continue; }
+        if (names.length !== 1 || !/^[a-f0-9]{32}\.json$/.test(names[0])) throw busy('维护互斥目录内容未知');
+        const file=path.join(gate,names[0]);
+        try {
+          const entry=io.fs.lstatSync(file);
+          if(entry.nlink===2) {
+            const peer=regular(io,legacy,2);
+            if(peer.ino!==entry.ino || peer.dev!==entry.dev) throw busy('锁硬链接不属于当前维护记录');
+            regular(io,file,2);
+          } else regular(io,file);
+          const prior=ownerFrom(io.fs.readFileSync(file,'utf8'),NaN);
+          if (!ownerDead(prior,io)) throw busy(`进程 ${prior.pid || '未知'} 的归属尚未结束或无法确认`);
+          // Delete only the dead owner's UNIQUE filename. A racing acquirer
+          // publishes another nonempty directory; rmdir then fails safely.
+          io.fs.unlinkSync(file);
+          try { io.fs.rmdirSync(gate); } catch (e) { if (!transientIo(e) && e.code !== 'ENOTEMPTY' && e.code !== 'EEXIST') throw e; }
+        } catch (e) { if (!transientIo(e)) throw e; }
+      }
+    }
+    if (!held) throw busy('其他维护进程正在接管');
+    for (let attempt=0; attempt<2; attempt++) {
+      try {
+        // Atomic create-if-absent of fully written metadata. A crash cannot
+        // leave an empty compatibility lock. Both names identify one inode.
+        io.fs.linkSync(path.join(gate,name),legacy); compatibility=true;
+      } catch(error) {
+        if(error.code!=='EEXIST') throw error;
+        try {
+          const stat=regular(io,legacy);
+          const previous=io.fs.readFileSync(legacy,'utf8');
+          const prior=ownerFrom(previous,stat.mtimeMs);
+          if(!ownerDead(prior,io)) throw busy(`旧锁 PID=${prior.pid || '未知'}，mtime=${stat.mtime.toISOString()}，存活或归属未知`);
+          if(io.fs.readFileSync(legacy,'utf8')!==previous) throw busy('旧锁在检查期间变化');
+          const current=regular(io,legacy);
+          if(current.ino!==stat.ino || current.dev!==stat.dev || current.mtimeMs!==stat.mtimeMs) throw busy('旧锁在检查期间变化');
+          io.fs.unlinkSync(legacy);
+        } catch(e) { if(!transientIo(e)) throw e; }
+        continue;
+      }
+      check();
+      return {check,release};
+    }
+    throw busy('未取得维护锁');
+  } catch (error) { release(); throw error; }
+  finally {
+    try { io.fs.unlinkSync(path.join(stage,name)); } catch {}
+    try { io.fs.rmdirSync(stage); } catch {}
+  }
+}

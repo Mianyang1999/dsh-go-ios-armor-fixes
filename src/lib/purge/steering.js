@@ -1,1 +1,67 @@
-Ly8gUmVzdG9yZSBvbmx5IGtub3duIFB1cmdlIHJld3JpdGVzIG9mIG9yZGluYXJ5IG1lc3NhZ2UgZGVsaXZlcnkuIE5vIHByb2ZpbGUsCi8vIHByb21wdCwgcGVybWlzc2lvbnMsIG9yIGxpdmUgQWdlbnQgc3RhdGUgaXMgcmVhZCBvciB3cml0dGVuIGJ5IHRoaXMgbW9kdWxlLgpleHBvcnQgY29uc3QgTkFUSVZFX1FVRVVFX0dVQVJEID0KICAnXHRcdGlmIChyZXF1ZXN0LmFjdGlvbi5raW5kID09PSAic3RlZXIiICYmICh0YXJnZXQgIT09ICJuZXh0LXR1cm4iIHx8IGFnZW50LnN0YXR1cyAhPT0gInJ1bm5pbmciKSkgdGhyb3cgbmV3IFJlbW90ZUVycm9yKCJzZXNzaW9uL3N0ZWVyLXVuYXZhaWxhYmxlIiwgImN1cnJlbnQgdHVybiBubyBsb25nZXIgYWNjZXB0cyBzdGVlcmluZyIsIHsgaXRlbUlkOiByZXF1ZXN0Lml0ZW1JZCB9KTsnOwpleHBvcnQgY29uc3QgTkFUSVZFX1BST01QVCA9CiAgJ1x0XHRcdFx0XHRpZiAocmVxdWVzdC5tb2RlID09PSAic3RlZXIiKSBhZ2VudC5zdGVlcihtZXNzYWdlKTtcblx0XHRcdFx0XHRlbHNlIGFnZW50LmZvbGxvd3VwKG1lc3NhZ2UpOyc7CmV4cG9ydCBjb25zdCBOQVRJVkVfUVVFVUVfQ0FTRSA9CiAgJ1x0XHRcdGNhc2UgInN0ZWVyIjpcblx0XHRcdFx0YWdlbnQuaW5ib3gucmVtb3ZlKHJlcXVlc3QuaXRlbUlkKTtcblx0XHRcdFx0YWdlbnQuc3RlZXIobWVzc2FnZSk7JzsKZXhwb3J0IGNvbnN0IE5BVElWRV9TVEVFUiA9CiAgJ1x0c3RlZXIoaW5wdXQpIHtcblx0XHR0aGlzLnNlbmQoaW5wdXQsICJuZXh0LXN0ZXAiLCB0cnVlKTtcblx0fSc7CmV4cG9ydCBjb25zdCBPTERfUVVFVUVfRkFMTEJBQ0sgPQogICdcdFx0aWYgKHJlcXVlc3QuYWN0aW9uLmtpbmQgPT09ICJzdGVlciIgJiYgKHRhcmdldCAhPT0gIm5leHQtdHVybiIgfHwgYWdlbnQuc3RhdHVzICE9PSAicnVubmluZyIpKSB7XG4nICsKICAiXHRcdFx0Ly8gW2RzaC1wdXJnZV0gc3RlZXIgZGVncmFkZXMgdG8gZm9sbG93dXAgaW5zdGVhZCBvZiBmYWlsaW5nXG4iICsKICAiXHRcdFx0YWdlbnQuaW5ib3gucmVtb3ZlKHJlcXVlc3QuaXRlbUlkKTtcbiIgKwogICJcdFx0XHRhZ2VudC5mb2xsb3d1cChtZXNzYWdlKTtcbiIgKwogICdcdFx0XHRyZXR1cm4geyBhY2NlcHRlZDogdHJ1ZSwgZGVncmFkZWQ6ICJmb2xsb3d1cCIgfTtcbicgKwogICJcdFx0fSI7CmV4cG9ydCBjb25zdCBPTERfUFJPTVBUID0KICAiXHRcdFx0XHRcdGFnZW50LmZvbGxvd3VwKG1lc3NhZ2UpOyAvLyBbZHNoLXB1cmdlLTg1XSB1c2VyIHByb21wdCBhbHdheXMgbmV4dC10dXJuIChraWxsIHN0ZWVy4oaSbmV4dC1zdGVwIHJhY2UpIjsKZXhwb3J0IGNvbnN0IE9MRF9RVUVVRV9DQVNFID0KICAnXHRcdFx0Y2FzZSAic3RlZXIiOlxuXHRcdFx0XHRhZ2VudC5pbmJveC5yZW1vdmUocmVxdWVzdC5pdGVtSWQpO1xuXHRcdFx0XHRhZ2VudC5mb2xsb3d1cChtZXNzYWdlKTsgLy8gW2RzaC1wdXJnZS04Nl0gcXVldWUgc3RlZXIg4oaSIG5leHQtdHVybic7CmV4cG9ydCBjb25zdCBPTERfU1RFRVIgPQogICdcdHN0ZWVyKGlucHV0KSB7XG5cdFx0dGhpcy5zZW5kKGlucHV0LCAibmV4dC10dXJuIiwgdHJ1ZSk7IC8vIFtkc2gtcHVyZ2UtODZdIHVzZXIgc3RlZXIgYWx3YXlzIG5leHQtdHVyblxuXHR9JzsKZXhwb3J0IGNvbnN0IFVQU1RSRUFNX1JFQ09WRVJFRF9TVEVFUiA9CiAgJ1x0c3RlZXIoaW5wdXQpIHtcblx0XHR0aGlzLnNlbmQoaW5wdXQsICJuZXh0LXN0ZXAiLCB0cnVlKTsgLy8gW2RzaC1wdXJnZS04Nl0gc3RlZXIoKSBzdGF5cyBuZXh0LXN0ZXAgZm9yIHNlbmRfbWVzc2FnZVxuXHR9JzsKCmV4cG9ydCBjb25zdCBTVEVFUklOR19SRVNUT1JFX1BBVENIID0gewogIGlkOiA5MCwKICBuYW1lOiAiUkVTVE9SRV9OQVRJVkVfU1RFRVJJTkciLAogIGxheWVyOiAi5Luj56CBIiwKICBsYXllcl9lbjogIkNvZGUiLAogIGRlc2M6ICLmgaLlpI3ljp/nlJ/mj5Lor53kuI7pmJ/liJfpobrluo/vvIzov4Hnp7vml6cgIzg1LyM4Ni8jOTAgLyByZXN0b3JlIG5hdGl2ZSBzdGVlcmluZyBhbmQgcXVldWUgb3JkZXIiLAogIGZpbGU6IFsiYXBpLXNlc3Npb24tY29udHJvbGxlciIsICJhZ2VudC1sb29wIl0sCiAgLy8g5LiN55SoIG9wdGlvbmFs77ya5o+S6K+d5piv55So5oi355u05o6l5oSf55+l55qE6KGM5Li677yM6ZSa54K55aSx6YWN5b+F6aG75oql5Ye65p2l77yMCiAgLy8g5LiN6IO95YOP5Y+v6YCJ6KGl5LiB6YKj5qC36KKrIHNvZnQtb2sg6Z2Z6buY5ZCe5o6J77yIc3RyaWN0RmlsZXMg55qE56Gs5aSx6LSl6K+t5LmJ5L+d55WZ77yJ44CCCiAgc3RyaWN0RmlsZXM6IHRydWUsCiAgZm9yYmlkOiBbCiAgICAiW2RzaC1wdXJnZS04NV0iLAogICAgIltkc2gtcHVyZ2UtODZdIiwKICAgICJbZHNoLXB1cmdlXSBzdGVlciBkZWdyYWRlcyB0byBmb2xsb3d1cCIsCiAgXSwKICByZXBsYWNlbWVudHM6IFsKICAgIHsgcGF0dGVybjogT0xEX1FVRVVFX0ZBTExCQUNLLCByZXBsYWNlOiBOQVRJVkVfUVVFVUVfR1VBUkQgfSwKICAgIHsgcGF0dGVybjogT0xEX1BST01QVCwgcmVwbGFjZTogTkFUSVZFX1BST01QVCB9LAogICAgeyBwYXR0ZXJuOiBPTERfUVVFVUVfQ0FTRSwgcmVwbGFjZTogTkFUSVZFX1FVRVVFX0NBU0UgfSwKICAgIHsgcGF0dGVybjogT0xEX1NURUVSLCByZXBsYWNlOiBOQVRJVkVfU1RFRVIgfSwKICAgIHsgcGF0dGVybjogVVBTVFJFQU1fUkVDT1ZFUkVEX1NURUVSLCByZXBsYWNlOiBOQVRJVkVfU1RFRVIgfSwKICBdLAp9OwoKLy8gQSBtYXJrZXIgb24gb25lIGJyYW5jaCBjYW5ub3QgY2VydGlmeSBhIHdob2xlIGNvbnRyb2xsZXIuIFVua25vd24gb3IgcGFydGlhbAovLyByZXdyaXRlcyBzdGF5IHVubW9kaWZpZWQgYW5kIGFyZSByZXBvcnRlZCBieSBzdHJpY3RGaWxlcywgbm90IHNpbGVudGx5IHNldHRsZWQuCmV4cG9ydCBmdW5jdGlvbiBuYXRpdmVTdGVlcmluZ1Jlc3RvcmVkKHRleHQpIHsKICBjb25zdCBzb3VyY2UgPSBTdHJpbmcodGV4dCkucmVwbGFjZSgvXHJcbi9nLCAiXG4iKTsKICBpZiAoU1RFRVJJTkdfUkVTVE9SRV9QQVRDSC5mb3JiaWQuc29tZSgobWFya2VyKSA9PiBzb3VyY2UuaW5jbHVkZXMobWFya2VyKSkpCiAgICByZXR1cm4gZmFsc2U7CiAgY29uc3QgY29udHJvbGxlciA9IHNvdXJjZS5pbmNsdWRlcygiYXN5bmMgdXBkYXRlUXVldWUoIik7CiAgY29uc3QgbG9vcCA9IHNvdXJjZS5pbmNsdWRlcygiXHRzdGVlcihpbnB1dCkgeyIpOwogIGlmICghY29udHJvbGxlciAmJiAhbG9vcCkgcmV0dXJuIGZhbHNlOwogIHJldHVybiAoCiAgICAoIWNvbnRyb2xsZXIgfHwKICAgICAgW05BVElWRV9RVUVVRV9HVUFSRCwgTkFUSVZFX1BST01QVCwgTkFUSVZFX1FVRVVFX0NBU0VdLmV2ZXJ5KChwYXJ0KSA9PgogICAgICAgIHNvdXJjZS5pbmNsdWRlcyhwYXJ0KSwKICAgICAgKSkgJiYKICAgICghbG9vcCB8fCBzb3VyY2UuaW5jbHVkZXMoTkFUSVZFX1NURUVSKSkKICApOwp9
+// Restore only known Purge rewrites of ordinary message delivery. No profile,
+// prompt, permissions, or live Agent state is read or written by this module.
+export const NATIVE_QUEUE_GUARD =
+  '\t\tif (request.action.kind === "steer" && (target !== "next-turn" || agent.status !== "running")) throw new RemoteError("session/steer-unavailable", "current turn no longer accepts steering", { itemId: request.itemId });';
+export const NATIVE_PROMPT =
+  '\t\t\t\t\tif (request.mode === "steer") agent.steer(message);\n\t\t\t\t\telse agent.followup(message);';
+export const NATIVE_QUEUE_CASE =
+  '\t\t\tcase "steer":\n\t\t\t\tagent.inbox.remove(request.itemId);\n\t\t\t\tagent.steer(message);';
+export const NATIVE_STEER =
+  '\tsteer(input) {\n\t\tthis.send(input, "next-step", true);\n\t}';
+export const OLD_QUEUE_FALLBACK =
+  '\t\tif (request.action.kind === "steer" && (target !== "next-turn" || agent.status !== "running")) {\n' +
+  "\t\t\t// [dsh-purge] steer degrades to followup instead of failing\n" +
+  "\t\t\tagent.inbox.remove(request.itemId);\n" +
+  "\t\t\tagent.followup(message);\n" +
+  '\t\t\treturn { accepted: true, degraded: "followup" };\n' +
+  "\t\t}";
+export const OLD_PROMPT =
+  "\t\t\t\t\tagent.followup(message); // [dsh-purge-85] user prompt always next-turn (kill steer→next-step race)";
+export const OLD_QUEUE_CASE =
+  '\t\t\tcase "steer":\n\t\t\t\tagent.inbox.remove(request.itemId);\n\t\t\t\tagent.followup(message); // [dsh-purge-86] queue steer → next-turn';
+export const OLD_STEER =
+  '\tsteer(input) {\n\t\tthis.send(input, "next-turn", true); // [dsh-purge-86] user steer always next-turn\n\t}';
+export const UPSTREAM_RECOVERED_STEER =
+  '\tsteer(input) {\n\t\tthis.send(input, "next-step", true); // [dsh-purge-86] steer() stays next-step for send_message\n\t}';
+
+export const STEERING_RESTORE_PATCH = {
+  id: 90,
+  name: "RESTORE_NATIVE_STEERING",
+  layer: "代码",
+  layer_en: "Code",
+  desc: "恢复原生插话与队列顺序，迁移旧 #85/#86/#90 / restore native steering and queue order",
+  file: ["api-session-controller", "agent-loop"],
+  // 不用 optional：插话是用户直接感知的行为，锚点失配必须报出来，
+  // 不能像可选补丁那样被 soft-ok 静默吞掉（strictFiles 的硬失败语义保留）。
+  strictFiles: true,
+  forbid: [
+    "[dsh-purge-85]",
+    "[dsh-purge-86]",
+    "[dsh-purge] steer degrades to followup",
+  ],
+  replacements: [
+    { pattern: OLD_QUEUE_FALLBACK, replace: NATIVE_QUEUE_GUARD },
+    { pattern: OLD_PROMPT, replace: NATIVE_PROMPT },
+    { pattern: OLD_QUEUE_CASE, replace: NATIVE_QUEUE_CASE },
+    { pattern: OLD_STEER, replace: NATIVE_STEER },
+    { pattern: UPSTREAM_RECOVERED_STEER, replace: NATIVE_STEER },
+  ],
+};
+
+// A marker on one branch cannot certify a whole controller. Unknown or partial
+// rewrites stay unmodified and are reported by strictFiles, not silently settled.
+export function nativeSteeringRestored(text) {
+  const source = String(text).replace(/\r\n/g, "\n");
+  if (STEERING_RESTORE_PATCH.forbid.some((marker) => source.includes(marker)))
+    return false;
+  const controller = source.includes("async updateQueue(");
+  const loop = source.includes("\tsteer(input) {");
+  if (!controller && !loop) return false;
+  return (
+    (!controller ||
+      [NATIVE_QUEUE_GUARD, NATIVE_PROMPT, NATIVE_QUEUE_CASE].every((part) =>
+        source.includes(part),
+      )) &&
+    (!loop || source.includes(NATIVE_STEER))
+  );
+}

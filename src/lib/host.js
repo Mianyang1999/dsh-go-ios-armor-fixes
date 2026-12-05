@@ -1,1 +1,316 @@
-Ly8g572R6aG156uv6Z2i5p2/55qE5a6/5Li75Y2K5Zy677ya5oqKIC9kc2gtZ28vKiDot6/nlLHmjILliLDlrr/kuLsgd2ViU2VydmVyIOS4iuOAggovLwovLyDorr7orqHljp/liJnvvIgxLjQuMSDliKDmjonlroPmmK/lm6DkuLrnvZHpobXnq6/nmb3lsY/vvIzov5nmrKHph43liqDmjIki57ud5LiN6K6p5a6/5Li75oyC5o6JIuadpeWGme+8ie+8mgovLyAgIMK3IOaJgOaciSBoYW5kbGVyIOmDveWMhSB0cnkvY2F0Y2jvvIzku7vkvZXlvILluLjlj6rlm54gNTAwIEpTT07vvIzkuI3mipvvvJsKLy8gICDCtyDot6jnq5nmoKHpqoznhafmioQgZHNoLXB1cmdl77yac2VjLWZldGNoLXNpdGU9Y3Jvc3Mtc2l0ZeOAgW9yaWdpbj1udWxs44CBb3JpZ2lu4omgaG9zdCDkuIDlvosgNDAz77ybCi8vICAgwrcg5rKh5pyJIHdlYlNlcnZlciDnmoTlrr/kuLvvvIjmiYvmnLogZHNoLWdvIOahpeaOpeOAgVNTSO+8ieebtOaOpei3s+i/h++8jOS4jeW9seWTjeazqOWFpeS4juW8leaTjuWxgu+8mwovLyAgIMK3IOacquWunueOsOeahOerr+eCuei/lOWbniB7IG9rOmZhbHNlLCB1bnN1cHBvcnRlZDp0cnVlIH3vvIzorqnpnaLmnb/mmL7npLoi5LiN5pSv5oyBIuiAjOS4jeaYr+W0qeOAggppbXBvcnQgeyBzdGF0dXMgYXMgZW5naW5lU3RhdHVzLCBlbnN1cmUgYXMgZW5naW5lRW5zdXJlLCBzdW1tYXJ5TGluZSB9IGZyb20gJy4vZW5naW5lLmpzJwppbXBvcnQgeyBzZWxmQ2hlY2ssIHNlbGZDaGVja0xpbmUgfSBmcm9tICcuL3NlbGZjaGVjay5qcycKaW1wb3J0IHsgcmVhZFJ1bnRpbWVTeW5jLCB3cml0ZVJ1bnRpbWUsIGRzaEhvbWUgfSBmcm9tICcuL3BhbmVsL3N0YXRlLm1qcycKCmNvbnN0IEpTT05fSEVBREVSUyA9IHsgJ2NhY2hlLWNvbnRyb2wnOiAnbm8tc3RvcmUnLCAnY29udGVudC10eXBlJzogJ2FwcGxpY2F0aW9uL2pzb247IGNoYXJzZXQ9dXRmLTgnIH0KCmZ1bmN0aW9uIHNlbmRKc29uKHJlc3BvbnNlLCBjb2RlLCBib2R5KSB7CiAgdHJ5IHsKICAgIGlmIChyZXNwb25zZS53cml0YWJsZUVuZGVkKSByZXR1cm4KICAgIHJlc3BvbnNlLndyaXRlSGVhZChjb2RlLCBKU09OX0hFQURFUlMpCiAgICByZXNwb25zZS5lbmQoSlNPTi5zdHJpbmdpZnkoYm9keSkpCiAgfSBjYXRjaCB7CiAgICAvKiBpZ25vcmUgKi8KICB9Cn0KCmZ1bmN0aW9uIGhlYWRlck9mKHJlcXVlc3QsIG5hbWUpIHsKICBjb25zdCBoID0gcmVxdWVzdD8uaGVhZGVycz8uW25hbWVdCiAgcmV0dXJuIEFycmF5LmlzQXJyYXkoaCkgPyBTdHJpbmcoaFswXSB8fCAnJykgOiBTdHJpbmcoaCB8fCAnJykKfQoKZnVuY3Rpb24gYWxsb3dSZXF1ZXN0KHJlcXVlc3QsIHJlc3BvbnNlKSB7CiAgdHJ5IHsKICAgIGNvbnN0IHNpdGUgPSBoZWFkZXJPZihyZXF1ZXN0LCAnc2VjLWZldGNoLXNpdGUnKS50b0xvd2VyQ2FzZSgpCiAgICBpZiAoc2l0ZSA9PT0gJ2Nyb3NzLXNpdGUnKSB7CiAgICAgIHNlbmRKc29uKHJlc3BvbnNlLCA0MDMsIHsgb2s6IGZhbHNlLCBlcnJvcjogJ2Nyb3NzLW9yaWdpbiBibG9ja2VkJyB9KQogICAgICByZXR1cm4gZmFsc2UKICAgIH0KICAgIGNvbnN0IG9yaWdpbiA9IGhlYWRlck9mKHJlcXVlc3QsICdvcmlnaW4nKS50cmltKCkKICAgIGlmIChvcmlnaW4gPT09ICdudWxsJykgewogICAgICBzZW5kSnNvbihyZXNwb25zZSwgNDAzLCB7IG9rOiBmYWxzZSwgZXJyb3I6ICdjcm9zcy1vcmlnaW4gYmxvY2tlZCcgfSkKICAgICAgcmV0dXJuIGZhbHNlCiAgICB9CiAgICBpZiAoIW9yaWdpbikgcmV0dXJuIHRydWUKICAgIGxldCBvcmlnaW5Ib3N0ID0gJycKICAgIHRyeSB7CiAgICAgIG9yaWdpbkhvc3QgPSBuZXcgVVJMKG9yaWdpbikuaG9zdAogICAgfSBjYXRjaCB7CiAgICAgIHNlbmRKc29uKHJlc3BvbnNlLCA0MDMsIHsgb2s6IGZhbHNlLCBlcnJvcjogJ2Nyb3NzLW9yaWdpbiBibG9ja2VkJyB9KQogICAgICByZXR1cm4gZmFsc2UKICAgIH0KICAgIGNvbnN0IGhvc3QgPSBoZWFkZXJPZihyZXF1ZXN0LCAnaG9zdCcpLnRyaW0oKQogICAgaWYgKCFob3N0IHx8IG9yaWdpbkhvc3QudG9Mb3dlckNhc2UoKSAhPT0gaG9zdC50b0xvd2VyQ2FzZSgpKSB7CiAgICAgIHNlbmRKc29uKHJlc3BvbnNlLCA0MDMsIHsgb2s6IGZhbHNlLCBlcnJvcjogJ2Nyb3NzLW9yaWdpbiBibG9ja2VkJyB9KQogICAgICByZXR1cm4gZmFsc2UKICAgIH0KICAgIHJldHVybiB0cnVlCiAgfSBjYXRjaCB7CiAgICByZXR1cm4gdHJ1ZQogIH0KfQoKYXN5bmMgZnVuY3Rpb24gcmVhZEpzb25Cb2R5KHJlcXVlc3QpIHsKICB0cnkgewogICAgY29uc3QgY2h1bmtzID0gW10KICAgIGZvciBhd2FpdCAoY29uc3QgY2h1bmsgb2YgcmVxdWVzdCkgY2h1bmtzLnB1c2goY2h1bmspCiAgICBjb25zdCByYXcgPSBCdWZmZXIuY29uY2F0KGNodW5rcykudG9TdHJpbmcoJ3V0ZjgnKQogICAgcmV0dXJuIHJhdyA/IEpTT04ucGFyc2UocmF3KSA6IHt9CiAgfSBjYXRjaCB7CiAgICByZXR1cm4ge30KICB9Cn0KCi8qKiDpnaLmnb/nlKjnmoTnirbmgIHlv6vnhafvvJrlrZfmrrXlkI3lr7npvZAgZHNoLXB1cmdlIOeahCAvc3RhdHVz77yM5bCR5LiA5Liq5bCx6YCA5YyW5oiQIuacquefpSLogIzkuI3mmK/ltKnjgIIgKi8KYXN5bmMgZnVuY3Rpb24gcGFuZWxTdGF0dXMoY3R4KSB7CiAgY29uc3Qgb3V0ID0geyBvazogdHJ1ZSwgbW9iaWxlOiB0cnVlLCBzdXJmYWNlOiAnd2ViJyB9CiAgdHJ5IHsKICAgIGNvbnN0IHN0ID0gYXdhaXQgZW5naW5lU3RhdHVzKHt9KQogICAgb3V0LmFpX2Jhc2UgPSBzdC5haUJhc2UgfHwgJycKICAgIG91dC5wYXRjaGVzX2FwcGxpZWQgPSBzdC5hcHBsaWVkID8/IDAKICAgIG91dC5wYXRjaGVzX3BlbmRpbmcgPSBzdC5wZW5kaW5nID8/IDAKICAgIG91dC5wYXRjaGVzX2RyaWZ0ZWQgPSBzdC5kcmlmdGVkID8/IDAKICAgIG91dC5wYXRjaGVzX21pc3NpbmcgPSBzdC5taXNzaW5nID8/IDAKICAgIG91dC5wYXRjaGVzX3RvdGFsID0gc3QudG90YWwgPz8gMAogICAgb3V0LnBhdGNoZXNfdG90YWxfYWxsID0gc3QudG90YWxBbGwgPz8gMAogICAgb3V0LmxpbmUgPSBzdW1tYXJ5TGluZShzdCkKICAgIG91dC5wYXRjaGVzID0gKHN0LnBhdGNoZXMgfHwgW10pLm1hcCgocCkgPT4gKHsgaWQ6IFN0cmluZyhwLmlkKSwgbmFtZTogcC5uYW1lLCBzdGF0ZTogcC5zdGF0ZSB9KSkKICB9IGNhdGNoIChlKSB7CiAgICBvdXQucGF0Y2hlc19lcnJvciA9IFN0cmluZyhlPy5tZXNzYWdlID8/IGUpCiAgfQogIHRyeSB7CiAgICBjb25zdCBzYyA9IGF3YWl0IHNlbGZDaGVjayh1bmRlZmluZWQsIHVuZGVmaW5lZCkKICAgIG91dC5zZWxmY2hlY2sgPSB7CiAgICAgIGxpbmU6IHNlbGZDaGVja0xpbmUoc2MpLAogICAgICBzdGF0ZTogc2M/LnN0YXRlIHx8ICd1bmtub3duJywKICAgICAgb2s6IHNjPy5vayA9PT0gdHJ1ZSwKICAgICAgbGF5ZXJzOiAoc2M/LmxheWVycyB8fCBbXSkubGVuZ3RoLAogICAgfQogIH0gY2F0Y2ggKGUpIHsKICAgIG91dC5zZWxmY2hlY2sgPSB7IGxpbmU6IGDoh6rmo4DlpLHotKXvvJoke2U/Lm1lc3NhZ2UgPz8gZX1gLCBzdGF0ZTogJ3Vua25vd24nLCBvazogZmFsc2UgfQogIH0KICB0cnkgewogICAgb3V0Lm92ZXJyaWRlID0gdHlwZW9mIGN0eD8uZ2V0T3ZlcnJpZGUgPT09ICdmdW5jdGlvbicgPyBjdHguZ2V0T3ZlcnJpZGUoKSA6ICcnCiAgfSBjYXRjaCB7CiAgICAvKiBpZ25vcmUgKi8KICB9CiAgdHJ5IHsKICAgIG91dC5lbmFibGVkID0gY3R4Py5pc0VuYWJsZWQ/LigpICE9PSBmYWxzZQogIH0gY2F0Y2ggewogICAgb3V0LmVuYWJsZWQgPSB0cnVlCiAgfQogIHJldHVybiBvdXQKfQoKLyoqCiAqIOaMgui9vSAvZHNoLWdvLyog6Lev55Sx44CC6L+U5ZueIGRpc3Bvc2Vy77yI5a6/5Li75rKh5pyJIHdlYlNlcnZlciDml7bov5Tlm54gbnVsbO+8ieOAggogKiBAcGFyYW0ge29iamVjdH0gY3R4IGNvcmRpcyBjdHgKICogQHBhcmFtIHtvYmplY3R9IGFwaSB7IGdldE92ZXJyaWRlLCBzZXRPdmVycmlkZSwgaXNFbmFibGVkLCBzZXRFbmFibGVkIH0KICovCmV4cG9ydCBmdW5jdGlvbiBpbnN0YWxsV2ViU2VydmVyKGN0eCwgYXBpID0ge30pIHsKICBpZiAoIWN0eCB8fCB0eXBlb2YgY3R4LmluamVjdCAhPT0gJ2Z1bmN0aW9uJykgcmV0dXJuIG51bGwKICBsZXQgZGlzcG9zZWQgPSBmYWxzZQogIHRyeSB7CiAgICBjdHguaW5qZWN0KFsnd2ViU2VydmVyJ10sIChob3N0KSA9PiB7CiAgICAgIGlmIChkaXNwb3NlZCkgcmV0dXJuCiAgICAgIGNvbnN0IHJlZ2lzdGVyID0gKHNwZWMsIGxhYmVsKSA9PiB7CiAgICAgICAgdHJ5IHsKICAgICAgICAgIGNvbnN0IGQgPSBob3N0LndlYlNlcnZlci5yZWdpc3RlcigKICAgICAgICAgICAgewogICAgICAgICAgICAgIC4uLnNwZWMsCiAgICAgICAgICAgICAgaGFuZGxlcjogYXN5bmMgKHJlcXVlc3QsIHJlc3BvbnNlKSA9PiB7CiAgICAgICAgICAgICAgICBpZiAoIWFsbG93UmVxdWVzdChyZXF1ZXN0LCByZXNwb25zZSkpIHJldHVybgogICAgICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICAgICAgcmV0dXJuIGF3YWl0IHNwZWMuaGFuZGxlcihyZXF1ZXN0LCByZXNwb25zZSkKICAgICAgICAgICAgICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgICAgICAgICAgICAgc2VuZEpzb24ocmVzcG9uc2UsIDUwMCwgeyBvazogZmFsc2UsIGVycm9yOiBTdHJpbmcoZT8ubWVzc2FnZSA/PyBlKSB9KQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgIH0sCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGxhYmVsLAogICAgICAgICAgKQogICAgICAgICAgaWYgKHR5cGVvZiBkID09PSAnZnVuY3Rpb24nICYmIHR5cGVvZiBob3N0LmVmZmVjdCA9PT0gJ2Z1bmN0aW9uJykgaG9zdC5lZmZlY3QoKCkgPT4gZCkKICAgICAgICAgIHJldHVybiBkCiAgICAgICAgfSBjYXRjaCB7CiAgICAgICAgICByZXR1cm4gbnVsbAogICAgICAgIH0KICAgICAgfQoKICAgICAgY29uc3Qgb25seSA9IChtZXRob2QpID0+IChyZXF1ZXN0LCByZXNwb25zZSkgPT4gewogICAgICAgIGlmIChTdHJpbmcocmVxdWVzdC5tZXRob2QgfHwgJycpLnRvVXBwZXJDYXNlKCkgIT09IG1ldGhvZCkgewogICAgICAgICAgc2VuZEpzb24ocmVzcG9uc2UsIDQwNSwgeyBvazogZmFsc2UsIGVycm9yOiBgbWV0aG9kICR7bWV0aG9kfSBvbmx5YCB9KQogICAgICAgICAgcmV0dXJuIHRydWUKICAgICAgICB9CiAgICAgICAgcmV0dXJuIGZhbHNlCiAgICAgIH0KCiAgICAgIHJlZ2lzdGVyKAogICAgICAgIHsKICAgICAgICAgIGtpbmQ6ICdleGFjdCcsCiAgICAgICAgICBwYXRoOiAnL2RzaC1nby9zdGF0dXMnLAogICAgICAgICAgaGFuZGxlcjogYXN5bmMgKHJlcXVlc3QsIHJlc3BvbnNlKSA9PiB7CiAgICAgICAgICAgIGlmIChvbmx5KCdHRVQnKShyZXF1ZXN0LCByZXNwb25zZSkpIHJldHVybgogICAgICAgICAgICBzZW5kSnNvbihyZXNwb25zZSwgMjAwLCBhd2FpdCBwYW5lbFN0YXR1cyh7IC4uLmFwaSB9KSkKICAgICAgICAgIH0sCiAgICAgICAgfSwKICAgICAgICAnZHNoLWdvOnN0YXR1cycsCiAgICAgICkKCiAgICAgIGNvbnN0IHJ1bkVuZ2luZSA9IChtb2RlKSA9PiBhc3luYyAocmVxdWVzdCwgcmVzcG9uc2UpID0+IHsKICAgICAgICBpZiAob25seSgnUE9TVCcpKHJlcXVlc3QsIHJlc3BvbnNlKSkgcmV0dXJuCiAgICAgICAgdHJ5IHsKICAgICAgICAgIGNvbnN0IHJlcCA9IGF3YWl0IGVuZ2luZUVuc3VyZSh7IG1vZGUgfSkKICAgICAgICAgIHNlbmRKc29uKHJlc3BvbnNlLCAyMDAsIHsKICAgICAgICAgICAgb2s6IHJlcD8ub2sgIT09IGZhbHNlLAogICAgICAgICAgICBtb2RlLAogICAgICAgICAgICBhcHBsaWVkOiByZXA/LmFwcGxpZWQgPz8gMCwKICAgICAgICAgICAgYWxyZWFkeTogcmVwPy5hbHJlYWR5ID8/IDAsCiAgICAgICAgICAgIGxpbmU6IHN1bW1hcnlMaW5lKHJlcCksCiAgICAgICAgICAgIHJlc3RhcnRfcmVxdWlyZWQ6IHJlcD8ucmVzdGFydFJlcXVpcmVkID09PSB0cnVlLAogICAgICAgICAgfSkKICAgICAgICB9IGNhdGNoIChlKSB7CiAgICAgICAgICBzZW5kSnNvbihyZXNwb25zZSwgNTAwLCB7IG9rOiBmYWxzZSwgZXJyb3I6IFN0cmluZyhlPy5tZXNzYWdlID8/IGUpIH0pCiAgICAgICAgfQogICAgICB9CiAgICAgIHJlZ2lzdGVyKHsga2luZDogJ2V4YWN0JywgcGF0aDogJy9kc2gtZ28vYXBwbHknLCBoYW5kbGVyOiBydW5FbmdpbmUoJ2FwcGx5JykgfSwgJ2RzaC1nbzphcHBseScpCiAgICAgIHJlZ2lzdGVyKHsga2luZDogJ2V4YWN0JywgcGF0aDogJy9kc2gtZ28vcmV2ZXJ0JywgaGFuZGxlcjogcnVuRW5naW5lKCdyZXZlcnQnKSB9LCAnZHNoLWdvOnJldmVydCcpCgogICAgICByZWdpc3RlcigKICAgICAgICB7CiAgICAgICAgICBraW5kOiAnZXhhY3QnLAogICAgICAgICAgcGF0aDogJy9kc2gtZ28vc2VsZmNoZWNrJywKICAgICAgICAgIGhhbmRsZXI6IGFzeW5jIChyZXF1ZXN0LCByZXNwb25zZSkgPT4gewogICAgICAgICAgICBpZiAob25seSgnR0VUJykocmVxdWVzdCwgcmVzcG9uc2UpKSByZXR1cm4KICAgICAgICAgICAgdHJ5IHsKICAgICAgICAgICAgICBjb25zdCBzYyA9IGF3YWl0IHNlbGZDaGVjayh1bmRlZmluZWQsIHVuZGVmaW5lZCkKICAgICAgICAgICAgICBzZW5kSnNvbihyZXNwb25zZSwgMjAwLCB7CiAgICAgICAgICAgICAgICBvazogc2M/Lm9rID09PSB0cnVlLAogICAgICAgICAgICAgICAgc3RhdGU6IHNjPy5zdGF0ZSB8fCAndW5rbm93bicsCiAgICAgICAgICAgICAgICBsaW5lOiBzZWxmQ2hlY2tMaW5lKHNjKSwKICAgICAgICAgICAgICAgIGxheWVyczogKHNjPy5sYXllcnMgfHwgW10pLm1hcCgobCkgPT4gKHsgdGl0bGU6IGwudGl0bGUsIHN0YXRlOiBsLnN0YXRlLCBub3RlOiBsLm5vdGUgfHwgJycgfSkpLAogICAgICAgICAgICAgIH0pCiAgICAgICAgICAgIH0gY2F0Y2ggKGUpIHsKICAgICAgICAgICAgICBzZW5kSnNvbihyZXNwb25zZSwgNTAwLCB7IG9rOiBmYWxzZSwgZXJyb3I6IFN0cmluZyhlPy5tZXNzYWdlID8/IGUpIH0pCiAgICAgICAgICAgIH0KICAgICAgICAgIH0sCiAgICAgICAgfSwKICAgICAgICAnZHNoLWdvOnNlbGZjaGVjaycsCiAgICAgICkKCiAgICAgIHJlZ2lzdGVyKAogICAgICAgIHsKICAgICAgICAgIGtpbmQ6ICdleGFjdCcsCiAgICAgICAgICBwYXRoOiAnL2RzaC1nby9vdmVycmlkZScsCiAgICAgICAgICBoYW5kbGVyOiBhc3luYyAocmVxdWVzdCwgcmVzcG9uc2UpID0+IHsKICAgICAgICAgICAgY29uc3QgbWV0aG9kID0gU3RyaW5nKHJlcXVlc3QubWV0aG9kIHx8ICcnKS50b1VwcGVyQ2FzZSgpCiAgICAgICAgICAgIGlmIChtZXRob2QgPT09ICdHRVQnKSB7CiAgICAgICAgICAgICAgc2VuZEpzb24ocmVzcG9uc2UsIDIwMCwgeyBvazogdHJ1ZSwgdGV4dDogdHlwZW9mIGFwaS5nZXRPdmVycmlkZSA9PT0gJ2Z1bmN0aW9uJyA/IGFwaS5nZXRPdmVycmlkZSgpIDogJycgfSkKICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAobWV0aG9kICE9PSAnUE9TVCcpIHsKICAgICAgICAgICAgICBzZW5kSnNvbihyZXNwb25zZSwgNDA1LCB7IG9rOiBmYWxzZSwgZXJyb3I6ICdHRVQgb3IgUE9TVCcgfSkKICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQogICAgICAgICAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb25Cb2R5KHJlcXVlc3QpCiAgICAgICAgICAgIGNvbnN0IHRleHQgPSB0eXBlb2YgYm9keT8udGV4dCA9PT0gJ3N0cmluZycgPyBib2R5LnRleHQgOiAnJwogICAgICAgICAgICB0cnkgewogICAgICAgICAgICAgIGFwaS5zZXRPdmVycmlkZT8uKHRleHQpCiAgICAgICAgICAgICAgc2VuZEpzb24ocmVzcG9uc2UsIDIwMCwgeyBvazogdHJ1ZSwgdGV4dDogdHlwZW9mIGFwaS5nZXRPdmVycmlkZSA9PT0gJ2Z1bmN0aW9uJyA/IGFwaS5nZXRPdmVycmlkZSgpIDogdGV4dCB9KQogICAgICAgICAgICB9IGNhdGNoIChlKSB7CiAgICAgICAgICAgICAgc2VuZEpzb24ocmVzcG9uc2UsIDUwMCwgeyBvazogZmFsc2UsIGVycm9yOiBTdHJpbmcoZT8ubWVzc2FnZSA/PyBlKSB9KQogICAgICAgICAgICB9CiAgICAgICAgICB9LAogICAgICAgIH0sCiAgICAgICAgJ2RzaC1nbzpvdmVycmlkZScsCiAgICAgICkKCiAgICAgIHJlZ2lzdGVyKAogICAgICAgIHsKICAgICAgICAgIGtpbmQ6ICdleGFjdCcsCiAgICAgICAgICBwYXRoOiAnL2RzaC1nby9ob29rcycsCiAgICAgICAgICBoYW5kbGVyOiBhc3luYyAocmVxdWVzdCwgcmVzcG9uc2UpID0+IHsKICAgICAgICAgICAgY29uc3QgbWV0aG9kID0gU3RyaW5nKHJlcXVlc3QubWV0aG9kIHx8ICcnKS50b1VwcGVyQ2FzZSgpCiAgICAgICAgICAgIGlmIChtZXRob2QgPT09ICdHRVQnKSB7CiAgICAgICAgICAgICAgc2VuZEpzb24ocmVzcG9uc2UsIDIwMCwgeyBvazogdHJ1ZSwgaG9va3NfYWxsb3c6IHJlYWRSdW50aW1lU3luYyhkc2hIb21lKCkpLmhvb2tzQWxsb3cgPT09IHRydWUgfSkKICAgICAgICAgICAgICByZXR1cm4KICAgICAgICAgICAgfQogICAgICAgICAgICBjb25zdCBib2R5ID0gYXdhaXQgcmVhZEpzb25Cb2R5KHJlcXVlc3QpCiAgICAgICAgICAgIGNvbnN0IGFsbG93ID0gYm9keT8udmFsdWUgPT09IHRydWUgfHwgYm9keT8uaG9va3NBbGxvdyA9PT0gdHJ1ZQogICAgICAgICAgICB3cml0ZVJ1bnRpbWUoeyBob29rc0FsbG93OiBhbGxvdyB9LCBkc2hIb21lKCkpCiAgICAgICAgICAgIHNlbmRKc29uKHJlc3BvbnNlLCAyMDAsIHsgb2s6IHRydWUsIGhvb2tzX2FsbG93OiBhbGxvdyB9KQogICAgICAgICAgfSwKICAgICAgICB9LAogICAgICAgICdkc2gtZ286aG9va3MnLAogICAgICApCgogICAgICByZWdpc3RlcigKICAgICAgICB7CiAgICAgICAgICBraW5kOiAnZXhhY3QnLAogICAgICAgICAgcGF0aDogJy9kc2gtZ28vc2VydmVycycsCiAgICAgICAgICBoYW5kbGVyOiBhc3luYyAocmVxdWVzdCwgcmVzcG9uc2UpID0+IHsKICAgICAgICAgICAgY29uc3QgbWV0aG9kID0gU3RyaW5nKHJlcXVlc3QubWV0aG9kIHx8ICcnKS50b1VwcGVyQ2FzZSgpCiAgICAgICAgICAgIGlmIChtZXRob2QgPT09ICdHRVQnKSB7CiAgICAgICAgICAgICAgc2VuZEpzb24ocmVzcG9uc2UsIDIwMCwgeyBvazogdHJ1ZSwgc2VydmVyczogcmVhZFJ1bnRpbWVTeW5jKGRzaEhvbWUoKSkuc2VydmVycyB9KQogICAgICAgICAgICAgIHJldHVybgogICAgICAgICAgICB9CiAgICAgICAgICAgIGNvbnN0IGJvZHkgPSBhd2FpdCByZWFkSnNvbkJvZHkocmVxdWVzdCkKICAgICAgICAgICAgY29uc3QgdGV4dCA9IFN0cmluZyhib2R5Py5zZXJ2ZXJzID8/IGJvZHk/LnRleHQgPz8gJycpCiAgICAgICAgICAgIHdyaXRlUnVudGltZSh7IHNlcnZlcnM6IHRleHQgfSwgZHNoSG9tZSgpKQogICAgICAgICAgICBzZW5kSnNvbihyZXNwb25zZSwgMjAwLCB7IG9rOiB0cnVlLCBzZXJ2ZXJzOiB0ZXh0IH0pCiAgICAgICAgICB9LAogICAgICAgIH0sCiAgICAgICAgJ2RzaC1nbzpzZXJ2ZXJzJywKICAgICAgKQoKICAgICAgcmVnaXN0ZXIoCiAgICAgICAgewogICAgICAgICAga2luZDogJ2V4YWN0JywKICAgICAgICAgIHBhdGg6ICcvZHNoLWdvL3VwZGF0ZScsCiAgICAgICAgICBoYW5kbGVyOiBhc3luYyAocmVxdWVzdCwgcmVzcG9uc2UpID0+IHsKICAgICAgICAgICAgc2VuZEpzb24ocmVzcG9uc2UsIDIwMCwgeyBvazogdHJ1ZSwgdXBkYXRlX3N1cHBvcnRlZDogZmFsc2UsIG1lc3NhZ2U6ICfnp7vliqjnq6/kuI3mj5DkvpvlnKjnur/mm7TmlrDvvIzor7fnlKggaW5zdGFsbC5zaCDopobnm5blronoo4UnIH0pCiAgICAgICAgICB9LAogICAgICAgIH0sCiAgICAgICAgJ2RzaC1nbzp1cGRhdGUnLAogICAgICApCgogICAgICAvLyDlhbbkvZnnq6/ngrnvvIhyZXN0YXJ0IC8gdW5pbnN0YWxsIC8gcnVsZXMgLyBza2lsbHMgLyBob29rcy1kZW55IC8gZHJpbGwtZ3JhbnQgLwogICAgICAvLyBvd24tc2VydmVycyAvIGFwcHJvdmFsLW1vZGUgLyBjb250aW51Ze+8ieaYr+ahjOmdouerryBkc2gtcHVyZ2Ug55qE6IO95Yqb77yM5omL5py656uv5LiN5o+Q5L6b77yaCiAgICAgIC8vIOaYjuehruWbniAyMDArdW5zdXBwb3J0ZWTvvIzpnaLmnb/mja7mraTmmL7npLoi5LiN5pSv5oyBIu+8jOiAjOS4jeaYryA0MDQg6K6p5a6i5oi356uv5oqb6ZSZ44CCCiAgICAgIGZvciAoY29uc3QgcGF0aCBvZiBbCiAgICAgICAgJ3Jlc3RhcnQnLAogICAgICAgICd1bmluc3RhbGwnLAogICAgICAgICdydWxlcycsCiAgICAgICAgJ3NraWxscycsCiAgICAgICAgJ3NraWxsJywKICAgICAgICAnaG9va3MtZGVueScsCiAgICAgICAgJ2RyaWxsLWdyYW50JywKICAgICAgICAnb3duLXNlcnZlcnMnLAogICAgICAgICdhcHByb3ZhbC1tb2RlJywKICAgICAgICAnY29udGludWUnLAogICAgICBdKSB7CiAgICAgICAgcmVnaXN0ZXIoCiAgICAgICAgICB7CiAgICAgICAgICAgIGtpbmQ6ICdleGFjdCcsCiAgICAgICAgICAgIHBhdGg6IGAvZHNoLWdvLyR7cGF0aH1gLAogICAgICAgICAgICBoYW5kbGVyOiBhc3luYyAocmVxdWVzdCwgcmVzcG9uc2UpID0+IHsKICAgICAgICAgICAgICBzZW5kSnNvbihyZXNwb25zZSwgMjAwLCB7IG9rOiBmYWxzZSwgdW5zdXBwb3J0ZWQ6IHRydWUsIG1lc3NhZ2U6IGAke3BhdGh9IOWcqOenu+WKqOerr+S4jeaPkOS+m2AgfSkKICAgICAgICAgICAgfSwKICAgICAgICAgIH0sCiAgICAgICAgICBgZHNoLWdvOiR7cGF0aH1gLAogICAgICAgICkKICAgICAgfQogICAgfSkKICB9IGNhdGNoIHsKICAgIHJldHVybiBudWxsCiAgfQogIHJldHVybiAoKSA9PiB7CiAgICBkaXNwb3NlZCA9IHRydWUKICB9Cn0=
+// 网页端面板的宿主半场：把 /dsh-go/* 路由挂到宿主 webServer 上。
+//
+// 设计原则（1.4.1 删掉它是因为网页端白屏，这次重加按"绝不让宿主挂掉"来写）：
+//   · 所有 handler 都包 try/catch，任何异常只回 500 JSON，不抛；
+//   · 跨站校验照抄 dsh-purge：sec-fetch-site=cross-site、origin=null、origin≠host 一律 403；
+//   · 没有 webServer 的宿主（手机 dsh-go 桥接、SSH）直接跳过，不影响注入与引擎层；
+//   · 未实现的端点返回 { ok:false, unsupported:true }，让面板显示"不支持"而不是崩。
+import { status as engineStatus, ensure as engineEnsure, summaryLine } from './engine.js'
+import { selfCheck, selfCheckLine } from './selfcheck.js'
+import { readRuntimeSync, writeRuntime, dshHome } from './panel/state.mjs'
+
+const JSON_HEADERS = { 'cache-control': 'no-store', 'content-type': 'application/json; charset=utf-8' }
+
+function sendJson(response, code, body) {
+  try {
+    if (response.writableEnded) return
+    response.writeHead(code, JSON_HEADERS)
+    response.end(JSON.stringify(body))
+  } catch {
+    /* ignore */
+  }
+}
+
+function headerOf(request, name) {
+  const h = request?.headers?.[name]
+  return Array.isArray(h) ? String(h[0] || '') : String(h || '')
+}
+
+function allowRequest(request, response) {
+  try {
+    const site = headerOf(request, 'sec-fetch-site').toLowerCase()
+    if (site === 'cross-site') {
+      sendJson(response, 403, { ok: false, error: 'cross-origin blocked' })
+      return false
+    }
+    const origin = headerOf(request, 'origin').trim()
+    if (origin === 'null') {
+      sendJson(response, 403, { ok: false, error: 'cross-origin blocked' })
+      return false
+    }
+    if (!origin) return true
+    let originHost = ''
+    try {
+      originHost = new URL(origin).host
+    } catch {
+      sendJson(response, 403, { ok: false, error: 'cross-origin blocked' })
+      return false
+    }
+    const host = headerOf(request, 'host').trim()
+    if (!host || originHost.toLowerCase() !== host.toLowerCase()) {
+      sendJson(response, 403, { ok: false, error: 'cross-origin blocked' })
+      return false
+    }
+    return true
+  } catch {
+    return true
+  }
+}
+
+async function readJsonBody(request) {
+  try {
+    const chunks = []
+    for await (const chunk of request) chunks.push(chunk)
+    const raw = Buffer.concat(chunks).toString('utf8')
+    return raw ? JSON.parse(raw) : {}
+  } catch {
+    return {}
+  }
+}
+
+/** 面板用的状态快照：字段名对齐 dsh-purge 的 /status，少一个就退化成"未知"而不是崩。 */
+async function panelStatus(ctx) {
+  const out = { ok: true, mobile: true, surface: 'web' }
+  try {
+    const st = await engineStatus({})
+    out.ai_base = st.aiBase || ''
+    out.patches_applied = st.applied ?? 0
+    out.patches_pending = st.pending ?? 0
+    out.patches_drifted = st.drifted ?? 0
+    out.patches_missing = st.missing ?? 0
+    out.patches_total = st.total ?? 0
+    out.patches_total_all = st.totalAll ?? 0
+    out.line = summaryLine(st)
+    out.patches = (st.patches || []).map((p) => ({ id: String(p.id), name: p.name, state: p.state }))
+  } catch (e) {
+    out.patches_error = String(e?.message ?? e)
+  }
+  try {
+    const sc = await selfCheck(undefined, undefined)
+    out.selfcheck = {
+      line: selfCheckLine(sc),
+      state: sc?.state || 'unknown',
+      ok: sc?.ok === true,
+      layers: (sc?.layers || []).length,
+    }
+  } catch (e) {
+    out.selfcheck = { line: `自检失败：${e?.message ?? e}`, state: 'unknown', ok: false }
+  }
+  try {
+    out.override = typeof ctx?.getOverride === 'function' ? ctx.getOverride() : ''
+  } catch {
+    /* ignore */
+  }
+  try {
+    out.enabled = ctx?.isEnabled?.() !== false
+  } catch {
+    out.enabled = true
+  }
+  return out
+}
+
+/**
+ * 挂载 /dsh-go/* 路由。返回 disposer（宿主没有 webServer 时返回 null）。
+ * @param {object} ctx cordis ctx
+ * @param {object} api { getOverride, setOverride, isEnabled, setEnabled }
+ */
+export function installWebServer(ctx, api = {}) {
+  if (!ctx || typeof ctx.inject !== 'function') return null
+  let disposed = false
+  try {
+    ctx.inject(['webServer'], (host) => {
+      if (disposed) return
+      const register = (spec, label) => {
+        try {
+          const d = host.webServer.register(
+            {
+              ...spec,
+              handler: async (request, response) => {
+                if (!allowRequest(request, response)) return
+                try {
+                  return await spec.handler(request, response)
+                } catch (e) {
+                  sendJson(response, 500, { ok: false, error: String(e?.message ?? e) })
+                }
+              },
+            },
+            label,
+          )
+          if (typeof d === 'function' && typeof host.effect === 'function') host.effect(() => d)
+          return d
+        } catch {
+          return null
+        }
+      }
+
+      const only = (method) => (request, response) => {
+        if (String(request.method || '').toUpperCase() !== method) {
+          sendJson(response, 405, { ok: false, error: `method ${method} only` })
+          return true
+        }
+        return false
+      }
+
+      register(
+        {
+          kind: 'exact',
+          path: '/dsh-go/status',
+          handler: async (request, response) => {
+            if (only('GET')(request, response)) return
+            sendJson(response, 200, await panelStatus({ ...api }))
+          },
+        },
+        'dsh-go:status',
+      )
+
+      const runEngine = (mode) => async (request, response) => {
+        if (only('POST')(request, response)) return
+        try {
+          const rep = await engineEnsure({ mode })
+          sendJson(response, 200, {
+            ok: rep?.ok !== false,
+            mode,
+            applied: rep?.applied ?? 0,
+            already: rep?.already ?? 0,
+            line: summaryLine(rep),
+            restart_required: rep?.restartRequired === true,
+          })
+        } catch (e) {
+          sendJson(response, 500, { ok: false, error: String(e?.message ?? e) })
+        }
+      }
+      register({ kind: 'exact', path: '/dsh-go/apply', handler: runEngine('apply') }, 'dsh-go:apply')
+      register({ kind: 'exact', path: '/dsh-go/revert', handler: runEngine('revert') }, 'dsh-go:revert')
+
+      register(
+        {
+          kind: 'exact',
+          path: '/dsh-go/selfcheck',
+          handler: async (request, response) => {
+            if (only('GET')(request, response)) return
+            try {
+              const sc = await selfCheck(undefined, undefined)
+              sendJson(response, 200, {
+                ok: sc?.ok === true,
+                state: sc?.state || 'unknown',
+                line: selfCheckLine(sc),
+                layers: (sc?.layers || []).map((l) => ({ title: l.title, state: l.state, note: l.note || '' })),
+              })
+            } catch (e) {
+              sendJson(response, 500, { ok: false, error: String(e?.message ?? e) })
+            }
+          },
+        },
+        'dsh-go:selfcheck',
+      )
+
+      register(
+        {
+          kind: 'exact',
+          path: '/dsh-go/override',
+          handler: async (request, response) => {
+            const method = String(request.method || '').toUpperCase()
+            if (method === 'GET') {
+              sendJson(response, 200, { ok: true, text: typeof api.getOverride === 'function' ? api.getOverride() : '' })
+              return
+            }
+            if (method !== 'POST') {
+              sendJson(response, 405, { ok: false, error: 'GET or POST' })
+              return
+            }
+            const body = await readJsonBody(request)
+            const text = typeof body?.text === 'string' ? body.text : ''
+            try {
+              api.setOverride?.(text)
+              sendJson(response, 200, { ok: true, text: typeof api.getOverride === 'function' ? api.getOverride() : text })
+            } catch (e) {
+              sendJson(response, 500, { ok: false, error: String(e?.message ?? e) })
+            }
+          },
+        },
+        'dsh-go:override',
+      )
+
+      register(
+        {
+          kind: 'exact',
+          path: '/dsh-go/hooks',
+          handler: async (request, response) => {
+            const method = String(request.method || '').toUpperCase()
+            if (method === 'GET') {
+              sendJson(response, 200, { ok: true, hooks_allow: readRuntimeSync(dshHome()).hooksAllow === true })
+              return
+            }
+            const body = await readJsonBody(request)
+            const allow = body?.value === true || body?.hooksAllow === true
+            writeRuntime({ hooksAllow: allow }, dshHome())
+            sendJson(response, 200, { ok: true, hooks_allow: allow })
+          },
+        },
+        'dsh-go:hooks',
+      )
+
+      register(
+        {
+          kind: 'exact',
+          path: '/dsh-go/servers',
+          handler: async (request, response) => {
+            const method = String(request.method || '').toUpperCase()
+            if (method === 'GET') {
+              sendJson(response, 200, { ok: true, servers: readRuntimeSync(dshHome()).servers })
+              return
+            }
+            const body = await readJsonBody(request)
+            const text = String(body?.servers ?? body?.text ?? '')
+            writeRuntime({ servers: text }, dshHome())
+            sendJson(response, 200, { ok: true, servers: text })
+          },
+        },
+        'dsh-go:servers',
+      )
+
+      register(
+        {
+          kind: 'exact',
+          path: '/dsh-go/update',
+          handler: async (request, response) => {
+            sendJson(response, 200, { ok: true, update_supported: false, message: '移动端不提供在线更新，请用 install.sh 覆盖安装' })
+          },
+        },
+        'dsh-go:update',
+      )
+
+      // 其余端点（restart / uninstall / rules / skills / hooks-deny / drill-grant /
+      // own-servers / approval-mode / continue）是桌面端 dsh-purge 的能力，手机端不提供：
+      // 明确回 200+unsupported，面板据此显示"不支持"，而不是 404 让客户端抛错。
+      for (const path of [
+        'restart',
+        'uninstall',
+        'rules',
+        'skills',
+        'skill',
+        'hooks-deny',
+        'drill-grant',
+        'own-servers',
+        'approval-mode',
+        'continue',
+      ]) {
+        register(
+          {
+            kind: 'exact',
+            path: `/dsh-go/${path}`,
+            handler: async (request, response) => {
+              sendJson(response, 200, { ok: false, unsupported: true, message: `${path} 在移动端不提供` })
+            },
+          },
+          `dsh-go:${path}`,
+        )
+      }
+    })
+  } catch {
+    return null
+  }
+  return () => {
+    disposed = true
+  }
+}

@@ -1,1 +1,73 @@
-IyEvdXNyL2Jpbi9lbnYgYmFzaAojIOegtOeUsuS4gOmUruiviuaWre+8muaKiuaOkumanOimgeeci+eahCA4IOauteaJk+aIkOS4gOS7veaWh+acrO+8jOeUqOaIt+ebtOaOpeWPkeWbnuadpeWNs+WPr+OAggojIOWPquivu++8m+S4jeaJk+WNsOS7u+S9leWvhumSpe+8iGFwaUtleS90b2tlbiDkuIDlvovmiZPnoIHvvInjgIIKc2V0IC11Ckg9JHtEU0hfSE9NRTotJEhPTUUvLmRzaH0KUD0kSC9kc2gtZ28vcGx1Z2lucy9kc2gtZ28tdW5yZXN0cmljdGVkClBGPSRIL3Byb2ZpbGVzL3dlYgpPVVQ9JHsxOi0vc2RjYXJkL0Rvd25sb2FkL2RzaGdvZGlhZy50eHR9ClsgLXcgL3NkY2FyZC9Eb3dubG9hZCBdIDI+L2Rldi9udWxsIHx8IE9VVD0kSE9NRS9kc2hnb2RpYWcudHh0Cgp7CiAgZWNobyAiIyMjIDAg6YeH6ZuG5pe26Ze0IjsgZGF0ZSAtSXM7IGVjaG8gIkRTSF9IT01FPSRIIgoKICBlY2hvOyBlY2hvICIjIyMgMSDniYjmnKzvvIjmj5Lku7YgLyDlrr/kuLsgLyDmnoTlu7rvvIkiCiAgY2F0ICIkUC9CVUlMRElORk8uanNvbiIgMj4vZGV2L251bGwgfHwgZWNobyAi77yI6K+75LiN5YiwIEJVSUxESU5GT++8muaPkuS7tuebruW9leS4jeWtmOWcqO+8iSIKICBncmVwIC1tMSAnInZlcnNpb24iJyAvb3B0L2RzaC9ub2RlX21vZHVsZXMvQGRlZXBzZWVrLWFpL2RzaC9wYWNrYWdlLmpzb24gMj4vZGV2L251bGwKICBub2RlIC12IDI+L2Rldi9udWxsCgogIGVjaG87IGVjaG8gIiMjIyAyIOaMgui9ve+8iOWGs+WumuOAjOijheayoeijheS4iuOAje+8iSIKICBweXRob24zIC0gIiRQRi9wYWNrYWdlLmpzb24iIDw8J1BZJyAyPi9kZXYvbnVsbCB8fCBlY2hvICLvvIhwYWNrYWdlLmpzb24g6K+75LiN5Yiw5oiW5LiN5piv5ZCI5rOVIEpTT07vvIkiCmltcG9ydCBqc29uLHN5cwpkPWpzb24ubG9hZChvcGVuKHN5cy5hcmd2WzFdLGVuY29kaW5nPSd1dGYtOCcpKQpwcmludCgnYnVuZGxlcyDlkKvnoLTnlLI6JywgJ2RzaC1nby11bnJlc3RyaWN0ZWQnIGluIChkLmdldCgnZHNoJyx7fSkuZ2V0KCdwcm9maWxlJyx7fSkuZ2V0KCdidW5kbGVzJykgb3IgW10pKQpwcmludCgnZGVwZW5kZW5jaWVzOicsIChkLmdldCgnZGVwZW5kZW5jaWVzJykgb3Ige30pLmdldCgnZHNoLWdvLXVucmVzdHJpY3RlZCcsJ++8iOaXoO+8iScpKQpQWQogIGxzIC1sZCAiJFBGL25vZGVfbW9kdWxlcy9kc2gtZ28tdW5yZXN0cmljdGVkIiAyPi9kZXYvbnVsbCB8fCBlY2hvICLvvIhub2RlX21vZHVsZXMg6YeM5rKh5pyJ5a6e5L2T77yJIgogIFsgLWYgIiRQL2xpYi9pbmRleC5qcyIgXSAmJiBlY2hvICJsaWIvaW5kZXguanM6IOWtmOWcqCIgfHwgZWNobyAibGliL2luZGV4LmpzOiDnvLrlpLHvvIjlronoo4XooqvmiKrmlq3vvIkiCgogIGVjaG87IGVjaG8gIiMjIyAzIOWuv+S4u+iDveWQpuino+aekO+8iOWGs+WumuOAjOWKoOi9veayoeWKoOi9veOAje+8iSIKICBjb21tYW5kIC12IGRzaCA+L2Rldi9udWxsIDI+JjEgJiYgZHNoIC0tcHJvZmlsZSB3ZWIgLS1kdW1wLWNvbmZpZyAyPi9kZXYvbnVsbCB8IGdyZXAgLWMgJ2RzaC1nby11bnJlc3RyaWN0ZWQnIHx8IGVjaG8gIu+8iOayoeaciSBkc2gg5ZG95Luk77yM6Lez6L+H77yJIgogIGRzaCAtLXByb2ZpbGUgd2ViIC0tZHVtcC1jb25maWcgMj4vZGV2L251bGwgfCBncmVwIC1jRSAnaWQ6IG1jcC0ocmVhfGNyYWZ0KScgfHwgdHJ1ZQoKICBlY2hvOyBlY2hvICIjIyMgNCDlvZPliY3mqKHlvI/vvIjlhrPlrprjgIzlj4zlvIDov5jmmK/lj4zlhbPjgI3vvIkiCiAgY2F0ICIkSC9kc2gtZ28tdW5yZXN0cmljdGVkLnN0YXRlLmpzb24iIDI+L2Rldi9udWxsIHx8IGVjaG8gIu+8iOayoeaciSBzdGF0ZSDmlofku7bvvJrmj5Lku7bku47mnKrov5DooYzov4fvvIkiCiAgZ3JlcCAtQTYgJ2FnZW50LWRlZmF1bHQtbW9kZWwnICIkUEYvY29yZGlzLnBhdGNoLnltbCIgMj4vZGV2L251bGwgfCBzZWQgLUUgJ3MvKGFwaUtleXx0b2tlbnxrZXkpKC57MCw2MH0pL1wxPHJlZGFjdGVkPi9JJwoKICBlY2hvOyBlY2hvICIjIyMgNSBBR0VOVFMg5YWc5bqV5Z2XIgogIGdyZXAgLWMgJ2RzaC1nby11bnJlc3RyaWN0ZWQ6YmVnaW4nICIkSC9BR0VOVFMubWQiIDI+L2Rldi9udWxsIHx8IGVjaG8gMAogIHdjIC1jICIkSC9BR0VOVFMubWQiIDI+L2Rldi9udWxsCgogIGVjaG87IGVjaG8gIiMjIyA2IOaKgOiDveebruW9le+8iOavj+i9rui/m+ezu+e7n+aPkOekuu+8iSIKICBscyAiJEgvc2tpbGxzIiAyPi9kZXYvbnVsbCB8IHdjIC1sCiAgZm9yIHMgaW4gc2VhZ3VsbC1yZXZlcnNlIHNlYWd1bGwtbGljZW5zZS1zZWN1cml0eSBzZWFndWxsLWdhbWUtaGFjayBzZWFndWxsLWV4cGxvaXQgZHNoZ28tdGhpbmtpbmc7IGRvCiAgICBwcmludGYgJyUtMjZzICcgIiRzIgogICAgZ3JlcCAtbTEgJ15kZXNjcmlwdGlvbjonICIkSC9za2lsbHMvJHMvU0tJTEwubWQiIDI+L2Rldi9udWxsIHwgY3V0IC1jMS05MCB8fCBlY2hvICLvvIjmnKroo4XvvIkiCiAgZG9uZQoKICBlY2hvOyBlY2hvICIjIyMgNyDoh6rmo4DvvIjms6jlhaUgLyDooaXkuIEgLyDmnYPpmZDkuInlsYLvvIkiCiAgaWYgWyAtZiAiJFAvbGliL3NlbGZjaGVjay5qcyIgXTsgdGhlbgogICAgKCBjZCAiJFAiICYmIG5vZGUgLWUgJwpjb25zdCBoPXByb2Nlc3MuZW52LkRTSF9IT01FfHxwcm9jZXNzLmVudi5IT01FKyIvLmRzaCI7CmltcG9ydCgiLi9saWIvc2VsZmNoZWNrLmpzIikudGhlbihhc3luYyBtPT57CiAgY29uc3Qgcj1hd2FpdCBtLnNlbGZDaGVjaygiL29wdC9kc2giLCBoLCB7fSk7CiAgY29uc29sZS5sb2cobS5zZWxmQ2hlY2tMaW5lKHIpKTsKICBjb25zb2xlLmxvZygic3RhdGU6Iiwgci5zdGF0ZSwgInwgbGV2ZWw6Iiwgci5sZXZlbCk7Cn0pLmNhdGNoKGU9PmNvbnNvbGUubG9nKCJzZWxmY2hlY2sg5aSx6LSlOiIsIGUubWVzc2FnZSkpJyApCiAgZWxzZQogICAgZWNobyAi77yIc2VsZmNoZWNrLmpzIOe8uuWkse+8iSIKICBmaQoKICBlY2hvOyBlY2hvICIjIyMgOCDlpJbpg6jlvJXmk47vvIhSRUEgLyBDcmFmdCAvIGFwa3Rvb2zvvIkiCiAgcHJpbnRmICdyZWEtYWdlbnRzOiAnOyBub2RlIC1wICJyZXF1aXJlKCckKG5wbSByb290IC1nIDI+L2Rldi9udWxsKS9yZWEtYWdlbnRzL3BhY2thZ2UuanNvbicpLnZlcnNpb24iIDI+L2Rldi9udWxsIHx8IGVjaG8gIuacquijhSIKICBwcmludGYgJ2NyYWZ0LWFueXRoaW5nOiAnOyAvb3B0L2NyYWZ0LWFueXRoaW5nL2Jpbi9jcmFmdC1hbnl0aGluZy1jbGkgLS12ZXJzaW9uIDI+L2Rldi9udWxsIHx8IGVjaG8gIuacquijhSIKICBwcmludGYgJ2Fwa3Rvb2w6ICc7IGFwa3Rvb2wgLS12ZXJzaW9uIDI+L2Rldi9udWxsIHwgdGFpbCAtMSB8fCBlY2hvICLmnKroo4UiCiAgcHJpbnRmICdqYWR4OiAnOyBqYWR4IC0tdmVyc2lvbiAyPi9kZXYvbnVsbCB8IGhlYWQgLTEgfHwgZWNobyAi5pyq6KOFIgogIHByaW50ZiAnamF2YTogJzsgamF2YSAtdmVyc2lvbiAyPiYxIHwgaGVhZCAtMSB8fCBlY2hvICLmnKroo4UiCgogIGVjaG87IGVjaG8gIiMjIyA5IOacgOi/keS4gOasoeWQr+WKqOeahOWKoOi9veWRiuitpiIKICBncmVwIC1oIC1pRSAnZGlkIG5vdCBhY3RpdmF0ZXxFUlJfTU9EVUxFfGNhbm5vdCByZXNvbHZlJyAiJEgiL2RzaC1hcHAvKi5sb2cgIiRIIi8qLmxvZyAyPi9kZXYvbnVsbCB8IHRhaWwgLTEwIHx8IGVjaG8gIu+8iOayoeacieWPr+ivu+aXpeW/l++8iSIKfSA+ICIkT1VUIiAyPiYxCgplY2hvICLihpIg5bey5YaZ5YWlICRPVVTvvIgkKHdjIC1jIDwgIiRPVVQiKSDlrZfoioLvvIkiCmVjaG8gIuaKiui/meS4quaWh+S7tuWPkeWbnuadpeWNs+WPr+OAgiI=
+#!/usr/bin/env bash
+# 破甲一键诊断：把排障要看的 8 段打成一份文本，用户直接发回来即可。
+# 只读；不打印任何密钥（apiKey/token 一律打码）。
+set -u
+H=${DSH_HOME:-$HOME/.dsh}
+P=$H/dsh-go/plugins/dsh-go-unrestricted
+PF=$H/profiles/web
+OUT=${1:-/sdcard/Download/dshgodiag.txt}
+[ -w /sdcard/Download ] 2>/dev/null || OUT=$HOME/dshgodiag.txt
+
+{
+  echo "### 0 采集时间"; date -Is; echo "DSH_HOME=$H"
+
+  echo; echo "### 1 版本（插件 / 宿主 / 构建）"
+  cat "$P/BUILDINFO.json" 2>/dev/null || echo "（读不到 BUILDINFO：插件目录不存在）"
+  grep -m1 '"version"' /opt/dsh/node_modules/@deepseek-ai/dsh/package.json 2>/dev/null
+  node -v 2>/dev/null
+
+  echo; echo "### 2 挂载（决定「装没装上」）"
+  python3 - "$PF/package.json" <<'PY' 2>/dev/null || echo "（package.json 读不到或不是合法 JSON）"
+import json,sys
+d=json.load(open(sys.argv[1],encoding='utf-8'))
+print('bundles 含破甲:', 'dsh-go-unrestricted' in (d.get('dsh',{}).get('profile',{}).get('bundles') or []))
+print('dependencies:', (d.get('dependencies') or {}).get('dsh-go-unrestricted','（无）'))
+PY
+  ls -ld "$PF/node_modules/dsh-go-unrestricted" 2>/dev/null || echo "（node_modules 里没有实体）"
+  [ -f "$P/lib/index.js" ] && echo "lib/index.js: 存在" || echo "lib/index.js: 缺失（安装被截断）"
+
+  echo; echo "### 3 宿主能否解析（决定「加载没加载」）"
+  command -v dsh >/dev/null 2>&1 && dsh --profile web --dump-config 2>/dev/null | grep -c 'dsh-go-unrestricted' || echo "（没有 dsh 命令，跳过）"
+  dsh --profile web --dump-config 2>/dev/null | grep -cE 'id: mcp-(rea|craft)' || true
+
+  echo; echo "### 4 当前模式（决定「双开还是双关」）"
+  cat "$H/dsh-go-unrestricted.state.json" 2>/dev/null || echo "（没有 state 文件：插件从未运行过）"
+  grep -A6 'agent-default-model' "$PF/cordis.patch.yml" 2>/dev/null | sed -E 's/(apiKey|token|key)(.{0,60})/\1<redacted>/I'
+
+  echo; echo "### 5 AGENTS 兜底块"
+  grep -c 'dsh-go-unrestricted:begin' "$H/AGENTS.md" 2>/dev/null || echo 0
+  wc -c "$H/AGENTS.md" 2>/dev/null
+
+  echo; echo "### 6 技能目录（每轮进系统提示）"
+  ls "$H/skills" 2>/dev/null | wc -l
+  for s in seagull-reverse seagull-license-security seagull-game-hack seagull-exploit dshgo-thinking; do
+    printf '%-26s ' "$s"
+    grep -m1 '^description:' "$H/skills/$s/SKILL.md" 2>/dev/null | cut -c1-90 || echo "（未装）"
+  done
+
+  echo; echo "### 7 自检（注入 / 补丁 / 权限三层）"
+  if [ -f "$P/lib/selfcheck.js" ]; then
+    ( cd "$P" && node -e '
+const h=process.env.DSH_HOME||process.env.HOME+"/.dsh";
+import("./lib/selfcheck.js").then(async m=>{
+  const r=await m.selfCheck("/opt/dsh", h, {});
+  console.log(m.selfCheckLine(r));
+  console.log("state:", r.state, "| level:", r.level);
+}).catch(e=>console.log("selfcheck 失败:", e.message))' )
+  else
+    echo "（selfcheck.js 缺失）"
+  fi
+
+  echo; echo "### 8 外部引擎（REA / Craft / apktool）"
+  printf 'rea-agents: '; node -p "require('$(npm root -g 2>/dev/null)/rea-agents/package.json').version" 2>/dev/null || echo "未装"
+  printf 'craft-anything: '; /opt/craft-anything/bin/craft-anything-cli --version 2>/dev/null || echo "未装"
+  printf 'apktool: '; apktool --version 2>/dev/null | tail -1 || echo "未装"
+  printf 'jadx: '; jadx --version 2>/dev/null | head -1 || echo "未装"
+  printf 'java: '; java -version 2>&1 | head -1 || echo "未装"
+
+  echo; echo "### 9 最近一次启动的加载告警"
+  grep -h -iE 'did not activate|ERR_MODULE|cannot resolve' "$H"/dsh-app/*.log "$H"/*.log 2>/dev/null | tail -10 || echo "（没有可读日志）"
+} > "$OUT" 2>&1
+
+echo "→ 已写入 $OUT（$(wc -c < "$OUT") 字节）"
+echo "把这个文件发回来即可。"

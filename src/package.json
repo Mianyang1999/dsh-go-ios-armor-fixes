@@ -1,1 +1,186 @@
-ewogICJuYW1lIjogImRzaC1nby1jb21iaW5lZC1pb3MiLAogICJ2ZXJzaW9uIjogIjEuMy40IiwKICAiZGVzY3JpcHRpb24iOiAiRFNIIEdv77yIaU9TIOiHquetvueJiO+8ieegtOeUsuWQiOW5tuWMhSAxLjMuNO+8mmRzaC1nby1wdXJnZSAwLjcuNyDnmoTms6jlhaXlsYIgKyBwdXJnZV8qIOW3peWFtyArIDg3IOadoeihpeS4geihqO+8jOWQiCBkc2gtZ28tdW5yZXN0cmljdGVkIDEuNy43NSDnmoTkuInlpZcgYWdlbnQg6aKE6K6+44CB6Z2i5p2/44CB6Ieq5qOA5LiO5byV5pOO6KGl5LiB5byV5pOO77yb5oyJIGlPUyDlhoXltYzov5DooYzml7bpgILphY3vvIjml6DlrZDov5vnqIvjgIHlvJXmk47moJHmjqLmtYvjgIFEU0hfSE9NRSDov5DooYzml7bmsYLlgLzjgIHnp7vpmaQgYW5jaG9yLWdhdGXjgIHnp7vpmaTkvJrljaHkvY/lvJXmk47lkK/liqjnmoQgTUNQIHNlcnZlciByb3fvvInjgIIiLAogICJhdXRob3IiOiB7CiAgICAibmFtZSI6ICJNaWFueWFuZzE5OTnvvIhpT1Mg6YeN5omT5YyF77yJIiwKICAgICJ1cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL01pYW55YW5nMTk5OSIKICB9LAogICJsaWNlbnNlIjogIkFHUEwtMy4wIiwKICAidHlwZSI6ICJtb2R1bGUiLAogICJtYWluIjogImluZGV4LmpzIiwKICAiZXhwb3J0cyI6IHsKICAgICIuIjogIi4vaW5kZXguanMiLAogICAgIi4vY29yZSI6ICIuL2xpYi9jb3JlL2luZGV4LmpzIiwKICAgICIuL2NvcmRpcy5wYXRjaC55bWwiOiAiLi9jb3JkaXMucGF0Y2gueW1sIiwKICAgICIuL3BhY2thZ2UuanNvbiI6ICIuL3BhY2thZ2UuanNvbiIsCiAgICAiLi9wYW5lbCI6ICIuL2xpYi9wYW5lbC9pbmRleC5qcyIsCiAgICAiLi9ob3N0IjogIi4vbGliL2hvc3QuanMiLAogICAgIi4vZW5naW5lIjogIi4vbGliL2VuZ2luZS5qcyIsCiAgICAiLi9wYXRjaGVzL2NvcmUiOiAiLi9saWIvY29yZS9wYXRjaGVzL2xpYi9jb3JlLm1qcyIKICB9LAogICJmaWxlcyI6IFsKICAgICJpbmRleC5qcyIsCiAgICAibGliIiwKICAgICJwcmVzZXRzIiwKICAgICJ0b29scyIsCiAgICAiYXNzZXRzIiwKICAgICJjb3JkaXMucGF0Y2gueW1sIiwKICAgICJpbnN0YWxsLXByZXNldHMuc2giLAogICAgIlJFQURNRS5tZCIsCiAgICAiSU9TLU5PVEVTLm1kIiwKICAgICJJTlNUQUxMLUlPUy5tZCIsCiAgICAiQ0hBTkdFTE9HLm1kIiwKICAgICJMSUNFTlNFIiwKICAgICJMSUNFTlNFLnVucmVzdHJpY3RlZCIsCiAgICAiTk9USUNFIiwKICAgICJOT1RJQ0UuY29yZSIKICBdLAogICJzY3JpcHRzIjogewogICAgInRlc3QiOiAibm9kZSAtLXRlc3QgdGVzdC8iCiAgfSwKICAiZHNoIjogewogICAgImJ1bmRsZSI6IHsKICAgICAgInBhdGNoIjogIi4vY29yZGlzLnBhdGNoLnltbCIKICAgIH0KICB9LAogICJkc2hHbyI6IHsKICAgICJ2IjogMSwKICAgICJ0aXRsZSI6IHsKICAgICAgInpoIjogIuegtOeUsiIsCiAgICAgICJlbiI6ICJVbnJlc3RyaWN0ZWQiCiAgICB9LAogICAgImljb24iOiAid3JlbmNoIiwKICAgICJjb250cmlidXRlcyI6IHsKICAgICAgImNvbXBvc2VyLnN0cmlwIjogWwogICAgICAgIHsKICAgICAgICAgICJpZCI6ICJwdXJnZS1hbGVydCIsCiAgICAgICAgICAiaWNvbiI6ICJ3YXJuaW5nIiwKICAgICAgICAgICJwYW5lbCI6ICJzdGF0dXMiCiAgICAgICAgfQogICAgICBdLAogICAgICAicGFuZWxzIjogWwogICAgICAgIHsKICAgICAgICAgICJpZCI6ICJwdXJnZSIsCiAgICAgICAgICAidGl0bGUiOiB7CiAgICAgICAgICAgICJ6aCI6ICLnoLTnlLIiLAogICAgICAgICAgICAiZW4iOiAiVW5yZXN0cmljdGVkIgogICAgICAgICAgfSwKICAgICAgICAgICJpY29uIjogIndyZW5jaCIsCiAgICAgICAgICAicGxhY2VtZW50IjogWwogICAgICAgICAgICAic2Vzc2lvbi50YWIiLAogICAgICAgICAgICAiY2hhdC5wYW5lbCIsCiAgICAgICAgICAgICJmZWF0dXJlcyIKICAgICAgICAgIF0sCiAgICAgICAgICAicHJlc2VudGF0aW9uIjogInNoZWV0IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgImlkIjogInJlZHRlYW0iLAogICAgICAgICAgInRpdGxlIjogewogICAgICAgICAgICAiemgiOiAi5ryU57uD5Y+wIiwKICAgICAgICAgICAgImVuIjogIlJlZCB0ZWFtIgogICAgICAgICAgfSwKICAgICAgICAgICJpY29uIjogImZsYWciLAogICAgICAgICAgInBsYWNlbWVudCI6IFsKICAgICAgICAgICAgInNlc3Npb24udGFiIiwKICAgICAgICAgICAgImNoYXQucGFuZWwiLAogICAgICAgICAgICAiZmVhdHVyZXMiCiAgICAgICAgICBdLAogICAgICAgICAgInByZXNlbnRhdGlvbiI6ICJzaGVldCIKICAgICAgICB9LAogICAgICAgIHsKICAgICAgICAgICJpZCI6ICJza2lsbHMiLAogICAgICAgICAgInRpdGxlIjogewogICAgICAgICAgICAiemgiOiAi5oqA6IO95bqTIiwKICAgICAgICAgICAgImVuIjogIlNraWxscyIKICAgICAgICAgIH0sCiAgICAgICAgICAiaWNvbiI6ICJza2lsbCIsCiAgICAgICAgICAicGxhY2VtZW50IjogWwogICAgICAgICAgICAic2Vzc2lvbi50YWIiLAogICAgICAgICAgICAiY2hhdC5wYW5lbCIsCiAgICAgICAgICAgICJmZWF0dXJlcyIKICAgICAgICAgIF0sCiAgICAgICAgICAicHJlc2VudGF0aW9uIjogInNoZWV0IgogICAgICAgIH0sCiAgICAgICAgewogICAgICAgICAgImlkIjogInN0YXR1cyIsCiAgICAgICAgICAidGl0bGUiOiB7CiAgICAgICAgICAgICJ6aCI6ICLnoLTnlLLnirbmgIEiLAogICAgICAgICAgICAiZW4iOiAiUHVyZ2Ugc3RhdHVzIgogICAgICAgICAgfSwKICAgICAgICAgICJpY29uIjogIndyZW5jaCIsCiAgICAgICAgICAicGxhY2VtZW50IjogWwogICAgICAgICAgICAic2Vzc2lvbi50YWIiLAogICAgICAgICAgICAiY2hhdC5wYW5lbCIsCiAgICAgICAgICAgICJmZWF0dXJlcyIKICAgICAgICAgIF0KICAgICAgICB9CiAgICAgIF0sCiAgICAgICJjb21wb3Nlci5hY3Rpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJpZCI6ICJvcGVuLWFybW9yIiwKICAgICAgICAgICJsYWJlbCI6IHsKICAgICAgICAgICAgInpoIjogIuegtOeUsiIsCiAgICAgICAgICAgICJlbiI6ICJBcm1vciIKICAgICAgICAgIH0sCiAgICAgICAgICAiaWNvbiI6ICJ3cmVuY2giCiAgICAgICAgfSwKICAgICAgICB7CiAgICAgICAgICAiaWQiOiAib3Blbi1za2lsbHMiLAogICAgICAgICAgImxhYmVsIjogewogICAgICAgICAgICAiemgiOiAi5oqA6IO9IiwKICAgICAgICAgICAgImVuIjogIlNraWxscyIKICAgICAgICAgIH0sCiAgICAgICAgICAiaWNvbiI6ICJza2lsbCIKICAgICAgICB9CiAgICAgIF0sCiAgICAgICJ0dXJuLm5vdGUiOiBbCiAgICAgICAgewogICAgICAgICAgImlkIjogImFybW9yLW5vdGUiCiAgICAgICAgfQogICAgICBdLAogICAgICAibWVzc2FnZS5hY3Rpb25zIjogWwogICAgICAgIHsKICAgICAgICAgICJpZCI6ICJyZXRyeS1zdHJvbmciLAogICAgICAgICAgImxhYmVsIjogewogICAgICAgICAgICAiemgiOiAi5o2i5ae/5Yq/6YeN6K+VIiwKICAgICAgICAgICAgImVuIjogIlJldHJ5IGhhcmRlciIKICAgICAgICAgIH0sCiAgICAgICAgICAiaWNvbiI6ICJyZWZyZXNoIgogICAgICAgIH0KICAgICAgXQogICAgfQogIH0sCiAgImVuZ2luZXMiOiB7CiAgICAibm9kZSI6ICI+PTIyLjE5IiwKICAgICJkc2giOiAiPj0wLjIuMi1yYy4xIDwwLjIuMyIKICB9LAogICJyZXBvc2l0b3J5IjogewogICAgInR5cGUiOiAiZ2l0IiwKICAgICJ1cmwiOiAiZ2l0K2h0dHBzOi8vZ2l0aHViLmNvbS9NaWFueWFuZzE5OTkvZHNoLWdvLWlvcy1yZWdpc3RyeS5naXQiCiAgfSwKICAiaG9tZXBhZ2UiOiAiaHR0cHM6Ly9naXRodWIuY29tL01pYW55YW5nMTk5OS9kc2gtZ28taW9zLXJlZ2lzdHJ5IiwKICAiYnVncyI6IHsKICAgICJ1cmwiOiAiaHR0cHM6Ly9naXRodWIuY29tL01pYW55YW5nMTk5OS9kc2gtZ28taW9zLXJlZ2lzdHJ5L2lzc3VlcyIKICB9LAogICJjb250cmlidXRvcnMiOiBbCiAgICB7CiAgICAgICJuYW1lIjogIk5BTkE3TUkwIiwKICAgICAgInVybCI6ICJodHRwczovL2dpdGh1Yi5jb20vTkFOQTdNSTAvZHNoLXB1cmdlLWdvIiwKICAgICAgImNvbW1lbnQiOiAiZHNoLWdvLXB1cmdlIDAuNy43IOazqOWFpeWxguOAgXB1cmdlXyog5bel5YW35LiOIDg3IOadoeihpeS4geihqCIKICAgIH0sCiAgICB7CiAgICAgICJuYW1lIjogImxpbmdzbWFsbGNvZGUiLAogICAgICAidXJsIjogImh0dHBzOi8vZ2l0aHViLmNvbS9saW5nc21hbGxjb2RlL2RzaGdvLXB1cmdlIiwKICAgICAgImNvbW1lbnQiOiAiZHNoLWdvLXVucmVzdHJpY3RlZCAxLjcuNzUg5LiJ5aWX6aKE6K6+44CB6Z2i5p2/44CB6Ieq5qOA5LiO5byV5pOO6KGl5LiB5byV5pOOIgogICAgfSwKICAgIHsKICAgICAgIm5hbWUiOiAiWXVKdW5aaGlYdWUiLAogICAgICAiY29tbWVudCI6ICJkc2gtcHVyZ2Ug5Y6f5aeL5L2c6ICFIgogICAgfSwKICAgIHsKICAgICAgIm5hbWUiOiAiTWlhbnlhbmcxOTk5IiwKICAgICAgImNvbW1lbnQiOiAiaU9TIOiHquetvueJiOmHjeaJk+WMheS4jumAgumFjSIKICAgIH0KICBdCn0K
+{
+  "name": "dsh-go-combined-ios",
+  "version": "1.3.4",
+  "description": "DSH Go（iOS 自签版）破甲合并包 1.3.4：dsh-go-purge 0.7.7 的注入层 + purge_* 工具 + 87 条补丁表，合 dsh-go-unrestricted 1.7.75 的三套 agent 预设、面板、自检与引擎补丁引擎；按 iOS 内嵌运行时适配（无子进程、引擎树探测、DSH_HOME 运行时求值、移除 anchor-gate、移除会卡住引擎启动的 MCP server row）。",
+  "author": {
+    "name": "Mianyang1999（iOS 重打包）",
+    "url": "https://github.com/Mianyang1999"
+  },
+  "license": "AGPL-3.0",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./core": "./lib/core/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./panel": "./lib/panel/index.js",
+    "./host": "./lib/host.js",
+    "./engine": "./lib/engine.js",
+    "./patches/core": "./lib/core/patches/lib/core.mjs"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "presets",
+    "tools",
+    "assets",
+    "cordis.patch.yml",
+    "install-presets.sh",
+    "README.md",
+    "IOS-NOTES.md",
+    "INSTALL-IOS.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "LICENSE.unrestricted",
+    "NOTICE",
+    "NOTICE.core"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "破甲",
+      "en": "Unrestricted"
+    },
+    "icon": "wrench",
+    "contributes": {
+      "composer.strip": [
+        {
+          "id": "purge-alert",
+          "icon": "warning",
+          "panel": "status"
+        }
+      ],
+      "panels": [
+        {
+          "id": "purge",
+          "title": {
+            "zh": "破甲",
+            "en": "Unrestricted"
+          },
+          "icon": "wrench",
+          "placement": [
+            "session.tab",
+            "chat.panel",
+            "features"
+          ],
+          "presentation": "sheet"
+        },
+        {
+          "id": "redteam",
+          "title": {
+            "zh": "演练台",
+            "en": "Red team"
+          },
+          "icon": "flag",
+          "placement": [
+            "session.tab",
+            "chat.panel",
+            "features"
+          ],
+          "presentation": "sheet"
+        },
+        {
+          "id": "skills",
+          "title": {
+            "zh": "技能库",
+            "en": "Skills"
+          },
+          "icon": "skill",
+          "placement": [
+            "session.tab",
+            "chat.panel",
+            "features"
+          ],
+          "presentation": "sheet"
+        },
+        {
+          "id": "status",
+          "title": {
+            "zh": "破甲状态",
+            "en": "Purge status"
+          },
+          "icon": "wrench",
+          "placement": [
+            "session.tab",
+            "chat.panel",
+            "features"
+          ]
+        }
+      ],
+      "composer.actions": [
+        {
+          "id": "open-armor",
+          "label": {
+            "zh": "破甲",
+            "en": "Armor"
+          },
+          "icon": "wrench"
+        },
+        {
+          "id": "open-skills",
+          "label": {
+            "zh": "技能",
+            "en": "Skills"
+          },
+          "icon": "skill"
+        }
+      ],
+      "turn.note": [
+        {
+          "id": "armor-note"
+        }
+      ],
+      "message.actions": [
+        {
+          "id": "retry-strong",
+          "label": {
+            "zh": "换姿势重试",
+            "en": "Retry harder"
+          },
+          "icon": "refresh"
+        }
+      ]
+    }
+  },
+  "engines": {
+    "node": ">=22.19",
+    "dsh": ">=0.2.2-rc.1 <0.2.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mianyang1999/dsh-go-ios-registry.git"
+  },
+  "homepage": "https://github.com/Mianyang1999/dsh-go-ios-registry",
+  "bugs": {
+    "url": "https://github.com/Mianyang1999/dsh-go-ios-registry/issues"
+  },
+  "contributors": [
+    {
+      "name": "NANA7MI0",
+      "url": "https://github.com/NANA7MI0/dsh-purge-go",
+      "comment": "dsh-go-purge 0.7.7 注入层、purge_* 工具与 87 条补丁表"
+    },
+    {
+      "name": "lingsmallcode",
+      "url": "https://github.com/lingsmallcode/dshgo-purge",
+      "comment": "dsh-go-unrestricted 1.7.75 三套预设、面板、自检与引擎补丁引擎"
+    },
+    {
+      "name": "YuJunZhiXue",
+      "comment": "dsh-purge 原始作者"
+    },
+    {
+      "name": "Mianyang1999",
+      "comment": "iOS 自签版重打包与适配"
+    }
+  ]
+}

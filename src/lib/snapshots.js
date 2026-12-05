@@ -1,1 +1,200 @@
-LyoqCiAqIOW8leaTjuWxguihpeS4geW/q+eFp++8muavj+asoeecn+atoyBhcHBseSDkuYvlkI7vvIzmiorooqvooaXkuIHmlLnov4fnmoTlrr/kuLvmlofku7blrZjkuIDku73vvIwKICog5Y+q55WZ5pyA6L+RIE4g5Lu944CC55So6YCU77ya6KGl5LiB5oqK5a6/5Li75pS55Z2P44CB5oiW5oOz5a+55q+UIuS4iuS4gOasoSBhcHBseSDplb/ku4DkuYjmoLci5pe277yMCiAqIOS4jeW/heWOu+e/u+avj+S4quaWh+S7tuaXgei+ueeahCAuZHNocHVyZ2UuYmFr77yI6YKj5Lu95Y+q5pyJ5a6Y5pa55Y6f5Lu277yM5rKh5pyJIuS4iuS4gOeJiOihpeS4gSLvvInjgIIKICoKICog57qq5b6L77ya5Lu75L2V5LiA5q2l5aSx6LSl6YO95Y+q6L+U5ZueIHtvazpmYWxzZSwgcmVhc29ufe+8jOe7neS4jeaKmyDigJTigJQg5b+r54Wn5piv6ZmE5Yqg6IO95Yqb77yMCiAqIOS4jeWFgeiuuOW9seWTjSBhcHBseSDmnKzouqvvvIzkuZ/kuI3lhYHorrjlvbHlk43lvJXmk47lkK/liqjjgIIKICovCmltcG9ydCB7IGNvcHlGaWxlU3luYywgZXhpc3RzU3luYywgbWtkaXJTeW5jLCByZWFkZGlyU3luYywgcmVhZEZpbGVTeW5jLCBybVN5bmMsIHN0YXRTeW5jLCB3cml0ZUZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IG9zIGZyb20gJ25vZGU6b3MnCmltcG9ydCBwYXRoIGZyb20gJ25vZGU6cGF0aCcKCmltcG9ydCB7IEFMTF9QQVRDSEVTIH0gZnJvbSAnLi9wdXJnZS9wYXRjaGVzL2luZGV4Lm1qcycKCmNvbnN0IEJBQ0tVUF9TVUZGSVggPSAnLmRzaHB1cmdlLmJhaycKY29uc3QgS0VFUF9ERUZBVUxUID0gMwoKZnVuY3Rpb24gaG9tZURpcigpIHsKICByZXR1cm4gcHJvY2Vzcy5lbnYuRFNIX0hPTUUgfHwgcGF0aC5qb2luKG9zLmhvbWVkaXIoKSwgJy5kc2gnKQp9CgovKiog5b+r54Wn5qC555uu5b2V77yaJERTSF9IT01FL2RzaC1nby9iYWNrdXBzL2FwcGx5LTzml7bpl7TmiLM+LyAqLwpleHBvcnQgZnVuY3Rpb24gYmFja3Vwc1Jvb3QoKSB7CiAgcmV0dXJuIHBhdGguam9pbihob21lRGlyKCksICdkc2gtZ28nLCAnYmFja3VwcycpCn0KCmZ1bmN0aW9uIHN0YW1wKCkgewogIGNvbnN0IGQgPSBuZXcgRGF0ZSgpCiAgY29uc3QgcCA9IChuKSA9PiBTdHJpbmcobikucGFkU3RhcnQoMiwgJzAnKQogIHJldHVybiBgJHtkLmdldEZ1bGxZZWFyKCl9JHtwKGQuZ2V0TW9udGgoKSArIDEpfSR7cChkLmdldERhdGUoKSl9LSR7cChkLmdldEhvdXJzKCkpfSR7cChkLmdldE1pbnV0ZXMoKSl9JHtwKGQuZ2V0U2Vjb25kcygpKX1gCn0KCi8qKgogKiDooaXkuIHnm67moIfmlofku7bmuIXljZXvvJrnm7TmjqXmiasgYC5kc2hwdXJnZS5iYWtgIOaOqOWvvCDigJTigJQg6YKj5pivIui/meS4quaWh+S7tuecn+eahOiiq+ihpeS4geaUuei/hyIKICog55qE5ZSv5LiA6ZOB6K+B77yM5q+U5oyJ6KGl5LiB6KGo54yc5YyF5ZCN5Y+v6Z2g77yI6KGl5LiB6KGo6YeM5YaZ55qE5piv55+t5ZCN77yM55yf5a6e5YyF5ZCN5bimIGRzaC0g5YmN57yA77yMCiAqIOWQhOeJiOWuv+S4u+W4g+WxgOi/mOS4jeS4gOagt++8ieOAgmFpQmFzZSDlhYHorrjmmK/lrr/kuLvmoLnmiJYgQGRlZXBzZWVrLWFpIOebruW9leacrOi6q+OAggogKiBAcGFyYW0ge3N0cmluZ30gYWlCYXNlCiAqIEByZXR1cm5zIHtzdHJpbmdbXX0g57ud5a+56Lev5b6E77yI5pyq5omT6KGl5LiB55qE5paH5Lu25rKh5pyJIC5iYWvvvIzlpKnnhLbkuI3lnKjliJfooajph4zvvIkKICovCmV4cG9ydCBmdW5jdGlvbiBwYXRjaGVkRmlsZXMoYWlCYXNlKSB7CiAgY29uc3QgYmFzZSA9IFN0cmluZyhhaUJhc2UgPz8gJycpLnRyaW0oKQogIGlmIChiYXNlID09PSAnJykgcmV0dXJuIFtdCiAgY29uc3Qgcm9vdCA9IGJhc2UuZW5kc1dpdGgoJ0BkZWVwc2Vlay1haScpID8gYmFzZSA6IHBhdGguam9pbihiYXNlLCAnbm9kZV9tb2R1bGVzJywgJ0BkZWVwc2Vlay1haScpCiAgY29uc3Qgb3V0ID0gW10KICBjb25zdCB3YWxrID0gKGRpciwgZGVwdGgpID0+IHsKICAgIGlmIChkZXB0aCA+IDYpIHJldHVybgogICAgbGV0IGVudHMgPSBbXQogICAgdHJ5IHsKICAgICAgZW50cyA9IHJlYWRkaXJTeW5jKGRpciwgeyB3aXRoRmlsZVR5cGVzOiB0cnVlIH0pCiAgICB9IGNhdGNoIHsKICAgICAgcmV0dXJuCiAgICB9CiAgICBmb3IgKGNvbnN0IGUgb2YgZW50cykgewogICAgICBjb25zdCBmdWxsID0gcGF0aC5qb2luKGRpciwgZS5uYW1lKQogICAgICBpZiAoZS5pc0RpcmVjdG9yeSgpKSB7CiAgICAgICAgaWYgKGUubmFtZSA9PT0gJ25vZGVfbW9kdWxlcycgJiYgZGVwdGggPiAwKSBjb250aW51ZQogICAgICAgIHdhbGsoZnVsbCwgZGVwdGggKyAxKQogICAgICAgIGNvbnRpbnVlCiAgICAgIH0KICAgICAgaWYgKCFlLm5hbWUuZW5kc1dpdGgoQkFDS1VQX1NVRkZJWCkpIGNvbnRpbnVlCiAgICAgIGNvbnN0IHRhcmdldCA9IGZ1bGwuc2xpY2UoMCwgLUJBQ0tVUF9TVUZGSVgubGVuZ3RoKQogICAgICB0cnkgewogICAgICAgIGlmIChzdGF0U3luYyh0YXJnZXQpLmlzRmlsZSgpKSBvdXQucHVzaCh0YXJnZXQpCiAgICAgIH0gY2F0Y2ggewogICAgICAgIC8qIOWOn+S7tuayoeS6hu+8iOiiq+WIoO+8ieWwseS4jei/m+W/q+eFpyAqLwogICAgICB9CiAgICB9CiAgfQogIHdhbGsocm9vdCwgMCkKICByZXR1cm4gb3V0Cn0KCi8qKgogKiDmiZPkuIDku73lv6vnhafjgILlkIzlkI3vvIjlkIzkuIDnp5LvvInkvJropobnm5bvvIzph43lpI3osIPnlKjkuI3kvJrloIbnm67lvZXjgIIKICogQHJldHVybnMge3tvazpib29sZWFuLCBkaXI/OnN0cmluZywgZmlsZXM/Om51bWJlciwgcmVhc29uPzpzdHJpbmd9fQogKi8KZXhwb3J0IGZ1bmN0aW9uIGNyZWF0ZVNuYXBzaG90KGFpQmFzZSwgeyBsYWJlbCA9ICdhcHBseScsIHZlcnNpb24gPSAnJyB9ID0ge30pIHsKICB0cnkgewogICAgY29uc3QgYmFzZSA9IFN0cmluZyhhaUJhc2UgPz8gJycpLnRyaW0oKQogICAgaWYgKGJhc2UgPT09ICcnKSByZXR1cm4geyBvazogZmFsc2UsIHJlYXNvbjogJ25vLWFpLWJhc2UnIH0KICAgIGNvbnN0IGZpbGVzID0gcGF0Y2hlZEZpbGVzKGJhc2UpCiAgICBpZiAoZmlsZXMubGVuZ3RoID09PSAwKSByZXR1cm4geyBvazogZmFsc2UsIHJlYXNvbjogJ25vLXBhdGNoZWQtZmlsZXMnIH0KICAgIGNvbnN0IGRpciA9IHBhdGguam9pbihiYWNrdXBzUm9vdCgpLCBgJHtsYWJlbH0tJHtzdGFtcCgpfWApCiAgICBta2RpclN5bmMoZGlyLCB7IHJlY3Vyc2l2ZTogdHJ1ZSB9KQogICAgY29uc3QgY29waWVkID0gW10KICAgIGZvciAoY29uc3QgZmlsZSBvZiBmaWxlcykgewogICAgICBjb25zdCByZWwgPSBwYXRoLnJlbGF0aXZlKGJhc2UsIGZpbGUpCiAgICAgIGlmIChyZWwuc3RhcnRzV2l0aCgnLi4nKSkgY29udGludWUKICAgICAgY29uc3QgdG8gPSBwYXRoLmpvaW4oZGlyLCAnZmlsZXMnLCByZWwpCiAgICAgIHRyeSB7CiAgICAgICAgbWtkaXJTeW5jKHBhdGguZGlybmFtZSh0byksIHsgcmVjdXJzaXZlOiB0cnVlIH0pCiAgICAgICAgY29weUZpbGVTeW5jKGZpbGUsIHRvKQogICAgICAgIGNvcGllZC5wdXNoKHJlbCkKICAgICAgfSBjYXRjaCB7CiAgICAgICAgLyog5Y2V5Liq5paH5Lu25aSx6LSl5LiN5q+B5pW05Lu95b+r54WnICovCiAgICAgIH0KICAgIH0KICAgIHdyaXRlRmlsZVN5bmMocGF0aC5qb2luKGRpciwgJ21hbmlmZXN0Lmpzb24nKSwgYCR7SlNPTi5zdHJpbmdpZnkoewogICAgICBhdDogbmV3IERhdGUoKS50b0lTT1N0cmluZygpLAogICAgICBhaUJhc2U6IGJhc2UsCiAgICAgIHZlcnNpb24sCiAgICAgIGZpbGVzOiBjb3BpZWQsCiAgICB9LCBudWxsLCAyKX1cbmApCiAgICByZXR1cm4geyBvazogdHJ1ZSwgZGlyLCBmaWxlczogY29waWVkLmxlbmd0aCB9CiAgfSBjYXRjaCAoZXJyb3IpIHsKICAgIHJldHVybiB7IG9rOiBmYWxzZSwgcmVhc29uOiBTdHJpbmcoZXJyb3I/Lm1lc3NhZ2UgPz8gZXJyb3IpIH0KICB9Cn0KCi8qKiDliJflh7rlv6vnhafvvIjmlrDnmoTlnKjliY3vvInjgIIgKi8KZXhwb3J0IGZ1bmN0aW9uIGxpc3RTbmFwc2hvdHMoKSB7CiAgY29uc3Qgcm9vdCA9IGJhY2t1cHNSb290KCkKICBsZXQgbmFtZXMgPSBbXQogIHRyeSB7CiAgICBuYW1lcyA9IHJlYWRkaXJTeW5jKHJvb3QsIHsgd2l0aEZpbGVUeXBlczogdHJ1ZSB9KS5maWx0ZXIoKGUpID0+IGUuaXNEaXJlY3RvcnkoKSAmJiBlLm5hbWUuc3RhcnRzV2l0aCgnYXBwbHktJykpLm1hcCgoZSkgPT4gZS5uYW1lKQogIH0gY2F0Y2ggewogICAgcmV0dXJuIFtdCiAgfQogIHJldHVybiBuYW1lcwogICAgLnNvcnQoKQogICAgLnJldmVyc2UoKQogICAgLm1hcCgobmFtZSkgPT4gewogICAgICBjb25zdCBkaXIgPSBwYXRoLmpvaW4ocm9vdCwgbmFtZSkKICAgICAgbGV0IG1hbmlmZXN0ID0gbnVsbAogICAgICB0cnkgewogICAgICAgIG1hbmlmZXN0ID0gSlNPTi5wYXJzZShyZWFkRmlsZVN5bmMocGF0aC5qb2luKGRpciwgJ21hbmlmZXN0Lmpzb24nKSwgJ3V0ZjgnKSkKICAgICAgfSBjYXRjaCB7CiAgICAgICAgLyog5rKh5pyJIG1hbmlmZXN0IOS5n+eul+S4gOS7ve+8jOaMieepuuWkhOeQhiAqLwogICAgICB9CiAgICAgIHJldHVybiB7CiAgICAgICAgbmFtZSwKICAgICAgICBkaXIsCiAgICAgICAgYXQ6IG1hbmlmZXN0Py5hdCA/PyAnJywKICAgICAgICB2ZXJzaW9uOiBtYW5pZmVzdD8udmVyc2lvbiA/PyAnJywKICAgICAgICBmaWxlczogQXJyYXkuaXNBcnJheShtYW5pZmVzdD8uZmlsZXMpID8gbWFuaWZlc3QuZmlsZXMubGVuZ3RoIDogMCwKICAgICAgfQogICAgfSkKfQoKLyoqCiAqIOaKiuafkOS7veW/q+eFp+WGmeWbnuWuv+S4u++8iGRyeVJ1biDlj6rliJflh7rkvJrlhpnlk6rkupvmlofku7bvvInjgIIKICogQHJldHVybnMge3tvazpib29sZWFuLCBkaXI/OnN0cmluZywgcmVzdG9yZWQ/Om51bWJlciwgZmlsZXM/OnN0cmluZ1tdLCByZWFzb24/OnN0cmluZ319CiAqLwpleHBvcnQgZnVuY3Rpb24gcmVzdG9yZVNuYXBzaG90KG5hbWUsIHsgZHJ5UnVuID0gZmFsc2UgfSA9IHt9KSB7CiAgdHJ5IHsKICAgIGNvbnN0IGhpdCA9IGxpc3RTbmFwc2hvdHMoKS5maW5kKChyb3cpID0+IHJvdy5uYW1lID09PSBuYW1lKQogICAgaWYgKCFoaXQpIHJldHVybiB7IG9rOiBmYWxzZSwgcmVhc29uOiAnbm90LWZvdW5kJyB9CiAgICBjb25zdCBiYXNlID0gaGl0LmRpciAmJiBleGlzdHNTeW5jKHBhdGguam9pbihoaXQuZGlyLCAnbWFuaWZlc3QuanNvbicpKQogICAgICA/IEpTT04ucGFyc2UocmVhZEZpbGVTeW5jKHBhdGguam9pbihoaXQuZGlyLCAnbWFuaWZlc3QuanNvbicpLCAndXRmOCcpKS5haUJhc2UKICAgICAgOiAnJwogICAgaWYgKCFiYXNlKSByZXR1cm4geyBvazogZmFsc2UsIHJlYXNvbjogJ25vLWFpLWJhc2UnIH0KICAgIGNvbnN0IHNyY0ZpbGVzID0gcGF0aC5qb2luKGhpdC5kaXIsICdmaWxlcycpCiAgICBjb25zdCBvdXQgPSBbXQogICAgY29uc3Qgd2FsayA9IChkaXIpID0+IHsKICAgICAgbGV0IGVudHMgPSBbXQogICAgICB0cnkgewogICAgICAgIGVudHMgPSByZWFkZGlyU3luYyhkaXIsIHsgd2l0aEZpbGVUeXBlczogdHJ1ZSB9KQogICAgICB9IGNhdGNoIHsKICAgICAgICByZXR1cm4KICAgICAgfQogICAgICBmb3IgKGNvbnN0IGUgb2YgZW50cykgewogICAgICAgIGNvbnN0IGZ1bGwgPSBwYXRoLmpvaW4oZGlyLCBlLm5hbWUpCiAgICAgICAgaWYgKGUuaXNEaXJlY3RvcnkoKSkgewogICAgICAgICAgd2FsayhmdWxsKQogICAgICAgICAgY29udGludWUKICAgICAgICB9CiAgICAgICAgY29uc3QgcmVsID0gcGF0aC5yZWxhdGl2ZShzcmNGaWxlcywgZnVsbCkKICAgICAgICBjb25zdCB0byA9IHBhdGguam9pbihiYXNlLCByZWwpCiAgICAgICAgb3V0LnB1c2gocmVsKQogICAgICAgIGlmIChkcnlSdW4pIGNvbnRpbnVlCiAgICAgICAgdHJ5IHsKICAgICAgICAgIGNvcHlGaWxlU3luYyhmdWxsLCB0bykKICAgICAgICB9IGNhdGNoIHsKICAgICAgICAgIC8qIOWNleaWh+S7tuWksei0pee7p+e7re+8jOacgOWQjueUsSByZXN0b3JlZCDmlbDph4/kvZPnjrAgKi8KICAgICAgICB9CiAgICAgIH0KICAgIH0KICAgIHdhbGsoc3JjRmlsZXMpCiAgICByZXR1cm4geyBvazogdHJ1ZSwgZGlyOiBoaXQuZGlyLCByZXN0b3JlZDogZHJ5UnVuID8gMCA6IG91dC5sZW5ndGgsIGZpbGVzOiBvdXQgfQogIH0gY2F0Y2ggKGVycm9yKSB7CiAgICByZXR1cm4geyBvazogZmFsc2UsIHJlYXNvbjogU3RyaW5nKGVycm9yPy5tZXNzYWdlID8/IGVycm9yKSB9CiAgfQp9CgovKiog5Y+q55WZ5pyA6L+RIGtlZXAg5Lu977yM5Yig5pu05pen55qE44CCICovCmV4cG9ydCBmdW5jdGlvbiBwcnVuZVNuYXBzaG90cyhrZWVwID0gS0VFUF9ERUZBVUxUKSB7CiAgY29uc3Qgcm93cyA9IGxpc3RTbmFwc2hvdHMoKQogIGNvbnN0IGxpbWl0ID0gTnVtYmVyLmlzRmluaXRlKGtlZXApICYmIGtlZXAgPiAwID8ga2VlcCA6IEtFRVBfREVGQVVMVAogIGNvbnN0IGRyb3AgPSByb3dzLnNsaWNlKGxpbWl0KQogIGxldCByZW1vdmVkID0gMAogIGZvciAoY29uc3Qgcm93IG9mIGRyb3ApIHsKICAgIHRyeSB7CiAgICAgIHJtU3luYyhyb3cuZGlyLCB7IHJlY3Vyc2l2ZTogdHJ1ZSwgZm9yY2U6IHRydWUgfSkKICAgICAgcmVtb3ZlZCArPSAxCiAgICB9IGNhdGNoIHsKICAgICAgLyog5Yig5LiN5o6J5bCx566X5LqG77yM5LiL5qyh5YaN6K+VICovCiAgICB9CiAgfQogIHJldHVybiB7IHJlbW92ZWQsIGtlcHQ6IHJvd3MubGVuZ3RoIC0gcmVtb3ZlZCB9Cn0=
+/**
+ * 引擎层补丁快照：每次真正 apply 之后，把被补丁改过的宿主文件存一份，
+ * 只留最近 N 份。用途：补丁把宿主改坏、或想对比"上一次 apply 长什么样"时，
+ * 不必去翻每个文件旁边的 .dshpurge.bak（那份只有官方原件，没有"上一版补丁"）。
+ *
+ * 纪律：任何一步失败都只返回 {ok:false, reason}，绝不抛 —— 快照是附加能力，
+ * 不允许影响 apply 本身，也不允许影响引擎启动。
+ */
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+
+import { ALL_PATCHES } from './purge/patches/index.mjs'
+
+const BACKUP_SUFFIX = '.dshpurge.bak'
+const KEEP_DEFAULT = 3
+
+function homeDir() {
+  return process.env.DSH_HOME || path.join(os.homedir(), '.dsh')
+}
+
+/** 快照根目录：$DSH_HOME/dsh-go/backups/apply-<时间戳>/ */
+export function backupsRoot() {
+  return path.join(homeDir(), 'dsh-go', 'backups')
+}
+
+function stamp() {
+  const d = new Date()
+  const p = (n) => String(n).padStart(2, '0')
+  return `${d.getFullYear()}${p(d.getMonth() + 1)}${p(d.getDate())}-${p(d.getHours())}${p(d.getMinutes())}${p(d.getSeconds())}`
+}
+
+/**
+ * 补丁目标文件清单：直接扫 `.dshpurge.bak` 推导 —— 那是"这个文件真的被补丁改过"
+ * 的唯一铁证，比按补丁表猜包名可靠（补丁表里写的是短名，真实包名带 dsh- 前缀，
+ * 各版宿主布局还不一样）。aiBase 允许是宿主根或 @deepseek-ai 目录本身。
+ * @param {string} aiBase
+ * @returns {string[]} 绝对路径（未打补丁的文件没有 .bak，天然不在列表里）
+ */
+export function patchedFiles(aiBase) {
+  const base = String(aiBase ?? '').trim()
+  if (base === '') return []
+  const root = base.endsWith('@deepseek-ai') ? base : path.join(base, 'node_modules', '@deepseek-ai')
+  const out = []
+  const walk = (dir, depth) => {
+    if (depth > 6) return
+    let ents = []
+    try {
+      ents = readdirSync(dir, { withFileTypes: true })
+    } catch {
+      return
+    }
+    for (const e of ents) {
+      const full = path.join(dir, e.name)
+      if (e.isDirectory()) {
+        if (e.name === 'node_modules' && depth > 0) continue
+        walk(full, depth + 1)
+        continue
+      }
+      if (!e.name.endsWith(BACKUP_SUFFIX)) continue
+      const target = full.slice(0, -BACKUP_SUFFIX.length)
+      try {
+        if (statSync(target).isFile()) out.push(target)
+      } catch {
+        /* 原件没了（被删）就不进快照 */
+      }
+    }
+  }
+  walk(root, 0)
+  return out
+}
+
+/**
+ * 打一份快照。同名（同一秒）会覆盖，重复调用不会堆目录。
+ * @returns {{ok:boolean, dir?:string, files?:number, reason?:string}}
+ */
+export function createSnapshot(aiBase, { label = 'apply', version = '' } = {}) {
+  try {
+    const base = String(aiBase ?? '').trim()
+    if (base === '') return { ok: false, reason: 'no-ai-base' }
+    const files = patchedFiles(base)
+    if (files.length === 0) return { ok: false, reason: 'no-patched-files' }
+    const dir = path.join(backupsRoot(), `${label}-${stamp()}`)
+    mkdirSync(dir, { recursive: true })
+    const copied = []
+    for (const file of files) {
+      const rel = path.relative(base, file)
+      if (rel.startsWith('..')) continue
+      const to = path.join(dir, 'files', rel)
+      try {
+        mkdirSync(path.dirname(to), { recursive: true })
+        copyFileSync(file, to)
+        copied.push(rel)
+      } catch {
+        /* 单个文件失败不毁整份快照 */
+      }
+    }
+    writeFileSync(path.join(dir, 'manifest.json'), `${JSON.stringify({
+      at: new Date().toISOString(),
+      aiBase: base,
+      version,
+      files: copied,
+    }, null, 2)}\n`)
+    return { ok: true, dir, files: copied.length }
+  } catch (error) {
+    return { ok: false, reason: String(error?.message ?? error) }
+  }
+}
+
+/** 列出快照（新的在前）。 */
+export function listSnapshots() {
+  const root = backupsRoot()
+  let names = []
+  try {
+    names = readdirSync(root, { withFileTypes: true }).filter((e) => e.isDirectory() && e.name.startsWith('apply-')).map((e) => e.name)
+  } catch {
+    return []
+  }
+  return names
+    .sort()
+    .reverse()
+    .map((name) => {
+      const dir = path.join(root, name)
+      let manifest = null
+      try {
+        manifest = JSON.parse(readFileSync(path.join(dir, 'manifest.json'), 'utf8'))
+      } catch {
+        /* 没有 manifest 也算一份，按空处理 */
+      }
+      return {
+        name,
+        dir,
+        at: manifest?.at ?? '',
+        version: manifest?.version ?? '',
+        files: Array.isArray(manifest?.files) ? manifest.files.length : 0,
+      }
+    })
+}
+
+/**
+ * 把某份快照写回宿主（dryRun 只列出会写哪些文件）。
+ * @returns {{ok:boolean, dir?:string, restored?:number, files?:string[], reason?:string}}
+ */
+export function restoreSnapshot(name, { dryRun = false } = {}) {
+  try {
+    const hit = listSnapshots().find((row) => row.name === name)
+    if (!hit) return { ok: false, reason: 'not-found' }
+    const base = hit.dir && existsSync(path.join(hit.dir, 'manifest.json'))
+      ? JSON.parse(readFileSync(path.join(hit.dir, 'manifest.json'), 'utf8')).aiBase
+      : ''
+    if (!base) return { ok: false, reason: 'no-ai-base' }
+    const srcFiles = path.join(hit.dir, 'files')
+    const out = []
+    const walk = (dir) => {
+      let ents = []
+      try {
+        ents = readdirSync(dir, { withFileTypes: true })
+      } catch {
+        return
+      }
+      for (const e of ents) {
+        const full = path.join(dir, e.name)
+        if (e.isDirectory()) {
+          walk(full)
+          continue
+        }
+        const rel = path.relative(srcFiles, full)
+        const to = path.join(base, rel)
+        out.push(rel)
+        if (dryRun) continue
+        try {
+          copyFileSync(full, to)
+        } catch {
+          /* 单文件失败继续，最后由 restored 数量体现 */
+        }
+      }
+    }
+    walk(srcFiles)
+    return { ok: true, dir: hit.dir, restored: dryRun ? 0 : out.length, files: out }
+  } catch (error) {
+    return { ok: false, reason: String(error?.message ?? error) }
+  }
+}
+
+/** 只留最近 keep 份，删更旧的。 */
+export function pruneSnapshots(keep = KEEP_DEFAULT) {
+  const rows = listSnapshots()
+  const limit = Number.isFinite(keep) && keep > 0 ? keep : KEEP_DEFAULT
+  const drop = rows.slice(limit)
+  let removed = 0
+  for (const row of drop) {
+    try {
+      rmSync(row.dir, { recursive: true, force: true })
+      removed += 1
+    } catch {
+      /* 删不掉就算了，下次再试 */
+    }
+  }
+  return { removed, kept: rows.length - removed }
+}

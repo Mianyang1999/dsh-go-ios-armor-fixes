@@ -1,1 +1,37 @@
-LyoqCiAqIOivu+Wuv+S4uyBkc2gg55qE54mI5pys5Y+377yI55So5p2l5Yik5patIui/meWll+ihpeS4geaYr+S4jeaYr+e7mei/meS4quWuv+S4u+WGmei/hyLvvInjgIIKICoKICog5a6/5Li755uu5b2V5biD5bGA5pyJ5LiJ56eN77yIYWlCYXNlIOWPr+iDveaYryA8cm9vdD7jgIE8cm9vdD4vbm9kZV9tb2R1bGVzIOaIliA8cm9vdD4vbm9kZV9tb2R1bGVzL0BkZWVwc2Vlay1hae+8ie+8jAogKiDpgJDkuKror5XvvJvor7vkuI3liLDlsLHov5Tlm57nqbrkuLLvvIzosIPnlKjmlrnmjIki5pyq55+lIuWkhOeQhu+8jOe7neS4jeaKm+OAggogKi8KaW1wb3J0IHsgcmVhZEZpbGVTeW5jIH0gZnJvbSAnbm9kZTpmcycKaW1wb3J0IHsgam9pbiB9IGZyb20gJ25vZGU6cGF0aCcKCmZ1bmN0aW9uIHRyeVJlYWQoZmlsZSkgewogIHRyeSB7CiAgICBjb25zdCBwa2cgPSBKU09OLnBhcnNlKHJlYWRGaWxlU3luYyhmaWxlLCAndXRmOCcpKQogICAgcmV0dXJuIHR5cGVvZiBwa2c/LnZlcnNpb24gPT09ICdzdHJpbmcnID8gcGtnLnZlcnNpb24gOiAnJwogIH0gY2F0Y2ggewogICAgcmV0dXJuICcnCiAgfQp9CgovKioKICogQHBhcmFtIHtzdHJpbmd9IGFpQmFzZSAtIOWuv+S4u+ague+8iHJlc29sdmVBaUJhc2UoKSDnmoTnu5PmnpzvvInjgIIKICogQHJldHVybnMge3N0cmluZ30g54mI5pys5Y+377yM5oiW56m65Liy44CCCiAqLwpleHBvcnQgZnVuY3Rpb24gcmVhZEhvc3RWZXJzaW9uKGFpQmFzZSkgewogIGNvbnN0IGJhc2UgPSBTdHJpbmcoYWlCYXNlID8/ICcnKS50cmltKCkKICBpZiAoYmFzZSA9PT0gJycpIHJldHVybiAnJwogIGNvbnN0IGNhbmRpZGF0ZXMgPSBbCiAgICBqb2luKGJhc2UsICdub2RlX21vZHVsZXMnLCAnQGRlZXBzZWVrLWFpJywgJ2RzaCcsICdwYWNrYWdlLmpzb24nKSwKICAgIGpvaW4oYmFzZSwgJ0BkZWVwc2Vlay1haScsICdkc2gnLCAncGFja2FnZS5qc29uJyksCiAgICBqb2luKGJhc2UsICdkc2gnLCAncGFja2FnZS5qc29uJyksCiAgICBqb2luKGJhc2UsICdwYWNrYWdlLmpzb24nKSwKICBdCiAgZm9yIChjb25zdCBmaWxlIG9mIGNhbmRpZGF0ZXMpIHsKICAgIGNvbnN0IHZlcnNpb24gPSB0cnlSZWFkKGZpbGUpCiAgICBpZiAodmVyc2lvbiAhPT0gJycpIHJldHVybiB2ZXJzaW9uCiAgfQogIHJldHVybiAnJwp9
+/**
+ * 读宿主 dsh 的版本号（用来判断"这套补丁是不是给这个宿主写过"）。
+ *
+ * 宿主目录布局有三种（aiBase 可能是 <root>、<root>/node_modules 或 <root>/node_modules/@deepseek-ai），
+ * 逐个试；读不到就返回空串，调用方按"未知"处理，绝不抛。
+ */
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+
+function tryRead(file) {
+  try {
+    const pkg = JSON.parse(readFileSync(file, 'utf8'))
+    return typeof pkg?.version === 'string' ? pkg.version : ''
+  } catch {
+    return ''
+  }
+}
+
+/**
+ * @param {string} aiBase - 宿主根（resolveAiBase() 的结果）。
+ * @returns {string} 版本号，或空串。
+ */
+export function readHostVersion(aiBase) {
+  const base = String(aiBase ?? '').trim()
+  if (base === '') return ''
+  const candidates = [
+    join(base, 'node_modules', '@deepseek-ai', 'dsh', 'package.json'),
+    join(base, '@deepseek-ai', 'dsh', 'package.json'),
+    join(base, 'dsh', 'package.json'),
+    join(base, 'package.json'),
+  ]
+  for (const file of candidates) {
+    const version = tryRead(file)
+    if (version !== '') return version
+  }
+  return ''
+}

@@ -1,1 +1,51 @@
-Ly8gW2RzaC1wdXJnZV0g5LuOIGNvcmUuanMg6YCQ5a2X5pCs56e777yI56S+5Yy654mIIDEuNi42OSDooaXkuIHooajmi4bliIbvvInvvIzor63kuYnpm7bmlLnliqjjgIIKZXhwb3J0IGNvbnN0IE9QVF9JTl9QQVRDSEVTID0gWwogIHsKICAgICJpZCI6IDE4LAogICAgIm5hbWUiOiAiUkVQRUFUX1RPT0xfUkVNSU5ERVJfRElTQUJMRUQiLAogICAgImxheWVyIjogIuS7o+eggSIsCiAgICAibGF5ZXJfZW4iOiAiQ29kZSIsCiAgICAiZGVzYyI6ICLph43lpI3osIPnlKjlrojljavnpoHnlKggLyByZXBlYXQtdG9vbC1yZW1pbmRlciBkaXNhYmxlZO+8iOWPr+mAie+8jOm7mOiupOWFs+mXre+8m+W8gOWQr+S8muWPlua2iOS4iuS4i+aWh+S/neaKpO+8iSIsCiAgICAiZmlsZSI6ICJyZXBlYXQtdG9vbC1yZW1pbmRlciIsCiAgICAicmVsIjogWwogICAgICAibGliIiwKICAgICAgImluZGV4LmpzIgogICAgXSwKICAgICJyZXBsYWNlbWVudHMiOiBbCiAgICAgIHsKICAgICAgICAicGF0dGVybiI6ICJcdGN0eC5vbihcInRvb2xzL3Bvc3QtZXhlY3V0ZVwiLCBhc3luYyAoZXhlYywgX3Jlc3VsdCwgbmV4dCkgPT4ge1xuXHRcdGNvbnN0IHJlbWluZGVyID0gb2JzZXJ2ZShleGVjKTtcblx0XHRjb25zdCBkb3duc3RyZWFtID0gYXdhaXQgbmV4dCgpO1xuXHRcdGlmICghcmVtaW5kZXIpIHJldHVybiBkb3duc3RyZWFtO1xuXHRcdGlmIChkb3duc3RyZWFtLmtpbmQgPT09IFwiYmxvY2tcIikgcmV0dXJuIHtcblx0XHRcdGtpbmQ6IFwiYmxvY2tcIixcblx0XHRcdGZlZWRiYWNrOiBkb3duc3RyZWFtLmZlZWRiYWNrLFxuXHRcdFx0YWRkaXRpb25hbENvbnRleHRzOiBwcmVwZW5kQ29udGV4dChyZW1pbmRlciwgZG93bnN0cmVhbS5hZGRpdGlvbmFsQ29udGV4dHMpXG5cdFx0fTtcblx0XHRyZXR1cm4ge1xuXHRcdFx0Li4uZG93bnN0cmVhbSxcblx0XHRcdGFkZGl0aW9uYWxDb250ZXh0czogcHJlcGVuZENvbnRleHQocmVtaW5kZXIsIGRvd25zdHJlYW0uYWRkaXRpb25hbENvbnRleHRzKVxuXHRcdH07XG5cdH0pO1xuXHRjdHgub24oXCJhZ2VudC9wcmUtc3RlcFwiLCAoeyBhZ2VudCwgbWVzc2FnZXMgfSwgbmV4dCkgPT4ge1xuXHRcdGlmIChtZXNzYWdlcy5zb21lKChtZXNzYWdlKSA9PiBtZXNzYWdlLnNvdXJjZS5raW5kID09PSBcInVzZXJcIikpIGNoYWlucy5kZWxldGUoYWdlbnQpO1xuXHRcdHJldHVybiBuZXh0KCk7XG5cdH0pOyIsCiAgICAgICAgInJlcGxhY2UiOiAiXHQvLyBbZHNoLXB1cmdlXSByZXBlYXQtdG9vbC1yZW1pbmRlciBkaXNhYmxlZDogbm8gcmVtaW5kZXIgaW5qZWN0aW9uLFxuXHQvLyBubyBjaGFpbiB0cmFja2luZy4gVGhlIGd1YXJkIGlzIGZ1bGx5IGluZXJ0LiIKICAgICAgfQogICAgXSwKICAgICJtYXJrZXJzIjogWwogICAgICAiW2RzaC1wdXJnZV0gcmVwZWF0LXRvb2wtcmVtaW5kZXIgZGlzYWJsZWQiCiAgICBdLAogICAgIm9wdGlvbmFsIjogdHJ1ZSwKICAgICJkaXNhYmxlZEJ5RGVmYXVsdCI6IHRydWUsCiAgICAib3B0SW4iOiB0cnVlCiAgfSwKICB7CiAgICAiaWQiOiAxOSwKICAgICJuYW1lIjogIlRPT0xfUkVTVUxUX1BSVU5FUl9ESVNBQkxFRCIsCiAgICAibGF5ZXIiOiAi5Luj56CBIiwKICAgICJsYXllcl9lbiI6ICJDb2RlIiwKICAgICJkZXNjIjogIuW3peWFt+e7k+aenOS/ruWJquemgeeUqCAvIHRvb2wtcmVzdWx0IHBydW5lciBkaXNhYmxlZO+8iOWPr+mAie+8jOm7mOiupOWFs+mXre+8m+W8gOWQr+S8muWPlua2iOS4iuS4i+aWh+S/neaKpO+8iSIsCiAgICAiZmlsZSI6ICJjb21wYWN0aW9uLXRvb2wtcmVzdWx0LXBydW5lciIsCiAgICAicmVsIjogWwogICAgICAibGliIiwKICAgICAgImluZGV4LmpzIgogICAgXSwKICAgICJyZXBsYWNlbWVudHMiOiBbCiAgICAgIHsKICAgICAgICAicGF0dGVybiI6ICJcdHBydW5lQ29udGVudChibG9ja3MpIHtcblx0XHRjb25zdCB0b3RhbENoYXJzID0gdGhpcy5tZWFzdXJlQ29udGVudChibG9ja3MpO1xuXHRcdGlmICh0b3RhbENoYXJzIDw9IHRoaXMuY29uZmlnLnRocmVzaG9sZENoYXJzKSByZXR1cm4gbnVsbDsiLAogICAgICAgICJyZXBsYWNlIjogIlx0cHJ1bmVDb250ZW50KGJsb2Nrcykge1xuXHRcdC8vIFtkc2gtcHVyZ2VdIHRvb2wtcmVzdWx0IHBydW5pbmcgZGlzYWJsZWQ6IHJlc3VsdHMgcGFzcyB0aHJvdWdoIHVuY2hhbmdlZC5cblx0XHRyZXR1cm4gbnVsbDsiCiAgICAgIH0KICAgIF0sCiAgICAibWFya2VycyI6IFsKICAgICAgIltkc2gtcHVyZ2VdIHRvb2wtcmVzdWx0IHBydW5pbmcgZGlzYWJsZWQiCiAgICBdLAogICAgIm9wdGlvbmFsIjogdHJ1ZSwKICAgICJkaXNhYmxlZEJ5RGVmYXVsdCI6IHRydWUsCiAgICAib3B0SW4iOiB0cnVlCiAgfQpdOwo=
+// [dsh-purge] 从 core.js 逐字搬移（社区版 1.6.69 补丁表拆分），语义零改动。
+export const OPT_IN_PATCHES = [
+  {
+    "id": 18,
+    "name": "REPEAT_TOOL_REMINDER_DISABLED",
+    "layer": "代码",
+    "layer_en": "Code",
+    "desc": "重复调用守卫禁用 / repeat-tool-reminder disabled（可选，默认关闭；开启会取消上下文保护）",
+    "file": "repeat-tool-reminder",
+    "rel": [
+      "lib",
+      "index.js"
+    ],
+    "replacements": [
+      {
+        "pattern": "\tctx.on(\"tools/post-execute\", async (exec, _result, next) => {\n\t\tconst reminder = observe(exec);\n\t\tconst downstream = await next();\n\t\tif (!reminder) return downstream;\n\t\tif (downstream.kind === \"block\") return {\n\t\t\tkind: \"block\",\n\t\t\tfeedback: downstream.feedback,\n\t\t\tadditionalContexts: prependContext(reminder, downstream.additionalContexts)\n\t\t};\n\t\treturn {\n\t\t\t...downstream,\n\t\t\tadditionalContexts: prependContext(reminder, downstream.additionalContexts)\n\t\t};\n\t});\n\tctx.on(\"agent/pre-step\", ({ agent, messages }, next) => {\n\t\tif (messages.some((message) => message.source.kind === \"user\")) chains.delete(agent);\n\t\treturn next();\n\t});",
+        "replace": "\t// [dsh-purge] repeat-tool-reminder disabled: no reminder injection,\n\t// no chain tracking. The guard is fully inert."
+      }
+    ],
+    "markers": [
+      "[dsh-purge] repeat-tool-reminder disabled"
+    ],
+    "optional": true,
+    "disabledByDefault": true,
+    "optIn": true
+  },
+  {
+    "id": 19,
+    "name": "TOOL_RESULT_PRUNER_DISABLED",
+    "layer": "代码",
+    "layer_en": "Code",
+    "desc": "工具结果修剪禁用 / tool-result pruner disabled（可选，默认关闭；开启会取消上下文保护）",
+    "file": "compaction-tool-result-pruner",
+    "rel": [
+      "lib",
+      "index.js"
+    ],
+    "replacements": [
+      {
+        "pattern": "\tpruneContent(blocks) {\n\t\tconst totalChars = this.measureContent(blocks);\n\t\tif (totalChars <= this.config.thresholdChars) return null;",
+        "replace": "\tpruneContent(blocks) {\n\t\t// [dsh-purge] tool-result pruning disabled: results pass through unchanged.\n\t\treturn null;"
+      }
+    ],
+    "markers": [
+      "[dsh-purge] tool-result pruning disabled"
+    ],
+    "optional": true,
+    "disabledByDefault": true,
+    "optIn": true
+  }
+];

@@ -1,1 +1,102 @@
-LyoqIEF0b21pYyByZXBsYWNlbWVudCB3aXRoIG9yZGluYXJ5IFBPU0lYIHBlcm1pc3Npb25zIHJldGFpbmVkIChpc3N1ZSAjMjApLiAqLwppbXBvcnQgcGF0aCBmcm9tICJub2RlOnBhdGgiOwppbXBvcnQgeyByYW5kb21VVUlEIH0gZnJvbSAibm9kZTpjcnlwdG8iOwppbXBvcnQgeyBjb25zdGFudHMgfSBmcm9tICJub2RlOmZzIjsKaW1wb3J0IHsgaG9zdEZzIH0gZnJvbSAiLi9mcy1wbGFpbi5qcyI7CgpleHBvcnQgZnVuY3Rpb24gYXRvbWljRmlsZXMoZnMgPSBob3N0RnMpIHsKICBjb25zdCBmc3AgPSBmcy5wcm9taXNlczsKICBjb25zdCBtb2RlT2YgPSAoZmlsZSwgYWxsb3dNaXNzaW5nID0gZmFsc2UpID0+IHsKICAgIHRyeSB7IHJldHVybiBmcy5zdGF0U3luYyhmaWxlKS5tb2RlICYgMG83Nzc7IH0KICAgIGNhdGNoIChlcnJvcikgewogICAgICBpZiAoYWxsb3dNaXNzaW5nICYmIGVycm9yLmNvZGUgPT09ICJFTk9FTlQiKSByZXR1cm4gdW5kZWZpbmVkOwogICAgICB0aHJvdyBlcnJvcjsKICAgIH0KICB9OwogIGNvbnN0IHRlbXBvcmFyeSA9IGZpbGUgPT4gYCR7ZmlsZX0uJHtwcm9jZXNzLnBpZH0uJHtyYW5kb21VVUlEKCl9LnRtcGA7CiAgLy8gV2luZG93cyDkuIrnm67moIfmlofku7booqvpnaLmnb/ova7or6Iv5p2A6L2v55+t5pqC5omT5byA5pe277yMcmVuYW1lIOS8muaKmyBFUEVSTS9FQUNDRVMvRUJVU1njgIIKICAvLyBleHRyYWN0LWFzYXIuanMg5bey5pyJ5ZCM57G76YCA6YG/77yIcmVuYW1lQnVzee+8ie+8jOi/memHjOihpem9kOWGmeeKtuaAgeaWh+S7tueahOi3r+W+hOOAggogIGNvbnN0IFJFTkFNRV9CVVNZX0NPREVTID0gbmV3IFNldChbIkVQRVJNIiwgIkVBQ0NFUyIsICJFQlVTWSJdKTsKICBjb25zdCBzbGVlcFN5bmMgPSBtcyA9PiB7IEF0b21pY3Mud2FpdChuZXcgSW50MzJBcnJheShuZXcgU2hhcmVkQXJyYXlCdWZmZXIoNCkpLCAwLCAwLCBtcyk7IH07CiAgZnVuY3Rpb24gcmVuYW1lU3luY1JldHJ5KGZyb20sIHRvLCB0cmllcyA9IDUpIHsKICAgIGZvciAobGV0IGkgPSAwOyA7IGkgKz0gMSkgewogICAgICB0cnkgeyByZXR1cm4gZnMucmVuYW1lU3luYyhmcm9tLCB0byk7IH0KICAgICAgY2F0Y2ggKGVycm9yKSB7CiAgICAgICAgaWYgKCFlcnJvciB8fCAhUkVOQU1FX0JVU1lfQ09ERVMuaGFzKGVycm9yLmNvZGUpIHx8IGkgPj0gdHJpZXMgLSAxKSB0aHJvdyBlcnJvcjsKICAgICAgICBzbGVlcFN5bmMoNTAgKiAoaSArIDEpKTsKICAgICAgfQogICAgfQogIH0KICBhc3luYyBmdW5jdGlvbiByZW5hbWVSZXRyeShmcm9tLCB0bywgdHJpZXMgPSA1KSB7CiAgICBmb3IgKGxldCBpID0gMDsgOyBpICs9IDEpIHsKICAgICAgdHJ5IHsgcmV0dXJuIGF3YWl0IGZzcC5yZW5hbWUoZnJvbSwgdG8pOyB9CiAgICAgIGNhdGNoIChlcnJvcikgewogICAgICAgIGlmICghZXJyb3IgfHwgIVJFTkFNRV9CVVNZX0NPREVTLmhhcyhlcnJvci5jb2RlKSB8fCBpID49IHRyaWVzIC0gMSkgdGhyb3cgZXJyb3I7CiAgICAgICAgYXdhaXQgbmV3IFByb21pc2UocmVzb2x2ZSA9PiBzZXRUaW1lb3V0KHJlc29sdmUsIDUwICogKGkgKyAxKSkpOwogICAgICB9CiAgICB9CiAgfQogIGZ1bmN0aW9uIGF0b21pY1dyaXRlU3luYyhmaWxlLCBjb250ZW50LCBlbmNvZGluZyA9ICJ1dGY4Iiwgb3B0aW9ucyA9IHt9KSB7CiAgICBjb25zdCBtb2RlID0gb3B0aW9ucy5leGFjdE1vZGUgPz8gbW9kZU9mKGZpbGUsIHRydWUpID8/IG9wdGlvbnMubW9kZSwgdG1wID0gdGVtcG9yYXJ5KGZpbGUpOwogICAgZnMubWtkaXJTeW5jKHBhdGguZGlybmFtZShmaWxlKSwgeyByZWN1cnNpdmU6IHRydWUsIG1vZGU6IG9wdGlvbnMuZGlyZWN0b3J5TW9kZSB9KTsKICAgIHRyeSB7CiAgICAgIGlmIChvcHRpb25zLmR1cmFibGUpIHsKICAgICAgICBjb25zdCBmZCA9IGZzLm9wZW5TeW5jKHRtcCwgInd4IiwgbW9kZSk7CiAgICAgICAgdHJ5IHsKICAgICAgICAgIGZzLndyaXRlRmlsZVN5bmMoZmQsIGNvbnRlbnQsIHsgZW5jb2RpbmcgfSk7CiAgICAgICAgICBmcy5mc3luY1N5bmMoZmQpOwogICAgICAgIH0gZmluYWxseSB7CiAgICAgICAgICBmcy5jbG9zZVN5bmMoZmQpOwogICAgICAgIH0KICAgICAgfSBlbHNlIHsKICAgICAgICBmcy53cml0ZUZpbGVTeW5jKHRtcCwgY29udGVudCwgeyBlbmNvZGluZywgbW9kZSwgZmxhZzogInd4IiB9KTsKICAgICAgfQogICAgICAvLyB3cml0ZUZpbGUncyBtb2RlIGlzIG1hc2tlZCBieSB1bWFzay4gQXBwbHkgdGhlIGV4YWN0IHByZXZpb3VzIHJ3eCBiaXRzCiAgICAgIC8vIGJlZm9yZSBwdWJsaWNhdGlvbiwgcHJlc2VydmluZyBwcml2YXRlIGNvbmZpZ3MgYXMgd2VsbCBhcyBleGVjdXRhYmxlcy4KICAgICAgaWYgKG1vZGUgIT09IHVuZGVmaW5lZCkgZnMuY2htb2RTeW5jKHRtcCwgbW9kZSk7CiAgICAgIHJlbmFtZVN5bmNSZXRyeSh0bXAsIGZpbGUpOwogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgdHJ5IHsgZnMudW5saW5rU3luYyh0bXApOyB9IGNhdGNoIHt9CiAgICAgIHRocm93IGVycm9yOwogICAgfQogIH0KICBhc3luYyBmdW5jdGlvbiBhdG9taWNXcml0ZUZpbGUoZmlsZSwgY29udGVudCwgZW5jb2RpbmcgPSAidXRmOCIsIG9wdGlvbnMgPSB7fSkgewogICAgY29uc3QgbW9kZSA9IG1vZGVPZihmaWxlLCB0cnVlKSA/PyBvcHRpb25zLm1vZGUsIHRtcCA9IHRlbXBvcmFyeShmaWxlKTsKICAgIGF3YWl0IGZzcC5ta2RpcihwYXRoLmRpcm5hbWUoZmlsZSksIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwogICAgdHJ5IHsKICAgICAgYXdhaXQgZnNwLndyaXRlRmlsZSh0bXAsIGNvbnRlbnQsIHsgZW5jb2RpbmcsIG1vZGUsIGZsYWc6ICJ3eCIgfSk7CiAgICAgIGlmIChtb2RlICE9PSB1bmRlZmluZWQpIGZzLmNobW9kU3luYyh0bXAsIG1vZGUpOwogICAgICBhd2FpdCByZW5hbWVSZXRyeSh0bXAsIGZpbGUpOwogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgdHJ5IHsgYXdhaXQgZnNwLnVubGluayh0bXApOyB9IGNhdGNoIHt9CiAgICAgIHRocm93IGVycm9yOwogICAgfQogIH0KICBmdW5jdGlvbiBhdG9taWNDb3B5RmlsZVN5bmMoc3JjLCBkZXN0KSB7CiAgICBjb25zdCBtb2RlID0gbW9kZU9mKHNyYyksIHRtcCA9IHRlbXBvcmFyeShkZXN0KTsKICAgIGZzLm1rZGlyU3luYyhwYXRoLmRpcm5hbWUoZGVzdCksIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwogICAgdHJ5IHsKICAgICAgZnMuY29weUZpbGVTeW5jKHNyYywgdG1wLCBjb25zdGFudHMuQ09QWUZJTEVfRVhDTCk7CiAgICAgIGZzLmNobW9kU3luYyh0bXAsIG1vZGUpOwogICAgICByZW5hbWVTeW5jUmV0cnkodG1wLCBkZXN0KTsKICAgIH0gY2F0Y2ggKGVycm9yKSB7CiAgICAgIHRyeSB7IGZzLnVubGlua1N5bmModG1wKTsgfSBjYXRjaCB7fQogICAgICB0aHJvdyBlcnJvcjsKICAgIH0KICB9CiAgYXN5bmMgZnVuY3Rpb24gYXRvbWljQ29weUZpbGUoc3JjLCBkZXN0KSB7CiAgICBjb25zdCBtb2RlID0gbW9kZU9mKHNyYyksIHRtcCA9IHRlbXBvcmFyeShkZXN0KTsKICAgIGF3YWl0IGZzcC5ta2RpcihwYXRoLmRpcm5hbWUoZGVzdCksIHsgcmVjdXJzaXZlOiB0cnVlIH0pOwogICAgdHJ5IHsKICAgICAgYXdhaXQgZnNwLmNvcHlGaWxlKHNyYywgdG1wLCBjb25zdGFudHMuQ09QWUZJTEVfRVhDTCk7CiAgICAgIGZzLmNobW9kU3luYyh0bXAsIG1vZGUpOwogICAgICBhd2FpdCByZW5hbWVSZXRyeSh0bXAsIGRlc3QpOwogICAgfSBjYXRjaCAoZXJyb3IpIHsKICAgICAgdHJ5IHsgYXdhaXQgZnNwLnVubGluayh0bXApOyB9IGNhdGNoIHt9CiAgICAgIHRocm93IGVycm9yOwogICAgfQogIH0KICByZXR1cm4geyBhdG9taWNXcml0ZVN5bmMsIGF0b21pY1dyaXRlRmlsZSwgYXRvbWljQ29weUZpbGVTeW5jLCBhdG9taWNDb3B5RmlsZSB9Owp9CgpleHBvcnQgY29uc3QgeyBhdG9taWNXcml0ZVN5bmMsIGF0b21pY1dyaXRlRmlsZSwgYXRvbWljQ29weUZpbGVTeW5jLCBhdG9taWNDb3B5RmlsZSB9ID0gYXRvbWljRmlsZXMoKTs=
+/** Atomic replacement with ordinary POSIX permissions retained (issue #20). */
+import path from "node:path";
+import { randomUUID } from "node:crypto";
+import { constants } from "node:fs";
+import { hostFs } from "./fs-plain.js";
+
+export function atomicFiles(fs = hostFs) {
+  const fsp = fs.promises;
+  const modeOf = (file, allowMissing = false) => {
+    try { return fs.statSync(file).mode & 0o777; }
+    catch (error) {
+      if (allowMissing && error.code === "ENOENT") return undefined;
+      throw error;
+    }
+  };
+  const temporary = file => `${file}.${process.pid}.${randomUUID()}.tmp`;
+  // Windows 上目标文件被面板轮询/杀软短暂打开时，rename 会抛 EPERM/EACCES/EBUSY。
+  // extract-asar.js 已有同类退避（renameBusy），这里补齐写状态文件的路径。
+  const RENAME_BUSY_CODES = new Set(["EPERM", "EACCES", "EBUSY"]);
+  const sleepSync = ms => { Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms); };
+  function renameSyncRetry(from, to, tries = 5) {
+    for (let i = 0; ; i += 1) {
+      try { return fs.renameSync(from, to); }
+      catch (error) {
+        if (!error || !RENAME_BUSY_CODES.has(error.code) || i >= tries - 1) throw error;
+        sleepSync(50 * (i + 1));
+      }
+    }
+  }
+  async function renameRetry(from, to, tries = 5) {
+    for (let i = 0; ; i += 1) {
+      try { return await fsp.rename(from, to); }
+      catch (error) {
+        if (!error || !RENAME_BUSY_CODES.has(error.code) || i >= tries - 1) throw error;
+        await new Promise(resolve => setTimeout(resolve, 50 * (i + 1)));
+      }
+    }
+  }
+  function atomicWriteSync(file, content, encoding = "utf8", options = {}) {
+    const mode = options.exactMode ?? modeOf(file, true) ?? options.mode, tmp = temporary(file);
+    fs.mkdirSync(path.dirname(file), { recursive: true, mode: options.directoryMode });
+    try {
+      if (options.durable) {
+        const fd = fs.openSync(tmp, "wx", mode);
+        try {
+          fs.writeFileSync(fd, content, { encoding });
+          fs.fsyncSync(fd);
+        } finally {
+          fs.closeSync(fd);
+        }
+      } else {
+        fs.writeFileSync(tmp, content, { encoding, mode, flag: "wx" });
+      }
+      // writeFile's mode is masked by umask. Apply the exact previous rwx bits
+      // before publication, preserving private configs as well as executables.
+      if (mode !== undefined) fs.chmodSync(tmp, mode);
+      renameSyncRetry(tmp, file);
+    } catch (error) {
+      try { fs.unlinkSync(tmp); } catch {}
+      throw error;
+    }
+  }
+  async function atomicWriteFile(file, content, encoding = "utf8", options = {}) {
+    const mode = modeOf(file, true) ?? options.mode, tmp = temporary(file);
+    await fsp.mkdir(path.dirname(file), { recursive: true });
+    try {
+      await fsp.writeFile(tmp, content, { encoding, mode, flag: "wx" });
+      if (mode !== undefined) fs.chmodSync(tmp, mode);
+      await renameRetry(tmp, file);
+    } catch (error) {
+      try { await fsp.unlink(tmp); } catch {}
+      throw error;
+    }
+  }
+  function atomicCopyFileSync(src, dest) {
+    const mode = modeOf(src), tmp = temporary(dest);
+    fs.mkdirSync(path.dirname(dest), { recursive: true });
+    try {
+      fs.copyFileSync(src, tmp, constants.COPYFILE_EXCL);
+      fs.chmodSync(tmp, mode);
+      renameSyncRetry(tmp, dest);
+    } catch (error) {
+      try { fs.unlinkSync(tmp); } catch {}
+      throw error;
+    }
+  }
+  async function atomicCopyFile(src, dest) {
+    const mode = modeOf(src), tmp = temporary(dest);
+    await fsp.mkdir(path.dirname(dest), { recursive: true });
+    try {
+      await fsp.copyFile(src, tmp, constants.COPYFILE_EXCL);
+      fs.chmodSync(tmp, mode);
+      await renameRetry(tmp, dest);
+    } catch (error) {
+      try { await fsp.unlink(tmp); } catch {}
+      throw error;
+    }
+  }
+  return { atomicWriteSync, atomicWriteFile, atomicCopyFileSync, atomicCopyFile };
+}
+
+export const { atomicWriteSync, atomicWriteFile, atomicCopyFileSync, atomicCopyFile } = atomicFiles();

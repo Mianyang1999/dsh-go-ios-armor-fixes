@@ -1,1 +1,3 @@
-Ly8g5Y2K6L655qC56Zeo6Z2i77yaMC43Ljcg5Y2K6L6555qE5a6e546w5pS+5ZyoIGxpYi9jb3JlL2xpYi/vvIjkv53mjIHkuIrmuLggbGliLyDkuI4gcGF0Y2hlcy8g5bmz57qn55qE55u45a+55biD5bGA77yJ77yMCi8vIOi/memHjOWPquWBmuS4gOWxgui9rOWPke+8jHVuaW9uIOWFpeWPo+aMiSAxLjIuMyDnmoTlhpnms5Xku44gJy4vbGliL2NvcmUvaW5kZXguanMnIOWPluS4pOWNiuOAggpleHBvcnQgKiBmcm9tICcuL2xpYi9pbmRleC5qcycK
+// 半边根门面：0.7.7 半边的实现放在 lib/core/lib/（保持上游 lib/ 与 patches/ 平级的相对布局），
+// 这里只做一层转发，union 入口按 1.2.3 的写法从 './lib/core/index.js' 取两半。
+export * from './lib/index.js'
