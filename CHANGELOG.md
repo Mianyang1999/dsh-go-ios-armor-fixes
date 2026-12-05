@@ -1,5 +1,31 @@
 # 变更记录
 
+## 1.3.6（2026-12-05）
+
+### 移植社区线 v1.7.26 的 continue-retry
+
+社区维护线 `kingcharleslzy-ai/dsh-purge` 的 **v1.7.26**（11-30）比我们的移植基线（`dsh-go-purge 0.7.7`，11-27）新，其中一条与 iOS 通用、纯插件层实现，**不需要任何引擎补丁**，直接摘了过来：
+
+- 新增 `lib/continue-retry.js`（上游实现，原样移植，AGPL-3.0 署名保留在 `NOTICE`）
+- `lib/index.js` 的 `apply()` 里接入 `installContinueRetry(ctx, …)`
+
+带来两个行为：
+
+1. **仅思考响应（reasoning-only）不再被当成「回答完成」** —— 在 `llm/stream` 上把这种 `finish`（`reason.kind === "stop"` 且全程没有 text-delta / text block / tool-call）改写成 `reason: { kind: "error", failure: { code: "EMPTY_RESPONSE" } }`，交给宿主已有的重试策略处理。
+2. **请求级错误自动重试** —— `agent/request-error` 时按配置重试（默认 `retryMax: 3`；`AUTH` / `QUOTA` / `CONTEXT_OVERFLOW` 等永久性错误不重试）。
+
+默认配置：`autoRetry: true`、`retryMax: 3`、`autoContinue: false`、`continueMax: 3`、`continueText: "继续"`。用户可改 `~/.dsh/dsh-purge/continue-retry.json`。
+
+> 与上游的一处差异：上游用 `globalThis.__dshPurgeRetryPending` 标记「本次重试要强制重贴注入」，本包的注入每轮 assemble 都会贴（`prompt-inject.md` → waterfall），没有该标志的消费者，故不影响。
+>
+> 上游 `autoContinue` 默认也是关闭的（曾因与用户 submit 竞态关掉），本次原样保留。
+
+### 同步
+
+- `patches/` 更新为**官方 1.3.3 → 1.3.6** 的完整差异（含新增文件 `lib/continue-retry.js`）
+- `dist/` 换成 `dsh-go-combined-ios-1.3.6.tgz`
+
+## 1.3.5（2026-12-05）
 ## 1.3.5（2026-12-05）
 
 ### 修：opt-in 补丁打上了却显示 off

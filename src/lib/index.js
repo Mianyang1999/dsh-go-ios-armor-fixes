@@ -56,6 +56,7 @@ import { ensurePresets, ensurePresetsLine, presetsStatus } from './presets/insta
 
 import { installWebServer } from './host.js'
 import { readRuntimeSync, writeRuntime } from './panel/state.mjs'
+import * as continueRetry from './continue-retry.js'
 
 export const name = 'dsh-go-unrestricted'
 
@@ -646,6 +647,26 @@ export function apply(ctx, config) {
     setHostCtx(ctx)
   } catch {
     /* ignore */
+  }
+
+  // 1.7.26 移植：仅思考响应（reasoning-only）不算「回答完成」——在 llm/stream 上
+  // 把这种 finish 改写成 EMPTY_RESPONSE 错误，交给宿主已有的重试策略；请求级错误
+  // 也可按配置自动重试。纯插件层，不依赖任何引擎补丁。
+  // 注：上游用 globalThis.__dshPurgeRetryPending 标记「本次重试要强制重贴注入」；
+  // 本包的注入每轮 assemble 都会贴（prompt-inject.md → waterfall），没有该标志的消费者。
+  try {
+    const savedContinueSettings = continueRetry.loadSettings(dshHome())
+    const continueRuntime = continueRetry.installContinueRetry(ctx, {
+      getConfig: () => continueRetry.mergeConfig(config || {}, savedContinueSettings),
+    })
+    try {
+      ctx.effect(() => () => {
+        try { continueRuntime?.dispose?.() } catch { /* ignore */ }
+      })
+    } catch { /* 无 effect 时靠 cordis scope 自己回收 */ }
+  } catch (error) {
+    // 界面/辅助插件不允许影响引擎启动
+    console.warn('[dsh-go-unrestricted] continue-retry 安装失败：', error?.message || error)
   }
 
   // 面板/网页端可能已经把 override 落盘：启动时同步进内存，避免"面板显示已启用、实际没生效"。

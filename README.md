@@ -1,15 +1,4 @@
-# dsh-go-combined-ios · iOS 修复版 1.3.5
-
-[![CI](https://github.com/Mianyang1999/dsh-go-ios-armor-fixes/actions/workflows/verify-registry.yml/badge.svg)](https://github.com/Mianyang1999/dsh-go-ios-armor-fixes/actions/workflows/verify-registry.yml)
-[![registry](https://img.shields.io/badge/registry-1.3.5-blue)](https://mianyang1999.github.io/dsh-go-ios-registry/dsh-go-combined-ios)
-[![license](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
-
-> **一行装上**（静态 npm registry，别人也是这条命令）：
->
-> ```
-> registry: https://mianyang1999.github.io/dsh-go-ios-registry/
-> target:   dsh-go-combined-ios@1.3.5
-> ```
+# dsh-go-combined-ios · iOS 修复版 1.3.6
 
 DSH Go 手机版（iOS 自签）**破甲插件** `dsh-go-combined-ios` 的 iOS 适配修复版。
 
@@ -35,7 +24,7 @@ DSH Go 手机版（iOS 自签）**破甲插件** `dsh-go-combined-ios` 的 iOS �
 
 ```
 registry: https://mianyang1999.github.io/dsh-go-ios-registry/
-target:   dsh-go-combined-ios@1.3.5
+target:   dsh-go-combined-ios@1.3.6
 ```
 
 在 App 里装：**插件页 → 安装 → 填 registry 和包名**，或者让 agent 调：
@@ -43,7 +32,7 @@ target:   dsh-go-combined-ios@1.3.5
 ```
 plugin_manager(action=install_bundle,
                registry=https://mianyang1999.github.io/dsh-go-ios-registry/,
-               target=dsh-go-combined-ios@1.3.5)
+               target=dsh-go-combined-ios@1.3.6)
 ```
 
 > ⚠️ **iOS 上请不要用 `install_bundle` 装本地目录** —— iOS 的插件管理器只接受注册表里的纯 JS 包，本地目录会被拒（`OHOS_PLUGIN_UNSUPPORTED`）。
@@ -53,15 +42,15 @@ plugin_manager(action=install_bundle,
 
 引擎进程有 App 私有目录的写权限，App 的 shell 没有。用本仓库的 `tools/local-restore` 插件落盘：
 
-1. 把 `dist/dsh-go-combined-ios-1.3.5.tgz` 放进工作区 `DSH-Go/` 目录
+1. 把 `dist/dsh-go-combined-ios-1.3.6.tgz` 放进工作区 `DSH-Go/` 目录
 2. 在工作区 `DSH-Go/` 放一个 `install-request.json`：
    ```json
-   { "tgz": "dsh-go-combined-ios-1.3.5.tgz", "name": "dsh-go-combined-ios", "strip": "package/" }
+   { "tgz": "dsh-go-combined-ios-1.3.6.tgz", "name": "dsh-go-combined-ios", "strip": "package/" }
    ```
 3. 触发插件重载（`plugin_manager` 关一下再开 `local-restore`）
 4. 看 `DSH-Go/restore/install-log.txt` 确认落盘完成
 5. **手工登记 profile**（这一步最容易漏，漏了就会出现「装上了又消失」）：
-   - `~/.dsh/profiles/web/package.json` 的 `dependencies` 加 `"dsh-go-combined-ios": "1.3.5"`
+   - `~/.dsh/profiles/web/package.json` 的 `dependencies` 加 `"dsh-go-combined-ios": "1.3.6"`
    - 同一文件的 `dsh.profile.bundles` 数组加 `"dsh-go-combined-ios"`
 6. 重启引擎
 
@@ -76,7 +65,7 @@ for p in patches/*.patch; do git apply "$p"; done
 打完后按方式 B 重新打包（`tools/pack.js`）：
 
 ```sh
-node tools/pack.js <改好的目录> dsh-go-combined-ios-1.3.5.tgz package
+node tools/pack.js <改好的目录> dsh-go-combined-ios-1.3.6.tgz package
 ```
 
 ---
@@ -89,6 +78,8 @@ node tools/pack.js <改好的目录> dsh-go-combined-ios-1.3.5.tgz package
 |---|---|
 | 破甲 | **ON ✓**，引擎层开 |
 | 补丁 | **72/72**，100% ✓ |
+| 仅思考响应 | 不再算「回答完成」——自动转成 EMPTY_RESPONSE 重试（1.3.6 移植）|
+| 仅思考响应 | 不再算「回答完成」——自动转成 EMPTY_RESPONSE 重试（1.3.6 移植）|
 | 没通过 | **0 层**（以前是 1 层） |
 | 待办 | **0 条**（以前是 4 条） |
 | 状态条 | 不再挂「破甲异常 · 点开处理」 |
@@ -123,8 +114,8 @@ CHANGELOG.md                  变更记录
 LICENSE                      AGPL-3.0（与上游包一致）
 src/                         修好的完整插件源码（137 个文件，含重打过的 payload.tgz）
 dist/
-  dsh-go-combined-ios-1.3.5.tgz   可直接安装的包（标准 npm 布局，package/ 前缀）
-patches/                              官方 1.3.3 → 1.3.5 的完整差异，可直接 git apply
+  dsh-go-combined-ios-1.3.6.tgz   可直接安装的包（标准 npm 布局，package/ 前缀）
+patches/                              官方 1.3.3 → 1.3.6 的完整差异，可直接 git apply
   01-cordis-patch-移除卡启动的MCP-server-技能目录改运行时求值.patch
   02-index-unpack加固与opt-in清单.patch
   03-selfcheck-认得iOS重打包后的包名.patch
@@ -167,7 +158,7 @@ docs/
 
 1. 在干净的 ubuntu runner 上用 **标准 npm** 从静态 registry 安装：
    ```
-   npm install --no-save --registry=https://mianyang1999.github.io/dsh-go-ios-registry/ dsh-go-combined-ios@1.3.5
+   npm install --no-save --registry=https://mianyang1999.github.io/dsh-go-ios-registry/ dsh-go-combined-ios@1.3.6
    ```
    —— 这验证的是别人真实的装法（npm 会自己校验 tarball 的 integrity）。
 2. 检查关键文件齐全、三处修复都在、`cordis.patch.yml` 的两个坏点已清。

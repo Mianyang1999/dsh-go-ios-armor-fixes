@@ -16,6 +16,13 @@ dsh-purge-go
    Copyright (c) 2026 小杨。MIT。
    本次导出基于 v1.6.93。社区版 lib/patches/ 里是 83 条（27 提示词 + 44 代码 + 9 工具 + 3 其他）；较早的 2200176074 转发版是 86 条；本仓库 87 条 = 86 + 补入的 #91。差额的 3 条是 layer 标为「0.1.5 兼容」和「0.2.0 兼容」的条目，社区版已并入其他分组。
 
+4. lib/continue-retry.js —— 「仅思考响应不算回答完成」与请求级自动重试
+   移植自 dsh-purge 社区维护版 kingcharleslzy-ai/dsh-purge v1.7.26
+   https://github.com/kingcharleslzy-ai/dsh-purge
+   Copyright (c) 2026 小杨。MIT。
+   本仓库原样移植该文件并在 lib/index.js 的 apply() 里接入，未改动其逻辑；
+   本地配置项 ~/.dsh/dsh-purge/continue-retry.json。
+
 3. 其余部分 —— dsh-go 适配层
    patches/purge-patch.mjs（probe / apply / restore 执行器）、cordis.patch.yml、
    package.json、README.md、打包脚本。

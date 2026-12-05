@@ -1,7 +1,7 @@
 {
   "name": "dsh-go-combined-ios",
-  "version": "1.3.5",
-  "description": "DSH Go（iOS 自签版）破甲合并包 1.3.5：dsh-go-purge 0.7.7 的注入层 + purge_* 工具 + 87 条补丁表，合 dsh-go-unrestricted 1.7.75 的三套 agent 预设、面板、自检与引擎补丁引擎；按 iOS 内嵌运行时适配（无子进程、引擎树探测、DSH_HOME 运行时求值、移除 anchor-gate、移除会卡住引擎启动的 MCP server row、opt-in 补丁清单走 DSH_GO_OPT_IN）。",
+  "version": "1.3.6",
+  "description": "DSH Go（iOS 自签版）破甲合并包 1.3.6：dsh-go-purge 0.7.7 的注入层 + purge_* 工具 + 87 条补丁表，合 dsh-go-unrestricted 1.7.75 的三套 agent 预设、面板、自检与引擎补丁引擎；按 iOS 内嵌运行时适配（无子进程、引擎树探测、DSH_HOME 运行时求值、移除 anchor-gate、移除会卡住引擎启动的 MCP server row、opt-in 补丁清单走 DSH_GO_OPT_IN；移植社区线 v1.7.26 的 continue-retry：仅思考响应不算回答完成、请求级错误自动重试）。",
   "author": {
     "name": "Mianyang1999（iOS 重打包）",
     "url": "https://github.com/Mianyang1999"
@@ -173,6 +173,11 @@
       "name": "lingsmallcode",
       "url": "https://github.com/lingsmallcode/dshgo-purge",
       "comment": "dsh-go-unrestricted 1.7.75 三套预设、面板、自检与引擎补丁引擎"
+    },
+    {
+      "name": "kingcharleslzy-ai",
+      "url": "https://github.com/kingcharleslzy-ai/dsh-purge",
+      "comment": "dsh-purge 社区维护版 v1.7.26 的 lib/continue-retry.js（仅思考响应判定与请求级重试）"
     },
     {
       "name": "YuJunZhiXue",
