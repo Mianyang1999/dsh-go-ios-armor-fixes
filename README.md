@@ -1,4 +1,4 @@
-# dsh-go-combined-ios · iOS 修复版 1.3.4
+# dsh-go-combined-ios · iOS 修复版 1.3.5
 
 DSH Go 手机版（iOS 自签）**破甲插件** `dsh-go-combined-ios` 的 iOS 适配修复版。
 
@@ -10,6 +10,7 @@ DSH Go 手机版（iOS 自签）**破甲插件** `dsh-go-combined-ios` 的 iOS �
 | 引擎每次加载 profile 都报 `permission: composed sandbox and approval defaults match no preset` | 破甲把审批改成 `never`、执行器切到 `danger-full-access`，这个组合不在权限预设表里 → `permission-presets` 构造时抛错 | profile 里显式写 `defaultPreset` |
 | 对话页挂红色横幅**「破甲异常 · 点开处理」**，面板显示「有 1 层没通过」 | 自检的 `pluginRegistered()` 硬编码上游包名 `dsh-go-unrestricted`，iOS 重打包版叫 `dsh-go-combined-ios` → 「运行时提示词注入」层永远判 broken | 两个包名都认 |
 | 面板又提示**「有 4 条补丁需要处理」** | 注入层与引擎层两套补丁表改同一批文件（id 重叠 59 条），注入层看不到引擎层已经打过什么 | `patchAdvice()` 把这 4 条排除出待办 |
+| `#18` / `#19` 两条 opt-in 补丁**文件已经改了，状态却显示 off** | iOS 版没有上游那个「把 opt-in 清单写进 state.json」的写入端，`applyPatches` 收不到清单 | 插件加载时设 `DSH_GO_OPT_IN`，apply 与 status 一致 |
 
 另外顺手加固了三处 iOS 特有的坑：写死的旧容器路径、`unpack()` 去工作区找 payload 把整个包覆盖回去、`unpack()` 每次启动重写 134 个文件。
 
@@ -23,7 +24,7 @@ DSH Go 手机版（iOS 自签）**破甲插件** `dsh-go-combined-ios` 的 iOS �
 
 ```
 registry: https://mianyang1999.github.io/dsh-go-ios-registry/
-target:   dsh-go-combined-ios@1.3.4
+target:   dsh-go-combined-ios@1.3.5
 ```
 
 在 App 里装：**插件页 → 安装 → 填 registry 和包名**，或者让 agent 调：
@@ -31,7 +32,7 @@ target:   dsh-go-combined-ios@1.3.4
 ```
 plugin_manager(action=install_bundle,
                registry=https://mianyang1999.github.io/dsh-go-ios-registry/,
-               target=dsh-go-combined-ios@1.3.4)
+               target=dsh-go-combined-ios@1.3.5)
 ```
 
 > ⚠️ **iOS 上请不要用 `install_bundle` 装本地目录** —— iOS 的插件管理器只接受注册表里的纯 JS 包，本地目录会被拒（`OHOS_PLUGIN_UNSUPPORTED`）。
@@ -41,15 +42,15 @@ plugin_manager(action=install_bundle,
 
 引擎进程有 App 私有目录的写权限，App 的 shell 没有。用本仓库的 `tools/local-restore` 插件落盘：
 
-1. 把 `dist/dsh-go-combined-ios-1.3.4.tgz` 放进工作区 `DSH-Go/` 目录
+1. 把 `dist/dsh-go-combined-ios-1.3.5.tgz` 放进工作区 `DSH-Go/` 目录
 2. 在工作区 `DSH-Go/` 放一个 `install-request.json`：
    ```json
-   { "tgz": "dsh-go-combined-ios-1.3.4.tgz", "name": "dsh-go-combined-ios", "strip": "package/" }
+   { "tgz": "dsh-go-combined-ios-1.3.5.tgz", "name": "dsh-go-combined-ios", "strip": "package/" }
    ```
 3. 触发插件重载（`plugin_manager` 关一下再开 `local-restore`）
 4. 看 `DSH-Go/restore/install-log.txt` 确认落盘完成
 5. **手工登记 profile**（这一步最容易漏，漏了就会出现「装上了又消失」）：
-   - `~/.dsh/profiles/web/package.json` 的 `dependencies` 加 `"dsh-go-combined-ios": "1.3.4"`
+   - `~/.dsh/profiles/web/package.json` 的 `dependencies` 加 `"dsh-go-combined-ios": "1.3.5"`
    - 同一文件的 `dsh.profile.bundles` 数组加 `"dsh-go-combined-ios"`
 6. 重启引擎
 
@@ -64,7 +65,7 @@ for p in patches/*.patch; do git apply "$p"; done
 打完后按方式 B 重新打包（`tools/pack.js`）：
 
 ```sh
-node tools/pack.js <改好的目录> dsh-go-combined-ios-1.3.4.tgz package
+node tools/pack.js <改好的目录> dsh-go-combined-ios-1.3.5.tgz package
 ```
 
 ---
@@ -76,7 +77,7 @@ node tools/pack.js <改好的目录> dsh-go-combined-ios-1.3.4.tgz package
 | 看什么 | 应该是 |
 |---|---|
 | 破甲 | **ON ✓**，引擎层开 |
-| 补丁 | **70/70**，100% ✓ |
+| 补丁 | **72/72**，100% ✓ |
 | 没通过 | **0 层**（以前是 1 层） |
 | 待办 | **0 条**（以前是 4 条） |
 | 状态条 | 不再挂「破甲异常 · 点开处理」 |
@@ -95,7 +96,7 @@ node -e "import('<插件目录>/lib/selfcheck.js').then(m=>m.selfCheck(undefined
 期望输出：
 
 ```
-70/70 missing 0 drifted 0
+72/72 missing 0 drifted 0
 ok {"host":{"passed":20,"total":20},"runtime":{"passed":1,"total":1},"config":{"passed":1,"total":1},"broken":{"layers":0}}
 ```
 
@@ -111,11 +112,11 @@ CHANGELOG.md                  变更记录
 LICENSE                      AGPL-3.0（与上游包一致）
 src/                         修好的完整插件源码（137 个文件，含重打过的 payload.tgz）
 dist/
-  dsh-go-combined-ios-1.3.4.tgz   可直接安装的包（标准 npm 布局，package/ 前缀）
-patches/
-  01-移除会卡住引擎启动的-MCP-server-并把技能目录改成运行时求值.patch
-  02-unpack-加固-只认包内payload-加幂等标记.patch
-  03-自检认得-iOS-重打包后的包名.patch
+  dsh-go-combined-ios-1.3.5.tgz   可直接安装的包（标准 npm 布局，package/ 前缀）
+patches/                              官方 1.3.3 → 1.3.5 的完整差异，可直接 git apply
+  01-cordis-patch-移除卡启动的MCP-server-技能目录改运行时求值.patch
+  02-index-unpack加固与opt-in清单.patch
+  03-selfcheck-认得iOS重打包后的包名.patch
   04-面板待办排除引擎层负责的4条.patch
 tools/
   pack.js                    目录 → tar.gz（ustar 格式）

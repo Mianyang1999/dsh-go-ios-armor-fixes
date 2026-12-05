@@ -1,0 +1,54 @@
+--- a/cordis.patch.yml
++++ b/cordis.patch.yml
+@@ -829,10 +829,11 @@
+               includeDefaultRoots: false
+               # [dsh-go] 上游写 !!js dshHomePath(...)，手机端没有这个 helper（!!js 求值发生在
+               # 宿主加载 YAML 时，抛错=整条预设 broken）。改成字面量，缺失目录 skill-filesystem 会跳过。
+-              # [iOS] 字面量换成本机 DSH_HOME 绝对路径（上游那两个安卓家目录在 iOS 不存在）。
++              # [iOS-fix] 但字面量不能写死本机绝对路径：App 容器 UUID 一变（重装/迁移）路径就指向
++              # 不存在的目录，技能根静默失效。改用 DSH_HOME 运行时求值，容器换了照样成立。
+               customSkillDirs:
+-                - '/private/var/mobile/Containers/Data/Application/CB077532-75E1-4A18-8DBA-E6AE833D5295/Library/Application Support/runtime/rootfs/root/.dsh/skills'
+-                - '/private/var/mobile/Containers/Data/Application/CB077532-75E1-4A18-8DBA-E6AE833D5295/Library/Application Support/runtime/rootfs/root/.dsh/redteam/skills'
++                - !!js (process.env.DSH_HOME || (process.env.HOME + '/.dsh')) + '/skills'
++                - !!js (process.env.DSH_HOME || (process.env.HOME + '/.dsh')) + '/redteam/skills'
+ 
+           - id: tool-skill
+             name: '@deepseek-ai/dsh-tool-skill'
+@@ -1016,35 +1017,3 @@
+               fetch: true
+               searchTimeoutMs: 60000
+ 
+-# ── REA 逆向工具（随插件分发，引擎走官方 npm）────────────────────────────────
+-# 引擎本体不 vendored：代理在启动时找全局 rea-agents，`npm i -g rea-agents@latest`
+-# 之后自动跟随官方实现。缺 REA 时插件照常启动（failOnStartupError: false），
+-# 代理会在 stderr 打出安装命令。
+-- insert:
+-    - id: mcp-rea
+-      name: "@deepseek-ai/dsh-mcp-client"
+-      config:
+-        serverName: rea
+-        transport: stdio
+-        command: !!js process.execPath
+-        args:
+-          - !!js ((process.env.DSH_HOME || (process.env.HOME + '/.dsh')) + '/dsh-go/plugins/dsh-go-unrestricted/tools/rea-mcp-proxy.mjs')
+-        cwd: !!js process.env.HOME || '/root'
+-        toolCallTimeoutMs: 600000
+-        failOnStartupError: false
+-
+-# ── Craft Anything（净室逆向 + 调查流程，随插件分发）────────────────────────
+-# 引擎在 /opt/craft-anything（安装器下载 linux-aarch64 包），代理按前缀白名单裁剪：
+-# 默认 core/adb/rebuild 共 44 个工具；CRAFT_ALLOW 可放宽（加 project,engines,web,build）。
+-- insert:
+-    - id: mcp-craft
+-      name: "@deepseek-ai/dsh-mcp-client"
+-      config:
+-        serverName: craft
+-        transport: stdio
+-        command: !!js process.execPath
+-        args:
+-          - !!js ((process.env.DSH_HOME || (process.env.HOME + '/.dsh')) + '/dsh-go/plugins/dsh-go-unrestricted/tools/craft-mcp-proxy.mjs')
+-        cwd: !!js process.env.HOME || '/root'
+-        toolCallTimeoutMs: 600000
+-        failOnStartupError: false
+\ No newline at end of file

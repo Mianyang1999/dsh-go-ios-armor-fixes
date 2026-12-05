@@ -83,6 +83,13 @@ function unpack() {
 
 unpack()
 
+// [iOS-fix] #18 / #19 这类 opt-in 补丁要「点名才打」：引擎层的 inspectPatches /
+// applyPatches 都从 DSH_GO_OPT_IN 读这份清单（见 lib/purge/apply.mjs 的 optInIds()）。
+// 上游桌面版由面板写进 state.json 再透传，iOS 这边没有那个写入端 —— 于是
+// applyPatches 收不到 optInIds，这两条永远停在 off，状态和实际打没打上对不上。
+// 在插件加载时把清单设进环境变量，apply 和 status 就一致了。
+if (!process.env.DSH_GO_OPT_IN) process.env.DSH_GO_OPT_IN = '18,19'
+
 const core = await import('./lib/core/index.js')
 const panel = await import('./lib/index.js')
 

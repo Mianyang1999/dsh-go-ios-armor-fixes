@@ -1,5 +1,39 @@
 # 变更记录
 
+## 1.3.5（2026-12-05）
+
+### 修：opt-in 补丁打上了却显示 off
+
+引擎层的 `optInIds()`（`lib/purge/apply.mjs`）依次看 `options.optInIds` 和环境变量 `DSH_GO_OPT_IN`：
+
+```js
+function optInIds(options) {
+  if (Array.isArray(options.optInIds)) return new Set(options.optInIds.map(Number));
+  const raw = options.optInIds ?? process.env.DSH_GO_OPT_IN ?? "";
+  ...
+}
+```
+
+上游桌面版由面板把清单写进 state.json 再透传给 `applyPatches`。iOS 重打包版没有那个写入端 → `applyPatches` 收不到 `optInIds` → `#18` / `#19` 这两条永远停在 `off`。
+
+**状态显示和实际打没打上对不上**：文件其实已经被改了（`tools/post-execute` 钩子已消失、带着 `[dsh-purge]` 标记），但状态表说 off，看起来像没生效。
+
+处理：插件加载时把清单设进环境变量，apply 与 status 就一致了。
+
+```js
+// index.js（模块顶层，unpack 之后）
+if (!process.env.DSH_GO_OPT_IN) process.env.DSH_GO_OPT_IN = '18,19'
+```
+
+效果：引擎层补丁从 **70/72 → 72/72**，`#18` / `#19` 从 off 变成 applied。
+
+> `#18` 关掉「重复调用工具提醒」，`#19` 关掉「工具结果裁剪」—— 这两条是破甲的默认能力，一直处于「没点名就不打」的状态。
+
+### 同步
+
+- `patches/` 的四份 diff 现在都是**官方 1.3.3 → 1.3.5** 的完整差异（可直接 `git apply`）
+- `dist/` 换成 `dsh-go-combined-ios-1.3.5.tgz`
+
 ## 1.3.4（2026-12-05）
 
 iOS 自签版的修复版。基线是官方 `dsh-go-combined-ios` 1.3.3。
