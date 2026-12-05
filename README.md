@@ -171,7 +171,8 @@ docs/
 | `bash` 写工作区以外的文件报 `OHOS_SANDBOX_DENIED` | iOS 上 bash 走引擎的 node worker 硬沙盒，`danger-full-access` 放开不了它；`read`/`write`/`edit` 工具走引擎侧，可以操作全机文件 |
 | `python3` 报 `ERR_OHOS_LINUX_DISABLED` | 「设置 › 本机引擎 › Linux 环境」没开时，Python 这类命令不可用 |
 | 开了 Linux 环境后 `apk add` 仍失败 | Linux 环境的 `/` 是只读挂载（`type fake (ro)`），只有 `/workspace` 和 `/tmp` 可写；且该挂载不支持 flock，apk 连数据库都锁不上 |
-| Linux 环境里没有 `python3`/`node`/`git`/`npm` | Alpine 基础镜像自带 busybox + tar/unzip/gzip/openssl/wget 等，但不含这些；装不了（见上一行） |
+| Linux 环境里没有 `python3`/`node`/`git`/`npm`/`rg` | Alpine 基础镜像自带 busybox + tar/unzip/gzip/wget/sha256sum/xxd/strings 等，但不含这些；装不了（见上一行） |
+| 开了 Linux 环境后 `bash` 的路径变了 | bash 从 iOS 虚拟 shell 切到 Alpine，容器路径被映射成 `/workspace`；而 node worker 仍用容器绝对路径 —— 两者混用会被宿主拦（`ERR_IOS_GUEST_MIXED`） |
 | `node -e` 多行脚本报错 | 落盘成 `.js` 文件再跑 |
 | `new URL(import.meta.url).pathname` 得到的路径读不了文件 | 路径含 `Application Support`（空格），`pathname` 不解码 `%20` → 绝对路径落在允许根外 → `EACCES`；改用 `fileURLToPath()` |
 | 引擎重启后插件「又没了」 | App 数据容器 UUID 变了（重装/迁移），旧容器里的 profile / 插件目录整体没跟过来；先看 `~/.dsh` 的绝对路径里那个 UUID |
